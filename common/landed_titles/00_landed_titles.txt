@@ -1,4 +1,5 @@
 ﻿@correct_culture_primary_score = 100
+@correct_government_primary_score = 200
 @better_than_the_alternatives_score = 50
 @always_primary_score = 1000
 @never_primary_score = -1000
@@ -12,7 +13,31 @@
 h_roman_empire = {
 	color = { 167 10 0 }
 
-	capital = c_roma # Rome
+	capital = c_roma_urbs # Rome
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	can_create = {
+		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
+	}
+}
+
+h_roman_republic = {
+	color = { 201 12 0 }
+
+	capital = c_roma_urbs # Rome
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	can_create = {
+		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
+	}
+}
+
+h_carolingian = {
+	color = { 11 22 170 }
+
+	capital = c_aachen
 	definite_form = yes
 	can_be_named_after_dynasty = no
 
@@ -99,7 +124,7 @@ k_papal_state = {
 	holding_regnal_male_names = {
 		Alexander_regnal Anastasius_regnal Benedictus_regnal Bonifatius_regnal Caelestinus Callistus_regnal Clemens_regnal Eugenius_regnal Leo_regnal Gregorius_regnal
 		Hadrianus_regnal Honorius_regnal Innocentius Ioannes_regnal Lucius_regnal Marinus_regnal Martinus_regnal Nicolaus Sergius_regnal Silvester_regnal
-		Stephanus_regnal Urbanus Victor_regnal
+		Stephanus_regnal Urbanus_regnal Victor_regnal
 	}
 	holding_regnal_female_names = {
 		Alexandra Anastasia Benedicta Caelestina Clementia Eugenia Gregoria Honoria
@@ -283,6 +308,7 @@ k_daneland = {
 		}
 	}
 }
+
 
 k_mediterranean_sea = { # FP2
 	color = { 180 0 0 }
@@ -681,6 +707,7 @@ e_jin = { #aka Great Jin / Jin dynasty
 	}
 }
 
+
 e_timurids = {
 	color = { 120 20 20 }
 	can_use_nomadic_naming = no
@@ -950,1103 +977,747 @@ k_toledo = {
 	ai_primary_priority = {
 		add = @always_primary_score
 	}
+
+	cultural_names = {
+		name_list_roman = cn_toletum
+		name_list_greek = cn_toletum
+	}
 }
 
 # Military Orders
 
 d_knights_templar = {
+	type = title_type_holy_order
 	color = { 230 230 230 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_teutonic_order = {
+	type = title_type_holy_order
 	color = { 50 50 50 }
 
 	capital = c_malbork
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_hospitaller = {
-
+	type = title_type_holy_order
 	color = { 180 180 180 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_st_lazarus = {
+	type = title_type_holy_order
 	color = { 40 125 21 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_sword_brethren = {
+	type = title_type_holy_order
 	color = { 135 16 54 }
 
 	capital = c_livs
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_the_tau = {
+	type = title_type_holy_order
 	color = { 66 66 66 }
 
 	capital = c_lucca
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_the_holy_sepulchre = {
+	type = title_type_holy_order
 	color = { 194 47 37 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_hashshashin = {
 
+	type = title_type_holy_order
 	color = { 100 100 0 }
 
 	capital = c_shayzar
 
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
-
 }
 
 d_bektashi = {
-
+	type = title_type_holy_order
 	color = { 90 150 0 }
 
 	capital = c_kufa
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
-
 }
 
 d_haruriyyah = {
-
+	type = title_type_holy_order
 	color = { 150 200 80 }
 
 	capital = c_kufa
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
-
 }
 
 d_jomsvikings = {
-
+	type = title_type_holy_order
 	color = { 50 50 50 }
 
 	capital = c_kolobrzeg
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_immortals = {
-
+	type = title_type_holy_order
 	color = { 180 205 20 }
 
 	capital = c_kufa
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_zealots = {
-
+	type = title_type_holy_order
 	color = { 20 100 255 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_holy_sepulchre = {
-
+	type = title_type_holy_order
 	color = { 120 0 145 }
 
 	capital = c_jerusalem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_the_first_patriarchate = {
-
+	type = title_type_holy_order
 	color = { 252 206 35 }
 
 	capital = c_antiocheia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_order_of_the_holy_virgin = {
-
+	type = title_type_holy_order
 	color = { 252 206 35 }
 
 	capital = c_antiocheia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_saint_anthony = {
-
+	type = title_type_holy_order
 	color = { 23 71 122 }
 
 	capital = c_tigre
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_saint_addai = {
-
+	type = title_type_holy_order
 	color = { 180 80 140 }
 
 	capital = c_edessa
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_saint_patrick = {
-
+	type = title_type_holy_order
 	color = { 29 138 49 }
 
 	capital = c_oriel
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_sky_lords = {
-
+	type = title_type_holy_order
 	color = { 220 200 140 }
 
 	capital = c_karakorum
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_spirit_guardians = {
-
+	type = title_type_holy_order
 	color = { 120 120 55 }
 
 	capital = c_jenne
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_warriors_perun = {
-
+	type = title_type_holy_order
 	color = { 100 140 100 }
 
 	capital = c_kiev
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_chosen_perkunas = {
-
+	type = title_type_holy_order
 	color = { 200 45 45 }
 
 	capital = c_zemigalians
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_sons_kaleva = {
-
+	type = title_type_holy_order
 	color = { 140 130 105 }
 
 	capital = c_kakisalmi
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_huitzilopochtli = {
 
+	type = title_type_holy_order
 	color = { 255 200 0 }
 
 	capital = c_roma
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_santiago = {
-
+	type = title_type_holy_order
 	color = { 255 130 0 }
 
 	capital = c_merida
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_alcantara = {
 
+	type = title_type_holy_order
 	color = { 66 194 81 }
 
 	capital = c_caceres
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_calatrava = {
-
+	type = title_type_holy_order
 	color = { 230 100 0 }
 
 	capital = c_calatrava
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_aviz = {
-
+	type = title_type_holy_order
 	color = { 39 156 60 }
 
 	capital = c_alcacer_do_sal
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_st_thomas = {
-
+	type = title_type_holy_order
 	color = { 219 94 90 }
 
 	capital = c_acre
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_knights_of_the_red_star = {
-
+	type = title_type_holy_order
 	color = { 135 32 28 }
 
 	capital = c_praha
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_followers_arjuna = {
+	type = title_type_holy_order
 	color = { 255 0 0 }
 
 	capital = c_varanasi
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_ashokas_chosen = {
+	type = title_type_holy_order
 	color = { 205 100 0 }
 
 	capital = c_magadha
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_bulls_rishabha = {
+	type = title_type_holy_order
 	color = { 255 100 0 }
 
 	capital = c_kongu
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_zun_warriors = {
 
+	type = title_type_holy_order
 	color = { 230 255 0 }
 
 	capital = c_kabul
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_safavid_order = {
-
+	type = title_type_holy_order
 	color = { 121 232 242 }
 
 	capital = c_gilan
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 # Monastic Orders
 
 d_benedictine_order = {
+	type = title_type_holy_order
 	color = { 20 74 222 }
 
 	capital = c_capua
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_cluniacs = {
+	type = title_type_holy_order
 	color = { 245 231 37 }
 
 	capital = c_macon
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_camaldolese = {
+	type = title_type_holy_order
 	color = { 76 102 199 }
 
 	capital = c_casentino
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_cistercians = {
+	type = title_type_holy_order
 	color = { 10 72 196 }
 
 	capital = c_chalon
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_columban_benedictines = {
+	type = title_type_holy_order
 	color = { 255 231 163 }
 
-	capital = c_sankt_gallen
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_konstanz
 }
 
 d_pastoral_benedictines = {
+	type = title_type_holy_order
 	color = { 181 170 132 }
 
 	capital = c_hertfordshire
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_eremetic_benedictines = {
+	type = title_type_holy_order
 	color = { 250 245 92 }
 
 	capital = c_burgos
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_anianian_benedictines = {
+	type = title_type_holy_order
 	color = { 210 173 237 }
 
 	capital = c_beziers
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_st_denis_benedictines = {
+	type = title_type_holy_order
 	color = { 46 102 255 }
 
 	capital = c_ile_de_france
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_maurian_benedictines = {
+	type = title_type_holy_order
 	color = { 5 117 46 }
 
 	capital = c_baden
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_gallic_benedictines = {
+	type = title_type_holy_order
 	color = { 135 0 79 }
 
 	capital = c_roma
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_latin_benedictines = {
+	type = title_type_holy_order
 	color = { 145 144 145 }
 
 	capital = c_modena
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_corbine_benedictines = {
+	type = title_type_holy_order
 	color = { 166 222 216 }
 
 	capital = c_amiens
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
-
 d_ulaid_monasteries = {
+	type = title_type_holy_order
 	color = { 129 212 172 }
 
 	capital = c_oriel
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_gaelic_columbans = {
+	type = title_type_holy_order
 	color = { 74 194 150 }
 
 	capital = c_ulster
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_brythonic_abbeys = {
+	type = title_type_holy_order
 	color = { 177 230 103 }
 
 	capital = c_pembrokeshire
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_akritai_of_the_passes = {
+	type = title_type_holy_order
 	color = { 160 109 168 }
 
 	capital = c_lycandus
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_fleurians = {
+	type = title_type_holy_order
 	color = { 131 204 164 }
 
 	capital = c_orleans
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 d_imperial_canonesses = {
+	type = title_type_holy_order
 	color = { 150 150 149 }
 
-	capital = c_frankfurt
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_halberstadt
 }
 d_vallombrosans = {
+	type = title_type_holy_order
 	color = { 240 43 89 }
 
-	capital = c_arezzo
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_firenze
 }
 d_premonstratensians = {
+	type = title_type_holy_order
 	color = { 255 253 115 }
 
 	capital = c_vermandois
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_carthusians = {
+	type = title_type_holy_order
 	color = { 207 165 207 }
 
 	capital = c_viennois
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_tironensians = {
+	type = title_type_holy_order
 	color = { 50 87 60 }
 
 	capital = c_angus
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_fontevraud_order = {
+	type = title_type_holy_order
 	color = { 164 223 224 }
 
 	capital = c_poitiers
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_augustinian_canons = {
+	type = title_type_holy_order
 	color = { 249 250 220 }
 
 	capital = c_somerset
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_sankt_gallen_benedictines = {
+	type = title_type_holy_order
 	color = { 215 204 235 }
 
-	capital = c_sankt_gallen
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_konstanz
 }
 d_ottonian_benedictines = {
+	type = title_type_holy_order
 	color = { 237 123 66 }
 
 	capital = c_worms
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_guntherian_benedictines = {
+	type = title_type_holy_order
 	color = { 219 202 123 }
 
 	capital = c_passau
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_hirsau_benedictines = {
+	type = title_type_holy_order
 	color = { 212 182 188 }
 
 	capital = c_baden
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_princely_benedictines = {
+	type = title_type_holy_order
 	color = { 168 168 168 }
 
 	capital = c_hildesheim
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ripollese_benedictines = {
+	type = title_type_holy_order
 	color = { 234 247 134 }
 
 	capital = c_barcelona
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_iberian_cluniacs = {
+	type = title_type_holy_order
 	color = { 242 176 78 }
 
 	capital = c_burgos
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_gurloesian_benedictines = {
+	type = title_type_holy_order
 	color = { 31 90 191 }
 
 	capital = c_cornouaille
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ugo_benedictines = {
+	type = title_type_holy_order
 	color = { 163 68 189 }
 
 	capital = c_roma
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_glagolitic_benedictines = {
+	type = title_type_holy_order
 	color = { 82 179 140 }
 
 	capital = c_cetina
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_martinian_benedictines = {
+	type = title_type_holy_order
 	color = { 207 120 141 }
 
 	capital = c_veszprem
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_eastern_cluniacs = {
+	type = title_type_holy_order
 	color = { 207 162 120 }
 
 	capital = c_cieszyn
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_edgaric_benedictines = {
+	type = title_type_holy_order
 	color = { 214 178 92 }
 
 	capital = c_somerset
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_norman_benedictines = {
+	type = title_type_holy_order
 	color = { 250 50 5 }
 
 	capital = c_hertfordshire
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_norman_cistercians = {
+	type = title_type_holy_order
 	color = { 81 111 245 }
 
 	capital = c_west_riding
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_baltic_cistercians = {
+	type = title_type_holy_order
 	color = { 35 31 140 }
 
 	capital = c_narke
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_iberian_cistercians = {
+	type = title_type_holy_order
 	color = { 162 214 235 }
 
 	capital = c_coimbra
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_eastern_cistercians = {
+	type = title_type_holy_order
 	color = { 48 114 194 }
 
 	capital = c_vogtland
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_midlands_monasteries = {
+	type = title_type_holy_order
 	color = { 107 184 90 }
 
 	capital = c_athlone
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_gaelic_abbeys = {
+	type = title_type_holy_order
 	color = { 17 189 186 }
 
 	capital = c_inner_hebrides
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_carmelites = {
+	type = title_type_holy_order
 	color = { 17 189 186 }
 
 	capital = c_tiberias
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_franciscans = {
+	type = title_type_holy_order
 	color = { 122 100 17 }
 
 	capital = c_spoleto
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_dominicans = {
+	type = title_type_holy_order
 	color = { 204 0 0 }
 
 	capital = c_toulouse
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_poor_clares = {
+	type = title_type_holy_order
 	color = { 122 100 17 }
 
 	capital = c_spoleto
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_studites = {
+	type = title_type_holy_order
 	color = { 148 32 146 }
 
-	capital = c_brysis
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_byzantion
 }
 d_athonite_hermits = {
+	type = title_type_holy_order
 	color = { 94 68 36 }
 
 	capital = c_chalkidike
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_bithynians = {
+	type = title_type_holy_order
 	color = { 66 150 87 }
 
 	capital = c_prusa
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_latros_hesychasts = {
+	type = title_type_holy_order
 	color = { 133 104 173 }
 
-	capital = c_ionia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_halikarnassos
 }
 d_sumelan_monks = {
+	type = title_type_holy_order
 	color = { 209 178 62 }
 
 	capital = c_trebizond
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_georgian_monasteries = {
+	type = title_type_holy_order
 	color = { 175 42 42 }
 
 	capital = c_kakheti
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_evergetine_cenobites = {
+	type = title_type_holy_order
 	color = { 65 105 170 }
 
-	capital = c_brysis
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
+	capital = c_byzantion
 }
 d_klimentine_monasteries = {
+	type = title_type_holy_order
 	color = { 116 173 106 }
 
 	capital = c_ohrid
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_kyivan_studites = {
+	type = title_type_holy_order
 	color = { 182 142 60 }
 
 	capital = c_kiev
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_yurievs = {
+	type = title_type_holy_order
 	color = { 84 130 178 }
 
 	capital = c_novgorod
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_boeotians = {
+	type = title_type_holy_order
 	color = { 190 84 118 }
 
 	capital = c_boeotia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_euphrosynians = {
+	type = title_type_holy_order
 	color = { 158 194 224 }
 
 	capital = c_polotsk
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_sisters_of_the_nativity = {
+	type = title_type_holy_order
 	color = { 205 155 180 }
 
 	capital = c_vladimir
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_bahitawi = {
+	type = title_type_holy_order
 	color = { 226 184 66 }
 
 	capital = c_serae
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_desert_fathers = {
+	type = title_type_holy_order
 	color = { 194 154 108 }
 
 	capital = c_alexandria
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_monks_of_hayk = {
+	type = title_type_holy_order
 	color = { 146 44 56 }
 
 	capital = c_hayk
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_eastern_vardapets = {
+	type = title_type_holy_order
 	color = { 96 64 124 }
 
 	capital = c_hayk
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_sons_of_the_covenant = {
+	type = title_type_holy_order
 	color = { 76 126 102 }
 
 	capital = c_ninive
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_rightful_dayroye = {
+	type = title_type_holy_order
 	color = { 118 70 132 }
 
 	capital = c_nasibin
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_community_of_st_catherine = {
+	type = title_type_holy_order
 	color = { 126 92 58 }
 
 	capital = c_sinai
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ghazis_of_al_thugur = {
+	type = title_type_holy_order
 	color = { 212 214 217 }
 
 	capital = c_cilicia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ghazis_of_dar_al_harb = {
+	type = title_type_holy_order
 	color = { 212 214 217 }
 
 	capital = c_melitene
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ghazis_of_al_andalus = {
+	type = title_type_holy_order
 	color = { 242 225 126 }
 
 	capital = c_sevilla
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ghazis_of_sharq_al_andalus = {
+	type = title_type_holy_order
 	color = { 137 212 127 }
 
 	capital = c_valencia
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_ghazis_of_gharb_al_andalus = {
+	type = title_type_holy_order
 	color = { 219 152 86 }
 
 	capital = c_badajoz
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_turkic_ghazis = {
+	type = title_type_holy_order
 	color = { 82 227 203 }
 
 	capital = c_maragha
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 d_bahr_al_maghrib_raiders = {
+	type = title_type_holy_order
 	color = { 137 111 222 }
 
 	capital = c_tunis
-
-	definite_form = yes
-	landless = yes
-	no_automatic_claims = yes
 }
 
 # TITULAR EMPIRES
@@ -2151,11 +1822,12 @@ e_carthage = {
 }
 
 e_indo_greek_kingdom = {
+	# Yavanarajya, modeled after old Indo-Hellenic kingdom ; RoA addon
 
 	can_create = {
 		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
 	}
-	# Yavanarajya, modeled after old Indo-Hellenic kingdom
+
 	color = { 108 27 107 }
 
 	definite_form = yes
@@ -2192,6 +1864,7 @@ k_carthage = {
 		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
 	}
 }
+
 
 k_tripolitania = {
 	color = { 150 20 0 }
@@ -2239,6 +1912,25 @@ d_erzerum = {
 
 d_amalfi = {
 	color = { 140 200 230 }
+
+	capital = c_amalfi
+
+	cultural_names = {
+		name_list_greek = cn_amalphi
+	}
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_napoli = {
+	color = { 224 232 120 }
 
 	capital = c_napoli
 }
@@ -2318,12 +2010,6 @@ e_britannia = {
 
 	capital = c_middlesex
 
-	cultural_names = {
-		name_list_pictish = cn_pictavia
-		name_list_irish = cn_alba
-		name_list_gaelic = cn_alba
-	}
-
 	can_create = {
 		rule_title_creation_imperial_power_projection_title_creation_trigger = yes
 	}
@@ -2358,6 +2044,11 @@ e_britannia = {
 			}
 		}
 
+		cultural_names = {
+			name_list_roman = cn_britannia
+			name_list_greek = cn_britannia
+		}
+
 		d_bedford = { # Essex
 			color = { 241 15 15 }
 
@@ -2366,6 +2057,8 @@ e_britannia = {
 			cultural_names = {
 				name_list_anglo_saxon = cn_east_seaxe
 				name_list_old_saxon = cn_east_seaxe
+				name_list_roman = cn_londinium
+				name_list_greek = cn_londinium
 			}
 
 			c_middlesex = {
@@ -2374,6 +2067,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_anglo_saxon = cn_middle_seaxe
 					name_list_old_saxon = cn_middle_seaxe
+					name_list_roman = cn_londinium
+					name_list_greek = cn_londinium
 				}
 
 				b_london = {
@@ -2429,6 +2124,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_anglo_saxon = cn_east_seaxe
 					name_list_old_saxon = cn_east_seaxe
+					name_list_roman = cn_camulodunum
+					name_list_greek = cn_camulodunum
 				}
 
 				b_colchester = {
@@ -2437,6 +2134,8 @@ e_britannia = {
 					cultural_names = {
 						name_list_anglo_saxon = cn_colenceaster
 						name_list_old_saxon = cn_colenceaster
+						name_list_roman = cn_camulodunum
+						name_list_greek = cn_camulodunum
 					}
 
 					color = { 220 20 30 }
@@ -2493,6 +2192,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_anglo_saxon = cn_herutford
 					name_list_old_saxon = cn_herutford
+					name_list_roman = cn_verulamium
+					name_list_greek = cn_verulamium
 				}
 
 				b_berkhamsted = {
@@ -2600,6 +2301,7 @@ e_britannia = {
 						name_list_danish = cn_bamborg
 						name_list_swedish = cn_bamborg
 						name_list_norse = cn_bamborg
+						name_list_icelandic = cn_bamborg
 
 						name_list_welsh = cn_din_guarie
 						name_list_cumbrian = cn_din_guarie
@@ -2655,6 +2357,7 @@ e_britannia = {
 						name_list_outremer = cn_duresm
 						name_list_occitan = cn_duresm
 						name_list_norse = cn_ulfreksfjordr
+						name_list_icelandic = cn_ulfreksfjordr
 						name_list_norwegian = cn_ulfreksfjordr
 					}
 
@@ -2677,6 +2380,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_anglo_saxon = cn_cumbraland
 					name_list_old_saxon = cn_cumbraland
+					name_list_roman = cn_luguvalium
+					name_list_greek = cn_luguvalium
 				}
 
 				ai_primary_priority = {
@@ -2772,6 +2477,11 @@ e_britannia = {
 			c_cheshire = {
 				color = { 255 127 15 }
 
+				cultural_names = {
+					name_list_roman = cn_deva
+					name_list_greek = cn_deva
+				}
+
 				b_chester = {
 					province = 1643
 
@@ -2796,6 +2506,7 @@ e_britannia = {
 					name_list_danish = cn_djuraby
 					name_list_swedish = cn_djuraby
 					name_list_norse = cn_djuraby
+					name_list_icelandic = cn_djuraby
 				}
 
 				b_derby = {
@@ -2808,6 +2519,7 @@ e_britannia = {
 						name_list_danish = cn_djuraby
 						name_list_swedish = cn_djuraby
 						name_list_norse = cn_djuraby
+						name_list_icelandic = cn_djuraby
 					}
 				}
 				b_chesterfield = {
@@ -2827,9 +2539,11 @@ e_britannia = {
 			color = { 255 90 15 }
 
 			capital = c_north_riding # York
+			market_capital = b_pockington
 
 			cultural_names = {
 				name_list_norse = cn_jorvik
+				name_list_icelandic = cn_jorvik
 				name_list_norwegian = cn_jorvik
 				name_list_swedish = cn_jorvik
 				name_list_danish = cn_jorvik
@@ -2841,6 +2555,8 @@ e_britannia = {
 				name_list_cumbrian = cn_deifr
 				name_list_welsh = cn_deifr
 				name_list_pictish = cn_deifr
+				name_list_roman = cn_eboracum
+				name_list_greek = cn_eboracum
 			}
 
 			ai_primary_priority = {
@@ -2861,6 +2577,8 @@ e_britannia = {
 					name_list_cumbrian = cn_efrog
 					name_list_welsh = cn_efrog
 					name_list_pictish = cn_efrog
+					name_list_roman = cn_eboracum
+					name_list_greek = cn_eboracum
 				}
 
 				b_york = {
@@ -2870,6 +2588,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_jorvik
+						name_list_icelandic = cn_jorvik
 						name_list_norwegian = cn_jorvik
 						name_list_swedish = cn_jorvik
 						name_list_danish = cn_jorvik
@@ -2981,6 +2700,8 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_anglo_saxon = cn_lindsey
+					name_list_roman = cn_lindum
+					name_list_greek = cn_lindum
 				}
 
 				b_lincoln = {
@@ -3018,6 +2739,7 @@ e_britannia = {
 
 			cultural_names = {
 				name_list_norse = cn_jarnamoda
+				name_list_icelandic = cn_jarnamoda
 				name_list_norwegian = cn_jarnamoda
 			}
 
@@ -3026,6 +2748,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_jarnamoda
+					name_list_icelandic = cn_jarnamoda
 					name_list_norwegian = cn_jarnamoda
 				}
 
@@ -3036,6 +2759,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_jarnamoda
+						name_list_icelandic = cn_jarnamoda
 						name_list_norwegian = cn_jarnamoda
 					}
 				}
@@ -3105,6 +2829,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_linn
+						name_list_icelandic = cn_linn
 						name_list_norwegian = cn_linn
 					}
 				}
@@ -3268,6 +2993,8 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_welsh = cn_amwythig
+					name_list_roman = cn_viroconium
+					name_list_greek = cn_viroconium
 				}
 
 				b_shrewsbury = {
@@ -3299,6 +3026,11 @@ e_britannia = {
 
 			c_gloucestershire = {
 				color = { 245 85 20 }
+
+				cultural_names = {
+					name_list_roman = cn_glevum
+					name_list_greek = cn_glevum
+				}
 
 				b_gloucester = {
 					province = 1580
@@ -3367,6 +3099,11 @@ e_britannia = {
 			c_berkshire = {
 				color = { 255 100 25 }
 
+				cultural_names = {
+					name_list_roman = cn_calleva
+					name_list_greek = cn_calleva
+				}
+
 				b_reading = {
 					province = 1555
 
@@ -3392,6 +3129,11 @@ e_britannia = {
 
 			c_kent = {
 				color = { 245 105 20 }
+
+				cultural_names = {
+					name_list_roman = cn_durovernum
+					name_list_greek = cn_durovernum
+				}
 
 				b_dover = {
 					province = 1502
@@ -3444,6 +3186,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_anglo_saxon = cn_south_seaxe
 					name_list_old_saxon = cn_south_seaxe
+					name_list_roman = cn_noviomagus_brit
+					name_list_greek = cn_noviomagus_brit
 				}
 
 				b_lewes = {
@@ -3486,6 +3230,11 @@ e_britannia = {
 			c_hampton = {
 				color = { 230 15 55 }
 
+				cultural_names = {
+					name_list_roman = cn_venta_belgarum
+					name_list_greek = cn_venta_belgarum
+				}
+
 				b_winchester = {
 					province = 1544
 
@@ -3524,6 +3273,11 @@ e_britannia = {
 			c_dorset = {
 				color = { 185 0 75 }
 
+				cultural_names = {
+					name_list_roman = cn_durnovaria
+					name_list_greek = cn_durnovaria
+				}
+
 				b_wareham = {
 					province = 1565
 
@@ -3548,10 +3302,20 @@ e_britannia = {
 			c_somerset = {
 				color = { 156 0 83 }
 
+				cultural_names = {
+					name_list_roman = cn_aquae_sulis
+					name_list_greek = cn_aquae_sulis
+				}
+
 				b_bath = {
 					province = 1576
 
 					color = { 241 30 75 }
+
+					cultural_names = {
+						name_list_roman = cn_aquae_sulis
+						name_list_greek = cn_aquae_sulis
+					}
 				}
 				b_winterstoke = {
 					province = 1577
@@ -3585,6 +3349,11 @@ e_britannia = {
 				}
 			}
 
+			cultural_names = {
+				name_list_roman = cn_cornubia
+				name_list_greek = cn_cornubia
+			}
+
 			c_devon = {
 				color = { 170 60 10 }
 
@@ -3595,6 +3364,11 @@ e_britannia = {
 						}
 						add = @better_than_the_alternatives_score
 					}
+				}
+
+				cultural_names = {
+					name_list_roman = cn_isca_dumnoniorum
+					name_list_greek = cn_isca_dumnoniorum
 				}
 
 				b_exeter = {
@@ -3683,6 +3457,11 @@ e_britannia = {
 			}
 		}
 
+		cultural_names = {
+			name_list_roman = cn_cambria
+			name_list_greek = cn_cambria
+		}
+
 		d_gwynedd = {
 			color = { 100 0 0 }
 
@@ -3741,6 +3520,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_norman = cn_caernarvonshire
 					name_list_english = cn_caernarvonshire
+					name_list_roman = cn_segontium
+					name_list_greek = cn_segontium
 				}
 
 				b_caernarfon = {
@@ -3945,6 +3726,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_norman = cn_carmarthenshire
 					name_list_english = cn_carmarthenshire
+					name_list_roman = cn_moridunum
+					name_list_greek = cn_moridunum
 				}
 
 				b_carmarthen = {	#Caerfyrddin
@@ -4063,6 +3846,8 @@ e_britannia = {
 				cultural_names = {
 					name_list_norman = cn_monmouthshire
 					name_list_english = cn_monmouthshire
+					name_list_roman = cn_isca_silurum
+					name_list_greek = cn_isca_silurum
 				}
 
 				b_casnewydd = {	#Caerllion
@@ -4073,6 +3858,8 @@ e_britannia = {
 					cultural_names = {
 						name_list_norman = cn_caerleon
 						name_list_english = cn_caerleon
+						name_list_roman = cn_isca_silurum
+						name_list_greek = cn_isca_silurum
 					}
 				}
 
@@ -4128,6 +3915,8 @@ e_britannia = {
 			name_list_irish = cn_alba
 			name_list_gaelic = cn_alba
 			name_list_pictish = cn_pictland
+			name_list_roman = cn_caledonia
+			name_list_greek = cn_caledonia
 		}
 
 		ai_primary_priority = {
@@ -4163,6 +3952,7 @@ e_britannia = {
 			}
 
 			capital = c_gowrie # Perth/St Johnston
+			market_capital = b_aberdeen
 
 			c_gowrie = {
 				color = { 220 130 0 }
@@ -4285,6 +4075,7 @@ e_britannia = {
 
 			cultural_names = {
 				name_list_norse = cn_mon
+				name_list_icelandic = cn_mon
 				name_list_norwegian = cn_mon
 			}
 
@@ -4293,6 +4084,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_mon
+					name_list_icelandic = cn_mon
 					name_list_norwegian = cn_mon
 				}
 
@@ -4303,6 +4095,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_holmatun
+						name_list_icelandic = cn_holmatun
 						name_list_norwegian = cn_holmatun
 					}
 				}
@@ -4313,6 +4106,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_hramsa
+						name_list_icelandic = cn_hramsa
 						name_list_norwegian = cn_hramsa
 					}
 				}
@@ -4328,6 +4122,7 @@ e_britannia = {
 				name_list_gaelic = cn_galloway
 				name_list_irish = cn_galloway
 				name_list_norse = cn_galvei
+				name_list_icelandic = cn_galvei
 				name_list_norwegian = cn_galvei
 			}
 
@@ -4400,6 +4195,7 @@ e_britannia = {
 					name_list_breton = cn_galwyddel
 					name_list_cornish = cn_galwyddel
 					name_list_norse = cn_galvei
+					name_list_icelandic = cn_galvei
 					name_list_norwegian = cn_galvei
 				}
 				color = { 230 120 65 }
@@ -4486,6 +4282,7 @@ e_britannia = {
 
 			cultural_names = {
 				name_list_norse = cn_sudreyjar
+				name_list_icelandic = cn_sudreyjar
 				name_list_norwegian = cn_sudreyjar
 			}
 
@@ -4494,6 +4291,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_innri_sudreyjar
+					name_list_icelandic = cn_innri_sudreyjar
 					name_list_norwegian = cn_innri_sudreyjar
 				}
 
@@ -4504,6 +4302,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_il
+						name_list_icelandic = cn_il
 						name_list_norwegian = cn_il
 					}
 				}
@@ -4514,6 +4313,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_hereyjar
+						name_list_icelandic = cn_hereyjar
 						name_list_norwegian = cn_hereyjar
 					}
 				}
@@ -4524,6 +4324,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_myl
+						name_list_icelandic = cn_myl
 						name_list_norwegian = cn_myl
 					}
 				}
@@ -4533,6 +4334,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_ytri_sudreyjar
+					name_list_icelandic = cn_ytri_sudreyjar
 					name_list_norwegian = cn_ytri_sudreyjar
 				}
 
@@ -4543,6 +4345,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_skid
+						name_list_icelandic = cn_skid
 						name_list_norwegian = cn_skid
 					}
 				}
@@ -4553,6 +4356,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_ljodhus
+						name_list_icelandic = cn_ljodhus
 						name_list_norwegian = cn_ljodhus
 					}
 				}
@@ -4563,6 +4367,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_vist
+						name_list_icelandic = cn_vist
 						name_list_norwegian = cn_vist
 					}
 				}
@@ -4572,6 +4377,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_argjall
+					name_list_icelandic = cn_argjall
 					name_list_norwegian = cn_argjall
 				}
 
@@ -4582,6 +4388,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_kjarbarey
+						name_list_icelandic = cn_kjarbarey
 						name_list_norwegian = cn_kjarbarey
 					}
 				}
@@ -4592,6 +4399,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_dysjarstadr
+						name_list_icelandic = cn_dysjarstadr
 						name_list_norwegian = cn_dysjarstadr
 					}
 				}
@@ -4602,6 +4410,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_lokolofni
+						name_list_icelandic = cn_lokolofni
 						name_list_norwegian = cn_lokolofni
 					}
 				}
@@ -4612,6 +4421,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_mylarsund
+						name_list_icelandic = cn_mylarsund
 						name_list_norwegian = cn_mylarsund
 					}
 				}
@@ -4734,6 +4544,7 @@ e_britannia = {
 
 			cultural_names = {
 				name_list_norse = cn_katanes
+				name_list_icelandic = cn_katanes
 				name_list_norwegian = cn_katanes
 			}
 
@@ -4761,6 +4572,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_ros
+					name_list_icelandic = cn_ros
 					name_list_norwegian = cn_ros
 				}
 
@@ -4810,6 +4622,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_sudrland
+					name_list_icelandic = cn_sudrland
 					name_list_norwegian = cn_sudrland
 				}
 
@@ -4820,6 +4633,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_hjalmundalr
+						name_list_icelandic = cn_hjalmundalr
 						name_list_norwegian = cn_hjalmundalr
 					}
 				}
@@ -4830,6 +4644,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_dyrnes
+						name_list_icelandic = cn_dyrnes
 						name_list_norwegian = cn_dyrnes
 					}
 				}
@@ -4845,6 +4660,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_c_katanes
+					name_list_icelandic = cn_c_katanes
 					name_list_norwegian = cn_c_katanes
 				}
 
@@ -4855,6 +4671,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_thorsa
+						name_list_icelandic = cn_thorsa
 						name_list_norwegian = cn_thorsa
 					}
 				}
@@ -4865,6 +4682,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_vik
+						name_list_icelandic = cn_vik
 						name_list_norwegian = cn_vik
 					}
 				}
@@ -4931,6 +4749,11 @@ e_britannia = {
 			}
 		}
 
+		cultural_names = {
+			name_list_roman = cn_hibernia
+			name_list_greek = cn_hibernia
+		}
+
 		d_meath = {
 			color = { 49 249 72 }
 
@@ -4941,6 +4764,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_dyflinn
+					name_list_icelandic = cn_dyflinn
 					name_list_norwegian = cn_dyflinn
 					name_list_irish = cn_dubhlinn
 					name_list_welsh = cn_dulyn
@@ -4953,6 +4777,7 @@ e_britannia = {
 
 					cultural_names = {
 						name_list_norse = cn_dyflinn
+						name_list_icelandic = cn_dyflinn
 						name_list_norwegian = cn_dyflinn
 						name_list_irish = cn_dubhlinn
 						name_list_welsh = cn_dulyn
@@ -5036,6 +4861,7 @@ e_britannia = {
 						name_list_swedish = cn_strangfjord
 						name_list_danish = cn_strangfjord
 						name_list_norse = cn_strangfjordr
+						name_list_icelandic = cn_strangfjordr
 						name_list_irish = cn_dun_padraig
 					}
 				}
@@ -5072,6 +4898,7 @@ e_britannia = {
 						name_list_swedish = cn_kerlingfjord
 						name_list_danish = cn_kerlingfjord
 						name_list_norse = cn_kerlingfrjordr
+						name_list_icelandic = cn_kerlingfrjordr
 						name_list_irish = cn_dun_dealgan
 					}
 				}
@@ -5109,6 +4936,7 @@ e_britannia = {
 
 				cultural_names = {
 					name_list_norse = cn_ulfkelsfjordr
+					name_list_icelandic = cn_ulfkelsfjordr
 					name_list_norwegian = cn_ulfkelsfjordr
 				}
 
@@ -5147,6 +4975,7 @@ e_britannia = {
 					cultural_names = {
 						name_list_irish = cn_daire_coluimb_chille
 						name_list_norse = cn_ulfkelsfjordr
+						name_list_icelandic = cn_ulfkelsfjordr
 						name_list_norwegian = cn_ulfkelsfjordr
 					}
 				}
@@ -5277,6 +5106,7 @@ e_britannia = {
 						name_list_swedish = cn_veisafjord
 						name_list_danish = cn_veisafjord
 						name_list_norse = cn_veisafjordr
+						name_list_icelandic = cn_veisafjordr
 						name_list_irish = cn_loch_garman
 					}
 				}
@@ -5346,6 +5176,7 @@ e_britannia = {
 			color = { 16 157 12 }
 
 			capital = c_thomond # Thomond
+			market_capital = b_waterford
 
 			c_thomond = {
 				color = { 3 128 0 }
@@ -5360,6 +5191,7 @@ e_britannia = {
 						name_list_danish = cn_lymrek
 						name_list_swedish = cn_lymrek
 						name_list_norse = cn_hlymrek
+						name_list_icelandic = cn_hlymrek
 						name_list_irish = cn_luimneach
 					}
 				}
@@ -5421,6 +5253,7 @@ e_britannia = {
 						name_list_swedish = cn_vedrafjord
 						name_list_danish = cn_vedrafjord
 						name_list_norse = cn_vedrafjordr
+						name_list_icelandic = cn_vedrafjordr
 						name_list_irish = cn_port_lairge
 					}
 				}
@@ -5558,19 +5391,7 @@ e_germany = {
 	k_saxony = {
 		color = { 120 25 25 }
 
-		capital = c_dessau
-
-		can_create = {
-			trigger_if = {
-				limit = {
-					is_ai = yes
-				}
-				OR = {
-					culture = culture:old_saxon
-					culture = culture:anglo_saxon
-				}
-			}
-		}
+		capital = c_brunswick #Braunschweig, Henry the Lion's capital, in d_ostfalen (core region)
 
 		ai_primary_priority = {
 			if = {
@@ -5585,6 +5406,7 @@ e_germany = {
 			color = { 205 105 85 }
 
 			capital = c_minden
+			market_capital = b_bremen
 
 			c_minden = {
 				color = { 205 105 85 }
@@ -5637,6 +5459,14 @@ e_germany = {
 
 					color = { 220 95 95 }
 				}
+			#	b_arbergen = {
+			#		province = 13329
+
+			#		color = { 220 95 95 }
+			#	}
+			}
+			c_verden = {
+				color = { 237 102 135 }
 				b_verden = {
 					province = 2794
 
@@ -5647,7 +5477,11 @@ e_germany = {
 
 					color = { 220 95 95 }
 				}
+			#	b_lesum = {
+			#		province = 13330
 
+			#		color = { 237 102 135 }
+			#	}
 			}
 			c_wolpe = {
 				color = { 220 85 80 }
@@ -5662,8 +5496,8 @@ e_germany = {
 
 					color = { 220 85 80 }
 				}
-				b_depenau = {
-					province = 2897
+				b_wunsdorf = {
+					province = 2896
 
 					color = { 220 85 80 }
 				}
@@ -5676,8 +5510,8 @@ e_germany = {
 
 					color = { 200 75 75 }
 				}
-				b_wunsdorf = {
-					province = 2896
+				b_depenau = {
+					province = 2897
 
 					color = { 200 75 75 }
 				}
@@ -5700,7 +5534,7 @@ e_germany = {
 
 					color = { 235 95 85 }
 				}
-				b_dassel = {
+				b_corvey = {
 					province = 2911
 
 					color = { 235 95 85 }
@@ -5853,6 +5687,7 @@ e_germany = {
 			color = { 200 160 125 }
 
 			capital = c_luneburg #Lüneburg
+			market_capital = b_hamburg
 
 			c_luneburg = {
 				color = { 200 160 125 }
@@ -11570,6 +11405,7 @@ e_byzantium = {
 			color = { 120 110 110 }
 
 			capital = c_naissus # Naissos / Nis
+			market_capital = b_naissos
 
 			c_naissus = {
 				color = { 120 110 110 }
@@ -13060,6 +12896,7 @@ e_byzantium = {
 			color = { 215 40 30 }
 
 			capital = c_lycia
+			market_capital = b_attaleia
 
 			cultural_names = {
 				name_list_greek = cn_kibyrrhaiotai
@@ -13917,6 +13754,7 @@ e_byzantium = {
 			color = { 150 130 180 }
 
 			capital = c_helenopontus
+			market_capital = b_sinope
 
 			c_helenopontus = {
 				color = { 150 130 180 }
@@ -18253,6 +18091,7 @@ e_scandinavia = {
 			color = { 170 100 30 }
 
 			capital = c_rogalandi # Jatharr
+			market_capital = b_bjorgvin
 
 			c_rogalandi = {
 				color = { 170 100 30 }
@@ -37265,6 +37104,7 @@ e_turan = {
 			color = { 3 118 48 }
 
 			capital = c_bukhara	#	Bukhara
+			market_capital = b_samarkand
 
 			c_bukhara = {
 				color = { 13 128 68 }
@@ -38618,6 +38458,7 @@ e_persia = {
 			color = { 35 125 255 }
 
 			capital = c_kirman # Kirman
+			market_capital = b_khabis
 
 			c_kirman = {
 				color = { 30 120 255 }
@@ -38987,6 +38828,7 @@ e_persia = {
 			color = { 35 65 135 }
 
 			capital = c_shiraz # Shiraz(Farsi)
+			market_capital = b_siraf
 
 			c_shiraz = {
 				color = { 30 60 130 }
@@ -42785,6 +42627,7 @@ e_carpathia = {
 			}
 
 			capital = c_tigheci # Tigheci
+			market_capital = b_cetatea_alba
 
 			c_tigheci = {
 				color = { 165 220 30 }
@@ -45741,9 +45584,20 @@ e_france = {
 			}
 
 			capital = c_angouleme # Angouleme
+			market_capital = b_la_rochelle
+
+			cultural_names = {
+				name_list_roman = cn_aquitania
+				name_list_greek = cn_aquitania
+			}
 
 			c_angouleme = {
 				color = { 43 24 226 }
+
+				cultural_names = {
+					name_list_roman = cn_iculisma
+					name_list_greek = cn_iculisma
+				}
 
 				b_angouleme = {
 					province = 2244
@@ -45975,9 +45829,20 @@ e_france = {
 			color = { 90 80 190 }
 
 			capital = c_albi # Albi
+			market_capital = b_montpellier
+
+			cultural_names = {
+				name_list_roman = cn_narbo
+				name_list_greek = cn_narbo
+			}
 
 			c_albi = {
 				color = { 90 80 190 }
+
+				cultural_names = {
+					name_list_roman = cn_albiga
+					name_list_greek = cn_albiga
+				}
 
 				b_albi = {
 					province = 2215
@@ -46450,9 +46315,20 @@ e_france = {
 			color = { 166 190 191 }
 
 			capital = c_vannes # Vannes
+			market_capital = b_nantes
+
+			cultural_names = {
+				name_list_roman = cn_armorica
+				name_list_greek = cn_armorica
+			}
 
 			c_vannes = {
 				color = { 145 170 171 }
+
+				cultural_names = {
+					name_list_roman = cn_darioritum
+					name_list_greek = cn_darioritum
+				}
 
 				b_vannes = {
 					province = 2154
@@ -46477,6 +46353,11 @@ e_france = {
 			}
 			c_nantes = {
 				color = { 131 145 145 }
+
+				cultural_names = {
+					name_list_roman = cn_condevicnum
+					name_list_greek = cn_condevicnum
+				}
 
 				b_nantes = {
 					province = 2152
@@ -47278,6 +47159,7 @@ e_spain = {
 			color = { 40 150 40 }
 
 			capital = c_granada # Granada
+			market_capital = b_almeria
 			can_be_named_after_dynasty = no
 
 			cultural_names = {
@@ -49055,6 +48937,7 @@ e_spain = {
 			color = { 230 180 20 }
 
 			capital = c_asturias_de_santillana
+			market_capital = b_santander
 			can_be_named_after_dynasty = no
 
 			c_asturias_de_santillana = {
@@ -50609,6 +50492,7 @@ e_maghreb = {
 			color = { 161 29 14 }
 
 			capital = c_marrakesh # Marrakesh
+			market_capital = b_asfi
 
 			c_marrakesh = {
 				color = { 138 25 12 }
@@ -51053,10 +50937,12 @@ e_maghreb = {
 			color = { 235 69 47 }
 
 			capital = c_tangiers # Tangiers
+			market_capital = b_sabta
 
 			cultural_names = {
 				name_list_carthaginian = cn_tingis
 			}
+
 
 			c_tangiers = {
 				color = { 209 65 46 }
@@ -51315,6 +51201,7 @@ e_maghreb = {
 			color = { 146 235 16 }
 
 			capital = c_tlemcen # Tlemcen
+			market_capital = b_oran
 
 			c_tlemcen = {
 				color = { 125 201 14 }
@@ -53355,6 +53242,8 @@ e_arabia = {
 
 			capital = c_mecca
 
+			market_capital = b_jidda
+
 			c_mecca = {
 				color = { 122 198 5 }
 				can_use_nomadic_naming = no
@@ -53845,6 +53734,7 @@ e_arabia = {
 			color = { 235 160 30 }
 
 			capital = c_nizwa
+			market_capital = b_muscat
 
 			c_nizwa = {
 				color = { 232 163 27 }
@@ -53991,6 +53881,7 @@ e_arabia = {
 			color = { 220 230 30 }
 
 			capital = c_sanaa
+			market_capital = b_zabid
 
 			c_sanaa = {
 				color = { 225 235 36 }
@@ -54134,6 +54025,7 @@ e_arabia = {
 			color = { 240 250 50 }
 
 			capital = c_taizz
+			market_capital = b_aden
 
 			c_taizz = {
 				color = { 242 252 52 }
@@ -55072,6 +54964,7 @@ e_arabia = {
 			color = { 160 160 200 }
 
 			capital = c_jerusalem
+			market_capital = b_yaffa
 
 			c_jerusalem = {
 				color = { 176 190 140 }
@@ -55132,6 +55025,7 @@ e_arabia = {
 			color = { 225 200 160 }
 
 			capital = c_tiberias
+			market_capital = b_tyre
 
 			c_tiberias = {
 				color = { 225 220 160 }
@@ -59978,6 +59872,11 @@ e_mali = {
 			c_awkar = {
 				color = { 171 117 2 }
 
+				b_kumbi = {
+					province = 6627
+
+					color = { 171 117 2 }
+				}
 				b_al-ghaba = {
 					province = 6628
 
@@ -59990,11 +59889,6 @@ e_mali = {
 				}
 				b_bou_khzama = {
 					province = 6624
-
-					color = { 171 117 2 }
-				}
-				b_kumbi = {
-					province = 6627
 
 					color = { 171 117 2 }
 				}
@@ -63424,6 +63318,7 @@ e_guinea = {
 	}
 }
 
+
 e_hindustan = {		# Titular, created by special decision by Islamic Invaders
 	color = { 0 76 76 }
 
@@ -63433,6 +63328,7 @@ e_hindustan = {		# Titular, created by special decision by Islamic Invaders
 		add = @always_primary_score
 	}
 }
+
 
 e_rajastan = {
 	color = { 255 100 0 }
@@ -64002,6 +63898,7 @@ e_rajastan = {
 
 					color = { 180 120 21 }
 				}
+
 			}
 			c_gurjaratra = {
 				color = { 140 120 41 }
@@ -64496,6 +64393,7 @@ e_rajastan = {
 			color = { 175 80 20 }
 
 			capital = c_sarasvata_mandala # Sarasvata Mandala
+			market_capital = b_khambhat
 
 			c_sarasvata_mandala = {
 				color = { 155 80 20 }
@@ -64644,6 +64542,7 @@ e_rajastan = {
 			color = { 220 100 50 }
 
 			capital = c_bhumilka # Bhumilka
+			market_capital = b_somnath
 
 			c_bhumilka = {
 				color = { 220 120 50 }
@@ -64716,6 +64615,7 @@ e_rajastan = {
 
 					color = { 240 100 50 }
 				}
+
 			}
 			c_valabhi = {
 				color = { 200 100 60 }
@@ -64747,6 +64647,7 @@ e_rajastan = {
 			color = { 200 150 90 }
 
 			capital = c_vadodara # Vadodara
+			market_capital = b_navasarika
 
 			c_vadodara = {
 				color = { 200 150 110 }
@@ -64983,6 +64884,7 @@ e_rajastan = {
 			color = { 150 60 30 }
 
 			capital = c_ludrava # Ludrava
+			market_capital = b_ludrava
 
 			c_ludrava = {
 				color = { 170 60 30 }
@@ -66311,6 +66213,7 @@ e_bengal = {
 			color = { 60 200 60 }
 
 			capital = c_laksmanavati # Laksmanavati
+			market_capital = b_laksmanavati
 
 			c_laksmanavati = {
 				color = { 70 190 70 }
@@ -66473,6 +66376,7 @@ e_bengal = {
 			color = { 35 190 35 }
 
 			capital = c_bikrampur # Bikrampur
+			market_capital = b_chatigama
 
 			c_bikrampur = {
 				color = { 35 220 35 }
@@ -66575,6 +66479,7 @@ e_bengal = {
 			color = { 100 255 100 }
 
 			capital = c_nabadwipa # Nabadwipa
+			market_capital = b_pandua
 
 			c_nabadwipa = {
 				color = { 120 255 100 }
@@ -68192,6 +68097,7 @@ e_deccan = {
 			color = { 115 20 40 }
 
 			capital = c_surparaka # Thana
+			market_capital = b_hinawr
 
 			c_surparaka = {
 				color = { 100 20 40 }
@@ -69007,6 +68913,7 @@ e_dravida = {
 			color = { 190 20 65 }
 
 			capital = c_madurai # Madurai
+			market_capital = b_kayal
 
 			c_madurai = {
 				color = { 190 20 65 }
@@ -69096,6 +69003,7 @@ e_dravida = {
 			color = { 180 80 130 }
 
 			capital = c_cholamandalam # Cholamandalam
+			market_capital = b_nagapattinam
 
 			c_cholamandalam = {
 				color = { 140 45 65 }
@@ -69170,6 +69078,7 @@ e_dravida = {
 			color = { 140 75 75 }
 
 			capital = c_kerala # Mahoyadapuram
+			market_capital = b_kollam
 
 			c_kerala = {
 				color = { 160 75 75 }
@@ -69531,6 +69440,7 @@ e_dravida = {
 			color = { 181 155 55 }
 
 			capital = c_phiti
+			market_capital = b_puttalam
 
 			c_phiti = { # Pihiti
 				color = { 181 135 55 }
@@ -69685,6 +69595,7 @@ e_dravida = {
 			color = { 170 25 50 }
 
 			capital = c_vengipura # Vijayawada
+			market_capital = b_vijayawada
 
 			c_vengipura = {
 				color = { 170 25 50 }
@@ -76647,6 +76558,7 @@ e_amur = {
 			color = { 55 25 135 }
 
 			capital = c_korehari # Taga
+			market_capital = b_tsugaru
 
 			can_create = {
 				japan_government_japan_duchy_restriction_trigger = yes
@@ -79033,6 +78945,7 @@ e_srivijaya = {
 			color = { 11 52 135 }
 
 			capital = c_MAL_pahang
+			market_capital = b_MAL_Inderapura #b_MAL_Batu_Berlayer in vanilla
 
 			c_MAL_pahang = {
 				# c_pekan in old RoA
@@ -79111,6 +79024,7 @@ e_srivijaya = {
 			color = { 20 90 125 }
 
 			capital = c_MAL_johor
+			market_capital = b_MAL_Batu_Berlayer #c_MAL_tumasik
 
 			c_MAL_johor = {
 				color = { 25 95 160 }
@@ -79253,6 +79167,7 @@ e_srivijaya = {
 			color = { 22 70 74 }
 
 			capital = c_MAL_mardelong
+			market_capital = b_MAL_Satingpra #b_THAI_Chaiya in vanilla
 
 			c_MAL_mardelong = {
 				# c_mardelong in old RoA
@@ -79360,6 +79275,8 @@ e_srivijaya = {
 		d_MAL_kedah = {
 			# d_kedah in old RoA
 			color = { 24 72 76 }
+
+			capital = c_MAL_kedah
 
 			cultural_names = {
 				name_list_tai = cn_syburi
@@ -79510,6 +79427,9 @@ e_srivijaya = {
 		d_THAI_tambralinga = {
 			# d_tambralinga in old RoA
 			color = { 40 100 105 }
+
+			capital = c_THAI_tambralinga
+			market_capital = b_THAI_Chaiya
 
 			cultural_names = {
 				name_list_tai = cn_tampornling
@@ -104493,15 +104413,17 @@ e_goryeo = {
 			}
 		}
 
-		d_liaodong = {
+		d_LIAO_dongjing = {
+			# d_liaodong in old RoA
 			color = { 5 170 85 }
 
-			capital = c_sheli
+			capital = c_LIAO_shenyang #c_sheli in old RoA
+			market_capital = b_Liao_Suning
 
 			cultural_names = {
-				name_list_khitan = cn_dongjing
 				name_list_balhae = cn_yodong
 				name_list_korean = cn_yodong
+				name_list_khitan = cn_dongjing
 			}
 
 			c_sheli = {

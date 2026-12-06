@@ -584,7 +584,7 @@
 9884 = {winter_severity_bias = 0.60} # b_Goryeo_Bukgye_Muju
 9885 = {winter_severity_bias = 0.60} # b_Goryeo_Bukgye_Deokju
 9886 = {winter_severity_bias = 0.60} # b_Goryeo_Bukgye_Maengju
-# d_liaodong
+# d_LIAO_dongjing
 11791 = {winter_severity_bias = 0.60} # b_dandong
 11792 = {winter_severity_bias = 0.60} # b_dulizhen
 11793 = {winter_severity_bias = 0.60} # b_beisha

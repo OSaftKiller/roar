@@ -243,7 +243,7 @@ d_bukgye = {
 			holder = korean_yun_papyeong_20 # Sang_yeong
 		}
 	}
-d_liaodong = {
+d_LIAO_dongjing = {
 	867.1.1 = {
 		government = meritocratic_government
 		holder = balhae_go_1 #
@@ -349,7 +349,7 @@ d_liaodong = {
 
 		867.1.1 = {
 			government = meritocratic_government
-			liege = d_liaodong #under k_balhae
+			liege = d_LIAO_dongjing #under k_balhae
 			holder = balhae_nan_1   #fic ruler
 		}
 		1066.1.1 = {
@@ -367,7 +367,7 @@ d_liaodong = {
 
 		867.1.1 = {
 			government = meritocratic_government
-			liege = d_liaodong #under k_balhae
+			liege = d_LIAO_dongjing #under k_balhae
 			holder = balhae_mun_1   #fic ruler
 		}
 		1066.1.1 = {

@@ -263,7 +263,7 @@ world_asia_east = {
 world_asia_korea = {
 	duchies = {
 		# k_goguryeo
-		d_yukju d_bukgye d_liaodong d_jilin d_amnok d_namhae
+		d_yukju d_bukgye d_LIAO_dongjing d_jilin d_amnok d_namhae
 		# k_goryeo
 		d_gaeseong d_haeju d_gyoju d_gwangju
 		# k_silla

@@ -239,7 +239,7 @@ ce_chuhannom_ngo.dds = { colors = 1 category = roa_chunom }
 d_hanzhong.dds = { colors = 1 category = roa_chuhan }
 d_lingnan.dds = { colors = 1 category = roa_chuhan }
 d_ziqing.dds = { colors = 1 category = roa_chuhan }
-d_liaodong.dds = { colors = 1 category = roa_chuhan }
+d_LIAO_dongjing.dds = { colors = 1 category = roa_chuhan }
 d_liaoxi.dds = { colors = 1 category = roa_chuhan }
 d_rangnang.dds = { colors = 1 category = roa_chuhan }
 d_zhao.dds = { colors = 1 category = roa_chuhan }

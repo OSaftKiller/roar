@@ -573,7 +573,7 @@
 	9884=hills # b_Goryeo_Bukgye_Muju
 	9885=forest # b_Goryeo_Bukgye_Deokju
 	9886=forest # b_Goryeo_Bukgye_Maengju
-# d_liaodong
+# d_LIAO_dongjing
 	11791=wetlands # b_dandong
 	11792=hills # b_dulizhen
 	11793=wetlands # b_beisha

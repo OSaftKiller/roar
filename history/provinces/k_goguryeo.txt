@@ -141,7 +141,7 @@
 }
 
 
-## d_liaodong
+## d_LIAO_dongjing
 ### c_sheli
 17751 = { # b_jili
 	rite = vinaya
