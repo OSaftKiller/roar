@@ -21,9 +21,9 @@
 		}
 	}
 		c_LIAO_linhuang = {
-			867.1.1 = { change_development_level = 8 }
-			1066.1.1 = { change_development_level = 14 }
-			1178.1.1 = { change_development_level = 23 }
+			867.1.1 = { change_prosperity_level = 8 }
+			1066.1.1 = { change_prosperity_level = 14 }
+			1178.1.1 = { change_prosperity_level = 23 }
 
 			#867
 			867.1.1 = {
@@ -43,9 +43,9 @@
 			}
 		}
 		c_dongyi = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -65,9 +65,9 @@
 			}
 		}
 		c_sumu = {
-			867.1.1 = { change_development_level = 8 }
-			1066.1.1 = { change_development_level = 14 }
-			1178.1.1 = { change_development_level = 23 }
+			867.1.1 = { change_prosperity_level = 8 }
+			1066.1.1 = { change_prosperity_level = 14 }
+			1178.1.1 = { change_prosperity_level = 23 }
 
 			#867
 			867.1.1 = {
@@ -87,9 +87,9 @@
 			}
 		}
 		c_gumu_TEMP = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -109,9 +109,9 @@
 			}
 		}
 		c_KHI_qingzhou = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -131,9 +131,9 @@
 			}
 		}
 		c_shiwen_TEMP = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -153,9 +153,9 @@
 			}
 		}
 		c_sira_moren = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -188,9 +188,9 @@
 		}
 	}
 		c_hure = {
-			867.1.1 = { change_development_level = 5 }
-			1066.1.1 = { change_development_level = 8 }
-			1178.1.1 = { change_development_level = 11 }
+			867.1.1 = { change_prosperity_level = 5 }
+			1066.1.1 = { change_prosperity_level = 8 }
+			1178.1.1 = { change_prosperity_level = 11 }
 
 			#867
 			867.1.1 = {
@@ -208,9 +208,9 @@
 			}
 		}
 		c_jirem = {
-			867.1.1 = { change_development_level = 0 }
-			1066.1.1 = { change_development_level = 2 }
-			1178.1.1 = { change_development_level = 5 }
+			867.1.1 = { change_prosperity_level = 0 }
+			1066.1.1 = { change_prosperity_level = 2 }
+			1178.1.1 = { change_prosperity_level = 5 }
 
 			#867
 			867.1.1 = {
@@ -228,9 +228,9 @@
 			}
 		}
 		c_huangtou = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 8 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 8 }
 
 			#867
 			867.1.1 = {
@@ -263,9 +263,9 @@
 			}
 		}
 		c_shi = {
-			867.1.1 = { change_development_level = 0 }
-			1066.1.1 = { change_development_level = 2 }
-			1178.1.1 = { change_development_level = 5 }
+			867.1.1 = { change_prosperity_level = 0 }
+			1066.1.1 = { change_prosperity_level = 2 }
+			1178.1.1 = { change_prosperity_level = 5 }
 
 			#867
 			867.1.1 = {
@@ -286,9 +286,9 @@
 			}
 		}
 		c_juyuan = {
-			867.1.1 = { change_development_level = 2 }
-			1066.1.1 = { change_development_level = 5 }
-			1178.1.1 = { change_development_level = 5 }
+			867.1.1 = { change_prosperity_level = 2 }
+			1066.1.1 = { change_prosperity_level = 5 }
+			1178.1.1 = { change_prosperity_level = 5 }
 
 			#867
 			867.1.1 = {

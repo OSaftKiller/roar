@@ -1,18 +1,7 @@
-
 k_finland = {
-	21.1.1 = {
-		change_development_level = 1
-	}
-
-	1001.1.1 = {
-		change_development_level = 4
-	}
-
-	1101.1.1 = {
-		change_development_level = 7
-	}
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	21.1.1 = { change_prosperity_level = 1 }
+	1001.1.1 = { change_prosperity_level = 4 }
+	1101.1.1 = { change_prosperity_level = 7 }
 }
 
 
@@ -350,7 +339,7 @@ d_tavastland = {
 
 c_nyland = {
 	1337.1.1 = {
-		change_development_level = 35
+		change_prosperity_level = 35
 	}
 	767.1.1 = {
 		holder = 170313
@@ -1051,8 +1040,8 @@ c_kainuu = {
 
 
 d_karelia = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	768.1.1 = {
 		holder = 170316
 		government = tribal_government
@@ -1165,8 +1154,8 @@ d_karelia = {
 
 
 c_kakisalmi = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	768.1.1 = {
 		holder = 170316
 		government = tribal_government
@@ -1284,8 +1273,8 @@ c_kakisalmi = {
 
 
 c_viipuri = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	768.1.1 = {
 		holder = 170316
 		liege = d_karelia
@@ -1347,8 +1336,8 @@ c_viipuri = {
 
 
 c_sortavala = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	768.1.1 = {
 		holder = 170316
 		liege = d_karelia
@@ -1483,8 +1472,8 @@ c_sortavala = {
 
 
 c_salinis = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	747.1.1 = {
 		holder = 170324
 		government = tribal_government
@@ -1714,8 +1703,8 @@ c_salinis = {
 }
 
 c_onega = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 
 	747.1.1 = {
 		holder = 170324
@@ -1963,8 +1952,8 @@ c_viena = {
 
 
 c_kontupohja = {
-	1187.1.1 = { change_development_level = 10 }
-	1337.1.1 = { change_development_level = 25 }
+	1187.1.1 = { change_prosperity_level = 10 }
+	1337.1.1 = { change_prosperity_level = 25 }
 	747.1.1 = {
 		holder = 170324
 		government = tribal_government

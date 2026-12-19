@@ -1,12 +1,12 @@
 k_gazaria = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 }
 
 
 d_tmutarakan = {
-	1178.1.1 = { change_development_level = 1 }
+	1178.1.1 = { change_prosperity_level = 1 }
 
 	965.1.1 = {
 		holder = 602
@@ -53,8 +53,8 @@ d_tmutarakan = {
 }
 
 c_tmutarakan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
 
 	822.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -187,9 +187,9 @@ c_tmutarakan = {
 }
 
 c_coparia = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 
 	830.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -306,9 +306,9 @@ c_grune = {
 
 
 d_klimata = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 15 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 15 }
 
 	839.1.1 = {
 		liege = "e_byzantium"
@@ -321,6 +321,7 @@ d_klimata = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}
@@ -344,9 +345,9 @@ d_klimata = {
 }
 
 c_kerch = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	# needs a revamp - for now shared with Tmutarakan
 	822.1.1 = {
@@ -482,9 +483,9 @@ c_kerch = {
 }
 
 c_theodosia = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 21 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 21 }
 
 	839.1.1 = {
 		liege = "e_byzantium"
@@ -497,6 +498,7 @@ c_theodosia = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}
@@ -576,9 +578,9 @@ c_theodosia = {
 }
 
 c_theodoro = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	# placeholder rulers and dynasties
 	850.1.1 = {
@@ -637,9 +639,9 @@ c_theodoro = {
 
 
 d_crimea = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	867.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -996,9 +998,9 @@ c_kermenchik = {
 }
 
 c_cherson = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 21 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 21 }
 
 	839.1.1 = {
 		liege = "e_byzantium"
@@ -1011,6 +1013,7 @@ c_cherson = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}
@@ -1091,8 +1094,8 @@ c_cherson = {
 
 
 d_sarkel = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 1 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 1 }
 
 	865.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -1114,9 +1117,9 @@ d_sarkel = {
 }
 
 c_sarkel = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1117.1.1 = { change_development_level = 1 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1117.1.1 = { change_prosperity_level = 1 }
 
 	130.1.1 = {
 		holder = susag_don_leader

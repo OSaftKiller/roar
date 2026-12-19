@@ -1,9 +1,8 @@
 ﻿
 k_ruthenia = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 24 }
-
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	###Kievan Rus'
 	882.1.2 = {
@@ -258,9 +257,9 @@ d_kiev = {
 }
 
 c_kiev = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 15 }
-	1178.1.1 = { change_development_level = 36 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 36 }
 
 
 	###Pre-Kievan Rus'
@@ -1591,9 +1590,9 @@ d_turov = {
 }
 
 c_turov = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	800.1.2 = {
 	#	holder = 0
@@ -2111,9 +2110,9 @@ d_pereyaslavl = {
 
 
 c_pereyaslavl = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	###Pre Kievan Rus
 	800.1.1 = {
@@ -2642,7 +2641,7 @@ d_chernigov = {
 
 
 c_chernigov = {
-	1178.1.1 = { change_development_level = 13 }
+	1178.1.1 = { change_prosperity_level = 13 }
 
 	###Pre Kievan Rus
 	800.1.1 = {
@@ -3160,8 +3159,8 @@ c_kursk = {
 }
 
 d_karachev = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
 	936.1.1 = {
 		holder = 260732
 	}
@@ -3432,9 +3431,9 @@ c_sevsk = {
 
 
 d_novosil = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	# 930.1.1 = {
 	#	holder = 260748
@@ -3682,13 +3681,13 @@ c_tula = {
 
 d_voronezh = {
 	867.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
 	1066.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
 	1178.1.1 = {
-		change_development_level = 3
+		change_prosperity_level = 3
 	}
 }
 
@@ -3711,13 +3710,13 @@ c_voronezh = {
 
 c_khorysdan = {
 	867.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
 	1066.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
 	1178.1.1 = {
-		change_development_level = 1
+		change_prosperity_level = 1
 	}
 	867.1.1 = {
 		holder = vp_russian_000001

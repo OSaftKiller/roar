@@ -1,8 +1,8 @@
 ﻿## k_thaton
 d_thaton = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 15 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 18 }
 }
 	c_thaton = {
 		820.1.1 = {
@@ -406,9 +406,9 @@ d_thaton = {
 		}
 	}
 d_dagon = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 15 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 15 }
+	1178.1.1 = { change_prosperity_level = 18 }
 }
 	c_dagon = {
 		825.1.1 = {
@@ -653,9 +653,9 @@ d_dagon = {
 		}
 	}
 d_yebyu = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
 }
 	c_rew = {
 		867.1.1 = {
@@ -718,9 +718,9 @@ c_pho_pha = {
 
 
 d_tanintharyi = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 9 }
 }
 	c_dawei = {
 		867.1.1 = {

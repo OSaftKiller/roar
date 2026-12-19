@@ -2,9 +2,9 @@
 ### k_haripunjaya
 
 d_haripunjaya = {
-	867.1.1 = { change_development_level = 9 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 26 }
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 26 }
 
 	662.1.1 = {
 		government = mandala_government
@@ -220,9 +220,9 @@ d_haripunjaya = {
 		}
 	}
 	c_lampang = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -265,9 +265,9 @@ d_haripunjaya = {
 		}
 	}
 	c_phrae = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -318,9 +318,9 @@ k_sukhothai = {
 }
 
 d_tak = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
 }
 	c_ban_tak = {
 		662.1.1 = {
@@ -432,9 +432,9 @@ d_tak = {
 
 
 	c_phra_bang = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 8 }
-		1178.1.1 = { change_development_level = 13 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 8 }
+		1178.1.1 = { change_prosperity_level = 13 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -458,9 +458,9 @@ d_tak = {
 	}
 
 	c_chakangrao = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 8 }
-		1178.1.1 = { change_development_level = 13 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 8 }
+		1178.1.1 = { change_prosperity_level = 13 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -483,9 +483,9 @@ d_tak = {
 		}
 	}
 	c_mae_ramat = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 6 }
-		1178.1.1 = { change_development_level = 10 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 6 }
+		1178.1.1 = { change_prosperity_level = 10 }
 
 		662.1.1 = {
 			government = mandala_government
@@ -595,9 +595,9 @@ d_tak = {
 	}
 ## d_phetchabun
 	c_phetchabun = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -631,9 +631,9 @@ d_tak = {
 		}
 	}
 	c_ban_yaeng = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -655,9 +655,9 @@ d_tak = {
 		}
 	}
 	c_dan_sai = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -680,9 +680,9 @@ d_tak = {
 	}
 
 d_nan = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 }
 	c_nan = {
@@ -926,9 +926,9 @@ d_nan = {
 		}
 	}
 	c_don = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 4 }
-		1178.1.1 = { change_development_level = 7 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 4 }
+		1178.1.1 = { change_prosperity_level = 7 }
 
 		867.1.1 = {
 			holder = karen_1_fic
@@ -948,9 +948,9 @@ d_nan = {
 		}
 	}
 	c_mae_la_noi = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 4 }
-		1178.1.1 = { change_development_level = 7 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 4 }
+		1178.1.1 = { change_prosperity_level = 7 }
 
 		867.1.1 = {
 			holder = karen_1_fic
@@ -1078,9 +1078,9 @@ d_nan = {
 	}
 
 d_chiang_saen = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 19 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
 }
 	c_chiang_saen = {
 		#867
@@ -1229,9 +1229,9 @@ d_chiang_saen = {
 		}
 	}
 	c_phayao = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -1278,9 +1278,9 @@ d_chiang_saen = {
 ## d_sukhothai
 
 	c_sukhothai = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 24 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 24 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -1306,9 +1306,9 @@ d_chiang_saen = {
 		}
 	}
 	c_phichai = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 24 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 24 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -1334,9 +1334,9 @@ d_chiang_saen = {
 		}
 	}
 	c_phitsanulok = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = mandala_government
@@ -1358,9 +1358,9 @@ d_chiang_saen = {
 		}
 	}
 	c_tha_lo = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = mandala_government

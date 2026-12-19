@@ -1,7 +1,7 @@
 k_mordvinia = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 }
 
 d_mordvinia = {
@@ -876,9 +876,9 @@ c_saratov = {
 
 
 c_yulovo = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	#865
 	750.1.1 = {
@@ -951,21 +951,12 @@ c_yulovo = {
 	1200.1.2 = {
 		holder = 302283		#fictional Iskender
 	}
-	1240.1.2 = {
-		holder = burtasid_1337_grandfather		#fictional Khalim
-	}
-	1280.1.2 = {
-		holder = burtasid_1337_father		#fictional Akhtiyar
-	}
-	1310.1.2 = {
-		holder = burtasid_1337		#fictional Salikh
-	}
 }
 
 
 c_serdosk = {
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	#Burtas
 	840.1.2 = {
@@ -1030,15 +1021,6 @@ c_serdosk = {
 	}
 	1200.1.2 = {
 		holder = 302283		#fictional Iskender
-	}
-	1240.1.2 = {
-		holder = burtasid_1337_grandfather		#fictional Khalim
-	}
-	1280.1.2 = {
-		holder = burtasid_1337_father		#fictional Akhtiyar
-	}
-	1310.1.2 = {
-		holder = burtasid_1337		#fictional Salikh
 	}
 }
 

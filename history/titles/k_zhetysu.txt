@@ -1,7 +1,7 @@
 ﻿k_zhetysu = {
-	769.1.1 = { change_development_level = 0 }
-	1000.1.1 = { change_development_level = 0 }
-	1124.1.1 = { change_development_level = 0 }
+	769.1.1 = { change_prosperity_level = 0 }
+	1000.1.1 = { change_prosperity_level = 0 }
+	1124.1.1 = { change_prosperity_level = 0 }
 
 	# Known as Karakhanid Khanate from year 840
 	840.1.1 = {
@@ -619,9 +619,9 @@ c_karatau = {
 }
 
 c_taraz = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	840.1.1 = {
 		holder = 34872	#Bilge Khan
@@ -735,9 +735,9 @@ c_taraz = {
 }
 
 c_mirki = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	#As Karakhanid Khanate from year 840
 	840.1.1 = {
@@ -898,9 +898,9 @@ c_mirki = {
 }
 
 c_jamukat = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	840.1.1 = {
 		holder = 34872	#Bilge Khan
@@ -1272,9 +1272,9 @@ c_barsghan = {
 }
 
 c_balashagun = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 26 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 26 }
 
 	#As Karakhanid Khanate from year 840
 	840.1.1 = {

@@ -12,9 +12,9 @@
 		}
 	}
 	c_LIAO_dading = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 14 }
-		1178.1.1 = { change_development_level = 23 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 14 }
+		1178.1.1 = { change_prosperity_level = 23 }
 
 		#867
 		867.1.1 = {
@@ -97,9 +97,9 @@
 		}
 	}
 	c_liao_fengzhou = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		#867
 		867.1.1 = {
@@ -132,9 +132,9 @@
 
 	}
 		c_LIAO_chaoyang = {
-			867.1.1 = { change_development_level = 8 }
-			1066.1.1 = { change_development_level = 11 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 8 }
+			1066.1.1 = { change_prosperity_level = 11 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			#867
 			867.1.1 = {
@@ -157,9 +157,9 @@
 
 		}
 		c_LIAO_jinzhou = {
-			867.1.1 = { change_development_level = 8 }
-			1066.1.1 = { change_development_level = 11 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 8 }
+			1066.1.1 = { change_prosperity_level = 11 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			#867
 			867.1.1 = {
@@ -198,9 +198,9 @@
 
 		}
 		c_LIAO_xianzhou = {
-			867.1.1 = { change_development_level = 8 }
-			1066.1.1 = { change_development_level = 11 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 8 }
+			1066.1.1 = { change_prosperity_level = 11 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			#867
 			867.1.1 = {

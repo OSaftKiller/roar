@@ -9,7 +9,7 @@ harran = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		epidemic_resistance = 1
 	}
 
@@ -55,18 +55,18 @@ petra = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		drylands_development_growth_factor = 0.01
+		drylands_prosperity_growth_factor = 0.01
 		garrison_size = 0.02
 	}
 
 	faith_character_modifier = {
 		county_opinion_add = 5
-		drylands_development_growth_factor = 0.2
+		drylands_prosperity_growth_factor = 0.2
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		monthly_income_mult = 0.005
 	}
 }
@@ -131,7 +131,7 @@ kataragama = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 
@@ -153,7 +153,7 @@ kinnaur = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		hills_development_growth_factor = 0.01
+		hills_prosperity_growth_factor = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -182,7 +182,7 @@ MAL_semantan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		jungle_development_growth_factor = 0.01
+		jungle_prosperity_growth_factor = 0.01
 		levy_reinforcement_rate = 0.02
 	}
 
@@ -233,7 +233,7 @@ cagliari = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		hills_development_growth_factor = 0.01
+		hills_prosperity_growth_factor = 0.01
 		supply_limit_mult = 0.02
 	}
 

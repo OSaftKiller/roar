@@ -1,7 +1,7 @@
 ﻿k_pagan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	1044.8.11 = {
 		holder = burman001 #Anawrahta - Founder of the Pagan Kingdom/Empire
@@ -45,9 +45,9 @@ d_pagan = {
 	}
 }
 	c_pagan = {
-		867.1.1 = { change_development_level = 9 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 53 }
+		867.1.1 = { change_prosperity_level = 9 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 53 }
 
 		846.1.1 = {
 			holder = earlyburman001 #Pyinbya
@@ -81,9 +81,9 @@ d_pagan = {
 		}
 	}
 	c_salin = {
-		867.1.1 = { change_development_level = 9 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 53 }
+		867.1.1 = { change_prosperity_level = 9 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 53 }
 
 		846.1.1 = {
 			holder = earlyburman001 #Pyinbya
@@ -117,9 +117,9 @@ d_pagan = {
 		}
 	}
 	c_mindat = {
-		867.1.1 = { change_development_level = 9 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 53 }
+		867.1.1 = { change_prosperity_level = 9 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 53 }
 
 		846.1.1 = {
 			holder = earlyburman001 #Pyinbya
@@ -153,9 +153,9 @@ d_pagan = {
 		}
 	}
 	c_pakokku = {
-		867.1.1 = { change_development_level = 9 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 53 }
+		867.1.1 = { change_prosperity_level = 9 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 53 }
 
 		846.1.1 = {
 			holder = earlyburman001 #Pyinbya

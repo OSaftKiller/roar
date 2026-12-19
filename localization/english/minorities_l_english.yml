@@ -20,7 +20,7 @@
 
  game_concept_migrate_minority: "$game_concept_migrate$"
  game_concept_minority_migration: "$game_concept_migration$"
- game_concept_migrate_minority_desc: "When expelled via the $task_expel_cultural_minority$ or $task_expel_religious_minority$ [councillor_tasks|E], [minorities|E] will seek out a new random county to take up residence in, with the attractiveness of the county based on its [development|E], the [dread|E] of its [top_liege|E], as well as how cosmopolitan and accommodating the county is to that minority."
+ game_concept_migrate_minority_desc: "When expelled via the $task_expel_cultural_minority$ or $task_expel_religious_minority$ [councillor_tasks|E], [minorities|E] will seek out a new random county to take up residence in, with the attractiveness of the county based on its [prosperity|E], the [dread|E] of its [top_liege|E], as well as how cosmopolitan and accommodating the county is to that minority."
 
  # Council Tasks
 
@@ -80,7 +80,7 @@
 
  # script values
  base_attraction_tt: "Base attraction: $VALUE|0$"
- development_level_attraction_tt: "[development|E]: $VALUE|0$"
+ prosperity_level_attraction_tt: "[prosperity|E]: $VALUE|0$"
  liege_dread_factor_tt: "[top_liege|E] [dread|E]: $VALUE|0$"
  welcoming_policy_tt: "Cosmopolitan Policies: $VALUE|0$"
  harsh_policy_tt: "Harsh Policies: $VALUE|0$"

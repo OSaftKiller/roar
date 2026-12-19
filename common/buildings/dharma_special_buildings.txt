@@ -33,8 +33,8 @@ ellora_caves_01 = {# Ellora Caves
 
 	county_modifier = {
 		monthly_county_control_growth_add = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -123,8 +123,8 @@ pattadakal_01 = {# The Temple Complex of Pattadakal
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -167,8 +167,8 @@ elephanta_caves_01 = {# Elephanta Caves
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth = 0.2
-		development_growth_factor = 0.75
+		prosperity_growth = 0.2
+		prosperity_growth_factor = 0.75
 	}
 
 
@@ -206,8 +206,8 @@ katas_raj_temples_01 = {# Katas Raj Temples
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.25
-		development_growth = 0.2
+		prosperity_growth_factor = 0.25
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -248,8 +248,8 @@ konark_sun_temple_01 = {# Konark Sun Temple
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -336,8 +336,8 @@ madurai_temple_01 = {# Madurai Temples
 
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -379,8 +379,8 @@ arulmigu_solaimalai_temple_01 = {# Arulmigu Solaimalai Temple
 		monthly_county_control_growth_factor = 0.1
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -422,8 +422,8 @@ subramaniya_swamy_temple_01 = {# Subramaniya Swamy Temple
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -465,8 +465,8 @@ dhandayuthapani_temple_01 = {# Dhandayuthapani Temple
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -504,8 +504,8 @@ kailasanathar_temple_01 = {# Kailasanathar Temple
 	}
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth_factor = 0.3
-		development_growth = 0.3
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.3
 	}
 	province_modifier = {
 		monthly_income = 3
@@ -586,8 +586,8 @@ alampur_jogulamba_temple_01 = {# Alampur_Jogulamba Temple
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 3
@@ -631,8 +631,8 @@ mallikarjuna_temple_01 = {# Mallikarjuna Temple
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -679,8 +679,8 @@ mahalakshmi_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -722,8 +722,8 @@ vithoba_temple_01 = {
 		monthly_income = 3
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -766,8 +766,8 @@ mayureshwar_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -811,8 +811,8 @@ ujjayini_temple_city_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -856,7 +856,7 @@ krishna_janmasthan_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	ai_value = {
@@ -898,8 +898,8 @@ har_ki_pauri_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -982,8 +982,8 @@ kedarnath_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.25
-		development_growth = 0.1
+		prosperity_growth_factor = 0.25
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -1027,8 +1027,8 @@ varanasi_temples_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -1075,8 +1075,8 @@ jagannath_temple_01 = {
 	county_modifier = {
 		defender_holding_advantage = 1
 		tax_mult = 0.1
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 		hostile_raid_time = 0.3
 	}
 
@@ -1121,8 +1121,8 @@ kamakhya_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
-		development_growth = 0.1
+		prosperity_growth_factor = 0.05
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 1
@@ -1168,8 +1168,8 @@ dwarkadhish_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -1215,8 +1215,8 @@ somnath_temple_temple_01 = {
 		monthly_income = 1
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -1262,8 +1262,8 @@ sanchi_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -1342,8 +1342,8 @@ takht_i_bahi_02 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -1386,8 +1386,8 @@ dambulla_cave_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth = 0.2
-		development_growth_factor = 0.75
+		prosperity_growth = 0.2
+		prosperity_growth_factor = 0.75
 	}
 
 	ai_value = {
@@ -1429,8 +1429,8 @@ pabonka_hermitage_01 = {
 	county_modifier = {
 		tax_mult = 0.15
 		levy_size = 0.15
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -1474,8 +1474,8 @@ maya_devi_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -1515,8 +1515,8 @@ sravasti_01 = {
 
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -1560,8 +1560,8 @@ sankassa_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -1601,8 +1601,8 @@ ratnagiri_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -1643,8 +1643,8 @@ amaravati_stupa_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -1685,7 +1685,7 @@ mahamevnaw_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 		county_opinion_add = 25
 	}
 	character_modifier = {
@@ -1737,8 +1737,8 @@ palitana_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -1781,8 +1781,8 @@ gammateshwara_statue_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth = 0.2
-		development_growth_factor = 0.75
+		prosperity_growth = 0.2
+		prosperity_growth_factor = 0.75
 	}
 
 	ai_value = {
@@ -1868,8 +1868,8 @@ girnar_jain_temples_02 = {
 		monthly_income = 3
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -1911,8 +1911,8 @@ jal_mandir_temple_01 = {
 	county_modifier = {
 		tax_mult = 0.15
 		levy_size = 0.15
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -1954,8 +1954,8 @@ kanakagiri_tirth_01 = {
 
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -2000,8 +2000,8 @@ sonagiri_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -2042,8 +2042,8 @@ chittorgarh_01 = {
 	county_modifier = {
 		levy_size = 0.5
 		defender_holding_advantage = 5
-		development_growth_factor = 0.75
-		development_growth = 0.2
+		prosperity_growth_factor = 0.75
+		prosperity_growth = 0.2
 		tax_mult = 0.2
 		hostile_raid_time = 0.5
 	}
@@ -2089,8 +2089,8 @@ ranthambore_01 = {
 		fort_level = good_building_fort_level_tier_3
 	}
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.1
 		tax_mult = 0.05
 	}
 
@@ -2125,8 +2125,8 @@ gwalior_fort_01 = {
 	cost_gold = 1000
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 		tax_mult = 0.5
 		hostile_raid_time = 0.5
 	}
@@ -2205,8 +2205,8 @@ potala_palace_02 = {
 	county_modifier = {
 		tax_mult = 0.2
 		levy_size = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -2252,8 +2252,8 @@ rani_ki_vav_01 = {
 	cost_gold = 1000
 
 	county_modifier = {
-		development_growth_factor = 0.3
-		development_growth = 0.3
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.3
 		tax_mult = 0.5
 		hostile_raid_time = 0.5
 	}
@@ -2307,8 +2307,8 @@ sharada_peeth_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -2359,8 +2359,8 @@ tran_quoc_pagoda_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -2401,8 +2401,8 @@ po_nagar_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -2449,8 +2449,8 @@ preah_vihear_temple_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -2538,8 +2538,8 @@ phra_pathommachedi_02 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -2582,8 +2582,8 @@ phra_pathommachedi_03 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.4
-		development_growth = 0.2
+		prosperity_growth_factor = 0.4
+		prosperity_growth = 0.2
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -2627,7 +2627,7 @@ muaro_takus_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 	province_modifier = {
 		monthly_income = 1

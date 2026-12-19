@@ -1,7 +1,7 @@
 ﻿k_adurbadagan = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	950.1.1 = {
 		holder = 180766
@@ -199,9 +199,9 @@ d_azerbaijan = {
 }
 
 c_tabriz = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 29 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 29 }
 
 	765.1.1 = {
 		liege = d_azerbaijan
@@ -345,9 +345,9 @@ c_tabriz = {
 }
 
 c_bakran = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	765.1.1 = {
 		liege = d_azerbaijan
@@ -912,9 +912,9 @@ d_ardabil = {
 }
 
 c_ardabil = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 38 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 38 }
 
 	765.1.1 = {
 		liege = d_azerbaijan
@@ -933,12 +933,8 @@ c_ardabil = {
 	928.1.1 = {
 		holder = sea_sajid_1
 	}
-
 	929.1.1 = {
 		holder = sea_muflih_al-saji
-	}
-	937.1.1 = {
-		holder = 248693
 	}
 	# Sallarid Era
 	942.1.1 = {
@@ -1062,9 +1058,9 @@ c_ardabil = {
 }
 
 c_vilgich = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	765.1.1 = {
 		liege = d_azerbaijan
@@ -1083,12 +1079,8 @@ c_vilgich = {
 	928.1.1 = {
 		holder = sea_sajid_1
 	}
-
 	929.1.1 = {
 		holder = sea_muflih_al-saji
-	}
-	937.1.1 = {
-		holder = 248693
 	}
 	# Sallarid Era
 	942.1.1 = {
@@ -1229,12 +1221,8 @@ c_sarab = {
 	928.1.1 = {
 		holder = sea_sajid_1
 	}
-
 	929.1.1 = {
 		holder = sea_muflih_al-saji
-	}
-	937.1.1 = {
-		holder = 248693
 	}
 	# Sallarid Era
 	942.1.1 = {

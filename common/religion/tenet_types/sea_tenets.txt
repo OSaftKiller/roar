@@ -145,7 +145,7 @@ tenet_dhammavicaya = {
 
 # For Umboh - Sacred Waters
 	# Faster conversion in coastal counties
-	# +15% Development Growth
+	# +15% Prsoperity Growth
 	# +30% Levy Size in coastal
 	# +10% Holding Taxes
 	# embark speed/cost

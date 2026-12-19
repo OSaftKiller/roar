@@ -1,9 +1,9 @@
 ﻿
 ### k_laos
 	d_luang_prabang = {
-		867.1.1 = { change_development_level = 7 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 23 }
+		867.1.1 = { change_prosperity_level = 7 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 23 }
 	}
 		c_luang_prabang = {
 			867.1.1 = {
@@ -44,9 +44,9 @@
 
 	## d_kengtung
 		c_kengtung = {
-			867.1.1 = { change_development_level = 4 }
-			1066.1.1 = { change_development_level = 7 }
-			1178.1.1 = { change_development_level = 11 }
+			867.1.1 = { change_prosperity_level = 4 }
+			1066.1.1 = { change_prosperity_level = 7 }
+			1178.1.1 = { change_prosperity_level = 11 }
 
 			867.1.1 = {
 				#holder = haripunjaya_ruler_7
@@ -62,9 +62,9 @@
 			}
 		}
 		c_mongyawng = {
-			867.1.1 = { change_development_level = 5 }
-			1066.1.1 = { change_development_level = 9 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 5 }
+			1066.1.1 = { change_prosperity_level = 9 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			867.1.1 = {
 				holder = tai_chiangrung_01_fic	#fictional
@@ -228,9 +228,9 @@
 	## d_chiang_hung
 
 		c_chiang_hung = {
-			867.1.1 = { change_development_level = 5 }
-			1066.1.1 = { change_development_level = 9 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 5 }
+			1066.1.1 = { change_prosperity_level = 9 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			867.1.1 = {
 				holder = tai_chiangrung_01_fic	#fictional
@@ -245,9 +245,9 @@
 			}
 		}
 		c_meng_lun = {
-			867.1.1 = { change_development_level = 5 }
-			1066.1.1 = { change_development_level = 9 }
-			1178.1.1 = { change_development_level = 15 }
+			867.1.1 = { change_prosperity_level = 5 }
+			1066.1.1 = { change_prosperity_level = 9 }
+			1178.1.1 = { change_prosperity_level = 15 }
 
 			867.1.1 = {
 				holder = tai_chiangrung_01_fic	#fictional
@@ -262,9 +262,9 @@
 			}
 		}
 		c_meng_laa = {
-			867.1.1 = { change_development_level = 3 }
-			1066.1.1 = { change_development_level = 6 }
-			1178.1.1 = { change_development_level = 10 }
+			867.1.1 = { change_prosperity_level = 3 }
+			1066.1.1 = { change_prosperity_level = 6 }
+			1178.1.1 = { change_prosperity_level = 10 }
 
 			867.1.1 = {
 				holder = tai_moenglong_01_fic	#fictional
@@ -280,9 +280,9 @@
 		}
 	## d_luang_nam_tha
 		c_nam_tha = {
-			867.1.1 = { change_development_level = 4 }
-			1066.1.1 = { change_development_level = 8 }
-			1178.1.1 = { change_development_level = 14 }
+			867.1.1 = { change_prosperity_level = 4 }
+			1066.1.1 = { change_prosperity_level = 8 }
+			1178.1.1 = { change_prosperity_level = 14 }
 
 			867.1.1 = {
 				holder = tai_muangsua_01_fic	#fictional
@@ -296,9 +296,9 @@
 			}
 		}
 		c_kengcheng = {
-			867.1.1 = { change_development_level = 4 }
-			1066.1.1 = { change_development_level = 8 }
-			1178.1.1 = { change_development_level = 14 }
+			867.1.1 = { change_prosperity_level = 4 }
+			1066.1.1 = { change_prosperity_level = 8 }
+			1178.1.1 = { change_prosperity_level = 14 }
 
 			867.1.1 = {
 				holder = tai_muangsua_01_fic	#fictional
@@ -312,9 +312,9 @@
 			}
 		}
 		c_huai_sai = {
-			867.1.1 = { change_development_level = 4 }
-			1066.1.1 = { change_development_level = 8 }
-			1178.1.1 = { change_development_level = 14 }
+			867.1.1 = { change_prosperity_level = 4 }
+			1066.1.1 = { change_prosperity_level = 8 }
+			1178.1.1 = { change_prosperity_level = 14 }
 
 			867.1.1 = {
 				holder = tai_muangsua_01_fic	#fictional
@@ -330,9 +330,9 @@
 
 	## d_phongsali
 		c_phongsali = {
-			867.1.1 = { change_development_level = 3 }
-			1066.1.1 = { change_development_level = 6 }
-			1178.1.1 = { change_development_level = 10 }
+			867.1.1 = { change_prosperity_level = 3 }
+			1066.1.1 = { change_prosperity_level = 6 }
+			1178.1.1 = { change_prosperity_level = 10 }
 
 			867.1.1 = {
 				holder = tai_moenglong_01_fic	#fictional
@@ -347,9 +347,9 @@
 			}
 		}
 		c_mai = {
-			867.1.1 = { change_development_level = 3 }
-			1066.1.1 = { change_development_level = 6 }
-			1178.1.1 = { change_development_level = 10 }
+			867.1.1 = { change_prosperity_level = 3 }
+			1066.1.1 = { change_prosperity_level = 6 }
+			1178.1.1 = { change_prosperity_level = 10 }
 
 			867.1.1 = {
 				holder = tai_moenglong_01_fic	#fictional
@@ -487,9 +487,9 @@
 			}
 		}
 	d_chantabuli = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 8 }
-		1178.1.1 = { change_development_level = 13 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 8 }
+		1178.1.1 = { change_prosperity_level = 13 }
 	}
 		c_chantabuli = {
 			867.1.1 = {

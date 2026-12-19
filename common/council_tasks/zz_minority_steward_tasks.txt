@@ -132,16 +132,16 @@ task_promote_culture = {
 
 		add = steward_promote_culture_contextual_bonuses
 		
-		if = { # Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		if = { # prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
 				scope:county = {
-					development_level > 0
+					prosperity_level > 0
 				}
 			}
 			add = {
-				value = scope:county.promote_culture_development_penalty
-				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
+				value = scope:county.promote_culture_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
 		
@@ -876,16 +876,16 @@ task_promote_minority = {
 		add = steward_promote_culture_contextual_bonuses
 		## Bonuses
 
-		if = { # Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		if = { # Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
 				scope:county = {
-					development_level > 0
+					prosperity_level > 0
 				}
 			}
 			add = {
-				value = scope:county.promote_culture_development_penalty
-				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
+				value = scope:county.promote_culture_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
 
@@ -1043,7 +1043,7 @@ task_promote_minority = {
 						target = scope:councillor_liege.culture
 						value = {
 							value = 0.1
-							multiply = scope:county.development_level
+							multiply = scope:county.prosperity_level
 							if = {
 								limit = {
 									OR = {
@@ -1142,16 +1142,16 @@ task_expel_cultural_minority = {
 
 		add = steward_promote_culture_contextual_bonuses
 		
-		if = { # Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		if = { # Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
 				scope:county = {
-					development_level > 0
+					prosperity_level > 0
 				}
 			}
 			add = {
-				value = scope:county.promote_culture_development_penalty
-				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
+				value = scope:county.promote_culture_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
 		
@@ -1236,7 +1236,7 @@ task_expel_cultural_minority = {
 			# 	is_target_of_council_task_or_clone = task_promote_minority
 			# }
 			culture = scope:councillor_liege.culture
-			development_level > 0
+			prosperity_level > 0
 			county_has_culture_minority = yes
 			trigger_if = {
 				limit = {

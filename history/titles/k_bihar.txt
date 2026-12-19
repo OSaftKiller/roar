@@ -1,8 +1,8 @@
 ### AKA Kingdom of Magadha
 k_bihar = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 	
 	672.1.1 = {
 		holder = 191096 #Adityasenagupta
@@ -187,9 +187,9 @@ k_bihar = {
 
 
 d_magadha = {
-	867.1.1 = { change_development_level = 18 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 28 }
+	867.1.1 = { change_prosperity_level = 18 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 28 }
 	
 	490.1.1 = {
 		holder = 191088	#Krisnagupta
@@ -800,9 +800,9 @@ c_sasaram = {
 
 
 d_tirabhukti = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	846.1.1 = {
 		holder = 190103 #Ajatashatru
@@ -1259,9 +1259,9 @@ c_bangaon = {
 
 
 d_kasi = {
-	867.1.1 = { change_development_level = 18 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 28 }
+	867.1.1 = { change_prosperity_level = 18 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 28 }
 	
 	750.1.1 = {
 		holder = 191518 #Bhars
@@ -1409,7 +1409,7 @@ c_jaunpur = {
 
 
 c_varanasi = {
-	1178.1.1 = { change_development_level = 39 }
+	1178.1.1 = { change_prosperity_level = 39 }
 
 	750.1.1 = {
 		holder = 191518 #Bhars
@@ -1514,7 +1514,7 @@ c_varanasi = {
 }
 
 c_chunar = {
-	1178.1.1 = { change_development_level = 40 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	700.1.1 = {
 		liege = d_jejakabhukti
@@ -1661,9 +1661,9 @@ c_chunar = {
 
 
 d_jharkand = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
 	
 	858.1.1 = {
 		holder = 190107 #Kaivarta
@@ -1740,9 +1740,9 @@ c_jharkand = {
 }
 
 c_rothas = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	750.1.1 = {
 		holder = 191518 #Bhars
@@ -1892,9 +1892,9 @@ c_damin_i_koh = {
 
 ### Munda rulers ###
 d_munda = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
 }
 
 c_rajrappa = {

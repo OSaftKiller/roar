@@ -8,7 +8,7 @@
 	#
 	discover_innovation = innovation_currency_01
 	discover_innovation = innovation_crop_rotation
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_gavelkind
 	discover_innovation = innovation_ledger
 	#
@@ -50,7 +50,7 @@
 	discover_innovation = innovation_mangonel
 	#
 	discover_innovation = innovation_chronicle_writing
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_currency_02
 	discover_innovation = innovation_royal_prerogative
 	#
@@ -66,7 +66,7 @@
 	discover_innovation = innovation_divine_right
 	discover_innovation = innovation_guilds
 	discover_innovation = innovation_land_grants
-	discover_innovation = innovation_development_03
+	discover_innovation = innovation_prosperity_03
 	discover_innovation = innovation_windmills
 	#
 }

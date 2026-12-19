@@ -1,7 +1,7 @@
 ﻿k_iberia = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	284.1.1 = {
 		holder = 159604
@@ -95,9 +95,9 @@
 
 
 d_tbilisi = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 27 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 27 }
 
 	50.1.1 = {
 		holder = 159909
@@ -355,9 +355,9 @@ d_tbilisi = {
 }
 
 c_tbilisi = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 43 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 43 }
 
 	50.1.1 = {
 		holder = 159909
@@ -866,9 +866,9 @@ c_somkhiti = {
 
 
 d_tao = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	749.1.1 = {
 		holder = 41538 # Vasak I of Tao
@@ -1132,9 +1132,9 @@ c_zemo_tao = {
 
 
 d_klarjeti = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	786.1.1 = {
 		holder = 41539 # Adarnese I of Tao-Klarjeti
@@ -1199,9 +1199,9 @@ d_klarjeti = {
 }
 
 c_klarjeti = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	284.1.1 = {
 		holder = 159604
@@ -1653,9 +1653,9 @@ c_shavsheti = {
 }
 
 c_adjara = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	284.1.1 = {
 		holder = 159604
@@ -1851,9 +1851,9 @@ d_samtskhe = {
 }
 
 c_samtskhe = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	284.1.1 = {
 		holder = 159604
@@ -2021,9 +2021,9 @@ c_samtskhe = {
 }
 
 c_artaani = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	646.1.1 = {
 		holder = 159918
@@ -2140,9 +2140,9 @@ c_artaani = {
 
 ## d_kidekari
 d_kidekari = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	830.1.29 = {
 		holder = 160032 # Guram Bagrationi
@@ -2474,9 +2474,9 @@ c_javakheti = {
 
 
 d_speri = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	# Unification of Georgia 1008 AD
 	1008.1.1 = {
@@ -2744,9 +2744,9 @@ d_kartli = {
 }
 
 c_shida_kartli = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	284.1.1 = {
 		holder = 159604
@@ -2923,9 +2923,9 @@ c_shida_kartli = {
 }
 
 c_aragvi = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 21 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 21 }
 
 	284.1.1 = {
 		holder = 159604
@@ -3102,9 +3102,9 @@ c_aragvi = {
 }
 
 c_ksani = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	284.1.1 = {
 		holder = 159604
@@ -3267,9 +3267,9 @@ c_ksani = {
 }
 
 c_samachablo = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	284.1.1 = {
 		holder = 159604
@@ -3413,9 +3413,9 @@ c_samachablo = {
 }
 
 c_dvaleti = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	855.1.1 = {
 		holder = dval_001

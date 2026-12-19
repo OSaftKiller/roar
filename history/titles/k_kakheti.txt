@@ -1,15 +1,15 @@
 ﻿k_kakheti = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
 	# might be a title 1010-1104
 	# re-established 1465–1762
 }
 
 d_kakheti = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	786.1.1 = {
 		holder = sea_kakheti_001
@@ -126,9 +126,9 @@ d_kakheti = {
 }
 
 c_kakheti = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	786.1.1 = {
 		holder = sea_kakheti_001
@@ -450,7 +450,7 @@ c_tianeti = {
 }
 
 c_kukheti = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	786.1.1 = {
 		holder = sea_kakheti_001
@@ -604,9 +604,9 @@ d_pkhovi = {
 }
 
 c_pkhoeti = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
 
 	850.1.1 = {
 		holder = mtielebi_001
@@ -624,9 +624,9 @@ c_pkhoeti = {
 }
 
 c_tsanareti = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	# 770s - Tsanars rebellion against Caliphate occupation
 	# 787 - Tsanars play important role in formation of principality of Kakheti
@@ -647,9 +647,9 @@ c_tsanareti = {
 }
 
 c_tusheti = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		government = anarchist_government
@@ -778,9 +778,9 @@ d_hereti = {
 }
 
 c_hereti = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	600.1.1 = {
 		holder = 159618
@@ -1122,9 +1122,9 @@ c_kambysene = {
 }
 
 c_elni = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	860.1.1 = {
 		holder = random_avar_001
@@ -1149,9 +1149,9 @@ d_shaki = {
 }
 
 c_shaki = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	600.1.1 = {
 		holder = 159618
@@ -1246,9 +1246,9 @@ c_shaki = {
 }
 
 c_kapalak = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	# needs full on rework - very peculiar region
 	840.1.1 = {

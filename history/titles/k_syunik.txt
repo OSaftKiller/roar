@@ -1,7 +1,7 @@
 k_syunik = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	# all are of Siwnik Dynasty
 	300.1.1 = {
@@ -791,7 +791,7 @@ c_vayotsdzor = {
 }
 
 c_gegharkunik = {
-	1066.1.1 = { change_development_level = 7 }
+	1066.1.1 = { change_prosperity_level = 7 }
 
 	300.1.1 = {
 		holder = 159987
@@ -1008,7 +1008,7 @@ c_gegharkunik = {
 }
 
 c_sotk = {
-	1066.1.1 = { change_development_level = 7 }
+	1066.1.1 = { change_prosperity_level = 7 }
 
 	300.1.1 = {
 		holder = 159987
@@ -1343,7 +1343,7 @@ d_artsakh = {
 }
 
 c_khachen = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	#VIIth century onwards : Arab rule
 	635.1.1 = {
@@ -1858,9 +1858,9 @@ d_gardman = {
 }
 
 c_gardman = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	350.1.1 = {
 		holder = 159607
@@ -1998,7 +1998,7 @@ c_gardman = {
 }
 
 c_parnes = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	350.1.1 = {
 		holder = 159607
@@ -2317,9 +2317,9 @@ c_aghve = {
 
 ## d_nakhichevan
 c_nakhichevan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	732.1.1 = {
 		holder = 163041
@@ -2478,7 +2478,7 @@ c_nakhichevan = {
 }
 
 c_goghtn = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	720.1.1 = {
 		liege = k_syunik

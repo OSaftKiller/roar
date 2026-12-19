@@ -28,7 +28,7 @@ caucasus_build_tower_value = {
 		limit = { caucasus_can_build_tower_title_scope_trigger = yes }
 		add = 25
 	}
-	add = this.development_level  # placeholder
+	add = this.prosperity_level  # placeholder
 	if = {
 		limit = { exists = this.var:caucasus_tower_slot_occupied }
 		add = -100

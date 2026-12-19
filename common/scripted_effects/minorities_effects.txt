@@ -637,14 +637,14 @@ expel_county_rite_minority_effect = {
 		if = {
 			limit = { county_has_specific_rite_minority = { RITE = $RITE$ } }
 			$CHARACTER$ = {
-				add_gold = $COUNTY$.development_level
+				add_gold = $COUNTY$.prosperity_level
 				add_tyranny = {
-					value = $COUNTY$.development_level
+					value = $COUNTY$.prosperity_level
 					divide = 10
 					min = 1
 				}
 			}
-			change_development_progress_with_overflow = -50
+			change_prosperity_progress_with_overflow = -50
 			find_rite_migration_target_effect = { RITE = $RITE$ }
 			rite_migration_effect = {
 				SOURCE_COUNTY = $COUNTY$
@@ -663,14 +663,14 @@ expel_county_culture_minority_effect = {
 		if = {
 			limit = { county_has_specific_culture_minority = { CULTURE = $CULTURE$ } }
 			$CHARACTER$ = {
-				add_gold = $COUNTY$.development_level
+				add_gold = $COUNTY$.prosperity_level
 				add_tyranny = {
-					value = $COUNTY$.development_level
+					value = $COUNTY$.prosperity_level
 					divide = 10
 					min = 1
 				}
 			}
-			change_development_progress_with_overflow = -50
+			change_prosperity_progress_with_overflow = -50
 			find_culture_migration_target_effect = { CULTURE = $CULTURE$ }
 			culture_migration_effect = {
 				SOURCE_COUNTY = $COUNTY$

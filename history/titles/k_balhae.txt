@@ -1,8 +1,8 @@
 ﻿
 k_balhae = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		government = meritocratic_government
@@ -135,9 +135,9 @@ d_hyundeok = {
 	}
 
 	c_tong = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -210,9 +210,9 @@ d_yongwon = {
 	}
 
 	c_dongyeong_balhae = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -233,9 +233,9 @@ d_yongwon = {
 	}
 
 	c_yongmingcheng = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			liege = k_balhae
@@ -255,9 +255,9 @@ d_yongwon = {
 	}
 
 	c_jeongni = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 		867.1.1 = {
 			holder = mohe_yulou_1
 		}
@@ -273,9 +273,9 @@ d_yongwon = {
 	}
 
 	c_anbyeon = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 		867.1.1 = {
 			holder = mohe_yulou_1
 		}
@@ -346,9 +346,9 @@ d_yongwon = {
 	}
 
 	c_sanggyeong = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -371,9 +371,9 @@ d_yongwon = {
 	}
 
 	c_solbin = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			liege = k_balhae
@@ -476,9 +476,9 @@ d_buyeo = {
 	}
 
 	c_achegu = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -518,9 +518,9 @@ d_buyeo = {
 	}
 
 	c_huhan = {
-		867.1.1 = { change_development_level = 7 }
-		1066.1.1 = { change_development_level = 10 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 7 }
+		1066.1.1 = { change_prosperity_level = 10 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -560,9 +560,9 @@ d_buyeo = {
 	}
 
 	c_makhil_amur = {
-		867.1.1 = { change_development_level = 7 }
-		1066.1.1 = { change_development_level = 10 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 7 }
+		1066.1.1 = { change_prosperity_level = 10 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			government = meritocratic_government

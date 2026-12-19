@@ -1,7 +1,7 @@
 k_yemen = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
 
 	# 866 - end of caliph al-Musta'in - Ibrahim ibn Muhammad, keeps the tax revenues for himself and adopts royal trappings
 	867.1.1 = {
@@ -28,9 +28,9 @@ k_yemen = {
 
 
 d_sanaa = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	# 630.1.1 = {
 	#	liege = e_arabia
@@ -154,9 +154,9 @@ d_sanaa = {
 }
 
 c_sanaa = {
-	867.1.1 = {	change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	768.1.1 = {
 		holder = 188748 # Yazid, brother-in-law of al-Mansur Abbasid (actually ruled in the 770s)
@@ -740,9 +740,9 @@ c_wabar = {
 
 
 d_taizz = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 17 }
 	
 	818.1.1 = {
 		holder = 188736 # Muhammad Ziyadid
@@ -772,9 +772,9 @@ d_taizz = {
 }
 
 c_taizz = {
-	867.1.1 = {	change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	768.1.1 = {
 		#liege = "d_sanaa"
@@ -1227,7 +1227,7 @@ c_ahqaf = {
 
 c_kinda_sakun = {
 	# c_kathiri
-	1178.1.1 = { change_development_level = 12 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	765.1.1 = {
 		holder = 188732 # Yufirids
@@ -1378,9 +1378,6 @@ c_al-asa = {
 		holder = 74035
 	}
 	#
-	932.1.1 = {
-		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
-	}
 	#
 	1066.1.1 = {	#Fictional
 		holder = 218009
@@ -1430,9 +1427,6 @@ c_dhofar = {
 		holder = 74036
 	}
 	#
-	932.1.1 = {
-		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
-	}
 	#
 	1066.1.1 = {
 		liege = "d_kirman"
@@ -1481,9 +1475,9 @@ c_dhofar = {
 
 # d_socotra - in 00_other_titles
 c_socotra = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 	
 	757.1.1 = {
 		liege = "d_socotra"

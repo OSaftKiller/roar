@@ -26,7 +26,7 @@ phnom_kulen = {
 
 	county_holder_character_modifier = {
 		name = holy_site_phnom_kulen_effect_name
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 		city_holding_build_gold_cost = -0.1
 	}
 }
@@ -70,7 +70,7 @@ kyaikhtiyo = {
 
 	county_holder_character_modifier = {
 		name = holy_site_kyaikhtiyo_effect_name
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		religious_vassal_opinion = 5
 	}
 }
@@ -115,7 +115,7 @@ muang_thaen = {
 
 	county_holder_character_modifier = {
 		name = holy_site_muang_thaen_effect_name
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		piety_level_impact_mult = 0.5
 	}
 }
@@ -152,7 +152,7 @@ chiang_mai = {
 
 	county_holder_character_modifier = {
 		name = holy_site_chiang_mai_effect_name
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		build_gold_cost = -0.1
 	}
 }
@@ -461,7 +461,7 @@ gegalasan = {
 
 	county_holder_character_modifier = {
 		name = holy_site_gegalasan_effect_name
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 }
 
@@ -862,7 +862,7 @@ tonle_sap = {
 
 	county_holder_character_modifier = {
 		supply_duration = 0.25
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 }
 ### ### ### ###

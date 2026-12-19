@@ -1,7 +1,7 @@
 ﻿k_kashmir = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	600.1.1 = {
 		holder = 188373 # Durlabhavardhana Karkota
@@ -680,9 +680,9 @@ c_poonch = {
 }
 
 c_kishtwar = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	867.1.1 = {
 		holder = roa_kashmiri01
@@ -701,9 +701,9 @@ c_kishtwar = {
 
 
 d_gilgit = {
-	867.1.1 = { change_development_level = 9 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	# Shri Badat Dynasty
 	760.1.1 = {
@@ -749,25 +749,6 @@ d_gilgit = {
 	}
 	1205.8.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
-	}
-
-	#Darel Dynasty (Queen that seized power)
-	1236.4.5 = {
-		holder = 247709 #Shah-Azize (fictional name)
-	}
-
-	#Trakhan Dynasty
-	1241.1.1 = {
-		holder = 247710 #Torra-Khan
-	}
-	1275.1.1 = {
-		holder = 247711 #Sau-Malik II
-	}
-	1345.1.1 = {
-		holder = 247712 #Chilis-Khan
-	}
-	1359.1.1 = {
-		holder = 247713 #Rajah-Firdaws-Khan
 	}
 }
 
@@ -816,25 +797,6 @@ c_gilgit = {
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
 	}
-
-	#Darel Dynasty (Queen that seized power)
-	1236.1.1 = {
-		holder = 247709 #Shah-Azize (fictional name)
-	}
-
-	#Trakhan Dynasty
-	1241.1.1 = {
-		holder = 247710 #Torra-Khan
-	}
-	1275.1.1 = {
-		holder = 247711 #Sau-Malik II
-	}
-	1345.1.1 = {
-		holder = 247712 #Chilis-Khan
-	}
-	1359.1.1 = {
-		holder = 247713 #Rajah-Firdaws-Khan
-	}
 }
 
 c_hunza = {
@@ -882,25 +844,6 @@ c_hunza = {
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
 	}
-
-	#Darel Dynasty (Queen that seized power)
-	1236.1.1 = {
-		holder = 247709 #Shah-Azize (fictional name)
-	}
-
-	#Trakhan Dynasty
-	1241.1.1 = {
-		holder = 247710 #Torra-Khan
-	}
-	1275.1.1 = {
-		holder = 247711 #Sau-Malik II
-	}
-	1345.1.1 = {
-		holder = 247712 #Chilis-Khan
-	}
-	1359.1.1 = {
-		holder = 247713 #Rajah-Firdaws-Khan
-	}
 }
 
 c_yasin = {
@@ -947,25 +890,6 @@ c_yasin = {
 	}
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
-	}
-
-	#Darel Dynasty (Queen that seized power)
-	1236.1.1 = {
-		holder = 247709 #Shah-Azize (fictional name)
-	}
-
-	#Trakhan Dynasty
-	1241.1.1 = {
-		holder = 247710 #Torra-Khan
-	}
-	1275.1.1 = {
-		holder = 247711 #Sau-Malik II
-	}
-	1345.1.1 = {
-		holder = 247712 #Chilis-Khan
-	}
-	1359.1.1 = {
-		holder = 247713 #Rajah-Firdaws-Khan
 	}
 }
 

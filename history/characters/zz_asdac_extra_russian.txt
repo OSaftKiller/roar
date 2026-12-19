@@ -1,4 +1,6 @@
-﻿260712 = {
+﻿# kept around for now as they fill in holes in Rus fictional dynasties - might rename or delete later
+
+260712 = {
 	history_override_priority = 1000
 	name = "OlegU_"
 	dynasty = 1029137

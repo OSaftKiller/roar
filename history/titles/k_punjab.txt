@@ -1,7 +1,7 @@
 ﻿k_punjab = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	699.1.1 = {
 		holder = 188377 # Lalitaditya Muktapida
@@ -229,9 +229,9 @@ d_multan = {
 }
 
 c_multan = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	712.1.1 = {
 		liege = d_multan
@@ -342,9 +342,9 @@ c_multan = {
 }
 
 c_kafirkot = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	712.1.1 = {
 		liege = d_multan
@@ -467,9 +467,9 @@ c_kafirkot = {
 }
 
 c_uch = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	712.1.1 = {
 		liege = d_multan
@@ -575,9 +575,9 @@ c_uch = {
 }
 
 c_karur = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	712.1.1 = {
 		liege = d_multan
@@ -684,9 +684,9 @@ c_karur = {
 }
 
 c_karor = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	712.1.1 = {
 		liege = d_multan
@@ -798,9 +798,9 @@ c_karor = {
 }
 
 c_kalat = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	711.1.1 = {
 		liege = 0 # not fully conquered by Abbasids
@@ -814,10 +814,7 @@ c_kalat = {
 		liege = k_sindh
 		holder = 178018
 	}
-	936.1.1 = {
-		holder = 261111
-		liege = d_multan
-	}
+
 	## To be filled
 
 	1059.1.1 = {
@@ -883,9 +880,9 @@ c_kalat = {
 
 
 d_lahore = {
-	867.1.1 = { change_development_level = 18 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 18 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 25 }
 
 	740.1.1 = {
 		holder = 191017 #Madras
@@ -1006,7 +1003,7 @@ d_lahore = {
 }
 
 c_lahur = {
-	1178.1.1 = { change_development_level = 36 }
+	1178.1.1 = { change_prosperity_level = 36 }
 
 	740.1.1 = {
 		holder = 191017 #Madras
@@ -1991,9 +1988,9 @@ c_gurjaratra = {
 
 
 d_gandhara = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 13 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 13 }
 
 	1065.1.1 = {
 		holder = 191974 #Mahpal Han
@@ -2006,9 +2003,9 @@ d_gandhara = {
 }
 
 c_udabhanda = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	763.1.1 = {
 		liege = d_kabul
@@ -2078,9 +2075,9 @@ c_udabhanda = {
 }
 
 c_purushapura = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	755.1.1 = {
 		liege = d_kabul
@@ -2204,9 +2201,9 @@ c_purushapura = {
 }
 
 c_nandana = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	756.1.1 = {
 		holder = 191961 #Sujji, fictional vassal in the Salt range
@@ -2292,9 +2289,9 @@ c_nandana = {
 }
 
 c_bannu = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	750.1.1 = {
 		liege = d_kabul
@@ -2303,10 +2300,6 @@ c_bannu = {
 	#
 	860.1.1 = {
 		holder = 178026
-	}
-	#
-	936.1.1 = {
-		holder = 261102
 	}
 	#
 	1005.1.1 = {
@@ -2364,9 +2357,9 @@ c_bannu = {
 }
 
 c_urgun = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -2396,10 +2389,6 @@ c_urgun = {
 	860.1.1 = {
 		liege = d_kabul
 		holder = 178026
-	}
-	#
-	936.1.1 = {
-		holder = 261102
 	}
 	#
 	961.1.1 = {

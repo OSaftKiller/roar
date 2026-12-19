@@ -1,7 +1,7 @@
 k_hexi = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		liege = h_china
@@ -17,7 +17,7 @@ k_hexi = {
 }
 
 k_guiyi = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	851.1.1 = {
 		holder = 206811 # Yichao_8B70_6F6E

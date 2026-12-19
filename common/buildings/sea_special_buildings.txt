@@ -37,8 +37,8 @@ muaro_jambi_02 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.1
-		development_growth = 0.05
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.05
 	}
 
 	ai_value = {
@@ -108,8 +108,8 @@ jokhang_monastery_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.15
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.15
 	}
 
 	province_modifier = {
@@ -186,8 +186,8 @@ jokhang_monastery_01 = {
 
 # 	county_modifier = {
 # 		tax_mult = 0.2
-# 		development_growth_factor = 0.2
-# 		development_growth = 0.1
+# 		prosperity_growth_factor = 0.2
+# 		prosperity_growth = 0.1
 # 	}
 
 # 	province_modifier = {
@@ -265,8 +265,8 @@ jokhang_monastery_01 = {
 
 # 	county_modifier = {
 # 		tax_mult = 0.2
-# 		development_growth_factor = 0.2
-# 		development_growth = 0.1
+# 		prosperity_growth_factor = 0.2
+# 		prosperity_growth = 0.1
 # 	}
 
 # 	province_modifier = {
@@ -346,8 +346,8 @@ white_horse_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
@@ -401,7 +401,7 @@ kyoto_palace_01 = {
 	}
 
 	county_modifier = {
-		development_growth = 0.2
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -517,7 +517,7 @@ chongsheng_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	province_modifier = {
@@ -574,7 +574,7 @@ chongsheng_temple_02 = {
 
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 
 	province_modifier = {
@@ -609,8 +609,8 @@ zhengguoqu_01 = {
 		monthly_income = 2.5
 	}
 	county_modifier = {
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -641,8 +641,8 @@ china_grand_canal_01 = {
 		#monthly_income = 2.5
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -670,8 +670,8 @@ china_grand_canal_02 = {
 		#monthly_income = 2.5
 	}
 	county_modifier = {
-		development_growth_factor = 0.3
-		development_growth = 0.2
+		prosperity_growth_factor = 0.3
+		prosperity_growth = 0.2
 	}
 
 	ai_value = {
@@ -701,8 +701,8 @@ perlak_forests = {
 	cost_gold = 250
 
 	county_modifier = {
-		development_growth_factor = 0.1
-		development_growth = 0.2
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.2
 	}
 
 	character_modifier = {
@@ -831,8 +831,8 @@ phrathat_phanom_02 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 	province_modifier = {
 		monthly_income = 2
@@ -870,7 +870,7 @@ sea_tea_plantation_01 = {
 		monthly_income = silver_mine_building_tax_tier_1
 	}
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	next_building = sea_tea_plantation_02
@@ -901,7 +901,7 @@ sea_tea_plantation_02 = {
 		monthly_income = silver_mine_building_tax_tier_2
 	}
 	county_modifier = {
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	next_building = sea_tea_plantation_03
@@ -932,7 +932,7 @@ sea_tea_plantation_03 = {
 		monthly_income = silver_mine_building_tax_tier_3
 	}
 	county_modifier = {
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 
 	next_building = sea_tea_plantation_04
@@ -963,7 +963,7 @@ sea_tea_plantation_04 = {
 		monthly_income = silver_mine_building_tax_tier_4
 	}
 	county_modifier = {
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 
 	ai_value = {
@@ -1013,7 +1013,7 @@ sea_spice_plantation_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	next_building = sea_spice_plantation_02
@@ -1062,7 +1062,7 @@ sea_spice_plantation_02 = {
 
 	county_modifier = {
 		tax_mult = 0.25
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 
 	next_building = sea_spice_plantation_03
@@ -1111,7 +1111,7 @@ sea_spice_plantation_03 = {
 
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 
 	next_building = sea_spice_plantation_04
@@ -1162,7 +1162,7 @@ sea_spice_plantation_04 = {
 
 	county_modifier = {
 		tax_mult = 0.35
-		development_growth_factor = 0.25
+		prosperity_growth_factor = 0.25
 	}
 
 	ai_value = {
@@ -1240,8 +1240,8 @@ longmen_grottoes_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -1286,8 +1286,8 @@ tianlongshan_grottoes_01 = {
 
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
-		development_growth = 0.2
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
@@ -1541,8 +1541,8 @@ temple_of_literature = { # Temple of Literature/Confucius AKA Văn Miếu
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.2
-		development_growth = 0.1
+		prosperity_growth_factor = 0.2
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -1585,7 +1585,7 @@ mount_elbrus_01 = {
 
 	county_modifier = {
 		travel_danger = -30
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	province_modifier = {
@@ -1626,7 +1626,7 @@ mount_tkhach = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	province_modifier = {
@@ -1667,7 +1667,7 @@ mount_bazarduzu = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	province_modifier = {
@@ -1708,7 +1708,7 @@ mount_fisht = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	province_modifier = {
@@ -1755,7 +1755,7 @@ mount_ararat = {
 
 	county_modifier = {
 		travel_danger = -15
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	province_modifier = {
@@ -1796,7 +1796,7 @@ mount_aragats = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	province_modifier = {
@@ -1856,7 +1856,7 @@ tkhapsh_khajokh_01 = {
 	}
 
 	county_modifier = {
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 		levy_size = 0.01
 	}
 
@@ -2077,8 +2077,8 @@ derbent_juma_mosque = { # Juma Mosque of Derbent
 
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
-		development_growth = 0.10
+		prosperity_growth_factor = 0.05
+		prosperity_growth = 0.10
 	}
 
 	ai_value = {
@@ -2131,8 +2131,8 @@ aghtamar_island_palace = {
 	}
 
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.1
 		tax_mult = 0.1
 		county_opinion_add = 10
 	}
@@ -2190,8 +2190,8 @@ aghtamar_island_cathedral = {
 	}
 	
 	county_modifier = {
-		development_growth = 0.15
-		development_growth_factor = 0.15
+		prosperity_growth = 0.15
+		prosperity_growth_factor = 0.15
 		tax_mult = 0.2
 		county_opinion_add = 10
 	}
@@ -2267,8 +2267,8 @@ ani_temple = {
 	}
 	
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.1
 		tax_mult = 0.1
 		county_opinion_add = 10
 	}
@@ -2347,8 +2347,8 @@ ani_cathedral = {
 	
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth = 0.2
-		development_growth_factor = 0.15
+		prosperity_growth = 0.2
+		prosperity_growth_factor = 0.15
 		county_opinion_add = 10
 	}
 
@@ -2429,8 +2429,8 @@ ani_mosque = {
 
 	county_modifier = {
 		tax_mult = 0.3
-		development_growth = 0.15
-		development_growth_factor = 0.2
+		prosperity_growth = 0.15
+		prosperity_growth_factor = 0.2
 	}
 
 	province_modifier = {
@@ -2467,8 +2467,8 @@ uplistsikhe_cave_city = {
 	cost_gold = 2000
 
 	county_modifier = {
-		development_growth = 0.2
-		development_growth_factor = 0.1
+		prosperity_growth = 0.2
+		prosperity_growth_factor = 0.1
 	}
 	
 	province_modifier = {

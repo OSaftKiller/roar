@@ -125,8 +125,8 @@ k_alan_nomads = {
 }
 
 d_alania = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
 
 	80.1.1 = {
 		liege = k_caucasus
@@ -414,8 +414,8 @@ c_malkaria = {
 
 
 d_kassogia = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
 
 	100.1.1 = {
 		liege = k_caucasus
@@ -443,8 +443,8 @@ d_kassogia = {
 }
 
 c_maghas = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 7 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
 
 	100.1.1 = {
 		holder = skhimar_circ1 #fictional rulers to represent the proto-kassogian/post-maeotian presence
@@ -524,8 +524,8 @@ c_maghas = {
 }
 
 c_skhimar = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
 
 	100.1.1 = {
 		holder = skhimar_circ1 #fictional rulers to represent the proto-kassogian/post-maeotian presence
@@ -660,8 +660,8 @@ c_uerp = {
 
 # d_karabulakia
 c_zhulat = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
 
 	100.1.1 = {
 		liege = k_caucasus
@@ -695,8 +695,8 @@ c_zhulat = {
 }
 
 c_orga = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
 
 	830.1.1 = {
 		holder = nakhchi_001
@@ -757,8 +757,8 @@ d_osseti = {
 }
 
 c_digoria = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
 
 	850.1.1 = {
 		# placeholder vassals - dynn_A_lbegatA_
@@ -787,8 +787,8 @@ c_digoria = {
 }
 
 c_darialani = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
 
 	100.1.1 = {
 		liege = k_caucasus
@@ -830,8 +830,8 @@ c_darialani = {
 
 ### Chechens #################################
 d_chechnya = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
 
 	121.1.1 = {
 		government = tribal_government
@@ -879,8 +879,8 @@ d_chechnya = {
 }
 
 c_dzurdzukia = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
 
 	121.1.1 = {
 		government = tribal_government
@@ -988,8 +988,8 @@ c_kisteti = {
 
 ### Chetqal #################################
 d_chetqal = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 	240.1.1 = {
 		holder = 602168
 	}
@@ -1035,8 +1035,8 @@ d_chetqal = {
 }
 
 c_chetqal = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 
 	# Alan Nomads
 	40.1.1 = {
@@ -1141,8 +1141,8 @@ c_chetqal = {
 }
 
 c_terek_alania = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 
 	# Alan Nomads
 	40.1.1 = {
@@ -1221,8 +1221,8 @@ c_terek_alania = {
 }
 
 c_yegorlyk = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 
 	850.1.1 = {
 		liege = d_azov
@@ -1271,8 +1271,8 @@ c_yegorlyk = {
 }
 
 c_arzgir = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 
 	850.1.1 = {
 		liege = e_caspian-pontic_steppe

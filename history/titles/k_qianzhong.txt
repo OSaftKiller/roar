@@ -1,7 +1,7 @@
 ﻿k_qianzhong = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 }
 #########################################################
 d_luodian = {

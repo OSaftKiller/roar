@@ -1,17 +1,4 @@
-﻿oralai_1204 = {
-	history_override_priority = 1000
-	name = "Kurt"
-	dynasty = 2001056	#Oralai
-	rite = magyar_pagan
-	culture = mogyer
-	father = 302299
-	1155.1.2 = {
-		birth = yes
-	}
-	1220.1.2 = {
-		death = yes
-	}
-}
+﻿# we need to scrap this file eventually
 
 # From MB_bashkir_bulgars.txt
 1233360 = {

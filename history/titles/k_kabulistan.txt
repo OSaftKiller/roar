@@ -1,7 +1,7 @@
 ﻿k_kabulistan = {
-	867.1.1 = {	change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	687.1.1 = {
 		liege = 0
@@ -16,10 +16,6 @@
 	#
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
-	}
-	#
-	936.1.1= {
-		holder = 261033
 	}
 	#
 	961.1.1 = {
@@ -131,10 +127,6 @@ d_kabul = {
 		holder = 175060 # Kallar Shahi
 	}
 	#
-	936.1.1= {
-		holder = 261033
-	}
-	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 		government = clan_government
@@ -218,9 +210,9 @@ d_kabul = {
 }
 
 c_kabul = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	687.1.1 = {
 		liege = d_kabul
@@ -236,10 +228,6 @@ c_kabul = {
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
-	}
-	#
-	936.1.1= {
-		holder = 261033
 	}
 	#
 	961.1.1 = {
@@ -342,12 +330,7 @@ c_bamian = {
 		# According to Tarikh-e-Sistan, Bamiyan was captured and its idol-temple was plundered by Saffarids
 		liege = k_makran
 	}
-
-	936.1.1 = {
-		holder = 261322
-		liege = d_kabul
-	}
-
+	#
 	977.1.1 = {
 		liege = "d_sistan"
 	}
@@ -518,10 +501,6 @@ c_nagarahara = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	#
-	936.1.1= {
-		holder = 261033
-	}
-	#
 	990.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -592,9 +571,9 @@ c_nagarahara = {
 }
 
 c_pashai = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	745.1.1 = {
 		liege = d_kabul
@@ -604,10 +583,6 @@ c_pashai = {
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
-	}
-	#
-	936.1.1= {
-		holder = 261033
 	}
 	#
 	961.1.1 = {
@@ -830,9 +805,9 @@ d_zabulistan = {
 }
 
 c_ghazna = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 34 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 34 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -865,13 +840,7 @@ c_ghazna = {
 		holder = extra_afghanis_1 #Abu Mansur Aflah, actually held the town of Gardiz, but since he's a rare historically attested vassal in this region, I upgraded him to a count
 		government = feudal_government
 	}
-
-	936.1.1 = { #A bit early, but for lack of a better candidate
-		liege = 0
-		holder = 1231301
-		government = clan_government
-	}
-
+	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 	}
@@ -945,9 +914,9 @@ c_ghazna = {
 }
 
 c_zamindawar = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -981,10 +950,6 @@ c_zamindawar = {
 		liege = k_makran #taken by Ya'qub Saffarid
 		holder = extra_afghanis_6
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
-	}
-	#
-	936.1.1 = { #?
-		holder = 1235960 # Tahir Tamimi, governor of Bust under Ahmad
 	}
 	#
 	961.1.1 = {
@@ -1102,10 +1067,6 @@ c_rukhaj = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	#
-	936.1.1 = { #?
-		holder = 1235960 # Tahir Tamimi, governor of Bust under Ahmad
-	}
-	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 	}
@@ -1217,11 +1178,6 @@ c_zabulistan = {
 	870.1.1 = {
 		liege = d_kabul
 		holder = extra_afghanis_1 #Abu Mansur Aflah, actually held the town of Gardiz, but since he's a rare historically attested vassal in this region, I upgraded him to a count
-	}
-	#
-	936.1.1 = { #A bit early, but for lack of a better candidate
-		liege = 0
-		holder = 1231301
 	}
 	#
 	977.1.1 = {
@@ -1341,9 +1297,9 @@ c_zabulistan = {
 
 ## d_chitral
 c_chitral = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		liege = d_kabul
@@ -1367,9 +1323,9 @@ c_chitral = {
 }
 
 c_kunar = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	745.1.1 = {
 		liege = d_kabul
@@ -1379,11 +1335,6 @@ c_kunar = {
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
-	}
-	#
-	936.1.1= {
-		holder = 261033
-		liege = 0
 	}
 	#
 	990.1.1 = {
@@ -1458,9 +1409,9 @@ c_kunar = {
 
 ## d_nuristan
 c_kati = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		liege = d_kabul
@@ -1479,9 +1430,9 @@ c_kati = {
 }
 
 c_waygal = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		liege = d_kabul

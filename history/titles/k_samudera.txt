@@ -1,8 +1,8 @@
 ﻿## k_samudera
 d_SUM_aceh = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	860.1.1 = {
 		government = mandala_government
@@ -23,9 +23,9 @@ d_SUM_aceh = {
 }
 
 c_SUM_lambri = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	860.1.1 = {
 		government = mandala_government
@@ -42,9 +42,9 @@ c_SUM_lambri = {
 }
 
 c_SUM_perlak = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 22 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 22 }
 
 	860.1.1 = {
 		government = mandala_government
@@ -145,15 +145,15 @@ c_SUM_daya = {
 
 
 d_SUM_aru = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 }
 
 c_SUM_aru = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -202,9 +202,9 @@ c_SUM_nagur = {
 }
 
 c_SUM_panai = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	860.1.1 = {
 		government = mandala_government
@@ -249,15 +249,15 @@ c_SUM_padang_lawas = {
 
 
 d_SUM_batak = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 }
 
 c_SUM_toba = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -343,9 +343,9 @@ c_SUM_mandailing = {
 }
 
 c_SUM_barus = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -367,15 +367,15 @@ c_SUM_barus = {
 
 
 d_SUM_gayo = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 }
 
 c_SUM_linge = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -431,15 +431,15 @@ c_SUM_tapaktuan = {
 
 
 d_nias = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
 }
 
 c_nias = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -521,9 +521,9 @@ c_enggano = {
 
 
 d_handumans = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 1 }
-	1178.1.1 = { change_development_level = 1 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 1 }
+	1178.1.1 = { change_prosperity_level = 1 }
 }
 
 c_andamans = {

@@ -257,9 +257,9 @@ d_hoewon = {
 }
 
 c_cheoli = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	#867
 	860.1.1 = {
@@ -297,9 +297,9 @@ c_hoewon_haeju = {
 }
 
 c_dalju = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	867.1.1 = {
 		government = tribal_government

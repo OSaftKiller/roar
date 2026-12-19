@@ -84,9 +84,9 @@
 }
 
 d_kinh_bac = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		government = celestial_government
@@ -154,9 +154,9 @@ d_kinh_bac = {
 	}
 
 d_son_tay = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 16 }
 }
 	c_phu_hoa = {
 		867.1.1 = {
@@ -230,9 +230,9 @@ d_son_tay = {
 	}
 
 d_muong = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 8 }
 }
 	c_ma_nam = {
 		867.1.1 = {
@@ -314,9 +314,9 @@ d_muong = {
 	}
 
 d_nong = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = tribal_siyuanguicheng_nong_1
@@ -389,9 +389,9 @@ d_nong = {
 	}
 
 d_lo = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 10 }
 
 	1066.1.1 = {
 		holder = viet_ha_thuongoai_1 # Thien Lam
@@ -540,9 +540,9 @@ d_lo = {
 	}
 
 d_cu_duc = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 15 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 15 }
 }
 	c_xu_nghe = {
 		867.1.1 = {
@@ -616,9 +616,9 @@ d_cu_duc = {
 	}
 
 d_cuu_chan = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	1066.1.1 = {
 		holder = viet_ngo_4 # Thuong Kiet
@@ -706,9 +706,9 @@ d_cuu_chan = {
 	}
 
 d_hai_dong = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 19 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 19 }
 
 	1066.1.1 = {
 		holder = viet_than_1 # Canh_Phuc
@@ -764,9 +764,9 @@ d_hai_dong = {
 
 # d_muang_thaeng
 	c_muang_thaeng = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 16 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 16 }
 
 		867.1.1 = {
 			government = celestial_government
@@ -815,9 +815,9 @@ d_hai_dong = {
 		}
 	}
 	c_son_la = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 16 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 16 }
 
 		867.1.1 = {
 			government = celestial_government

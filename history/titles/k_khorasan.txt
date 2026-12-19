@@ -1,7 +1,7 @@
 ﻿k_khorasan = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	# Tahirids
 	821.1.1 = {
@@ -56,9 +56,9 @@
 
 
 d_nishapur = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	767.1.1={
 		holder = 188630 # Khazim b Khuzaymah
@@ -87,14 +87,7 @@ d_nishapur = {
 		liege = 0
 		holder = 0
 	}
-	933.1.1 = {
-		liege = k_transoxiana
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
+	#
 	1066.1.1 = {
 		liege = k_khorasan
 		holder = 3042
@@ -111,9 +104,9 @@ d_nishapur = {
 }
 
 c_nishapur = {
-	867.1.1 = {	change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 46 }
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 46 }
 
 	650.1.1 = {
 		liege = d_merv
@@ -127,10 +120,6 @@ c_nishapur = {
 	}
 	867.1.1 = {
 		liege = d_nishapur
-	}
-	#
-	936.1.1 = {
-		holder = 261037
 	}
 	#
 	1066.1.1 = {
@@ -199,10 +188,6 @@ c_tus = {
 		liege = d_nishapur
 	}
 	#
-	936.1.1 = {
-		holder = 261044
-	}
-	#
 	1066.1.1 = {
 		#liege = k_khorasan
 		#holder = 3050 #Hassan AKA Nizam al-Mulk
@@ -254,10 +239,6 @@ c_samaiqan = {
 	}
 	867.1.1 = {
 		liege = d_nishapur
-	}
-	#
-	936.1.1 = {
-		holder = 261044
 	}
 	#
 	1066.1.1 = {
@@ -386,9 +367,9 @@ c_juwain = {
 }
 
 c_baihaq = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	650.1.1 = {
 		liege = d_merv
@@ -402,10 +383,6 @@ c_baihaq = {
 	}
 	867.1.1 = {
 		liege = d_nishapur
-	}
-	#
-	936.1.1 = {
-		holder = 261037
 	}
 	#
 	1066.1.1 = {
@@ -467,9 +444,9 @@ c_baihaq = {
 }
 
 c_damghan = {
-	867.1.1 = { change_development_level = 5 } # to represent destructive earthquake
-	1066.1.1 = { change_development_level = 10 } 
-	1178.1.1 = { change_development_level = 15 }
+	867.1.1 = { change_prosperity_level = 5 } # to represent destructive earthquake
+	1066.1.1 = { change_prosperity_level = 10 } 
+	1178.1.1 = { change_prosperity_level = 15 }
 
 	650.1.1 = {
 		liege = d_merv
@@ -487,10 +464,6 @@ c_damghan = {
 	# 856 - destructive earthquake in the region
 	867.1.1 = {
 		liege = d_nishapur
-	}
-	#
-	936.1.1 = {
-		holder = 261037
 	}
 	#
 	1066.1.1 = {
@@ -696,9 +669,9 @@ d_merv = {
 }
 
 c_merv = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 41 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 41 }
 
 	650.1.1 = {
 		liege = d_merv
@@ -707,23 +680,12 @@ c_merv = {
 	768.1.1 = {
 		holder = 188602 # Homayd ibn Qahtaba
 	}
-
+	#
 	867.1.1 = {
 		liege = d_merv
 		holder = 1000230508
 	}
-
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-	#955.1.1 = {
-		#liege = d_nishapur
-		#holder = 1600035
-	#}
+	#
 	990.1.1 = {
 		liege = d_merv
 		holder = aqevli_1 # Bektuzun
@@ -895,9 +857,9 @@ c_sarakhs = {
 }
 
 c_marvarrud = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	650.1.1 = {
 		liege = d_merv
@@ -911,15 +873,7 @@ c_marvarrud = {
 		liege = d_merv
 		holder = 1000230508
 	}
-
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
+	#
 	1066.1.1 = {
 		liege = e_persia
 		holder = 1000229904
@@ -978,11 +932,6 @@ c_rivsharan = {
 	867.1.1 = {
 		liege = d_merv
 		holder = 1000230508
-	}
-	#
-	936.1.1 = {
-		holder = 261036
-		liege = k_transoxiana
 	}
 	#
 	1066.1.1 = {
@@ -1047,11 +996,6 @@ c_guzgan = {
 		holder = 1230301 #Ahmad Farighunid
 	}
 	#
-	936.1.1 = {
-		holder = 261036
-		liege = k_transoxiana
-	}
-	#
 	1066.1.1 = {
 		liege = e_persia
 		holder = 93130
@@ -1108,10 +1052,6 @@ c_amol = {
 		holder = 1000230508
 	}
 	#
-	933.1.1 = {
-		holder = 936_tajik_01
-		liege = k_transoxiana
-	}
 	943.4.2 = {
 		holder = extra_samanids_3
 	}
@@ -1191,10 +1131,6 @@ c_zamm = {
 	907.11.24 = {
 		holder = extra_samanids_1
 	}
-	933.1.1 = {
-		holder = 936_tajik_01
-		liege = k_transoxiana
-	}
 	943.4.2 = {
 		holder = extra_samanids_3
 	}
@@ -1266,9 +1202,9 @@ c_zamm = {
 
 
 d_ghur = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	800.3.1 = {
 		holder = extra_ghurids_2 #Banji
@@ -1358,9 +1294,9 @@ d_ghur = {
 }
 
 c_ghur = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 36 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 36 }
 
 	680.1.1 = {
 		holder = extra_farighunids_5 #Kharang
@@ -1663,9 +1599,9 @@ c_upper_ghur = {
 
 
 d_herat = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	782.1.1 = {
 		holder = 188687 # Husayn  Tahrid
@@ -1697,9 +1633,9 @@ d_herat = {
 }
 
 c_herat = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 35 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 35 }
 
 	730.1.1 = {
 		holder = 188688 # Ruzaiq Tahirid
@@ -1724,11 +1660,6 @@ c_herat = {
 	855.1.1 = {
 		liege = d_herat
 		holder = azariqa_0009 #The Azariqa "caliph" of Karukh town since 30 years back; with Tahirid control having slipped, he now controls the county.
-	}
-	# Shir rulers of Gharchistan
-	935.1.1 = {
-		holder = 261322
-		liege = k_transoxiana
 	}
 	# Seljuks
 	1057.1.1 = {
@@ -1810,11 +1741,6 @@ c_bakharz = {
 		holder = 163156 # Ibrahim Samanid
 	}
 	#
-	936.1.1 = {
-		holder = 261121
-		liege = k_transoxiana
-	}
-	#
 	1058.1.1 = {
 		liege = e_persia
 		holder = turkish0002 #Toghan-Shah b. Chaghri Beg
@@ -1887,15 +1813,7 @@ c_badghis = {
 		liege = k_khorasan
 		holder = 163156 # Ibrahim Samanid
 	}
-
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
+	#
 	1058.1.1 = {
 		liege = e_persia
 		holder = turkish0002 #Toghan-Shah b. Chaghri Beg
@@ -1948,9 +1866,9 @@ c_badghis = {
 }
 
 c_sabzevar = {
-	867.1.1 = {	change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	730.1.1 = {
 		holder = 188688 # Ruzaiq Tahirid
@@ -1974,11 +1892,6 @@ c_sabzevar = {
 	860.1.1 = {
 		liege = d_herat
 		holder = RICE_yazd_005
-	}
-	# Shir rulers of Gharchistan
-	935.1.1 = {
-		holder = 261322
-		liege = k_transoxiana
 	}
 	# Seljuks
 	1057.1.1 = {
@@ -2057,11 +1970,6 @@ c_zirkuh = {
 		holder = 163156 # Ibrahim Samanid
 	}
 	#
-	936.1.1 = {
-		holder = 261121
-		liege = k_transoxiana
-	}
-	#
 	1058.1.1 = {
 		holder = tajik0001
 		liege = d_herat
@@ -2114,9 +2022,9 @@ c_zirkuh = {
 
 
 d_balkh = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	864.1.1 = {
 		holder = sogdian0024 #Dawud Banijurid
@@ -2127,17 +2035,7 @@ d_balkh = {
 	873.2.9 = {
 		holder = 0
 	}
-
-	933.1.1 = {
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-	955.1.1 = {
-		holder = 0
-	}
-
+	#
 	1178.1.1 = {
 		holder = 93147 # Shams ad-Din Muhammad of Bamiyan
 		liege = "k_kabulistan"
@@ -2145,9 +2043,9 @@ d_balkh = {
 }
 
 c_balkh = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 15 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 15 }
 
 	663.1.1 = {
 		liege = d_merv
@@ -2171,15 +2069,7 @@ c_balkh = {
 	864.1.1 = {
 		holder = sogdian0024 #Dawud Banijurid
 	}
-
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
+	#
 	977.1.1 = {
 		liege = "d_sistan"
 	}
@@ -2343,14 +2233,6 @@ c_west-tokharestan = {
 		holder = sogdian0024 #Dawud Banijurid
 	}
 	#
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
 	977.1.1 = {
 		liege = "d_sistan"
 	}
@@ -2505,9 +2387,9 @@ c_west-tokharestan = {
 }
 
 c_east-tokharestan = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	663.1.1 = {
 		liege = d_merv
@@ -2539,14 +2421,6 @@ c_east-tokharestan = {
 		holder = RICE_bamian_said_003 # Sa'id ibn Sa'id, lord of Andarab
 	}
 	#
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 1230602
-	}
-	941.1.1 = {
-		holder = 1230603
-	}
-
 	977.1.1 = {
 		liege = "d_sistan"
 	}
@@ -2702,9 +2576,9 @@ c_east-tokharestan = {
 
 
 d_nasa = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		liege = k_khorasan	#Tahirids
@@ -2728,11 +2602,6 @@ c_abivard = {
 	867.1.1 = {
 		liege = k_transoxiana
 		holder = 45106 # Faraz
-	}
-	#
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 936_tajik_02
 	}
 	#
 	1050.1.1 = {
@@ -2785,11 +2654,6 @@ c_farava = {
 		holder = 45106 # Faraz
 	}
 	#
-	933.1.1 = {
-		liege = d_nishapur
-		holder = 936_tajik_02
-	}
-	#
 	1066.1.1 = {
 		liege = e_persia	#Seljuk
 		holder = 1229929
@@ -2828,9 +2692,9 @@ c_farava = {
 
 
 d_kohestan = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	1166.1.1 = {
 		holder = 144228 # Nur al-Din Muhammad II
@@ -2851,11 +2715,6 @@ c_qain = {
 	867.1.1 = {
 		holder = extra_saffarids_5 #unhistorical, but very reasonable placeholder. The Simjurids ruled this area later, in 913.
 		liege = k_makran
-	}
-	#
-	936.1.1 = {
-		holder = 261121
-		liege = k_transoxiana
 	}
 	#
 	1066.1.1 = {
@@ -2927,11 +2786,6 @@ c_tun = {
 	867.1.1 = {
 		holder = RICE_yazd_007 # Uzayr bin al-Sari, later governor of Nishapur under Saffarids 
 		liege = k_makran
-	}
-	#
-	936.1.1 = {
-		holder = 261131
-		liege = d_nishapur
 	}
 	#
 	1066.1.1 = {

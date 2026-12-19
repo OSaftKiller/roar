@@ -1,7 +1,7 @@
 k_jazira = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	930.1.1 = {
 		holder = sea_RICE_extra_taghlibs_02
@@ -16,9 +16,9 @@ k_jazira = {
 
 
 d_diyarrabia = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	765.1.1 = {
 		liege = e_arabia
@@ -175,9 +175,9 @@ d_diyarrabia = {
 }
 
 c_mosul = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 36 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 36 }
 
 	765.1.1 = {
 		liege = d_diyarrabia
@@ -1002,9 +1002,9 @@ c_upper_khabur = {
 }
 
 c_harran = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	638.1.1 = {
 		liege = "d_edessa"
@@ -1232,15 +1232,15 @@ c_dausar = {
 
 d_diyarmudar = {
 	800.1.1 = {
-		change_development_level = 6
+		change_prosperity_level = 6
 	}
 	1000.1.1 = {
-		change_development_level = 10
+		change_prosperity_level = 10
 	}
 	1100.1.1 = {
-		change_development_level = 18
+		change_prosperity_level = 18
 	}
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	840.1.1 = {
 		liege = "e_arabia"
@@ -1264,9 +1264,9 @@ d_diyarmudar = {
 }
 
 c_raqqa = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	710.1.1 = {
 		liege = "d_palmyra"
@@ -1743,12 +1743,12 @@ c_bakriya = {
 	1011.1.1 = {
 		holder = 159147
 	}
-
+	#
 	1060.1.1 = {
 		holder = 85001
 		liege = "d_mesopotamia"
 	}
-
+	#
 	1071.8.26 = {
 		holder = 144065
 	}
@@ -1791,7 +1791,7 @@ c_bakriya = {
 }
 
 c_amida = {
-	1178.1.1 = { change_development_level = 34 }
+	1178.1.1 = { change_prosperity_level = 34 }
 
 	742.1.1 = {
 		liege = "d_diyarbakr"
@@ -1870,9 +1870,9 @@ c_amida = {
 
 
 d_euphrates = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	1066.1.1 = {
 		liege = "e_persia"

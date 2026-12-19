@@ -1,7 +1,7 @@
 k_lithuania = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 	
 	1253.6.30 = {
 		holder = 125301
@@ -119,9 +119,9 @@ d_lithuanians = {
 }
 
 c_kernave = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 	
 	750.1.1 = {
 		holder = 194113
@@ -206,9 +206,9 @@ c_kernave = {
 }
 
 c_trakai = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 	
 	750.1.1 = {
 		holder = 194113
@@ -623,9 +623,9 @@ c_natangia = {
 
 c_konigsberg = {
 	# AKA Sambia
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
 	
 	750.1.1 = {
 		holder = 194074
@@ -866,9 +866,9 @@ c_bartenstein = {
 
 
 d_masuria = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 }
 
 c_osterode = {
@@ -1141,9 +1141,9 @@ d_courland = {
 }
 
 c_zemigalians = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 8 }
 	
 	750.1.1 = {
 		holder = 194105

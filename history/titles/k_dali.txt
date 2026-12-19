@@ -1,7 +1,7 @@
 ﻿k_dali = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 10 }
 
 	649.1.1 = {
 		holder = nanzhao_meng_10 # King Qijia / Xinuluo
@@ -127,9 +127,9 @@
 
 ## d_dali
 	c_dali = {
-		867.1.1 = { change_development_level = 11 }
-		1066.1.1 = { change_development_level = 18 }
-		1178.1.1 = { change_development_level = 32 }
+		867.1.1 = { change_prosperity_level = 11 }
+		1066.1.1 = { change_prosperity_level = 18 }
+		1178.1.1 = { change_prosperity_level = 32 }
 
 		867.1.1 = {
 			holder = nanzhao_meng_1
@@ -142,9 +142,9 @@
 		}
 	}
 	c_yunnan = {
-		867.1.1 = { change_development_level = 11 }
-		1066.1.1 = { change_development_level = 18 }
-		1178.1.1 = { change_development_level = 32 }
+		867.1.1 = { change_prosperity_level = 11 }
+		1066.1.1 = { change_prosperity_level = 18 }
+		1178.1.1 = { change_prosperity_level = 32 }
 
 		867.1.1 = {
 			holder = nanzhao_meng_1
@@ -157,9 +157,9 @@
 		}
 	}
 	c_ma_shy = {
-		867.1.1 = { change_development_level = 11 }
-		1066.1.1 = { change_development_level = 18 }
-		1178.1.1 = { change_development_level = 32 }
+		867.1.1 = { change_prosperity_level = 11 }
+		1066.1.1 = { change_prosperity_level = 18 }
+		1178.1.1 = { change_prosperity_level = 32 }
 
 		867.1.1 = {
 			holder = nanzhao_meng_1
@@ -231,9 +231,9 @@ d_yongchang = {
 	}
 }
 	c_yongchang = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 14 }
-		1178.1.1 = { change_development_level = 24 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 14 }
+		1178.1.1 = { change_prosperity_level = 24 }
 
 		867.1.1 = {
 			holder = bai_yang_3_2
@@ -283,9 +283,9 @@ d_yongchang = {
 		}
 	}
 	c_manglon = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 11 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 11 }
 
 		867.1.1 = {
 			#holder = haripunjaya_ruler_7
@@ -325,9 +325,9 @@ d_shanju = {
 	}
 }
 	c_jianchuan = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 9 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 9 }
 
 		867.1.1 = {
 			holder = bai_du_1
@@ -340,9 +340,9 @@ d_shanju = {
 		}
 	}
 	c_xiangcheng = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			holder = bai_du_1
@@ -355,9 +355,9 @@ d_shanju = {
 		}
 	}
 	c_chengjie = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 9 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 9 }
 
 		867.1.1 = {
 			holder = bai_du_1
@@ -418,9 +418,9 @@ d_kainan = {
 		}
 	}
 	c_buri_yn = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			holder = tai_moenglong_01_fic	#fictional
@@ -445,9 +445,9 @@ d_kainan = {
 		}
 	}
 	c_mang_xie = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 3 }
-		1178.1.1 = { change_development_level = 6 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 3 }
+		1178.1.1 = { change_prosperity_level = 6 }
 
 		867.1.1 = {
 			holder = bai_dong_4
@@ -460,9 +460,9 @@ d_kainan = {
 		}
 	}
 d_huichuan = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 13 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 13 }
 
 	867.1.1 = {
 		holder = dali_duan_0
@@ -623,9 +623,9 @@ d_tuodong = {
 	}	
 ## d_shicheng
 	c_shicheng = {
-		867.1.1 = { change_development_level = 7 }
-		1066.1.1 = { change_development_level = 13 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 7 }
+		1066.1.1 = { change_prosperity_level = 13 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			holder = bai_yang_3_1
@@ -638,9 +638,9 @@ d_tuodong = {
 		}
 	}
 	c_dongchuan = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 11 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 11 }
 
 		867.1.1 = {
 			holder = bai_yang_3_1
@@ -723,9 +723,9 @@ d_tonghai = {
 		}
 	}
 	c_goje = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			holder = dali_gao_36

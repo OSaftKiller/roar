@@ -1,8 +1,8 @@
 ﻿k_khotan = {
-	800.1.1 = { change_development_level = 5 }
-	1000.1.1 = { change_development_level = 7 }
-	1150.1.1 = { change_development_level = 12 }
-	1200.1.1 = { change_development_level = 20 }
+	800.1.1 = { change_prosperity_level = 5 }
+	1000.1.1 = { change_prosperity_level = 7 }
+	1150.1.1 = { change_prosperity_level = 12 }
+	1200.1.1 = { change_prosperity_level = 20 }
 
 	# Khotan Kings
 	100.1.1 = {
@@ -390,9 +390,9 @@ d_khotan = {
 }
 
 c_khotan = {
-	800.1.1 = { change_development_level = 9 }
-	1000.1.1 = { change_development_level = 13 }
-	1100.1.1 = { change_development_level = 20 }
+	800.1.1 = { change_prosperity_level = 9 }
+	1000.1.1 = { change_prosperity_level = 13 }
+	1100.1.1 = { change_prosperity_level = 20 }
 
 	# Khotan Kings
 	100.1.1 = {
@@ -806,9 +806,9 @@ c_jiliang = {
 }
 
 c_lafak = {
-	800.1.1 = { change_development_level = 7 }
-	1000.1.1 = { change_development_level = 10 }
-	1100.1.1 = { change_development_level = 16 }
+	800.1.1 = { change_prosperity_level = 7 }
+	1000.1.1 = { change_prosperity_level = 10 }
+	1100.1.1 = { change_prosperity_level = 16 }
 
 	# Khotan Kings
 	100.1.1 = {
@@ -1525,9 +1525,9 @@ d_kashgar = {
 }
 
 c_kashgar = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1100.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1100.1.1 = { change_prosperity_level = 18 }
 
 	728.1.1 = {
 		holder = 166690 # Chinese recognition
@@ -1649,9 +1649,6 @@ c_terek_pass = {
 	}
 	892.1.1 = {
 		holder = 163157
-	}
-	914.1.1 = {
-		holder = 1231633
 	}
 	924.1.1 = {
 		liege = d_ferghana
@@ -1820,8 +1817,8 @@ c_bachu = {
 }
 
 c_yarkand = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
 
 	# Khotan Kings
 	100.1.1 = {
@@ -1919,9 +1916,9 @@ c_yarkand = {
 }
 
 c_sariq_qol = {
-	850.1.1 = { change_development_level = 5 }
-	950.1.1 = { change_development_level = 7 }
-	1050.1.1 = { change_development_level = 8 }
+	850.1.1 = { change_prosperity_level = 5 }
+	950.1.1 = { change_prosperity_level = 7 }
+	1050.1.1 = { change_prosperity_level = 8 }
 
 	# Khotan Kings
 	100.1.1 = {

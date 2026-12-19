@@ -880,42 +880,42 @@ window = {
 
 					hbox = {
 						datacontext = "[County.GetCount.GetGovernment]"
-						datacontext = "[CountyDataBreakdowns.AccessDevelopmentChange( County.Self )]"
+						datacontext = "[CountyDataBreakdowns.AccessProsperityChange( County.Self )]"
 						layoutpolicy_horizontal = expanding
 
 						text_single = {
 							layoutpolicy_horizontal = expanding
-							text = "HOLDING_VIEW_DEVELOPMENT_LABEL"
+							text = "HOLDING_VIEW_PROSPERITY_LABEL"
 						}
 
 						text_single = {
-							visible = "[GovernmentType.IsAffectedByDevelopment]"
+							visible = "[GovernmentType.IsAffectedByProsperity]"
 
-							text = "[County.GetDevelopmentLevel]"
+							text = "[County.GetProsperityLevel]"
 							default_format = "#high"
 
 							margin = { 5 0 }
 
 							tooltipwidget = {
-								county_development_tooltip_container = {}
+								county_prosperity_tooltip_container = {}
 							}
 						}
 
 						text_single = {
-							visible = "[Not( GovernmentType.IsAffectedByDevelopment )]"
+							visible = "[Not( GovernmentType.IsAffectedByProsperity )]"
 
-							text = "[County.GetDevelopmentLevel]"
+							text = "[County.GetProsperityLevel]"
 							default_format = "#high;weak"
 
 							margin = { 5 0 }
 
 							tooltipwidget = {
-								county_development_tooltip_container = {}
+								county_prosperity_tooltip_container = {}
 							}
 						}
 
 						text_single = {
-							visible = "[GovernmentType.IsAffectedByDevelopment]"
+							visible = "[GovernmentType.IsAffectedByProsperity]"
 
 							text = "[ValueBreakdown.GetValueIndicatorHideNone( '(CFixedPoint)-5', '(CFixedPoint)1' )]"
 
@@ -926,7 +926,7 @@ window = {
 							tooltipwidget = {
 								widget_value_breakdown_tooltip = {
 									blockoverride "header_text" {
-										text = "COUNTY_DEVELOPMENT_PROGRESS_MONTHLY_TOOLTIP_HEADER"
+										text = "COUNTY_PROSPERITY_PROGRESS_MONTHLY_TOOLTIP_HEADER"
 									}
 								}
 							}
@@ -3823,7 +3823,7 @@ types CountyViewTypes
 	}
 
 	# Requires County and CountyDataBreakdowns data context
-	type county_development_tooltip_container = container
+	type county_prosperity_tooltip_container = container
 	{
 		using = GeneralTooltipSetup
 		alwaystransparent = no
@@ -3832,7 +3832,7 @@ types CountyViewTypes
 			blockoverride "title_text"
 			{
 				margin = { 0 8 }
-				text = "COUNTY_DEVELOPMENT_TOOLTIP_HEADER"
+				text = "COUNTY_PROSPERITY_TOOLTIP_HEADER"
 				default_format = "#T"
 			}
 
@@ -3850,12 +3850,12 @@ types CountyViewTypes
 					datacontext = "[Character.GetGovernment]"
 
 					cooltip_paragraph = {
-						visible = "[Not( GovernmentType.IsAffectedByDevelopment )]"
-						text = "COUNTY_DEVELOPMENT_IGNORED_DESC"
+						visible = "[Not( GovernmentType.IsAffectedByProsperity )]"
+						text = "COUNTY_PROSPERITY_IGNORED_DESC"
 					}
 
 					cooltip_paragraph = {
-						text = "[County.GetCountyDevelopmentEffectsDesc]"
+						text = "[County.GetCountyProsperityEffectsDesc]"
 					}
 
 					spacer = {
@@ -3863,11 +3863,11 @@ types CountyViewTypes
 					}
 
 					cooltip_paragraph = {
-						text = "[County.GetDevelopmentProgressOutOfMax]"
+						text = "[County.GetProsperityProgressOutOfMax]"
 					}
 
 					cooltip_paragraph = {
-						datacontext = "[CountyDataBreakdowns.AccessDevelopmentChange( County.Self )]"
+						datacontext = "[CountyDataBreakdowns.AccessProsperityChange( County.Self )]"
 
 						text = "VALUE_BREAKDOWN_TEXT_LINK"
 

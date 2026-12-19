@@ -57,7 +57,7 @@ caucasianroa.002 = {
 		add_gold = 800
 		add_prestige = 500
 		capital_county = {
-			change_development_level = 1
+			change_prosperity_level = 1
 			add_culture_minority_effect = {
 				CULTURE = culture:cherkesogai
 				SIZE = small
@@ -69,7 +69,7 @@ caucasianroa.002 = {
 		}
 		random_held_county = {
 			save_scope_as = county
-			change_development_level = 1
+			change_prosperity_level = 1
 			add_culture_minority_effect = {
 				CULTURE = culture:cherkesogai
 				SIZE = small
@@ -204,7 +204,7 @@ caucasianroa.004 = {
 		name = caucasianroa.004.a
 		random_held_title = {
 			title_tier = county
-			change_development_level = 1
+			change_prosperity_level = 1
 			add_rite_minority_effect = {
 				RITE = faith:sunni.main_rite
 				SIZE = small
@@ -264,7 +264,7 @@ caucasianroa.005 = {
 			trigger_event = caucasianroa.007
 		}
 		capital_county = {
-			change_development_level = 1
+			change_prosperity_level = 1
 		}
 		hidden_effect = {
 			save_scope_as = achebeg_progenitor

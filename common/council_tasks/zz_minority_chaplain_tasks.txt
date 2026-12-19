@@ -95,7 +95,7 @@ task_conversion = {
 			}
 			desc = task_conversion_rite_only_effect_desc
 		}
-		# Development loss only applies on a real Faith change (people refuse to convert and migrate)
+		# Prosperity loss only applies on a real Faith change (people refuse to convert and migrate)
 		triggered_desc = {
 			trigger = {
 				trigger_if = {
@@ -116,7 +116,7 @@ task_conversion = {
 					}
 				}
 			}
-			desc = task_conversion_development_loss_desc
+			desc = task_conversion_prosperity_loss_desc
 		}
 		# Fervor effects only on a real Faith change (rite shifts within the same Faith do not move fervor)
 		triggered_desc = {
@@ -163,7 +163,7 @@ task_conversion = {
 				trigger = {
 					learning > mediocre_skill_rating
 				}
-				desc = task_conversion_development_gain
+				desc = task_conversion_prosperity_gain
 			}
 			triggered_desc = {
 				trigger = {
@@ -234,17 +234,17 @@ task_conversion = {
 		}
 		add = court_chaplain_conversion_contextual_bonuses
 
-		# Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		# Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 		if = {
 			limit = {
 				exists = scope:county
 				scope:county = {
-					development_level > 0
+					prosperity_level > 0
 				}
 			}
 			add = {
-				value = scope:county.convert_faith_development_penalty
-				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
+				value = scope:county.convert_faith_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
         # Minorities: Three stages, triple speed, evens out to the same amount
@@ -374,8 +374,8 @@ task_conversion = {
 							OR = {
 								NOT = { has_variable = associated_county }
 								AND = {
-									has_variable = converted_development
-									var:converted_development <= 0
+									has_variable = converted_prosperity
+									var:converted_prosperity <= 0
 								}
 							}
 						}
@@ -389,8 +389,8 @@ task_conversion = {
 							OR = {
 								NOT = { has_variable = associated_culture }
 								AND = {
-									has_variable = converted_development
-									var:converted_development <= 0
+									has_variable = converted_prosperity
+									var:converted_prosperity <= 0
 								}
 							}
 						}
@@ -401,17 +401,17 @@ task_conversion = {
 					}
 					if = {
 						limit = {
-							NOT = { has_variable = converted_development }
+							NOT = { has_variable = converted_prosperity }
 						}
 						set_variable = {
-							name = converted_development
-							value = scope:county.convert_faith_development_value
+							name = converted_prosperity
+							value = scope:county.convert_faith_prosperity_value
 						}
 					}
 					else = {
 						change_variable = {
-							name = converted_development
-							add = scope:county.convert_faith_development_value
+							name = converted_prosperity
+							add = scope:county.convert_faith_prosperity_value
 						}
 					}
 				}
@@ -433,7 +433,7 @@ task_conversion = {
 
 			if = {
 				limit = { scope:councillor_liege.faith != scope:old_faith }
-				change_development_level = convert_faith_development_loss
+				change_prosperity_level = convert_faith_prosperity_loss
 				scope:councillor_liege.faith = {
 					change_fervor = {
 						value = trivial_fervor_gain
@@ -608,17 +608,17 @@ task_expel_religious_minority = {
 		}
 		add = court_chaplain_conversion_contextual_bonuses
 
-		# Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		# Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 		if = {
 			limit = {
 				exists = scope:county
 				scope:county = {
-					development_level > 0
+					prosperity_level > 0
 				}
 			}
 			add = {
-				value = scope:county.convert_faith_development_penalty
-				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
+				value = scope:county.convert_faith_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
 		

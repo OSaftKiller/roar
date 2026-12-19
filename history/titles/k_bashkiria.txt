@@ -1,8 +1,8 @@
 k_bashkiria = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1187.1.1 = { change_development_level = 6 }
-	1337.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1187.1.1 = { change_prosperity_level = 6 }
+	1337.1.1 = { change_prosperity_level = 8 }
 
 	#Mongol Empire
 	1239.1.1 = {
@@ -50,7 +50,6 @@ d_ufa = {
 	}
 }
 
-
 c_ufa = {
 	#860
 	837.1.2 = {
@@ -89,9 +88,7 @@ c_ufa = {
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
 	}
-
 }
-
 
 c_birsk = {
 	#860
@@ -131,9 +128,7 @@ c_birsk = {
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
 	}
-
 }
-
 
 c_prigoro_tabynsk = {
 	#860
@@ -173,9 +168,7 @@ c_prigoro_tabynsk = {
 	1183.1.2 = {
 		holder = 302293		#fictional Tingiz Ufaan
 	}
-
 }
-
 
 c_sakmara = {
 	867.1.1 = {
@@ -232,9 +225,7 @@ c_sakmara = {
 	1315.1.1 = {
 		holder = 1233371M2
 	}
-
 }
-
 
 c_yanokul = {
 	#860
@@ -308,16 +299,12 @@ d_uraltau = {
 	1193.1.2 = {
 		holder = oralai_1204
 	}
-
-
-
+	#
 	1337.1.1= {
 		holder=479010
 		liege = e_golden_horde
 	}
-
 }
-
 
 c_uraltau = {
 	#860
@@ -350,9 +337,7 @@ c_uraltau = {
 	1193.1.2 = {
 		holder = oralai_1204
 	}
-
 }
-
 
 c_duvan = {
 	#860
@@ -385,9 +370,7 @@ c_duvan = {
 	1193.1.2 = {
 		holder = oralai_1204
 	}
-
 }
-
 
 c_karabash = {
 	#860
@@ -420,10 +403,7 @@ c_karabash = {
 	1193.1.2 = {
 		holder = oralai_1204
 	}
-
-
 }
-
 
 c_uiska = {
 	#860
@@ -511,7 +491,6 @@ d_bugurslan = {
 	}
 }
 
-
 c_bugurslan = {
 	867.1.1 = {
 		holder = 6858
@@ -565,7 +544,6 @@ c_bugurslan = {
 	}
 }
 
-
 c_salavat = {
 	867.1.1 = {
 		holder = 6858
@@ -618,7 +596,6 @@ c_salavat = {
 		holder = 1233371M2
 	}
 }
-
 
 c_kumertau = {
 	867.1.1 = {
@@ -707,7 +684,6 @@ d_belaya = {
 	}
 }
 
-
 c_agidel = {
 	#860
 	855.1.2 = {
@@ -742,7 +718,6 @@ c_agidel = {
 	}
 }
 
-
 c_belebey = {
 	#860
 	855.1.2 = {
@@ -776,7 +751,6 @@ c_belebey = {
 		holder = 302311		#Vinekh Beley
 	}
 }
-
 
 c_siun = {
 	#860

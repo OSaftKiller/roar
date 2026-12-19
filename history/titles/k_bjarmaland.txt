@@ -1,15 +1,15 @@
 ﻿k_bjarmaland = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 }
 
 
 ## d_biarmia
 c_kholmogory = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 3 }
 
 	#867
 	860.4.16 = {
@@ -65,9 +65,9 @@ c_onega_BJA = {
 }
 
 c_povenets = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 2 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 2 }
 
 	#867
 	867.1.1 = {
@@ -170,9 +170,9 @@ c_povenets = {
 }
 
 c_pudozh = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 2 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 2 }
 
 	#867
 	867.1.1 = {

@@ -239,19 +239,19 @@ task_kurultai_invite_settlers_1 = {
 				promote_rite_minority_effect = { RITE = scope:county.rite }
 				save_scope_value_as = {
 					name = target_county_dev
-					value = development_level
+					value = prosperity_level
 				}
-				change_development_progress_with_overflow = {
-					value = scope:county.development_level
+				change_prosperity_progress_with_overflow = {
+					value = scope:county.prosperity_level
 					subtract = scope:target_county_dev
 					multiply = 10
 				}
 			}
 		}
 		scope:county = {
-			change_development_progress_with_overflow = {
+			change_prosperity_progress_with_overflow = {
 				value = scope:target_county_dev
-				subtract = development_level
+				subtract = prosperity_level
 				multiply = 10
 			}
 			remove_variable = inviter
@@ -510,19 +510,19 @@ task_kurultai_invite_settlers_2 = {
 				promote_rite_minority_effect = { RITE = scope:county.rite }
 				save_scope_value_as = {
 					name = target_county_dev
-					value = development_level
+					value = prosperity_level
 				}
-				change_development_progress_with_overflow = {
-					value = scope:county.development_level
+				change_prosperity_progress_with_overflow = {
+					value = scope:county.prosperity_level
 					subtract = scope:target_county_dev
 					multiply = 10
 				}
 			}
 		}
 		scope:county = {
-			change_development_progress_with_overflow = {
+			change_prosperity_progress_with_overflow = {
 				value = scope:target_county_dev
-				subtract = development_level
+				subtract = prosperity_level
 				multiply = 10
 			}
 			remove_variable = inviter
@@ -782,19 +782,19 @@ task_kurultai_invite_settlers_3 = {
 				promote_rite_minority_effect = { RITE = scope:county.rite }
 				save_scope_value_as = {
 					name = target_county_dev
-					value = development_level
+					value = prosperity_level
 				}
-				change_development_progress_with_overflow = {
-					value = scope:county.development_level
+				change_prosperity_progress_with_overflow = {
+					value = scope:county.prosperity_level
 					subtract = scope:target_county_dev
 					multiply = 10
 				}
 			}
 		}
 		scope:county = {
-			change_development_progress_with_overflow = {
+			change_prosperity_progress_with_overflow = {
 				value = scope:target_county_dev
-				subtract = development_level
+				subtract = prosperity_level
 				multiply = 10
 			}
 			remove_variable = inviter
@@ -1053,19 +1053,19 @@ task_kurultai_invite_settlers_4 = {
 				promote_rite_minority_effect = { RITE = scope:county.rite }
 				save_scope_value_as = {
 					name = target_county_dev
-					value = development_level
+					value = prosperity_level
 				}
-				change_development_progress_with_overflow = {
-					value = scope:county.development_level
+				change_prosperity_progress_with_overflow = {
+					value = scope:county.prosperity_level
 					subtract = scope:target_county_dev
 					multiply = 10
 				}
 			}
 		}
 		scope:county = {
-			change_development_progress_with_overflow = {
+			change_prosperity_progress_with_overflow = {
 				value = scope:target_county_dev
-				subtract = development_level
+				subtract = prosperity_level
 				multiply = 10
 			}
 			remove_variable = inviter

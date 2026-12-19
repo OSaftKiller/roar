@@ -1,7 +1,7 @@
 ﻿k_sunda = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	723.1.1 = {	#Sunda & Galuh held by Sanjaya & Tamperan
 		government = mandala_government
@@ -25,9 +25,9 @@
 }
 
 d_sunda = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	# History of Sunda uncertain, lots of contradictory info
 	723.1.1 = {
@@ -109,9 +109,9 @@ d_sunda = {
 }
 
 c_pakuan_pajajaran = {
-	867.1.1 = { change_development_level = 9 }
-	1066.1.1 = { change_development_level = 13 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	# History of Sunda uncertain, lots of contradictory info
 	723.1.1 = {
@@ -194,9 +194,9 @@ c_pakuan_pajajaran = {
 }
 
 c_sunda_kalapa = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	# temporary history - we used to have Salindera holders before in RoA but I need someone more familiar with thing to check that out
 
@@ -281,9 +281,9 @@ c_sunda_kalapa = {
 }
 
 c_banten = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	# temporary history - we used to have Salindera holders before in RoA but I need someone more familiar with thing to check that out
 
@@ -368,9 +368,9 @@ c_banten = {
 }
 
 c_salakanagara = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	# History of Sunda uncertain, lots of contradictory info
 	723.1.1 = {
@@ -453,9 +453,9 @@ c_salakanagara = {
 }
 
 c_parahyangan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	860.1.1 = {
 		government = mandala_government
@@ -546,9 +546,9 @@ d_galuh = {
 }
 
 c_JAV_galuh = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
 	
 	# History of Galuh has a lots of uncertain and contradictory info
 	723.1.1 = {
@@ -617,9 +617,9 @@ c_JAV_galuh = {
 }
 
 c_JAV_cimanuk = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	# History of Galuh has a lots of uncertain and contradictory info
 	723.1.1 = {
@@ -688,9 +688,9 @@ c_JAV_cimanuk = {
 }
 
 c_nusalarang = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	860.1.1 = {
 		government = theocracy_government
@@ -712,9 +712,9 @@ c_nusalarang = {
 }
 
 c_panumwangan = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 17 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 17 }
 
 	860.1.1 = {
 		government = mandala_government

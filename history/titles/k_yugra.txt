@@ -1,8 +1,8 @@
 k_yugra = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1187.1.1 = { change_development_level = 6 }
-	1337.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1187.1.1 = { change_prosperity_level = 6 }
+	1337.1.1 = { change_prosperity_level = 8 }
 }
 
 c_tyumen = {

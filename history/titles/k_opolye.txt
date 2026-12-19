@@ -1,7 +1,7 @@
 ﻿k_opolye = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	1178.1.1 = {
 		name = VLADIMIR
@@ -9,9 +9,9 @@
 }
 
 d_opolye = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 13 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 13 }
 
 	#Pre-Kievan Rus
 	822.1.1 = {
@@ -422,9 +422,9 @@ c_tver = {
 }
 
 c_moskva = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	###Pre Kievan Rus
 	809.3.16 = {
@@ -1067,9 +1067,9 @@ d_murom = {
 }
 
 c_murom = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 13 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 13 }
 
 	###Pre Kievan Rus
 	866.1.1 = {

@@ -1,7 +1,8 @@
-﻿k_ayrarat = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+﻿# might just mkae k_armenia be = to k_ayrarat at least in kingdom name
+k_ayrarat = {
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	# Previous Kings of Armenia removed to a separate title: Arsacid Armenia *was* a kingdom, but the regnal numbering is reset for Bagratid Armenia. Keeping them in the same title was therefore messing up medieval Armenia quite drastically (Ashot I became Ashot IV, etc).
 	# pre-862 -> Old Armenia
@@ -227,9 +228,9 @@ d_hayk-shirak = {
 }
 
 c_hayk = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 44 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 44 }
 
 	646.1.1 = {
 	holder = 145996
@@ -378,9 +379,9 @@ c_hayk = {
 }
 
 c_shirak = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	646.1.1 = {
 		holder = 145996
@@ -529,9 +530,9 @@ c_shirak = {
 }
 
 c_aragatsotn = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	646.1.1 = {
 		holder = 145996
@@ -727,9 +728,9 @@ d_hayk-dvin = {
 }
 
 c_dvin = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	646.1.1 = {
 		liege = d_hayk-shirak
@@ -1103,7 +1104,7 @@ c_erevan = {
 }
 
 c_nig = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	646.1.1 = {
 		liege = d_hayk-shirak
@@ -1674,6 +1675,7 @@ c_basiani = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
+					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}

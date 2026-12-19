@@ -1,27 +1,23 @@
 ﻿k_makran = {
-	867.1.1 = {	change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	#Saffarid
 	861.1.1 = {
 		holder = 163101
 	}
-	#
-	936.1.1 = {
-		holder = 261023
-	}
-	#
-	977.1.1 = {
+	879.6.5 = {
 		holder = 0
 	}
+	# needs proper history but better for vanilla to craft its own first
 }
 
 
 d_makran = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	1066.1.1 = {
 		liege = k_kabulistan
@@ -47,11 +43,8 @@ c_panjgur = {
 		holder = 163164 # Amr Saffarid of Makran
 		liege = k_makran
 	}
-	#
-	936.1.1 = {
-		holder = 261023
-	}
 	# Independence for most of the 900s under b Ahmad family and Azariqas
+	#
 	1010.1.1 = {
 		liege = k_kabulistan
 		holder = 188544 # Ma'dan Ma'danid
@@ -130,11 +123,6 @@ c_kiz = {
 		liege = k_makran
 	}
 	#
-	936.1.1 = {
-		holder = 261101
-		government = clan_government
-	}
-	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -206,10 +194,6 @@ c_sanij = {
 		government = clan_government
 		holder = 163164	# Amr Saffarid of Makran
 		liege = k_makran
-	}
-	#
-	936.1.1 = {
-		holder = 261023
 	}
 	#
 	977.1.1 = {
@@ -288,9 +272,9 @@ c_sanij = {
 }
 
 c_khawr = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	765.1.1 = {
 		holder = 188605
@@ -378,9 +362,9 @@ c_khawr = {
 }
 
 c_turan = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	765.1.1 = {
 		holder = 188605
@@ -493,11 +477,6 @@ c_bampur = {
 		liege = k_makran
 	}
 	#
-	936.1.1 = {
-		holder = 261101
-		government = clan_government
-	}
-	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -572,19 +551,14 @@ c_bampur = {
 }
 
 c_jabal_kufs = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 	
 	867.1.1 = {
 		government = clan_government
 		holder = sea_persian_bampur_01_fic
 		liege = k_makran
-	}
-	#
-	936.1.1 = {
-		holder = 261101
-		government = clan_government
 	}
 	#
 	977.1.1 = {
@@ -665,11 +639,6 @@ c_riqan = {
 	}
 	}
 	#
-	936.1.1 = {
-		holder = 261101
-		government = clan_government
-	}
-	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -742,9 +711,9 @@ c_riqan = {
 
 
 d_sistan = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	680.1.1 = {
 		liege = 0
@@ -774,10 +743,6 @@ d_sistan = {
 	865.5.4 = {
 		liege = k_makran
 		holder = 163101 #Saffarid
-	}
-	#
-	936.1.1 = {
-		holder = 261023
 	}
 	#
 	977.1.1 = {
@@ -896,9 +861,9 @@ d_sistan = {
 }
 
 c_zaranj = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -910,10 +875,6 @@ c_zaranj = {
 	#
 	865.1.1 = {
 		holder = 163101
-	}
-	#
-	936.1.1 = {
-		holder = 261099
 	}
 	#
 	977.1.1 = {
@@ -1019,10 +980,6 @@ c_nih = {
 	865.1.1 = {
 		holder = 163165 # Ali ibn al-Layth - so that he is landed
 		liege = k_makran
-	}
-	#
-	936.1.1 = {
-		holder = 261023
 	}
 	#
 	1057.1.1 = {
@@ -1191,9 +1148,9 @@ c_farah = {
 }
 
 c_rudbar = {
-	867.1.1 = {	change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -1205,10 +1162,6 @@ c_rudbar = {
 	#
 	865.1.1 = {
 		holder = 163101
-	}
-	#
-	936.1.1 = {
-		holder = 261023
 	}
 	#
 	977.1.1 = {
@@ -1299,7 +1252,7 @@ c_rudbar = {
 }
 
 c_bost = {
-	1178.1.1 = { change_development_level = 34 }
+	1178.1.1 = { change_prosperity_level = 34 }
 
 	680.1.1 = {
 		liege = d_sistan
@@ -1328,10 +1281,6 @@ c_bost = {
 	}
 	865.5.4 = {
 		holder = 188710 # Zunbil cousin
-	}
-	#
-	936.1.1 = {
-		holder = 261099
 	}
 	#
 	1020.1.1 = {

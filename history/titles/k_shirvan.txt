@@ -1,7 +1,7 @@
 ﻿k_shirvan = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 }
 
 d_shirvan = {
@@ -160,9 +160,9 @@ d_shirvan = {
 }
 
 c_shirvan = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	#Arcasid period - kingdom of Maskut
 	270.8.29 = {
@@ -308,9 +308,9 @@ c_shirvan = {
 }
 
 c_baku = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	#Arcasid period - kingdom of Maskut
 	270.8.29 = {
@@ -456,9 +456,9 @@ c_baku = {
 }
 
 c_maskut = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	#Arcasid period - kingdom of Maskut
 	270.8.29 = {
@@ -606,9 +606,9 @@ c_maskut = {
 
 #d_layzan
 c_layzan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	600.1.1 = {
 		holder = 159618
@@ -737,9 +737,9 @@ c_layzan = {
 }
 
 c_kaladasht = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	635.1.1 = {
 		holder = 159626
@@ -943,9 +943,9 @@ d_arran = {
 }
 
 c_ganja = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	635.1.1 = {
 		holder = 159626
@@ -1156,9 +1156,9 @@ c_baylakan = {
 
 c_harchlank = {
 	# this one needs some tweaking
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	#VIIth century onwards : Arab rule
 	635.1.1 = {

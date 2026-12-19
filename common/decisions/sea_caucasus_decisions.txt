@@ -1049,7 +1049,7 @@ circassian_decision_armenians = {
 			}
 		}
 		capital_county = {
-			change_development_level = 1
+			change_prosperity_level = 1
 		}
 		add_to_global_variable_list = {
 			name = unavailable_unique_decisions
@@ -1565,7 +1565,7 @@ circassian_decision_kabardia = {
 		}
 		title:c_digoria = {
 			set_county_culture = culture:alan
-			change_development_level = 1
+			change_prosperity_level = 1
 		}
 		title:c_darialani = {
 			set_county_culture = culture:alan
@@ -1754,7 +1754,7 @@ circassian_decision_kabardia_ai = {
 		}
 		title:c_digoria = {
 			set_county_culture = culture:alan
-			change_development_level = 1
+			change_prosperity_level = 1
 		}
 		title:c_darialani = {
 			set_county_culture = culture:alan

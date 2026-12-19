@@ -698,7 +698,7 @@ indo_greek_culture_decision_effect = {
 					SIZE = small
 				}
 				modifier = {
-					add = development_level
+					add = prosperity_level
 				}
 			}
 		}

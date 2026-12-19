@@ -2984,11 +2984,11 @@ types MyRealmWindow
 								expand = {}
 
 								text_single = {
-									text = "[development|E]: [County.GetDevelopmentLevel|V]"
+									text = "[prosperity|E]: [County.GetProsperityLevel|V]"
 									max_width = 140
 
 									tooltipwidget = {
-										county_development_tooltip_container = {}
+										county_prosperity_tooltip_container = {}
 									}
 								}
 

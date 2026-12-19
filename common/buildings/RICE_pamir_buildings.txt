@@ -34,7 +34,7 @@ RICE_pamir_ruby_mines_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	next_building = RICE_pamir_ruby_mines_02
@@ -85,7 +85,7 @@ RICE_pamir_ruby_mines_02 = {
 		stationed_siege_weapon_siege_value_mult = high_maa_siege_value_tier_2
 	}
 	county_modifier = {
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		tax_mult = 0.1
 	}
 	
@@ -138,7 +138,7 @@ RICE_pamir_ruby_mines_03 = {
 	}
 	county_modifier = {
 		tax_mult = 0.15
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 	
 	next_building = RICE_pamir_ruby_mines_04
@@ -190,7 +190,7 @@ RICE_pamir_ruby_mines_04 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 	
 	province_culture_modifier = {
@@ -247,7 +247,7 @@ RICE_pamir_khewra_salt_mines_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 	character_modifier = {
 		levy_maintenance = -0.04
@@ -304,7 +304,7 @@ RICE_pamir_khewra_salt_mines_02 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 	character_modifier = {
 		levy_maintenance = -0.08
@@ -361,7 +361,7 @@ RICE_pamir_khewra_salt_mines_03 = {
 	}
 	county_modifier = {
 		tax_mult = 0.15
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 	character_modifier = {
 		levy_maintenance = -0.12
@@ -418,7 +418,7 @@ RICE_pamir_khewra_salt_mines_04 = {
 	}
 	county_modifier = {
 		tax_mult = 0.20
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 	character_modifier = {
 		levy_maintenance = -0.16

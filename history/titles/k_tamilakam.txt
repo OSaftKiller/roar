@@ -1,7 +1,7 @@
 ﻿k_tamilakam = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	# Chola Dynasty
 	920.1.1 = {
@@ -90,9 +90,9 @@
 
 
 d_pandya_nadu = {
-	867.1.1 = { change_development_level = 18 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 18 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 25 }
 	
 	# Pandya Kingdom goes through revivial under king Katunkon, ending the Kalabhra rule
 	560.1.1 = {
@@ -212,8 +212,8 @@ d_pandya_nadu = {
 }
 
 c_madurai = {
-	867.1.1 = { change_development_level = 25 }
-	1066.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 25 }
+	1066.1.1 = { change_prosperity_level = 30 }
 
 	# Pandya Kingdom goes through revivial under king Katunkon, ending the Kalabhra rule
 	560.1.1 = {
@@ -534,9 +534,9 @@ c_uraiyur = {
 
 
 d_chola_nadu = {
-	867.1.1 = { change_development_level = 18 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 18 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 25 }
 	
 	# Chola Dynasty established by Vijayalaya circa 850 CE
 	850.1.1 = {
@@ -617,9 +617,9 @@ d_chola_nadu = {
 }
 
 c_cholamandalam = {
-	867.1.1 = { change_development_level = 25 }
-	1066.1.1 = { change_development_level = 30 }
-	1178.1.1 = { change_development_level = 58 }
+	867.1.1 = { change_prosperity_level = 25 }
+	1066.1.1 = { change_prosperity_level = 30 }
+	1178.1.1 = { change_prosperity_level = 58 }
 
 	# Cholas used to rule Uraiyur before Vijayalaya's conquest of Thanjavur - setup for now impossible due to map restrictions
 	#769.1.1 = {
@@ -886,9 +886,9 @@ c_tiruvannamalai = {
 
 
 d_chera_nadu = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	# establishemnt of Chera-Perumal Dynasty around 844 AD
 	844.1.1 = {
@@ -1340,7 +1340,7 @@ d_tondai_nadu = {
 }
 
 c_kanchipuram = {
-	1178.1.1 = { change_development_level = 34 }
+	1178.1.1 = { change_prosperity_level = 34 }
 
 	# Pallava kingdom
 	765.1.1 = {
@@ -1847,9 +1847,9 @@ c_renandu = {
 
 ## d_maldives
 c_maldives = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	769.1.1 = {
 		holder = 189154

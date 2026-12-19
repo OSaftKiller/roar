@@ -1,7 +1,7 @@
 k_pontic_steppe = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	1064.1.1 = {
 		holder = 806
@@ -485,9 +485,9 @@ c_lower_dniepr = {
 }
 
 c_oleshye = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 7 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 7 }
 	
 	764.1.1 = {
 		holder = 146214
@@ -797,9 +797,9 @@ c_bakhmut = {
 }
 
 c_kharka = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	###Pre Kievan Rus
 	800.1.1 = {
@@ -913,9 +913,9 @@ c_kharka = {
 
 
 c_sharukan = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
 	867.1.1 = {
 		liege = e_caspian-pontic_steppe
 		holder = vp_alan_000001

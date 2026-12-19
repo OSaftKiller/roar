@@ -103,9 +103,9 @@
 		}
 	}
 d_tengyue = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		holder = bai_li_1
@@ -169,9 +169,9 @@ d_tengyue = {
 		}
 	}
 	c_guangdang = {
-		867.1.1 = { change_development_level = 1 }
-		1066.1.1 = { change_development_level = 2 }
-		1178.1.1 = { change_development_level = 4 }
+		867.1.1 = { change_prosperity_level = 1 }
+		1066.1.1 = { change_prosperity_level = 2 }
+		1178.1.1 = { change_prosperity_level = 4 }
 
 		867.1.1 = {
 			holder = bai_li_1
@@ -273,9 +273,9 @@ d_tengyue = {
 		}
 	}
 d_hkamti = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 6 }
 }
 	c_myitkyina = {
 		867.1.1 = {
@@ -290,9 +290,9 @@ d_hkamti = {
 		}
 	}
 	c_bhamo = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 11 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 11 }
 
 		867.1.1 = {
 			holder = bai_li_1

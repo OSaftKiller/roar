@@ -458,7 +458,7 @@ faith_minority_post_conversion_threshold = {
 # a script value calculated per-county and per-culture based on the following factors:
 
 # distance -> more distant counties are naturally less attactive
-# development -> more-developed counties are more attractive
+# prosperity -> more-developed counties are more attractive
 # cosmopolitanism -> attractiveness rises with the number of minorities already present
 # cultural acceptance -> counties more accepting of scope:culture are more attractive, and less accepting ones are less so
 # liege dread -> scary rulers will make a county less attractive
@@ -470,9 +470,9 @@ base_migration_attraction = {
 		value = 100
 	}
 	add = {
-		# development increases attraction linearly
-		desc = development_level_attraction_tt
-		value = development_level
+		# prosperity increases attraction linearly
+		desc = prosperity_level_attraction_tt
+		value = prosperity_level
 	}
 	holder.top_liege = {
 		# top liege dread also can reduce attractiveness

@@ -1,14 +1,14 @@
 k_tsang = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 24 }
 }
 
 d_xigaze = {
 	619.1.1={
 		liege = "e_tibet"
 	}
-	#Chonggyé Dynasty - fictional placeholders
+	#Chonggyï¿½ Dynasty - fictional placeholders
 	740.1.1={
 		holder = 305231
 	}
@@ -117,7 +117,7 @@ c_xigaze = {
 	619.1.1={
 		liege = "d_xigaze"
 	}
-	#Chonggyé Dynasty - fictional placeholders
+	#Chonggyï¿½ Dynasty - fictional placeholders
 	740.1.1={
 		holder = 305231
 	}
@@ -436,7 +436,7 @@ c_kangmar = {
 #	619.1.1={
 #		liege = "d_xigaze"
 #	}
-#	#Chonggyé Dynasty - fictional placeholders
+#	#Chonggyï¿½ Dynasty - fictional placeholders
 #	740.1.1={
 #		holder = 305231
 #	}
@@ -1140,7 +1140,7 @@ c_gyirong = {
 	1000.1.1 = {
 		holder = 301011
 	}
-	#Mangyül Gungthang - Pugyel Dynasty
+	#Mangyï¿½l Gungthang - Pugyel Dynasty
 	1020.1.1={
 		holder = 304882
 	}
@@ -1234,7 +1234,7 @@ c_kyakyaru = {
 	1000.1.1 = {
 		holder = 301011
 	}
-	#Mangyül Gungthang - Pugyel Dynasty
+	#Mangyï¿½l Gungthang - Pugyel Dynasty
 	1020.1.1={
 		holder = 304882
 	}
@@ -1692,7 +1692,7 @@ c_xaitongmoin = {
 	619.1.1={
 		liege = "d_ngamring"
 	}
-	#Jétanak dynasty - fictional placeholders
+	#Jï¿½tanak dynasty - fictional placeholders
 	740.1.1={
 		holder = 305291
 	}

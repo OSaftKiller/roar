@@ -43,8 +43,8 @@ borobudur_temple_01 = {
 
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
-		development_growth = 0.1
+		prosperity_growth_factor = 0.05
+		prosperity_growth = 0.1
 	}
 
 	ai_value = {
@@ -97,8 +97,8 @@ borobudur_temple_01 = {
 
 # 	county_modifier = {
 # 		tax_mult = 0.2
-# 		development_growth_factor = 0.3
-# 		development_growth = 0.2
+# 		prosperity_growth_factor = 0.3
+# 		prosperity_growth = 0.2
 # 	}
 
 # 	province_modifier = {

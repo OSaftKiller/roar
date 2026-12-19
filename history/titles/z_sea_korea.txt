@@ -1,7 +1,7 @@
 c_udo_tamna = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 7 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 7 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	20.1.1 = {
 		holder = korean_go_jeju_33 # Du_myeong

@@ -36,7 +36,7 @@ matano_mines_01 = {
 	county_modifier = {
 		tax_mult = 0.05
 		levy_size = 0.1
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	next_building = matano_mines_02
@@ -90,7 +90,7 @@ matano_mines_02 = {
 	county_modifier = {
 		tax_mult = 0.1
 		levy_size = 0.2
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 
 	next_building = matano_mines_03
@@ -144,7 +144,7 @@ matano_mines_03 = {
 	county_modifier = {
 		tax_mult = 0.15
 		levy_size = 0.3
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 
 	next_building = matano_mines_04
@@ -198,7 +198,7 @@ matano_mines_04 = {
 	county_modifier = {
 		tax_mult = 0.20
 		levy_size = 0.4
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 
 	province_culture_modifier = {
@@ -255,7 +255,7 @@ sea_salt_mines_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 	character_modifier = {
 		levy_maintenance = -0.04
@@ -312,7 +312,7 @@ sea_salt_mines_02 = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 	}
 	character_modifier = {
 		levy_maintenance = -0.08
@@ -369,7 +369,7 @@ sea_salt_mines_03 = {
 	}
 	county_modifier = {
 		tax_mult = 0.15
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 	character_modifier = {
 		levy_maintenance = -0.12
@@ -426,7 +426,7 @@ sea_salt_mines_04 = {
 	}
 	county_modifier = {
 		tax_mult = 0.20
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 	character_modifier = {
 		levy_maintenance = -0.16

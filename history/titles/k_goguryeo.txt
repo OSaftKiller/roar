@@ -102,9 +102,9 @@ d_yukju = {
 	}
 }
 	c_jangjeong = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 6 }
-		1178.1.1 = { change_development_level = 10 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 6 }
+		1178.1.1 = { change_prosperity_level = 10 }
 
 		867.1.1 = {
 			liege = d_yukju
@@ -119,9 +119,9 @@ d_yukju = {
 		}
 	}
 	c_uiju = {
-		867.1.1 = { change_development_level = 6 }
-		1066.1.1 = { change_development_level = 11 }
-		1178.1.1 = { change_development_level = 19 }
+		867.1.1 = { change_prosperity_level = 6 }
+		1066.1.1 = { change_prosperity_level = 11 }
+		1178.1.1 = { change_prosperity_level = 19 }
 
 		867.1.1 = {
 			liege = d_yukju
@@ -136,9 +136,9 @@ d_yukju = {
 		}
 	}
 	c_gwiju = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			liege = d_yukju
@@ -153,9 +153,9 @@ d_yukju = {
 		}
 	}
 	c_taeju = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 9 }
-		1178.1.1 = { change_development_level = 15 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 9 }
+		1178.1.1 = { change_prosperity_level = 15 }
 
 		867.1.1 = {
 			liege = d_yukju
@@ -185,9 +185,9 @@ d_bukgye = {
 	}
 }
 	c_seogyeong = {
-		867.1.1 = { change_development_level = 9 }
-		1066.1.1 = { change_development_level = 16 }
-		1178.1.1 = { change_development_level = 29 }
+		867.1.1 = { change_prosperity_level = 9 }
+		1066.1.1 = { change_prosperity_level = 16 }
+		1178.1.1 = { change_prosperity_level = 29 }
 
 		867.1.1 = {
 			liege = d_bukgye
@@ -208,9 +208,9 @@ d_bukgye = {
 		}
 	}
 	c_seongju = {
-		867.1.1 = { change_development_level = 4 }
-		1066.1.1 = { change_development_level = 7 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 4 }
+		1066.1.1 = { change_prosperity_level = 7 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			liege = d_bukgye
@@ -226,9 +226,9 @@ d_bukgye = {
 		}
 	}
 	c_yeongwon = {
-		867.1.1 = { change_development_level = 3 }
-		1066.1.1 = { change_development_level = 6 }
-		1178.1.1 = { change_development_level = 10 }
+		867.1.1 = { change_prosperity_level = 3 }
+		1066.1.1 = { change_prosperity_level = 6 }
+		1178.1.1 = { change_prosperity_level = 10 }
 
 		867.1.1 = {
 			government = tribal_government
@@ -263,9 +263,9 @@ d_LIAO_dongjing = {
 	}
 }
 	c_sheli = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 14 }
-		1178.1.1 = { change_development_level = 23 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 14 }
+		1178.1.1 = { change_prosperity_level = 23 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -309,9 +309,9 @@ d_LIAO_dongjing = {
 		}
 	}
 	c_LIAO_shenyang = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 14 }
-		1178.1.1 = { change_development_level = 23 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 14 }
+		1178.1.1 = { change_prosperity_level = 23 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -326,9 +326,9 @@ d_LIAO_dongjing = {
 		}
 	}
 	c_LIAO_zhenzhou = {
-		867.1.1 = { change_development_level = 8 }
-		1066.1.1 = { change_development_level = 14 }
-		1178.1.1 = { change_development_level = 23 }
+		867.1.1 = { change_prosperity_level = 8 }
+		1066.1.1 = { change_prosperity_level = 14 }
+		1178.1.1 = { change_prosperity_level = 23 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -343,9 +343,9 @@ d_LIAO_dongjing = {
 		}
 	}
 	c_LIAO_diezhou = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 8 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 8 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -361,9 +361,9 @@ d_LIAO_dongjing = {
 		}
 	}
 	c_LIAO_guidezhou = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 8 }
-		1178.1.1 = { change_development_level = 12 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 8 }
+		1178.1.1 = { change_prosperity_level = 12 }
 
 		867.1.1 = {
 			government = meritocratic_government
@@ -515,9 +515,9 @@ d_amnok = {
 		}
 	}
 	c_chonghae = {
-		867.1.1 = { change_development_level = 2 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 2 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			holder = balhae_yeol_1 #

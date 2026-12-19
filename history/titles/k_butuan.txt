@@ -1,7 +1,7 @@
 ﻿k_butuan = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 }
 
 d_PHI_butuan = {
@@ -26,9 +26,9 @@ d_PHI_butuan = {
 }
 
 c_PHI_butuan = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	860.1.1 = {
 		government = wanua_government
@@ -54,9 +54,9 @@ c_PHI_butuan = {
 }
 
 c_PHI_calagan = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		liege = d_PHI_butuan
@@ -99,9 +99,9 @@ c_agusan = {
 
 
 d_dabaw = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 }
 
 c_dabaw = {
@@ -137,9 +137,9 @@ c_PHI_mandaya = {
 
 ## d_himologan
 c_himologan = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	860.1.1 = {
 		holder = sea_manuvu_himologan_01_fic
@@ -156,9 +156,9 @@ c_himologan = {
 }
 
 c_bukidnon = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
 
 	860.1.1 = {
 		holder = sea_manuvu_bukidnon_01_fic

@@ -10,8 +10,8 @@ innovation_highland_agriculture = {
 	icon = @highland_agriculture
 
 	character_modifier = {
-		hills_development_growth_factor = 0.15
-		mountains_development_growth_factor = 0.25
+		hills_prosperity_growth_factor = 0.15
+		mountains_prosperity_growth_factor = 0.25
 		mountains_construction_gold_cost = -0.1
 		hills_construction_gold_cost = -0.1
 		mountains_holding_construction_gold_cost = -0.1

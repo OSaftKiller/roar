@@ -1,7 +1,7 @@
 ﻿k_arabia = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 20 }
 }
 
 #d_jawf
@@ -55,9 +55,9 @@ c_al_jawf = {
 }
 
 c_thalabiya = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 
 	627.1.1 = {
@@ -176,9 +176,9 @@ c_sirhan = {
 
 
 d_amman = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 }
 
 c_balqa = {
@@ -300,9 +300,9 @@ c_balqa = {
 }
 
 c_maab = {
-	867.1.1 = {	change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 	
 	690.1.1 = {
 		liege = "d_palestine"
@@ -553,9 +553,9 @@ d_shammar = {
 }
 
 c_tabuk = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 
 	767.1.1 = {
@@ -601,9 +601,9 @@ c_tabuk = {
 }
 
 c_al_aqabah = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 	
 	755.1.1 = {
 		liege = "d_medina"
@@ -655,9 +655,9 @@ c_al_aqabah = {
 }
 
 c_maan = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 	
 	690.1.1 = {
 		liege = "d_shammar"
@@ -724,9 +724,9 @@ c_maan = {
 }
 
 c_tayma = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 
 	767.1.1 = {
@@ -870,9 +870,9 @@ d_medina = {
 }
 
 c_medina = {
-	867.1.1 = {	change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	767.1.1 = {
 		liege = d_medina
@@ -943,9 +943,9 @@ c_medina = {
 }
 
 c_wajh = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	767.1.1 = {
 		liege = "d_medina"
@@ -1017,9 +1017,9 @@ c_wajh = {
 }
 
 c_khaybar = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	767.1.1 = {
 		liege = d_medina
@@ -1090,9 +1090,9 @@ c_khaybar = {
 }
 
 c_yanbu = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	767.1.1 = {
 		liege = d_medina
@@ -1163,9 +1163,9 @@ c_yanbu = {
 }
 
 c_harrat_rahat = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 
 	767.1.1 = {
@@ -1231,9 +1231,9 @@ c_harrat_rahat = {
 
 
 d_mecca = {
-	867.1.1 = {	change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	1094.1.1 = {
 		holder = 34047 # Issa - not actually the Emir of Mecca (it was Ibn Abul-Hashim Al-Thalab )
@@ -1253,9 +1253,9 @@ d_mecca = {
 }
 
 c_mecca = {
-	867.1.1 = {	change_development_level = 12 }
-	1066.1.1 = { change_development_level = 18 }
-	1178.1.1 = { change_development_level = 34 }
+	867.1.1 = {	change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 18 }
+	1178.1.1 = { change_prosperity_level = 34 }
 
 	767.1.1 = {
 		liege = d_medina
@@ -1323,9 +1323,9 @@ c_mecca = {
 }
 
 c_taif = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	767.1.1 = {
 		government = tribal_government
@@ -1511,9 +1511,9 @@ c_bisha = {
 
 
 d_asir = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	1059.1.1 = {
 		government = tribal_government
@@ -1647,9 +1647,9 @@ c_aqiq = {
 
 
 d_najd = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	760.1.1 = {
 	#	liege = e_arabia
@@ -1683,9 +1683,9 @@ d_najd = {
 }
 
 c_sharaf = {
-	867.1.1 = {	change_development_level = 7 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = {	change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 
 	627.1.1 = {
@@ -1711,11 +1711,7 @@ c_sharaf = {
 	900.1.1 = {
 		holder = bedouin0056
 	}
-
-	921.1.1 = {
-		holder = 1236163
-	}
-
+	#
 	1066.1.1 = {
 		liege = "d_najd"
 	}
@@ -2009,10 +2005,7 @@ c_surrah = {
 	910.1.1 = {
 		holder = bedouin0056
 	}
-	921.1.1 = {
-		holder = 1236163
-	}
-
+	#
 	1061.1.1 = {
 		holder = bedouin0118 #Muta'in al-Juhavni
 	}
@@ -2056,9 +2049,9 @@ c_surrah = {
 
 
 d_yamama = {
-	867.1.1 = {	change_development_level = 1 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = {	change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 6 }
 
 	#Banu Numayr
 	800.1.1 = {
@@ -2326,7 +2319,7 @@ d_al-hasa = {
 }
 
 c_al-hasa = {
-	1178.1.1 = { change_development_level = 44 }
+	1178.1.1 = { change_prosperity_level = 44 }
 
 	661.2.28 = {
 		liege = d_bahrain
@@ -2489,9 +2482,9 @@ c_dhafra = {
 }
 
 c_uqayr = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	661.2.28 = {
 		liege = d_bahrain
@@ -2516,13 +2509,6 @@ c_uqayr = {
 	}
 	923.1.1 = {
 		holder = abu_tahir_al_jannabi
-	}
-	930.1.1 = {
-		holder = 260957
-		liege = d_bahrain
-	}
-	951.1.1 = {
-		holder = 260963
 	}
 	#
 	1066.1.1 = {
@@ -2739,9 +2725,9 @@ d_bahrain = {
 }
 
 c_qatif = {
-	867.1.1 = {	change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = {	change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	661.2.28 = {
 		liege = d_bahrain
@@ -3025,9 +3011,7 @@ d_oman = {
 	918.1.1 = {
 		liege = 0
 	}
-	931.1.1 = {
-		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
-	}
+	#
 	970.1.1 = {
 		holder = bedouin0150 # Hafs (fictional)
 	}
@@ -3066,9 +3050,9 @@ d_oman = {
 }
 
 c_nizwa = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	665.1.1 = {
 		liege = d_oman
@@ -3092,9 +3076,7 @@ c_nizwa = {
 	903.1.1 = {
 		holder = bedouin0157 # Affan (fictional)
 	}
-	931.1.1 = {
-		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
-	}
+	#
 	970.1.1 = {
 		holder = bedouin0150 # Hafs (fictional)
 	}
@@ -3166,12 +3148,7 @@ c_julfar = {
 	882.1.1 = {
 		holder = bedouin0160
 	}
-
-	926.1.1 = {
-		holder = 1234908
-		liege = 0
-	}
-
+	#
 	1066.1.1 = {
 		liege = "d_kirman"
 	}
@@ -3220,9 +3197,9 @@ c_julfar = {
 }
 
 c_batina = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 
 	768.1.1 = {
@@ -3299,9 +3276,6 @@ c_az-dhahira = {
 		holder = bedouin0160
 	}
 	#
-	932.1.1 = {
-		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
-	}
 	# Nabhanids
 	1066.1.1 = {
 		liege = "d_kirman"
@@ -3338,9 +3312,9 @@ c_az-dhahira = {
 }
 
 c_muscat = {
-	867.1.1 = {	change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = {	change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 
 	665.1.1 = {
@@ -3422,9 +3396,9 @@ c_muscat = {
 }
 
 c_duqm = {
-	867.1.1 = {	change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = {	change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 
 	665.1.1 = {

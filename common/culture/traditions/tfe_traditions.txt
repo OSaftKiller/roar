@@ -42,8 +42,8 @@ tradition_underground_cities = {
 	}
 	county_modifier = {
 		additional_fort_level = 1
-	#	mountains_development_growth_factor = 0.05
-	#	desert_mountains_development_growth_factor = 0.05
+	#	mountains_prosperity_growth_factor = 0.05
+	#	desert_mountains_prosperity_growth_factor = 0.05
 	}
 	province_modifier = {
 		hills_construction_gold_cost = -0.3

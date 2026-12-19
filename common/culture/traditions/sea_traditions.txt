@@ -347,7 +347,7 @@ tradition_migratory = {
 		much_more_likely_to_be_laamps = yes
 	}
 	county_modifier = {
-		development_growth_factor = -0.25
+		prosperity_growth_factor = -0.25
 		monthly_county_control_decline_factor = 0.25
 	}
 	character_modifier = {
@@ -1395,11 +1395,11 @@ tradition_people_of_the_red_river = {
 	}
 
 	county_modifier = {
-		farmlands_development_growth_factor = 0.3
+		farmlands_prosperity_growth_factor = 0.3
 		farmlands_construction_gold_cost = -0.1
-		floodplains_development_growth_factor = 0.3
+		floodplains_prosperity_growth_factor = 0.3
 		floodplains_construction_gold_cost = -0.1
-		terraced_hills_development_growth_factor = 0.3
+		terraced_hills_prosperity_growth_factor = 0.3
 		terraced_hills_construction_gold_cost = -0.1
 		farmlands_levy_size = 0.1
 		floodplains_levy_size = 0.1
@@ -2398,8 +2398,8 @@ tradition_highland_tower_architects = {
 		hills_travel_danger = hills_high_danger_reduction
 	}
 	county_modifier = {
-		hills_development_growth_factor = 0.1
-		mountains_development_growth_factor = 0.1
+		hills_prosperity_growth_factor = 0.1
+		mountains_prosperity_growth_factor = 0.1
 	}
 	province_modifier = {
 		hills_construction_gold_cost = -0.1

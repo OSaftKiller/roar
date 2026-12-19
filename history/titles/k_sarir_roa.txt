@@ -1,7 +1,7 @@
 ﻿k_sarir_roa = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 
 	516.1.1 = {
 		holder = avar_baykan
@@ -73,9 +73,9 @@
 }
 
 d_khundzeti = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 
 	560.1.1 = {
 		holder = avar_baykan
@@ -138,9 +138,9 @@ d_khundzeti = {
 }
 
 c_khunzaq = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	720.1.1 = {
 		holder = sariridsroa_1
@@ -428,9 +428,9 @@ d_derbent = {
 }
 
 c_derbent = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 39 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 39 }
 
 	600.1.1 = {
 		liege = e_persia
@@ -567,9 +567,9 @@ c_derbent = {
 
 
 d_kumukh = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 
 	865.1.1 = {
 		government = anarchist_government
@@ -611,9 +611,9 @@ c_agul = {
 }
 
 c_gazi-kumukh = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 
 	865.1.1 = {
 		holder = shamkhal_lak_1
@@ -631,9 +631,9 @@ c_gazi-kumukh = {
 
 
 d_didoeti = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 }
 
 c_didoya = {
@@ -734,9 +734,9 @@ c_tindia = {
 
 
 d_kaitag = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 }
 
 c_dargia = {
@@ -790,9 +790,9 @@ c_kara-kaitag = {
 
 #d_shavaran
 c_shavaran = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 9 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 9 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	#Arcasid period - kingdom of Maskut
 	270.8.29 = {
@@ -902,9 +902,9 @@ c_shavaran = {
 }
 
 c_kuba = {
-	867.1.1 = { change_development_level = 7 }
-	1066.1.1 = { change_development_level = 11 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 7 }
+	1066.1.1 = { change_prosperity_level = 11 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	#Arcasid period - kingdom of Maskut
 	270.8.29 = {
@@ -988,9 +988,9 @@ c_kuba = {
 }
 
 c_shahdagh = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 
 	670.1.1 = {
 		holder = lezgin_basbas
@@ -1018,9 +1018,9 @@ c_shahdagh = {
 
 
 d_tsuketi = { #Tsakhur
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1150.1.1 = { change_development_level = 3 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1150.1.1 = { change_prosperity_level = 3 }
 
 	670.1.1 = {
 		holder = lezgin_basbas
@@ -1059,9 +1059,9 @@ d_tsuketi = { #Tsakhur
 }
 
 c_vanavats = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	670.1.1 = {
 		holder = lezgin_basbas
@@ -1119,9 +1119,9 @@ c_mykhia = {
 
 
 d_lezgia = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 4 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 4 }
 }
 
 c_lezgia = {
@@ -1209,9 +1209,9 @@ c_akhty = {
 }
 
 c_tabasaran = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 4 }
-	1150.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 4 }
+	1150.1.1 = { change_prosperity_level = 5 }
 
 	600.1.1 = {
 		holder = gayshakh
@@ -1290,9 +1290,9 @@ d_khunia = {
 }
 
 c_terki = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 1 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 1 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	691.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -1388,9 +1388,9 @@ d_djindan = {
 }
 
 c_tarki = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 9 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 9 }
 
 	691.1.1 = {
 		government = nomad_government
@@ -1519,9 +1519,9 @@ c_sambalut = {
 }
 
 c_balanjar = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 2 }
-	1178.1.1 = { change_development_level = 1 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 2 }
+	1178.1.1 = { change_prosperity_level = 1 }
 
 	691.1.1 = {
 		liege = e_caspian-pontic_steppe

@@ -36,7 +36,7 @@ goalpara = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		monthly_county_control_growth_factor = 0.01
 	}
 
@@ -61,7 +61,7 @@ manikuta = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -87,7 +87,7 @@ srihatta = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		county_opinion_add = 1
 	}
 
@@ -113,7 +113,7 @@ tripura = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		epidemic_resistance = 1
 	}
 
@@ -138,7 +138,7 @@ unakoti = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 
@@ -201,7 +201,7 @@ homalin = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		county_opinion_add = 1
 	}
 
@@ -339,7 +339,7 @@ ha_long = {
 
 	county_holder_character_modifier = {
 		name = holy_site_ha_long_effect_name
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 		diplomacy_per_piety_level = 1
 	}
 }
@@ -363,7 +363,7 @@ bombalai = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		hills_development_growth_factor = 0.01
+		hills_prosperity_growth_factor = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -389,7 +389,7 @@ kapuas = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		county_opinion_add = 1
 	}
 
@@ -416,7 +416,7 @@ kinabalu = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_speed = -0.01
-		jungle_development_growth_factor = 0.01
+		jungle_prosperity_growth_factor = 0.01
 	}
 
 	faith_character_modifier = {
@@ -483,7 +483,7 @@ ngaju = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		jungle_development_growth_factor = 0.01
+		jungle_prosperity_growth_factor = 0.01
 		levy_size = 0.02
 	}
 
@@ -633,7 +633,7 @@ kollam = {
 
 # 	county_holder_character_modifier = {
 # 		name = holy_site_rome_effect_name
-# 		development_growth_factor = 0.1
+# 		prosperity_growth_factor = 0.1
 # 		stewardship = 1
 # 	}
 # }
@@ -660,7 +660,7 @@ thel_kopi_ghat = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		epidemic_travel_danger = -1
 	}
 
@@ -685,7 +685,7 @@ kachargadh_caves = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 
@@ -712,7 +712,7 @@ jangubai_cave_temple = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 		epidemic_resistance = 1
 	}
@@ -760,7 +760,7 @@ iraya = {
 
 	county_holder_character_modifier = {
 		name = holy_site_iraya_effect_name
-		hills_development_growth_factor = 0.15
+		hills_prosperity_growth_factor = 0.15
 		same_faith_opinion = 5
 	}
 }
@@ -820,7 +820,7 @@ pulag = {
 
 	county_holder_character_modifier = {
 		name = holy_site_pulag_effect_name
-		mountains_development_growth_factor = 0.2
+		mountains_prosperity_growth_factor = 0.2
 		mountains_advantage = 5
 	}
 }
@@ -846,7 +846,7 @@ goa_keramat = {
 
 	county_holder_character_modifier = {
 		name = holy_site_goa_keramat_effect_name
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 		different_faith_opinion = 10
 	}
 }
@@ -964,7 +964,7 @@ toba = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		epidemic_resistance = 1
 	}
 
@@ -994,7 +994,7 @@ kerinci = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 
@@ -1020,7 +1020,7 @@ krakatoa = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		jungle_development_growth_factor = 0.01
+		jungle_prosperity_growth_factor = 0.01
 		garrison_size = 0.02
 	}
 
@@ -1049,7 +1049,7 @@ bahnar = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		travel_danger = -1
 	}
 
@@ -1073,7 +1073,7 @@ mnong = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		county_opinion_add = 1
 	}
 
@@ -1096,7 +1096,7 @@ stieng = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		monthly_county_control_growth_factor = 0.01
 	}
 
@@ -1119,7 +1119,7 @@ cappadocia = {
 
 	county_holder_character_modifier = {
 		learning = 1
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 
 	county_modifier_scaled = {
@@ -1135,7 +1135,7 @@ cappadocia = {
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.01
 		monthly_income_mult = 0.005
 	}
 }

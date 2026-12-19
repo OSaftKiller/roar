@@ -1359,8 +1359,8 @@ sea_gargar_2 = {
 sea_gargar_3 = {
 	history_override_priority = 1000
 	# brother of Gosdantin of Gargar, mentioned in chronicles ; ruler of Marash and father of Ardai
-	name = "Thoros"
-	#AKA: Taphnuz/Taftoc/Tabtoug/Dawt'ouk
+	name = "Tatoul"
+	#AKA: Thoros/Taphnuz/Taftoc/Tabtoug/Dawt'ouk
 	dynasty = armenian_gargar
 	martial = 6
 	diplomacy = 7
@@ -1377,11 +1377,11 @@ sea_gargar_3 = {
 	1060.1.1 = {
 		birth = yes
 	}
-	1086.1.1 = {
+	1087.1.1 = {
 		dynasty_house = house_marash
 	}
 	# failed ploy of Vasil-Dgha and suppression of Armenian lords by Baldwin II of Edessa
-	# 1117 - failed to pay full dowry and thus marriage between Ardai and Baldwin I was broken
+	# failed to pay full dowry and thus marriage between Ardai and Baldwin I was broken
 	# had to flee to Constantinople after forces of Edessa drove him from his domain
 	# part of anit-Crusader faction advocating that the Byzantine Empire reassert its traditional hold on Armenian territories
 	1128.1.1 = {

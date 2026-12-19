@@ -1,8 +1,9 @@
 k_white_rus = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 8 }
 }
+
 
 c_grodno = {
 	#rulers of Grodno or Novgorodok
@@ -101,9 +102,7 @@ c_grodno = {
 	1316.1.2 = {
 		holder = 473508
 	}
-
 }
-
 
 c_volkovysk = {
 	###Pre-Kievan Rus'
@@ -289,9 +288,7 @@ c_volkovysk = {
 	1325.1.2 = {
 		holder = 472100
 	}
-
 }
-
 
 c_novogrudok = {
 	###Pre-Kievan Rus'
@@ -483,14 +480,12 @@ c_novogrudok = {
 	1325.1.2 = {
 		holder = 472100
 	}
-
 }
 
-
 c_pinsk = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	#Pre Kievan Rus' / Dregovichi tribes
 	856.3.20 = {
@@ -524,7 +519,6 @@ c_pinsk = {
 		holder = 125033 # Yaroslav Yurievich, Prince of Pinsk
 	}
 }
-
 
 c_slutsk = {
 	#Pre Kievan Rus' / Dregovichi tribes
@@ -560,7 +554,6 @@ c_slutsk = {
 	}
 }
 
-
 c_kletsk = {
 	#Pre Kievan Rus' / Dregovichi tribes
 	856.3.20 = {
@@ -594,7 +587,6 @@ c_kletsk = {
 		holder = 222540 # Ivan Yurievich, Prince of Turov
 	}
 }
-
 
 c_babruysk = {
 	###Pre Kievan Res
@@ -681,11 +673,10 @@ d_minsk = {
 	}
 }
 
-
 c_minsk = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	###Pre-Kievan Rus
 	825.12.3 = {
@@ -750,7 +741,6 @@ c_minsk = {
 		holder = 222790	#Vladimir Volodarovich
 	}
 }
-
 
 c_orsha = {
 	###Pre-Kievan Rus
@@ -883,14 +873,12 @@ d_polotsk = {
 	1185.1.2 = {
 		holder = 222550		#Vladimir Vseslavich
 	}
-
 }
 
-
 c_polotsk = {
-	867.1.1 = { change_development_level = 2 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 2 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	###Pre-Kievan Rus
 	863.1.1 = {
@@ -967,7 +955,6 @@ c_polotsk = {
 		holder = 222550		#Vladimir Vseslavich
 	}
 }
-
 
 c_lukoml = {
 	###Pre-Kievan Rus
@@ -1048,7 +1035,6 @@ c_lukoml = {
 		holder = 222550		#Vladimir Vseslavich
 	}
 }
-
 
 c_vitebsk = {
 	###Pre-Kievan Rus
@@ -1192,9 +1178,8 @@ d_smolensk = {
 	}
 }
 
-
 c_smolensk = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	###Pre-Kievan Rus
 	833.8.11 = {
@@ -1293,11 +1278,10 @@ c_smolensk = {
 	}
 }
 
-
 c_gnezdovo = {
-	867.1.1 = { change_development_level = 3 }
-	1066.1.1 = { change_development_level = 5 }
-	1178.1.1 = { change_development_level = 6 }
+	867.1.1 = { change_prosperity_level = 3 }
+	1066.1.1 = { change_prosperity_level = 5 }
+	1178.1.1 = { change_prosperity_level = 6 }
 	
 	###Pre-Kievan Rus
 	833.8.11 = {
@@ -1399,7 +1383,6 @@ c_gnezdovo = {
 		holder = 222570	#David Rostislavich
 	}
 }
-
 
 c_roslavl = {
 	###Pre Kievan Res
@@ -1505,7 +1488,6 @@ c_roslavl = {
 	}
 }
 
-
 c_mozhaysk = {
 	#Pre-Kievan Rus
 	867.1.1 = {
@@ -1604,7 +1586,6 @@ c_mozhaysk = {
 	}
 }
 
-
 c_toropets = {
 	###Pre-Kievan Rus
 	833.8.11 = {
@@ -1678,4 +1659,3 @@ c_toropets = {
 		holder = 222589	#Mstislav Mstislavich the Bold/Daring
 	}
 }
-

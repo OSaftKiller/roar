@@ -31,8 +31,8 @@ RICE_tarim_basin_mogao_caves = {
 	}
 	
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.25
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.25
 	}
 		
 	ai_value = {
@@ -76,8 +76,8 @@ RICE_tarim_basin_bezeklik_caves = {
 	}
 	
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.25
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.25
 	}
 	
 	ai_value = {
@@ -121,8 +121,8 @@ RICE_tarim_basin_kizil_caves = {
 	}
 	
 	county_modifier = {
-		development_growth = 0.1
-		development_growth_factor = 0.25
+		prosperity_growth = 0.1
+		prosperity_growth_factor = 0.25
 	}
 	
 	ai_value = {
@@ -171,7 +171,7 @@ RICE_tarim_basin_khotan_jade_deposits_01 = {
 	}
 	county_modifier = {
 		tax_mult = 0.05
-		development_growth_factor = 0.05
+		prosperity_growth_factor = 0.05
 	}
 	
 	next_building = RICE_tarim_basin_khotan_jade_deposits_02
@@ -221,7 +221,7 @@ RICE_tarim_basin_khotan_jade_deposits_02 = {
 		monthly_income = silver_mine_building_tax_tier_2
 	}
 	county_modifier = {
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		tax_mult = 0.1
 	}
 	
@@ -274,7 +274,7 @@ RICE_tarim_basin_khotan_jade_deposits_03 = {
 	}
 	county_modifier = {
 		tax_mult = 0.15
-		development_growth_factor = 0.15
+		prosperity_growth_factor = 0.15
 	}
 	
 	next_building = RICE_tarim_basin_khotan_jade_deposits_04
@@ -326,7 +326,7 @@ RICE_tarim_basin_khotan_jade_deposits_04 = {
 	}
 	county_modifier = {
 		tax_mult = 0.2
-		development_growth_factor = 0.2
+		prosperity_growth_factor = 0.2
 	}
 	
 	province_culture_modifier = {
@@ -382,8 +382,8 @@ RICE_tarim_basin_dafo_temple = {
 	}
 	county_modifier = {
 		tax_mult = 0.1
-		development_growth_factor = 0.1
-		development_growth = 0.1
+		prosperity_growth_factor = 0.1
+		prosperity_growth = 0.1
 	}
 	
 	ai_value = {

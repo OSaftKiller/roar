@@ -1,8 +1,8 @@
 ﻿
 k_oghuz_il = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	600.1.1 = {
 		holder = yabgus_1
@@ -60,6 +60,7 @@ k_oghuz_il = {
 		holder = 0
 	}
 }
+
 
 d_transcaspiana = {
 	936.1.1 = {
@@ -183,7 +184,6 @@ c_buzachi = {
 		liege = e_golden_horde
 	}
 }
-
 
 c_garabogazkol = {
 	762.1.1 = {
@@ -336,7 +336,6 @@ c_oglamych = {
 	}
 }
 
-
 c_qaraustyurt = {
 	762.1.1 = {
 		#holder = 188826
@@ -383,7 +382,6 @@ c_qaraustyurt = {
 	1227.12.2 = {
 		liege = e_golden_horde
 	}
-
 }
 
 c_qyzylustyurt = {
@@ -434,8 +432,8 @@ c_qyzylustyurt = {
 	1227.12.2 = {
 		liege = e_golden_horde
 	}
-
 }
+
 
 d_jemba = {
 	1178.1.1 = {
@@ -444,7 +442,6 @@ d_jemba = {
 		government = nomad_government
 	}
 }
-
 
 c_qoshagyl = {
 	762.1.1 = {
@@ -457,9 +454,7 @@ c_qoshagyl = {
 	850.1.1 = {
 		holder = fictional_turkish_9	#fic to have more chars and avoid domain overlimit
 	}
-	936.1.1 = {
-		holder = 261028
-	}
+	#
 	#1050 - Desht-i-Kipchak / Cumania
 	1060.1.1 = {
 		holder = fictional_turkish_15	#fic to have more chars and avoid domain overlimit
@@ -493,9 +488,7 @@ c_qoshagyl = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_tengiz = {
 	762.1.1 = {
@@ -508,9 +501,7 @@ c_tengiz = {
 	850.1.1 = {
 		holder = fictional_turkish_9	#fic to have more chars and avoid domain overlimit
 	}
-	936.1.1 = {
-		holder = 261028
-	}
+	#
 	#1050 - Desht-i-Kipchak / Cumania
 	1060.1.1 = {
 		holder = fictional_turkish_28	#fictional herder
@@ -546,9 +537,7 @@ c_tengiz = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_akkityk = {
 	762.1.1 = {
@@ -562,9 +551,7 @@ c_akkityk = {
 		holder = fictional_turkish_8	#fic to have more chars and avoid domain overlimit
 		government = herder_government
 	}
-	936.1.1 = {
-		holder = 261028
-	}
+	#
 	#1050 - Desht-i-Kipchak / Cumania
 	1060.1.1 = {
 		holder = fictional_turkish_27	#fictional herder
@@ -600,9 +587,7 @@ c_akkityk = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_namastau = {
 	762.1.1 = {
@@ -615,9 +600,7 @@ c_namastau = {
 	850.1.1 = {
 		holder = fictional_turkish_7	#fic to have more chars and avoid domain overlimit
 	}
-	936.1.1 = {
-		holder = 261028
-	}
+	#
 	#1050 - Desht-i-Kipchak / Cumania
 	1063.1.1 = {
 		holder = fictional_turkish_17	#fic to have more chars and avoid domain overlimit
@@ -653,9 +636,7 @@ c_namastau = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_kos-buwak = {
 	762.1.1 = {
@@ -707,9 +688,7 @@ c_kos-buwak = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_churuk = {
 	762.1.1 = {
@@ -760,7 +739,6 @@ c_churuk = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
 
 
@@ -833,9 +811,7 @@ c_yangikent = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_raimskoe = {
 	762.1.1 = {
@@ -898,9 +874,7 @@ c_raimskoe = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_kara-mugai = {
 	762.1.1 = {
@@ -967,9 +941,7 @@ c_kara-mugai = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_ak-dzulpas = {
 	762.1.1 = {
@@ -1017,9 +989,7 @@ c_ak-dzulpas = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_aralkizil = {
 	762.1.1 = {
@@ -1067,13 +1037,13 @@ c_aralkizil = {
 	}
 }
 
+
 d_barsuki = {
 	1178.1.1 = {
 		holder = roa_kipchak03
 		government = nomad_government
 	}
 }
-
 
 c_terekli = {
 	762.1.1 = {
@@ -1126,9 +1096,7 @@ c_terekli = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_airyuk = {
 	762.1.1 = {
@@ -1181,9 +1149,7 @@ c_airyuk = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_barsuki = {
 	762.1.1 = {
@@ -1232,9 +1198,7 @@ c_barsuki = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_jamantau = {
 	762.1.1 = {
@@ -1287,9 +1251,7 @@ c_jamantau = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_aral_karakum = {
 	762.1.1 = {
@@ -1347,9 +1309,7 @@ c_aral_karakum = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-
 
 c_chalkar = {
 	762.1.1 = {
@@ -1406,6 +1366,4 @@ c_chalkar = {
 	1300.1.1 = {
 		holder = 93102
 	}
-
 }
-

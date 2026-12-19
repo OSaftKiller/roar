@@ -430,6 +430,87 @@ abu_ishaq_convert = {
 	}
 }
 
+## Rulers of Batihah, The Great Swamp - political unit in Iraq that existed between 10th-11th century
+# taken from ASDAC for rework - would make for fun characters if startdate ever becomes playable
+# Imran, bandit king of The Marsh
+sea_batihah_01 = {
+	name="Imran" # historical
+	dynasty = 1062611
+	rite = hanafi
+	culture=bedouin
+	trait=education_martial_3
+	trait=peasant_leader
+	trait=rough_terrain_expert
+	trait=flexible_leader
+	trait=brave
+	trait=gregarious
+	trait=greedy
+	915.1.1={
+		birth=yes # maybe
+	}
+	936.8.7 = { # outlaws and other assorted riffraff to bolster realm power
+		add_gold=200
+		add_prestige = 300
+		add_prestige_experience = 300
+		set_primary_title_to = title:c_ahvaz
+		effect = {
+			spawn_army = {
+				name = event_troop_default_name
+				levies = 400
+				men_at_arms = {
+					type = light_footmen
+					stacks = 3
+				}
+				men_at_arms = {
+					type = pikemen_unit
+					stacks = 1
+				}
+				men_at_arms = {
+					type = bowmen
+					stacks = 2
+				}
+				location = province:6014
+				origin = province:6014
+			}
+		}
+	}
+	979.1.1={
+		death=yes # maybe
+	}
+}
+
+sea_batihah_02 = {
+	name="Hasan" # historical
+	dynasty = 1062611
+	rite = hanafi
+	culture=bedouin
+	trait=education_martial_2
+	trait=physique_good_2
+	father=sea_batihah_01
+	935.1.1={
+		birth=yes # maybe
+	}
+	981.1.1={
+		death=yes # maybe
+	}
+}
+
+sea_batihah_03 = {
+	name="Muhammad" # historical
+	dynasty = 1062611
+	rite = hanafi
+	culture=bedouin
+	father=sea_batihah_01
+	936.1.1={
+		birth=yes # maybe
+	}
+	984.1.1={
+		death=yes # yes
+	}
+}
+
+
+#### PLACEHOLDERS ####
 # Khwarezm placeholders
 sea_khwarezm_01 = {
 	name = "Avyaman"

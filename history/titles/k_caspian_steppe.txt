@@ -1,7 +1,7 @@
 ﻿k_caspian_steppe = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
-	1178.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
+	1178.1.1 = { change_prosperity_level = 0 }
 
 	#837.1.1 = {
 	#	holder = 180262	#Sokal Andjogli
@@ -53,10 +53,10 @@ d_itil = {
 }
 
 c_itil = {
-	867.1.1 = { change_development_level = 5 }
-	1066.1.1 = { change_development_level = 13 }
-	1178.1.1 = { change_development_level = 25 }
-	1337.1.1 = { change_development_level = 50 }
+	867.1.1 = { change_prosperity_level = 5 }
+	1066.1.1 = { change_prosperity_level = 13 }
+	1178.1.1 = { change_prosperity_level = 25 }
+	1337.1.1 = { change_prosperity_level = 50 }
 
 	691.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -278,8 +278,8 @@ d_khazaria = {
 }
 
 c_astrakhan = {
-	867.1.1 = { change_development_level = 9 }
-	1066.1.1 = { change_development_level = 2 }
+	867.1.1 = { change_prosperity_level = 9 }
+	1066.1.1 = { change_prosperity_level = 2 }
 
 	691.1.1 = {
 		liege = e_caspian-pontic_steppe
@@ -562,8 +562,8 @@ c_amtya-nur = {
 
 
 d_ouzoy = {
-	867.1.1 = { change_development_level = 0 }
-	1066.1.1 = { change_development_level = 0 }
+	867.1.1 = { change_prosperity_level = 0 }
+	1066.1.1 = { change_prosperity_level = 0 }
 
 	850.1.1 = {
 		holder = sea_chowdur_0

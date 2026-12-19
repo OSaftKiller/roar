@@ -1,7 +1,7 @@
 ﻿k_xia = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	#Li Jiqian rebels against Song, foundations of Western Xia (Minyak) 982-1227
 	1038.1.1 = {
@@ -63,9 +63,9 @@
 }
 
 d_shuofang = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 16 }
 	
 	867.1.1 = {
 		holder = han_3269
@@ -334,9 +334,9 @@ c_xingqing_shuofang = {
 	}
 }
 c_weizhou_shuofang = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
 	
 	867.1.1 = {
 		holder=206630
@@ -426,9 +426,9 @@ c_weizhou_shuofang = {
 	}
 }
 c_tengger = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = han_3269
@@ -602,9 +602,9 @@ c_xiongzhou = {
 	}
 }
 c_huizhou = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = han_3269
@@ -1696,9 +1696,9 @@ c_mazongshan = {
 }
 
 d_xinan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = li_674E_zhuye_1
@@ -1717,7 +1717,7 @@ d_xinan = {
 	}
 }
 c_fuzhou = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = li_674E_zhuye_1
@@ -1775,9 +1775,9 @@ c_linzhou_shaan = {
 }
 
 d_xiasui = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 14 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 14 }
 	
 	867.1.1 = {
 		holder = han_2591

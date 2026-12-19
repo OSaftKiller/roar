@@ -472,9 +472,9 @@ e_minister_of_works = { # requires give_council_position = minister_works in cha
 }
 
 k_hedong = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_50000
@@ -494,9 +494,9 @@ k_hedong = {
 }
 
 k_jiangxi = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2796
@@ -516,9 +516,9 @@ k_jiangxi = {
 }
 
 k_shannan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2486
@@ -538,9 +538,9 @@ k_shannan = {
 }
 
 k_hunan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2527
@@ -560,9 +560,9 @@ k_hunan = {
 }
 
 k_xichuan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2485
@@ -582,9 +582,9 @@ k_xichuan = {
 }
 
 k_xingyuan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3015
@@ -604,9 +604,9 @@ k_xingyuan = {
 }
 
 k_dongchuan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3079
@@ -626,9 +626,9 @@ k_dongchuan = {
 }
 
 k_kuizhou = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_3206
@@ -648,15 +648,15 @@ k_kuizhou = {
 }
 
 k_qianzhong = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 }
 
 k_lingnan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2821
@@ -676,9 +676,9 @@ k_lingnan = {
 }
 
 k_lingxi = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2916
@@ -698,9 +698,9 @@ k_lingxi = {
 }
 
 k_daibei = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	867.1.1 = {
 		holder = li_674E_zhuye_1
@@ -720,9 +720,9 @@ k_daibei = {
 }
 
 k_jiangdong = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2766
@@ -742,9 +742,9 @@ k_jiangdong = {
 }
 
 k_liangzhe = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3185
@@ -764,9 +764,9 @@ k_liangzhe = {
 }
 
 k_fujian = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2090
@@ -786,9 +786,9 @@ k_fujian = {
 }
 
 k_huainan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2329
@@ -808,9 +808,9 @@ k_huainan = {
 }
 
 k_qingxu = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2589
@@ -830,9 +830,9 @@ k_qingxu = {
 }
 
 k_hebei = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = he_4F55_30_1
@@ -852,9 +852,9 @@ k_hebei = {
 }
 
 k_guannei = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2485
@@ -874,9 +874,9 @@ k_guannei = {
 }
 
 k_raole = {
-	867.1.1 = { change_development_level = 4 }
-	1066.1.1 = { change_development_level = 6 }
-	1178.1.1 = { change_development_level = 8 }
+	867.1.1 = { change_prosperity_level = 4 }
+	1066.1.1 = { change_prosperity_level = 6 }
+	1178.1.1 = { change_prosperity_level = 8 }
 
 	1066.1.1 = {
 		holder = nn_yelu_liang
@@ -891,9 +891,9 @@ k_raole = {
 }
 
 k_youji = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2309
@@ -912,9 +912,9 @@ k_youji = {
 }
 
 k_henan = {
-	867.1.1 = { change_development_level = 8 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 8 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2981
@@ -954,8 +954,8 @@ d_dongji = {
 }
 
 c_henan = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_2981
@@ -974,8 +974,8 @@ c_henan = {
 }
 
 c_ruzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2865
@@ -1014,8 +1014,8 @@ d_biansong = {
 }
 
 c_bianzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_3270
@@ -1035,8 +1035,8 @@ c_bianzhou = {
 }
 
 c_songzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_3270
@@ -1056,8 +1056,8 @@ c_songzhou = {
 }
 
 c_shanzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3031
@@ -1077,8 +1077,8 @@ c_shanzhou = {
 }
 
 c_bozhou = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2864
@@ -1098,7 +1098,7 @@ c_bozhou = {
 }
 
 c_yingzhou = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_2860
@@ -1136,8 +1136,8 @@ d_shanguo = {
 }
 
 c_shanzhou_2 = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2858
@@ -1156,8 +1156,8 @@ c_shanzhou_2 = {
 }
 
 c_guozhou = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3460
@@ -1195,9 +1195,9 @@ d_zhenghua = {
 }
 
 c_huazhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3040
@@ -1215,8 +1215,8 @@ c_huazhou = {
 }
 
 c_zhengzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_3040
@@ -1254,8 +1254,8 @@ d_chenxu = {
 }
 
 c_yingchuan = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_2544
@@ -1275,8 +1275,8 @@ c_yingchuan = {
 }
 
 c_huaining = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_2544
@@ -1297,8 +1297,8 @@ c_huaining = {
 }
 
 c_caizhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2544
@@ -1351,9 +1351,9 @@ d_ziqing = {
 }
 
 c_qingzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2589
@@ -1371,9 +1371,9 @@ c_qingzhou = {
 }
 
 c_zichuan = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2897
@@ -1394,7 +1394,7 @@ c_zichuan = {
 }
 
 c_weizhou_4 = {
-	867.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = han_2945
@@ -1415,7 +1415,7 @@ c_weizhou_4 = {
 }
 
 c_dengzhou = {
-	1066.1.1 = { change_development_level = 10 }
+	1066.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_2934
@@ -1436,7 +1436,7 @@ c_dengzhou = {
 }
 
 c_laizhou = {
-	1066.1.1 = { change_development_level = 10 }
+	1066.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_2991
@@ -1476,8 +1476,8 @@ d_yanhai = {
 }
 
 c_yanzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2569
@@ -1497,7 +1497,7 @@ c_yanzhou = {
 }
 
 c_langya = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_2541
@@ -1518,7 +1518,7 @@ c_langya = {
 }
 
 c_mizhou = {
-	867.1.1 = { change_development_level = 12 }
+	867.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = han_2986
@@ -1576,8 +1576,8 @@ d_xusi = {
 }
 
 c_xuzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2528
@@ -1614,8 +1614,8 @@ c_huaiyang = {
 }
 
 c_suzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2528
@@ -1671,9 +1671,9 @@ d_yuncao = {
 }
 
 c_yunzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2569
@@ -1692,9 +1692,9 @@ c_yunzhou = {
 }
 
 c_qizhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2569
@@ -1714,9 +1714,9 @@ c_qizhou = {
 }
 
 c_puzhou_2 = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2995
@@ -1736,8 +1736,8 @@ c_puzhou_2 = {
 }
 
 c_caozhou = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 25 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 25 }
 
 	867.1.1 = {
 		holder = han_3054
@@ -1775,9 +1775,9 @@ d_weibo = {
 }
 
 c_weizhou = {
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = he_4F55_30_1
@@ -1797,9 +1797,9 @@ c_weizhou = {
 }
 
 c_bozhou_1 = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3036
@@ -1819,9 +1819,9 @@ c_bozhou_1 = {
 }
 
 c_beizhou = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3085
@@ -1859,8 +1859,8 @@ d_xingming = {
 }
 
 c_xingzhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3117
@@ -1879,8 +1879,8 @@ c_xingzhou = {
 }
 
 c_mingzhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3117
@@ -1901,8 +1901,8 @@ c_mingzhou = {
 }
 
 c_xiangzhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3080
@@ -1940,8 +1940,8 @@ d_chengde = {
 }
 
 c_zhenzhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3843
@@ -1960,8 +1960,8 @@ c_zhenzhou = {
 }
 
 c_zhaozhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3843
@@ -1981,9 +1981,9 @@ c_zhaozhou = {
 }
 
 c_jizhou = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3072
@@ -2004,8 +2004,8 @@ c_jizhou = {
 }
 
 c_shenzhou_1 = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3843
@@ -2044,9 +2044,9 @@ d_yideng = {
 }
 
 c_dingzhou = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2609
@@ -2066,8 +2066,8 @@ c_dingzhou = {
 }
 
 c_yizhou_1 = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2609
@@ -2107,7 +2107,7 @@ d_cangjing = {
 }
 
 c_cangzhou = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2629
@@ -2126,9 +2126,9 @@ c_cangzhou = {
 }
 
 c_dezhou = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2629
@@ -2148,8 +2148,8 @@ c_dezhou = {
 }
 
 c_dizhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2629
@@ -2188,7 +2188,7 @@ d_heyang = {
 }
 
 c_huaizhou = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2684
@@ -2207,8 +2207,8 @@ c_huaizhou = {
 }
 
 c_weizhou_1 = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2684
@@ -2247,7 +2247,7 @@ d_hedong = {
 }
 
 c_taiyuan = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_50000
@@ -2322,7 +2322,7 @@ c_shizhou = {
 }
 
 c_fenzhou = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3184
@@ -2415,8 +2415,8 @@ d_hezhong = {
 }
 
 c_hezhong = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2711
@@ -2650,9 +2650,9 @@ d_yingmo = {
 }
 
 c_hejian = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2621
@@ -2672,9 +2672,9 @@ c_hejian = {
 }
 
 c_mozhou = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2621
@@ -2763,8 +2763,8 @@ d_youzhou = {
 }
 
 c_jizhou_1 = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3316
@@ -2785,8 +2785,8 @@ c_jizhou_1 = {
 }
 
 c_youzhou = {
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2309
@@ -2804,8 +2804,8 @@ c_youzhou = {
 }
 
 c_zhuozhou = {
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3383
@@ -2826,8 +2826,8 @@ c_zhuozhou = {
 }
 
 c_tanzhou_2 = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2286
@@ -2946,8 +2946,8 @@ d_yongxing = {
 }
 
 c_jingzhao = {
-	867.1.1 = { change_development_level = 30 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 30 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3641
@@ -2965,8 +2965,8 @@ c_jingzhao = {
 }
 
 c_huayin = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3426
@@ -2987,8 +2987,8 @@ c_huayin = {
 }
 
 c_tongzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2425
@@ -3008,8 +3008,8 @@ c_tongzhou = {
 }
 
 c_yaozhou = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2461
@@ -3047,8 +3047,8 @@ d_fengxiang = {
 }
 
 c_fengxiang = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2775
@@ -3159,8 +3159,8 @@ d_binning = {
 }
 
 c_binzhou = {
-	867.1.1 = { change_development_level = 20 }
-	1066.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2815
@@ -3306,7 +3306,7 @@ c_danzhou = {
 }
 
 c_fangzhou = {
-	867.1.1 = { change_development_level = 16 }
+	867.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_2534
@@ -3620,9 +3620,9 @@ d_jiangdong = {
 }
 
 c_jiangning = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2766
@@ -3642,9 +3642,9 @@ c_jiangning = {
 }
 
 c_runzhou = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2737
@@ -3664,9 +3664,9 @@ c_runzhou = {
 }
 
 c_changzhou = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2769
@@ -3686,9 +3686,9 @@ c_changzhou = {
 }
 
 c_suzhou_2 = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2756
@@ -3726,9 +3726,9 @@ d_xuanshe = {
 }
 
 c_xuanzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_3081
@@ -3748,9 +3748,9 @@ c_xuanzhou = {
 }
 
 c_chizhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2750
@@ -3770,7 +3770,7 @@ c_chizhou = {
 }
 
 c_shezhou = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3081
@@ -3790,9 +3790,9 @@ c_shezhou = {
 }
 
 c_guangde = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_3081
@@ -3828,9 +3828,9 @@ d_zhexi = {
 }
 
 c_hangzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 60 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 60 }
 
 	867.1.1 = {
 		holder = han_3185
@@ -3848,9 +3848,9 @@ c_hangzhou = {
 }
 
 c_xiuzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2747
@@ -3870,9 +3870,9 @@ c_xiuzhou = {
 }
 
 c_huzhou = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 20 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 20 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2801
@@ -3892,7 +3892,7 @@ c_huzhou = {
 }
 
 c_muzhou = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2824
@@ -3930,8 +3930,8 @@ d_zhedong = {
 }
 
 c_yuezhou = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3074
@@ -3951,8 +3951,8 @@ c_yuezhou = {
 }
 
 c_mingzhou_1 = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3074
@@ -3972,7 +3972,7 @@ c_mingzhou_1 = {
 }
 
 c_wuzhou = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3074
@@ -3992,8 +3992,8 @@ c_wuzhou = {
 }
 
 c_taizhou = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2822
@@ -4013,7 +4013,7 @@ c_taizhou = {
 }
 
 c_chuzhou = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2806
@@ -4033,7 +4033,7 @@ c_chuzhou = {
 }
 
 c_xin_an = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2885
@@ -4053,8 +4053,8 @@ c_xin_an = {
 }
 
 c_wenzhou_2 = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2869
@@ -4092,9 +4092,9 @@ d_weiwu = {
 }
 
 c_fuzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 40 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 40 }
 
 	867.1.1 = {
 		holder = han_2090
@@ -4114,7 +4114,7 @@ c_fuzhou_1 = {
 }
 
 c_funing = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2925
@@ -4152,7 +4152,7 @@ d_pinghai = {
 }
 
 c_quanzhou = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3060
@@ -4190,8 +4190,8 @@ c_zhangzhou = {
 }
 
 c_xinghua = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3060
@@ -4229,8 +4229,8 @@ d_jianning = {
 }
 
 c_jian_an = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3118
@@ -4250,8 +4250,8 @@ c_jian_an = {
 }
 
 c_nanjian = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3118
@@ -4271,7 +4271,7 @@ c_nanjian = {
 }
 
 c_shaowu = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3118
@@ -4327,7 +4327,7 @@ d_huainan = {
 }
 
 c_yangzhou = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2329
@@ -4347,7 +4347,7 @@ c_yangzhou = {
 }
 
 c_taizhou_1 = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2912
@@ -4367,7 +4367,7 @@ c_taizhou_1 = {
 }
 
 c_chuzhou_1 = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2909
@@ -4387,7 +4387,7 @@ c_chuzhou_1 = {
 }
 
 c_chuzhou_2 = {
-	1066.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = han_2902
@@ -4425,8 +4425,8 @@ d_huaixi = {
 }
 
 c_shouzhou = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3116
@@ -4446,7 +4446,7 @@ c_shouzhou = {
 }
 
 c_lujiang = {
-	1066.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = han_3116
@@ -4466,8 +4466,8 @@ c_lujiang = {
 }
 
 c_liyang = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2961
@@ -4487,7 +4487,7 @@ c_liyang = {
 }
 
 c_haozhou = {
-	1066.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = han_3116
@@ -4561,8 +4561,8 @@ d_jiangxi = {
 }
 
 c_hongzhou = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2796
@@ -4582,8 +4582,8 @@ c_hongzhou = {
 }
 
 c_yunzhou_2 = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3125
@@ -4603,8 +4603,8 @@ c_yunzhou_2 = {
 }
 
 c_yuanzhou = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2935
@@ -4624,7 +4624,7 @@ c_yuanzhou = {
 }
 
 c_fuzhou_2 = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3125
@@ -4644,8 +4644,8 @@ c_fuzhou_2 = {
 }
 
 c_jianchang = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2977
@@ -4665,8 +4665,8 @@ c_jianchang = {
 }
 
 c_jizhou_3 = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3030
@@ -4686,8 +4686,8 @@ c_jizhou_3 = {
 }
 
 c_linjiang = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3008
@@ -4725,8 +4725,8 @@ d_dingjiang = {
 }
 
 c_yunyang = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3191
@@ -4746,8 +4746,8 @@ c_yunyang = {
 }
 
 c_raozhou = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3003
@@ -4767,9 +4767,9 @@ c_raozhou = {
 }
 
 c_nankang = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3002
@@ -4789,8 +4789,8 @@ c_nankang = {
 }
 
 c_xinhzou = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2997
@@ -4828,7 +4828,7 @@ d_zhaoxin = {
 }
 
 c_qianzhou = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2469
@@ -4848,8 +4848,8 @@ c_qianzhou = {
 }
 
 c_nanan = {
-	1066.1.1 = { change_development_level = 14 }
-	1178.1.1 = { change_development_level = 24 }
+	1066.1.1 = { change_prosperity_level = 14 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2469
@@ -4869,7 +4869,7 @@ c_nanan = {
 }
 
 c_shaozhou_1 = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2469
@@ -4962,7 +4962,7 @@ c_fangzhou_1 = {
 }
 
 c_yingzhou_2 = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3043
@@ -5054,8 +5054,8 @@ d_jingnan = {
 }
 
 c_jiangling = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3228
@@ -5075,8 +5075,8 @@ c_jiangling = {
 }
 
 c_fuzhou_3 = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3228
@@ -5114,7 +5114,7 @@ c_xiazhou_1 = {
 }
 
 c_guizhou = {
-	1066.1.1 = { change_development_level = 12 }
+	1066.1.1 = { change_prosperity_level = 12 }
 
 	867.1.1 = {
 		holder = han_3068
@@ -5170,8 +5170,8 @@ d_eyue = {
 }
 
 c_ezhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 30 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3254
@@ -5191,8 +5191,8 @@ c_ezhou = {
 }
 
 c_hanyang = {
-	867.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3073
@@ -5212,7 +5212,7 @@ c_hanyang = {
 }
 
 c_anzhou = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3109
@@ -5232,9 +5232,9 @@ c_anzhou = {
 }
 
 c_yuezhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3254
@@ -5272,7 +5272,7 @@ c_huangzhou = {
 }
 
 c_qizhou_1 = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3122
@@ -5310,9 +5310,9 @@ d_hunan = {
 }
 
 c_tanzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2527
@@ -5332,9 +5332,9 @@ c_tanzhou = {
 }
 
 c_hengzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_3241
@@ -5354,7 +5354,7 @@ c_hengzhou = {
 }
 
 c_chenzhou_1 = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3121
@@ -5374,7 +5374,7 @@ c_chenzhou_1 = {
 }
 
 c_guiyang = {
-	1066.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = han_3164
@@ -5394,7 +5394,7 @@ c_guiyang = {
 }
 
 c_lianzhou = {
-	1066.1.1 = { change_development_level = 16 }
+	1066.1.1 = { change_prosperity_level = 16 }
 
 	867.1.1 = {
 		holder = han_3160
@@ -5432,7 +5432,7 @@ d_lingling = {
 }
 
 c_yongzhou = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2631
@@ -5452,7 +5452,7 @@ c_yongzhou = {
 }
 
 c_quanzhou_2 = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_3151
@@ -5472,7 +5472,7 @@ c_quanzhou_2 = {
 }
 
 c_shaozhou = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2631
@@ -5528,9 +5528,9 @@ d_xichuan = {
 }
 
 c_chengdu = {
-	867.1.1 = { change_development_level = 16 }
-	1066.1.1 = { change_development_level = 30 }
-	1178.1.1 = { change_development_level = 24 }
+	867.1.1 = { change_prosperity_level = 16 }
+	1066.1.1 = { change_prosperity_level = 30 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2485
@@ -5586,9 +5586,9 @@ c_hanzhou = {
 }
 
 c_jianyang = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3204
@@ -5608,9 +5608,9 @@ c_jianyang = {
 }
 
 c_lingzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3199
@@ -5702,9 +5702,9 @@ c_meizhou = {
 }
 
 c_jiazhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3226
@@ -5814,9 +5814,9 @@ c_yangzhou_1 = {
 }
 
 c_bizhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3258
@@ -5836,8 +5836,8 @@ c_bizhou = {
 }
 
 c_jizhou_2 = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3284
@@ -5875,8 +5875,8 @@ d_lilang = {
 }
 
 c_lizhou_2 = {
-	867.1.1 = { change_development_level = 10 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2680
@@ -5896,9 +5896,9 @@ c_lizhou_2 = {
 }
 
 c_langzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2680
@@ -5936,9 +5936,9 @@ c_wenzhou = {
 }
 
 c_guozhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3283
@@ -5958,9 +5958,9 @@ c_guozhou_1 = {
 }
 
 c_pengzhou_2 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3274
@@ -5998,9 +5998,9 @@ d_baqu = {
 }
 
 c_bazhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2668
@@ -6020,9 +6020,9 @@ c_bazhou = {
 }
 
 c_quzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3304
@@ -6042,9 +6042,9 @@ c_quzhou = {
 }
 
 c_tongzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2668
@@ -6064,9 +6064,9 @@ c_tongzhou_1 = {
 }
 
 c_kaizhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3294
@@ -6104,9 +6104,9 @@ d_dongchuan = {
 }
 
 c_tongchuan = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3079
@@ -6162,9 +6162,9 @@ c_longzhou = {
 }
 
 c_jianzhou_1 = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3360
@@ -6184,9 +6184,9 @@ c_jianzhou_1 = {
 }
 
 c_puzhou = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3355
@@ -6206,9 +6206,9 @@ c_puzhou = {
 }
 
 c_zizhou_2 = {
-	867.1.1 = { change_development_level = 14 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 14 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3347
@@ -6246,9 +6246,9 @@ d_wuxin = {
 }
 
 c_suining = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2654
@@ -6268,9 +6268,9 @@ c_suining = {
 }
 
 c_hezhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2654
@@ -6290,9 +6290,9 @@ c_hezhou_1 = {
 }
 
 c_changzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3388
@@ -6312,9 +6312,9 @@ c_changzhou_1 = {
 }
 
 c_yuzhou_2 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3386
@@ -6334,9 +6334,9 @@ c_yuzhou_2 = {
 }
 
 c_rongzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 25 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 25 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3378
@@ -6356,9 +6356,9 @@ c_rongzhou = {
 }
 
 c_luzhou_2 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3372
@@ -6378,8 +6378,8 @@ c_luzhou_2 = {
 }
 
 c_nanxi = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 20 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_3410
@@ -6417,9 +6417,9 @@ d_lingnan = {
 }
 
 c_guangzhou_1 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 30 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2821
@@ -6457,7 +6457,7 @@ c_duanzhou = {
 }
 
 c_yingde = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2821
@@ -6495,7 +6495,7 @@ c_kangzhou = {
 }
 
 c_xinzhou_1 = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_2821
@@ -6587,7 +6587,7 @@ d_huixun = {
 }
 
 c_huizhou_1 = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 
 	867.1.1 = {
 		holder = han_2748
@@ -6625,7 +6625,7 @@ c_xunzhou = {
 }
 
 c_chaozhou = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2748
@@ -6663,7 +6663,7 @@ c_meizhou_1 = {
 }
 
 c_dongguan = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2748
@@ -6881,7 +6881,7 @@ d_guiguan = {
 }
 
 c_guizhou_1 = {
-	1178.1.1 = { change_development_level = 30 }
+	1178.1.1 = { change_prosperity_level = 30 }
 
 	867.1.1 = {
 		holder = han_2916
@@ -7316,9 +7316,9 @@ c_shukunzhou = {
 
 ###Taiwan
 c_hoanya = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		government = wanua_government
@@ -7333,9 +7333,9 @@ c_hoanya = {
 }
 
 c_siraya = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		government = wanua_government
@@ -7350,9 +7350,9 @@ c_siraya = {
 }
 
 c_amis = {
-	867.1.1 = { change_development_level = 1 }
-	1066.1.1 = { change_development_level = 3 }
-	1178.1.1 = { change_development_level = 5 }
+	867.1.1 = { change_prosperity_level = 1 }
+	1066.1.1 = { change_prosperity_level = 3 }
+	1178.1.1 = { change_prosperity_level = 5 }
 
 	867.1.1 = {
 		government = wanua_government
@@ -7384,7 +7384,7 @@ c_woye = {
 	}
 }
 c_pinzhou = {
-	1178.1.1 = { change_development_level = 24 }
+	1178.1.1 = { change_prosperity_level = 24 }
 
 	867.1.1 = {
 		holder = han_2309
@@ -7423,7 +7423,7 @@ c_guizhou_2 = {
 
 }
 c_liyang_2 = {
-	1066.1.1 = { change_development_level = 14 }
+	1066.1.1 = { change_prosperity_level = 14 }
 
 	867.1.1 = {
 		holder = han_3116
@@ -7442,7 +7442,7 @@ c_liyang_2 = {
 	}
 }
 c_ningduzhou = {
-	1178.1.1 = { change_development_level = 20 }
+	1178.1.1 = { change_prosperity_level = 20 }
 	
 	867.1.1 = {
 		holder = han_2889
@@ -7498,7 +7498,7 @@ d_xinan = {
 }
 
 c_fuzhou = {
-	867.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = li_674E_zhuye_1

@@ -1,7 +1,7 @@
 ﻿k_kuizhou = {
-	867.1.1 = { change_development_level = 6 }
-	1066.1.1 = { change_development_level = 8 }
-	1178.1.1 = { change_development_level = 10 }
+	867.1.1 = { change_prosperity_level = 6 }
+	1066.1.1 = { change_prosperity_level = 8 }
+	1178.1.1 = {  = 10 }
 
 	867.1.1 = {
 		holder = han_3206
@@ -39,9 +39,9 @@ d_kuizhong = {
 }
 
 c_kuizhou = {
-	867.1.1 = { change_development_level = 10 }
-	1066.1.1 = { change_development_level = 12 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 10 }
+	1066.1.1 = { change_prosperity_level = 12 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	867.1.1 = {
 		holder = han_3206
@@ -61,9 +61,9 @@ c_kuizhou = {
 }
 
 c_zhongzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	867.1.1 = {
 		holder = han_3323
@@ -83,9 +83,9 @@ c_zhongzhou = {
 }
 
 c_wanzhou = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	867.1.1 = {
 		holder = han_3206
@@ -105,9 +105,9 @@ c_wanzhou = {
 }
 
 c_fuzhou_4 = {
-	867.1.1 = { change_development_level = 12 }
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	867.1.1 = { change_prosperity_level = 12 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	867.1.1 = {
 		holder = han_3322
@@ -198,8 +198,8 @@ c_zhenxi = {
 }
 
 c_nanzhou = {
-	1066.1.1 = { change_development_level = 16 }
-	1178.1.1 = { change_development_level = 18 }
+	1066.1.1 = { change_prosperity_level = 16 }
+	1178.1.1 = { change_prosperity_level = 18 }
 
 	867.1.1 = {
 		holder = tribal_nanzhou

@@ -124,7 +124,7 @@ random_realm_county = {
 This compresses dozens of lines into just a couple effect calls.
 
 ### Expulsion
-With all that explained, `expel_county_faith_minority_effect` and `expel_county_culture_minority_effect` become quite simple. It just takes `COUNTY`, the county that the minority is being expelled from, `FAITH`/`CULTURE`, the minority to be expelled, and `CHARACTER`, the character actually doing the expulsion, who receives some cash and tyranny based on the development of the county. Then it automatically finds an appropriate migration target and performs a migration, all in one go!
+With all that explained, `expel_county_faith_minority_effect` and `expel_county_culture_minority_effect` become quite simple. It just takes `COUNTY`, the county that the minority is being expelled from, `FAITH`/`CULTURE`, the minority to be expelled, and `CHARACTER`, the character actually doing the expulsion, who receives some cash and tyranny based on the prosperity of the county. Then it automatically finds an appropriate migration target and performs a migration, all in one go!
 
 ### Region-to-Region Migration
 This is a quick, easy way to simulate a directed, targeted migration between two geographical regions, a `SOURCE_REGION` and a `TARGET_REGION`. Just one quick call:

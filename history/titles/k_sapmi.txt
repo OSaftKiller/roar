@@ -1,22 +1,18 @@
 
 k_sapmi = {
 	21.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
-
 	1001.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
-
 	1101.1.1 = {
-		change_development_level = 0
+		change_prosperity_level = 0
 	}
-	1187.1.1 = { change_development_level = 4 }
-	1337.1.1 = { change_development_level = 8 }
 }
 
 d_aarjetje = {
-	1337.1.1 = { change_development_level = 12 }
+	1337.1.1 = { change_prosperity_level = 12 }
 	867.1.1 = {
 		holder = 167728
 		government = tribal_government
@@ -187,7 +183,7 @@ c_pite = {
 
 
 c_biton = {
-	#1337.1.1 = { change_development_level = 30 }
+	#1337.1.1 = { change_prosperity_level = 30 }
 	760.1.1 = {
 		holder = 194025
 		government = tribal_government
@@ -300,7 +296,7 @@ c_suondavara = {
 
 
 c_rounala = {
-	1337.1.1 = { change_development_level = 12 }
+	1337.1.1 = { change_prosperity_level = 12 }
 	760.1.1 = {
 		holder = 194026
 		government = tribal_government
@@ -385,7 +381,7 @@ c_rounala = {
 }
 
 c_aviovara = {
-	1337.1.1 = { change_development_level = 12 }
+	1337.1.1 = { change_prosperity_level = 12 }
 	760.1.1 = {
 		holder = 194026
 		government = tribal_government
@@ -471,7 +467,7 @@ c_aviovara = {
 
 
 c_karasjohka = {
-	1337.1.1 = { change_development_level = 12 }
+	1337.1.1 = { change_prosperity_level = 12 }
 	760.1.1 = {
 		holder = 194018
 		government = tribal_government

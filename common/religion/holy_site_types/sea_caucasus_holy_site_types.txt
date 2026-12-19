@@ -349,7 +349,7 @@ babylon_tondrakian =  {
 
 	county_holder_character_modifier = {
 		name = holy_site_babylon_effect_name
-		development_growth_factor = 0.1
+		prosperity_growth_factor = 0.1
 		cultural_head_fascination_mult = 0.1
 	}
 }

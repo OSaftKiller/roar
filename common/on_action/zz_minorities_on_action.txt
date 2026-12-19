@@ -37,7 +37,7 @@ yearly_random_migration_pulse = {
 			weight = {
 				base = -200
 				modifier = {
-					add = development_level
+					add = prosperity_level
 				}
 				modifier = {
 					add = county_opinion

@@ -46,9 +46,9 @@
 	}
 ## d_uru
 	c_amgu = {
-		867.1.1 = { change_development_level = 0 }
-		1066.1.1 = { change_development_level = 0 }
-		1178.1.1 = { change_development_level = 0 }
+		867.1.1 = { change_prosperity_level = 0 }
+		1066.1.1 = { change_prosperity_level = 0 }
+		1178.1.1 = { change_prosperity_level = 0 }
 
 		867.1.1 = {
 			holder = mohe_yuexi_0
@@ -66,9 +66,9 @@
 		}
 	}
 	c_kentsu = {
-		867.1.1 = { change_development_level = 0 }
-		1066.1.1 = { change_development_level = 0 }
-		1178.1.1 = { change_development_level = 0 }
+		867.1.1 = { change_prosperity_level = 0 }
+		1066.1.1 = { change_prosperity_level = 0 }
+		1178.1.1 = { change_prosperity_level = 0 }
 		867.1.1 = {
 			holder = mohe_yulou_1
 		}
@@ -84,9 +84,9 @@
 		}
 	}
 	c_yeonghaeju = {
-		867.1.1 = { change_development_level = 0 }
-		1066.1.1 = { change_development_level = 0 }
-		1178.1.1 = { change_development_level = 0 }
+		867.1.1 = { change_prosperity_level = 0 }
+		1066.1.1 = { change_prosperity_level = 0 }
+		1178.1.1 = { change_prosperity_level = 0 }
 		867.1.1 = {
 			holder = mohe_yulou_1
 		}
@@ -113,9 +113,9 @@ d_anwon = {
 	}
 }
 	c_ulunga = {
-		867.1.1 = { change_development_level = 0 }
-		1066.1.1 = { change_development_level = 0 }
-		1178.1.1 = { change_development_level = 0 }
+		867.1.1 = { change_prosperity_level = 0 }
+		1066.1.1 = { change_prosperity_level = 0 }
+		1178.1.1 = { change_prosperity_level = 0 }
 
 		867.1.1 = {
 			holder = mohe_yuexi_0
@@ -133,9 +133,9 @@ d_anwon = {
 		}
 	}
 	c_yeongju = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		#867
 		867.1.1 = {
@@ -154,9 +154,9 @@ d_anwon = {
 		}
 	}
 	c_wolhui = {
-		867.1.1 = { change_development_level = 0 }
-		1066.1.1 = { change_development_level = 0 }
-		1178.1.1 = { change_development_level = 0 }
+		867.1.1 = { change_prosperity_level = 0 }
+		1066.1.1 = { change_prosperity_level = 0 }
+		1178.1.1 = { change_prosperity_level = 0 }
 
 		867.1.1 = {
 			holder = mohe_yuexi_0
@@ -174,9 +174,9 @@ d_anwon = {
 		}
 	}
 	c_bul-yeolju = {
-		867.1.1 = { change_development_level = 5 }
-		1066.1.1 = { change_development_level = 5 }
-		1178.1.1 = { change_development_level = 8 }
+		867.1.1 = { change_prosperity_level = 5 }
+		1066.1.1 = { change_prosperity_level = 5 }
+		1178.1.1 = { change_prosperity_level = 8 }
 
 		867.1.1 = {
 			government = tribal_government
