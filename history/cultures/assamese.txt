@@ -16,20 +16,18 @@
 	discover_innovation = innovation_elephantry
 	discover_innovation = innovation_bamboo_bows
 }
-936.1.1 = {
-	discover_innovation = innovation_barracks
-	#
-	discover_innovation = innovation_ledger
-	#
-}
+
 950.1.1 = {
 	discover_innovation = innovation_motte
 	discover_innovation = innovation_bannus
+	discover_innovation = innovation_barracks
 	#
+	discover_innovation = innovation_ledger
 	discover_innovation = innovation_casus_belli
 	#
 	join_era = culture_era_early_medieval
 }
+
 1066.1.1 = {
 	discover_innovation = innovation_battlements
 	discover_innovation = innovation_mangonel
@@ -43,6 +41,7 @@
 	discover_innovation = innovation_baliffs
 	#
 }
+
 1150.1.1 = {
 	discover_innovation = innovation_arched_saddle
 	discover_innovation = innovation_horseshoes
