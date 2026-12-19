@@ -58,22 +58,7 @@ can_have_headhunting_duel_trigger = {
 	scope:recipient = { basic_can_have_headhunting_duel_trigger = yes }
 }
 
-# Override Vanilla
-can_create_spiritual_head_of_faith_title_trigger = {
-	num_realm_holy_sites_faithful_holders = {
-		COUNT = holy_sites_to_create_spiritual_head_of_faith
-		CHARACTER = ROOT
-	}
-	root = { piety_level >= medium_piety_level }
-	trigger_if = {
-		limit = { has_doctrine = special_doctrine_not_allowed_to_hof }
-		NOT = { has_doctrine = special_doctrine_not_allowed_to_hof }
-	}
-	NAND = {
-		exists = religious_head
-		has_doctrine_parameter = maintains_head_of_faith_on_creation
-	}
-}
+# roa: Vanilla handles spiritual heads, including block_from_create_hof_parameter.
 
 # AUH overrides
 religion_is_broadly_asian_trigger = {
@@ -160,8 +145,8 @@ south_east_asian_pagan_trigger = {  # needs to be worked on
 		faith.religion = religion:melanesian_religion
 		faith.religion = religion:micronesian_religion
 		faith.religion = religion:moluccan_religion
-		faith.religion = religion:oceanic_religion
-		faith.religion = religion:palau_religion
+		# faith.religion = religion:oceanic_religion # roa 1.21: religion does not exist
+		# faith.religion = religion:palau_religion # roa 1.21: religion does not exist
 		faith.religion = religion:papuan_religion
 		faith.religion = religion:pearic_religion
 		faith.religion = religion:sulawesi_religion
@@ -171,7 +156,7 @@ south_east_asian_pagan_trigger = {  # needs to be worked on
 }
 
 broadly_jungle_dwelling_trigger = {
-	culture = {
+	culture ?= { # roa 1.21: scope can lack a culture
 		OR = {
 			# Alphabetical order
 			has_cultural_pillar = heritage_aslianic
@@ -213,7 +198,7 @@ broadly_chinese_religion_trigger = {
 }
 
 broadly_mainland_east_asian_heritage_trigger = {  # needs to be worked on
-	culture = {
+	culture ?= { # roa 1.21: scope can lack a culture
 		OR = {
 			has_cultural_pillar = heritage_chinese
 			has_cultural_pillar = heritage_korean
@@ -225,7 +210,7 @@ broadly_mainland_east_asian_heritage_trigger = {  # needs to be worked on
 }
 
 broadly_japanese_island_heritage_trigger = {
-	culture = {
+	culture ?= { # roa 1.21: scope can lack a culture
 		OR = {
 			has_cultural_pillar = heritage_japonic
 			has_cultural_pillar = heritage_ainuic

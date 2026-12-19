@@ -1,4 +1,4 @@
-# Any government defined as wanua_government here will be switched back to tribal_government if the TGP DLC is not active. 
+﻿# Any government defined as wanua_government here will be switched back to tribal_government if the TGP DLC is not active. 
 # This is done by effect in the game_start.txt on_action file.
 
 k_south_sulawesi = {
@@ -429,4 +429,6 @@ c_wakatobi = {
 		holder = sea_muna_01
 	}
 	# more later
+	1066.1.1 = { holder = bugis_butun_10 } # roa: Vanilla 1.21.2 c_SuMa_butun includes b_SUL_Tukangbesi.
+	1178.1.1 = { holder = bugis_butun_20_fic } # roa: Vanilla 1.21.2 c_SuMa_butun includes b_SUL_Tukangbesi.
 }

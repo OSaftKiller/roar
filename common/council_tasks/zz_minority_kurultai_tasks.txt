@@ -1,4 +1,4 @@
-task_kurultai_invite_settlers_1 = {
+﻿task_kurultai_invite_settlers_1 = {
 	position = councillor_kurultai_1
 
 	task_type = task_type_county
@@ -88,8 +88,8 @@ task_kurultai_invite_settlers_1 = {
 				}
 			}
 			multiply = {
-				value = ep3_state_rite_conversion_mult_value
-				desc = ep3_convert_county_to_state_rite
+				value = ep3_state_faith_conversion_mult_value
+				desc = ep3_convert_county_to_state_faith
 			}
 		}
 		
@@ -359,8 +359,8 @@ task_kurultai_invite_settlers_2 = {
 				}
 			}
 			multiply = {
-				value = ep3_state_rite_conversion_mult_value
-				desc = ep3_convert_county_to_state_rite
+				value = ep3_state_faith_conversion_mult_value
+				desc = ep3_convert_county_to_state_faith
 			}
 		}
 		
@@ -631,8 +631,8 @@ task_kurultai_invite_settlers_3 = {
 				}
 			}
 			multiply = {
-				value = ep3_state_rite_conversion_mult_value
-				desc = ep3_convert_county_to_state_rite
+				value = ep3_state_faith_conversion_mult_value
+				desc = ep3_convert_county_to_state_faith
 			}
 		}
 		
@@ -902,8 +902,8 @@ task_kurultai_invite_settlers_4 = {
 				}
 			}
 			multiply = {
-				value = ep3_state_rite_conversion_mult_value
-				desc = ep3_convert_county_to_state_rite
+				value = ep3_state_faith_conversion_mult_value
+				desc = ep3_convert_county_to_state_faith
 			}
 		}
 		

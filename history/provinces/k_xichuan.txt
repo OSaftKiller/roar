@@ -134,11 +134,16 @@
 		}	
 		10223 = {	# b_suishan
 			holding = church_holding
-			special_building_slot = leshan_giant_buddha_01
+			special_district_slot = leshan_giant_buddha_01_district
 			
 			# History
 			803.1.1 = {
-				special_building = leshan_giant_buddha_01
+				districts = { # roa: leshan_giant_buddha_01
+					district = {
+						type = leshan_giant_buddha_01_district
+						level = 1
+					}
+				}
 			}
 		}
         18125 = { # b_qianwei

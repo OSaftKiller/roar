@@ -1,0 +1,38 @@
+﻿# roa: Both the decision preview and the founding event use the founder as root.
+roa_form_aluank_effect = {
+	create_title_and_vassal_change = {
+		type = created
+		save_scope_as = roa_aluank_change
+		add_claim_on_loss = no
+	}
+	title:k_aluank = {
+		change_title_holder = {
+			holder = ROOT
+			change = scope:roa_aluank_change
+		}
+	}
+	resolve_title_and_vassal_change = scope:roa_aluank_change
+	set_primary_title_to = title:k_aluank
+	custom_tooltip = {
+		text = aluank_de_jure_drift_tt
+		title:d_arran = { add_to_list = roa_albanian_duchies }
+		title:d_artsakh = { add_to_list = roa_albanian_duchies }
+		title:d_gardman = { add_to_list = roa_albanian_duchies }
+		title:d_hereti = { add_to_list = roa_albanian_duchies }
+		title:d_shaki = { add_to_list = roa_albanian_duchies }
+		title:d_layzan = { add_to_list = roa_albanian_duchies }
+		if = {
+			limit = { completely_controls = title:d_kakheti }
+			title:d_kakheti = { add_to_list = roa_albanian_duchies }
+		}
+		if = {
+			limit = { completely_controls = title:d_shirvan }
+			title:d_shirvan = { add_to_list = roa_albanian_duchies }
+		}
+		every_in_list = {
+			list = roa_albanian_duchies
+			set_de_jure_liege_title = title:k_aluank
+		}
+	}
+	custom_tooltip = aluank_de_jure_extra_tt
+}

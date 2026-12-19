@@ -1,0 +1,1205 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+45107 = {
+	name = "Baduspan" 
+	dynasty_house = house_karen # Karen
+	martial = 7
+	diplomacy = 5
+	intrigue = 5
+	stewardship = 4
+	rite = hanafi
+	culture = daylamite
+	trait = education_martial_2
+	father = extra_daylamites_4
+	830.1.1 = {
+		birth = yes
+	}
+	850.1.1 = {
+		effect = {
+			learn_language_of_culture = culture:bedouin
+			add_pressed_claim = title:c_mazandaran
+			add_pressed_claim = title:c_baduspan
+			make_character_crypto_religionist_effect = { CRYPTO_RELIGION = faith:khurramism }
+		} 
+	}
+	
+	#867.1.1 = {
+	#	# The last hope of the mazdayasnas
+	#	effect = {
+	#		spawn_unit = {
+	#			province = 633 # Gurgan
+	#			owner = ROOT
+	#			#leader = ROOT
+	#			troops = {
+	#				light_infantry = { 625 625 }
+	#				heavy_infantry = { 479 479 }
+	#				pikemen = { 30 30 }
+	#				archers = { 254 254 }
+	#				light_cavalry = { 132 132 }
+	#				knights = { 4 4 }
+	#				horse_archers = { 12 12 }
+	#			}
+	#			attrition = 0.5
+	#		}
+	#		FIX_HISTORY_create_character = {
+	#			random_traits = yes
+	#			dynasty = random
+	#			religion = ROOT
+	#			culture = ROOT
+	#			female = no
+	#			age = 23
+	#			attributes = {
+	#				martial = 6
+	#			}
+	#			trait = education_martial_3
+	#		}
+	#		new_character = {
+	#			spawn_unit = {
+	#				province = 633 # Gurgan
+	#				owner = ROOT
+	#				#leader = THIS
+	#				troops = {
+	#					light_infantry = { 625 625 }
+	#					heavy_infantry = { 479 479 }
+	#					pikemen = { 30 30 }
+	#					archers = { 254 254 }
+	#					light_cavalry = { 132 132 }
+	#					knights = { 4 4 }
+	#					horse_archers = { 12 12 }
+	#				}
+	#				attrition = 0.5
+	#			}
+	#		}
+	#		FIX_HISTORY_create_character = {
+	#			random_traits = yes
+	#			dynasty = random
+	#			religion = ROOT
+	#			culture = ROOT
+	#			female = no
+	#			age = 27
+	#			attributes = {
+	#				martial = 6
+	#			}
+	#			trait = education_martial_3
+	#		}
+	#		new_character = {
+	#			spawn_unit = {
+	#				province = 633 # Gurgan
+	#				owner = ROOT
+	#				#leader = THIS
+	#				troops = {
+	#					light_infantry = { 625 625 }
+	#					heavy_infantry = { 479 479 }
+	#					pikemen = { 30 30 }
+	#					archers = { 254 254 }
+	#					light_cavalry = { 132 132 }
+	#					knights = { 4 4 }
+	#					horse_archers = { 12 12 }
+	#				}
+	#				attrition = 0.5
+	#			}
+	#		}
+	#	}
+	#}
+	
+	890.1.1 = {
+		death = yes
+	}
+}
+
+45109 = {
+	name = "Farah" # Fictional
+	female = yes
+	dynasty_house = house_karen
+	rite = shafii
+	culture = daylamite
+	father = 45110
+	835.1.1 = {
+		birth = "835.1.1"
+	}
+	890.1.1 = {
+		death = "890.1.1"
+	}
+}
+
+45110 = {
+	name = "Maziar" # Historical. Died in revolt against the Caliph
+	dynasty_house = house_karen
+	martial = 7
+	rite = "mazdayasna"
+	culture = daylamite
+	trait = education_martial_3
+	trait = callous
+	trait = murderer
+	father = 160296
+	800.5.3 = {
+		birth = yes
+	}
+	820.1.1 = {
+		rite = shafii
+	}
+	840.3.1 = {
+		death = {
+			death_reason = death_execution
+			killer = 34008
+		}
+	}
+}
+
+160296 = {
+	name = "Karen"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160297
+	780.1.1 = {
+		birth = yes
+	}
+	816.1.1 = {
+		death = yes
+	}
+}
+160297 = {
+	name = "Vandad_Hormozd"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160298
+	740.1.1 = {
+		birth = yes
+	}
+	815.1.1 = {
+		death = yes
+	}
+}
+188731 = {
+	name = "Maziar" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160298
+	700.1.1 = {
+		birth = yes
+	}
+	780.1.1 = {
+		death = yes
+	}
+}
+160298 = {
+	name = "Karen" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160299
+	680.1.1 = { #postponed from 660
+		birth = yes
+	}
+	742.1.1 = { #postponed from 737
+		death = yes
+	}
+}
+160299 = {
+	name = "Vandad" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160300
+	635.1.1 = {
+		birth = yes
+	}
+	700.1.1 = {
+		death = yes
+	}
+}
+160300 = {
+	name = "Balash"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160301
+	600.1.1 = {
+		birth = yes
+	}
+	673.1.1 = {
+		death = yes
+	}
+}
+160301 = {
+	name = "Alanda"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160302
+	560.1.1 = {
+		birth = yes
+	}
+	635.1.1 = {
+		death = yes
+	}
+}
+160302 = {
+	name = "Karen"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160303
+	520.1.1 = {
+		birth = yes
+	}
+	600.1.1 = {
+		death = yes
+	}
+}
+160303 = {
+	name = "Sukhra"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160304
+	480.1.1 = {
+		birth = yes
+	}
+	550.1.1 = {
+		death = yes
+	}
+}
+160304 = {
+	name = "Zarmihr" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160305
+	440.1.1 = {
+		birth = yes
+	}
+	500.1.1 = {
+		death = yes
+	}
+}
+160305 = {
+	name = "Alanda" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160306
+	410.1.1 = {
+		birth = yes
+	}
+	490.1.1 = {
+		death = yes
+	}
+}
+160306 = {
+	name = "Sukhra" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160307
+	370.1.1 = {
+		birth = yes
+	}
+	450.1.1 = {
+		death = yes
+	}
+}
+160307 = {
+	name = "Balash" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160308
+	335.1.1 = {
+		birth = yes
+	}
+	400.1.1 = {
+		death = yes
+	}
+}
+160308 = {
+	name = "Zarmihr" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160309
+	300.1.1 = {
+		birth = yes
+	}
+	375.1.1 = {
+		death = yes
+	}
+}
+160309 = {
+	name = "Karen" #unhistorical
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 159557 #Karen-Pahlav lineage
+	245.1.1 = {
+		birth = yes
+	}
+	330.1.1 = {
+		death = yes
+	}
+}
+
+#Bavandid
+# roa 1.21: character 45105 removed - the mod defines a character with the same ID
+
+160284 = {
+	name = "Kavadh" # name made up
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160283
+	545.1.1 = {
+		birth = yes
+	}
+	600.1.1 = {
+		death = yes
+	}
+}
+160285 = {
+	name = "Bav"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160284
+	590.1.1 = {
+		birth = yes
+	}
+	665.1.1 = {
+		death = yes
+	}
+}
+
+160288 = {
+	name = "Sorkhab"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160285 # debatable
+	635.1.1 = {
+		birth = yes
+	}
+	717.1.1 = {
+		death = yes
+	}
+}
+160289 = {
+	name = "Mehr_Mardan"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160288
+	670.1.1 = {
+		birth = yes
+	}
+	755.1.1 = {
+		death = yes
+	}
+}
+160290 = {
+	name = "Sorkhab"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160289
+	700.1.1 = {
+		birth = yes
+	}
+	772.1.1 = {
+		death = yes
+	}
+}
+160291 = {
+	name = "Shervin"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160290
+	735.1.1 = {
+		birth = yes
+	}
+	817.1.1 = {
+		death = yes
+	}
+}
+160292 = {
+	name = "Shahryar"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160291
+	755.1.1 = {
+		birth = yes
+	}
+	825.1.1 = {
+		death = yes
+	}
+}
+160293 = {
+	name = "Shapur"
+	dynasty_house = house_bavandid # Bavandid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160292
+	790.1.1 = {
+		birth = yes
+	}
+	826.5.8 = {
+		death = {
+			death_reason = death_execution
+			killer = 45110 #Maziar Karenid
+		}
+	}
+}
+# roa 1.21: character 160294 removed - the mod defines a character with the same ID
+# roa 1.21: character 160295 removed - the mod defines a character with the same ID
+# roa 1.21: character 160286 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 166991 removed - the mod defines a character with the same ID
+# roa 1.21: character 220996 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 220995 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 220994 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character 220992 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 220993 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 220991 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20704 removed - the mod defines a character with the same ID
+# roa 1.21: character 93162 removed - the mod defines a character with the same ID
+
+
+
+# roa 1.21: character 93163 removed - the mod defines a character with the same ID
+
+
+
+# roa 1.21: character 93164 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93165 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93166 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93167 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93168 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93169 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character 93170 removed - the mod defines a character with the same ID
+
+
+
+# roa 1.21: character 93171 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93172 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93173 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93174 removed - the mod defines a character with the same ID
+
+
+
+
+# roa 1.21: character 93175 removed - the mod defines a character with the same ID
+
+
+
+# roa 1.21: character 93176 removed - the mod defines a character with the same ID
+
+
+# Old Kakuyids, replaced by 1029009 dynasty
+#248554 = {
+#	name = "Rustam_Dushmanziyar"
+#	dynasty_house = house_bavandid
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 220995
+#	trait = ambitious
+#	trait = education_martial_3
+#	#trait = sympathy_mazdayasnaism
+#	970.1.1 = {
+#		birth = yes # maybe
+#	}
+#	1028.1.1 = {
+#		dynasty = 1059994 # establishes himself in Jibal
+#	}	
+#	1041.1.1 = {
+#		death = yes
+#	}
+#}
+#248555 = {
+#	name = "Faramurz"
+#	dynasty = 1059994
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 248554
+#	trait = education_diplomacy_2
+#	#trait = siege_leader
+#	1020.1.1 = {
+#		birth = yes # maybe
+#	}
+#	1066.1.1 = { # claims to lost territories
+#		add_pressed_claim = title:d_jibal
+#		add_pressed_claim = title:c_hamadan
+#		add_pressed_claim = title:c_rayy
+#		add_pressed_claim = title:c_qom
+#		add_pressed_claim = title:c_esfahan
+#	}	
+#	1072.11.1 = {
+#		death = yes # unknown
+#	}
+#}
+#248556 = {
+#	name = "Garshap"
+#	dynasty = 1059994
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 248554
+#	1022.1.1 = {
+#		birth = yes # maybe
+#	}	
+#	1052.1.1 = {
+#		death = yes
+#	}
+#}
+#248557 = {
+#	name = "Ali_Faramurz"
+#	dynasty = 1059994
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 248555
+#	trait = gregarious
+#	trait = generous
+#	1042.1.1 = {
+#		birth = yes # maybe
+#	}	
+#	1095.1.1 = {
+#		death = yes # unknown
+#	}
+#}
+#248558 = {
+#	name = "Garshasp"
+#	dynasty = 1059994
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 248557
+#	trait = education_martial_2
+#	1073.1.1 = {
+#		birth = yes # maybe
+#	}	
+#	1141.1.1 = {
+#		death = yes
+#	}
+#}
+#248559 = {
+#	name = "Shirin" # unknown daughter
+#	female = yes
+#	dynasty = 1059994
+#	religion = shia
+#	rite = ismaili
+#	culture = daylamite
+#	father = 248557
+#	1120.1.1 = {
+#		birth = yes # maybe
+#	}	
+#	1152.1.1 = {
+#		death = yes
+#	}
+#}
+
+#Justanids
+180750 = {
+	name = "Justan"
+	# Justan I of Gilan
+	dynasty = 7513
+	rite = "mazdayasna"
+	culture = daylamite
+	745.1.1 = {
+		birth = "745.1.1"
+	}
+	805.1.1 = {
+		death = "805.1.1"
+	}
+}
+180751 = {
+	name = "Merzuban"
+	# ruler of Gilan
+	dynasty = 7513
+	# Really ismaili, but we need a suitable mazdayasna presence in the area
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 180750
+	775.1.1 = {
+		birth = "775.1.1"
+	}
+	835.1.1 = {
+		death = "835.1.1"
+	}
+}
+180752 = {
+	name = "Justan"
+	# Justan II of Gilan
+	dynasty = 7513
+	rite = zayidi 
+	culture = daylamite
+	father = 180751
+	805.1.1 = {
+		birth = "805.1.1"
+	}
+	865.1.1 = {
+		death = "865.1.1"
+	}
+}
+180753 = {
+	name = "Zerya"	# fictional
+	# wife of Musafir Sallarid
+	female = yes
+	dynasty = 7513
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 180752
+	839.1.1 = {
+		birth = "839.1.1"
+	}
+	901.1.1 = {
+		death = "901.1.1"
+	}
+}
+180755 = {
+	name = "Justan"
+	# Justan III of Gilan
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 41605
+	mother = 180763
+	860.1.1 = {
+		birth = "860.1.1"
+	}
+	916.1.1 = {
+		death = "916.1.1"
+	}
+}
+180756 = {
+	name = "NazenI_n"
+	# wife of Muhammad ibn Musafir
+	female = yes
+	dynasty = 7513
+	rite = ismaili
+	culture = daylamite
+	father = 180755
+	880.1.1 = {
+		birth = "880.1.1"
+	}
+	925.1.1 = {
+		death = "925.1.1"
+	}
+}
+180757 = {
+	name = "Ali"
+	# Abbasid governor of Rayy
+	dynasty = 7513
+	rite = zayidi 
+	culture = daylamite
+	father = 41605
+	mother = 180763
+	862.1.1 = {
+		birth = "862.1.1"
+	}
+	916.1.1 = {
+		trait = kinslayer_3
+	}
+	919.1.1 = {
+		death = "919.1.1"
+	}
+}
+180758 = {
+	name = "Khosrow_Firuz"
+	# ruler of Gilan
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 41605
+	mother = 180763
+	864.1.1 = {
+		birth = "864.1.1"
+	}
+	921.1.1 = {
+		death = "921.1.1"
+	}
+}
+180759 = {
+	name = "Mahdi"
+	# ruler of Gilan
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 180758
+	886.1.1 = {
+		birth = "886.1.1"
+	}
+	928.1.1 = {
+		death = "928.1.1"
+	}
+}
+180760 = {
+	name = "Justan"
+	# Justan IV
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 180759
+	917.1.1 = {
+		birth = "917.1.1"
+	}
+	940.1.1 = {
+		death = "940.1.1"
+	}
+}
+180761 = {
+	name = "Manadhar"
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 180760
+	938.1.1 = {
+		birth = "938.1.1"
+	}
+	970.1.1 = {
+		death = "970.1.1"
+	}
+}
+180762 = {
+	name = "Khosrow"
+	dynasty = 7513
+	rite = zayidi
+	culture = daylamite
+	father = 180761
+	960.1.1 = {
+		birth = "960.1.1"
+	}
+	1004.1.1 = {
+		death = "1004.1.1"
+	}
+}
+41605 = {
+	name = "Wahsudan"
+	dynasty = 7513 # Justanid
+	martial = 7
+	rite = zayidi
+	culture = daylamite
+	father = 180752
+	trait = education_learning_3
+	835.1.1 = {
+		birth = yes
+	}
+	859.1.1 = {
+		add_spouse = 180763
+	}
+	#867.1.1 = {
+	#	# A little something to hold out
+	#	effect = {
+	#		spawn_unit = {
+	#			province = 666 # Gilan
+	#			owner = ROOT
+	#			#leader = ROOT
+	#			troops = {
+	#				light_infantry = { 481 481 }
+	#				heavy_infantry = { 496 496 }
+	#				pikemen = { 133 133 }
+	#				archers = { 174 174 }
+	#				light_cavalry = { 320 320 }
+	#				knights = { 19 19 }
+	#				horse_archers = { 48 48 }
+	#			}
+	#			attrition = 0.5
+	#		}
+	#		FIX_HISTORY_create_character = {
+	#			random_traits = yes
+	#			dynasty = random
+	#			religion = ROOT
+	#			culture = ROOT
+	#			female = no
+	#			age = 23
+	#			attributes = {
+	#				martial = 6
+	#			}
+	#			trait = education_martial_3
+	#		}
+	#		new_character = {
+	#			spawn_unit = {
+	#				province = 666 # Gurgan
+	#				owner = ROOT
+	#				#leader = THIS
+	#				troops = {
+	#					light_infantry = { 481 481 }
+	#					heavy_infantry = { 496 496 }
+	#					pikemen = { 133 133 }
+	#					archers = { 174 174 }
+	#					light_cavalry = { 320 320 }
+	#					knights = { 19 19 }
+	#					horse_archers = { 48 48 }
+	#				}
+	#				attrition = 0.5
+	#			}
+	#		}
+	#		FIX_HISTORY_create_character = {
+	#			random_traits = yes
+	#			dynasty = random
+	#			religion = ROOT
+	#			culture = ROOT
+	#			female = no
+	#			age = 27
+	#			attributes = {
+	#				martial = 6
+	#			}
+	#			trait = education_martial_3
+	#		}
+	#		new_character = {
+	#			spawn_unit = {
+	#				province = 666 # Gurgan
+	#				owner = ROOT
+	#				#leader = THIS
+	#				troops = {
+	#					light_infantry = { 481 481 }
+	#					heavy_infantry = { 496 496 }
+	#					pikemen = { 133 133 }
+	#					archers = { 174 174 }
+	#					light_cavalry = { 320 320 }
+	#					knights = { 19 19 }
+	#					horse_archers = { 48 48 }
+	#				}
+	#				attrition = 0.5
+	#			}
+	#		}
+	#	}
+	#}
+	905.1.1 = {
+		death = yes
+	}
+}
+
+
+
+
+######################################
+#SWMH Daylamite Characters
+######################################
+#Daylamite characters
+#Dynasties: 1102200 - 1102249
+#Characters: 1231050 - 1231199
+
+######################################
+#Kakúyids
+# roa 1.21: character 1231050 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231051 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231052 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231053 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 1231054 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 1231055 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 1231056 removed - the mod defines a character with the same ID
+
+1231057 = {
+	name = "Garsha_sp" #Yazd
+	dynasty = 1029009
+	rite = shafii
+	culture = daylamite
+	father = 1231056
+	1077.1.1 = {
+		birth = yes
+	}
+	1141.1.1 = {
+		death = yes
+	}
+}
+
+#Buyids
+# roa 1.21: character 1231060 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231061 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231062 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231063 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231064 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231065 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231066 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231067 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231068 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231069 removed - the mod defines a character with the same ID
+
+#Sons of Azod-al-Daula
+# roa 1.21: character 1231070 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231071 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231072 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231073 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231074 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231075 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231076 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231077 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231078 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231079 removed - the mod defines a character with the same ID
+# roa 1.21: character 1231080 removed - the mod defines a character with the same ID
+
+# roa 1.21: character daylamite0001 removed - the mod defines a character with the same ID
+
+#Baduspanids
+# roa 1.21: character 93177 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character 93178 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93179 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93180 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93181 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93182 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93183 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93184 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93185 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93186 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93187 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93188 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93189 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93190 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93191 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93192 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93193 removed - the mod defines a character with the same ID
+216901 = {
+	name = "Paduspan"
+	dynasty_house = house_baduspanid
+	father = 216024 # perhaps
+	rite = "mazdayasna"
+	culture = daylamite
+	630.1.1 = {
+		birth = yes
+	}
+	694.1.1 = {
+		death = yes
+	}
+}
+
+216902 = {
+	name = "Khur-Zad"
+	dynasty_house = house_baduspanid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 216901
+	660.1.1 = {
+		birth = yes
+	}
+	723.1.1 = {
+		death = yes
+	}
+}
+216903 = {
+	name = "Paduspan"
+	dynasty_house = house_baduspanid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 216902
+	680.1.1 = {
+		birth = yes
+	}
+	762.1.1 = {
+		death = yes
+	}
+}
+216904 = {
+	name = "Shahriyar"
+	dynasty_house = house_baduspanid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 216903
+	#trait = sympathy_islam
+	722.1.1 = {
+		birth = yes
+	}
+	791.1.1 = {
+		death = yes
+	}
+}
+
+216905 = {
+	name = "Wandad_Umid"
+	dynasty_house = house_baduspanid
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 216904
+	#trait = sympathy_islam
+	750.1.1 = {
+		birth = yes
+	}
+	822.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character 216906 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216907 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216908 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216909 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216910 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216911 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216912 removed - the mod defines a character with the same ID
+# roa 1.21: character 216913 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216914 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216915 removed - the mod defines a character with the same ID
+
+#FP3 additions
+
+extra_daylamites_1 = {
+	name = "Quhyar"
+	dynasty_house = house_karen
+	rite = khurramism
+	culture = daylamite
+	father = 160296
+	810.1.4 = {
+		birth = yes
+	}
+	840.4.19 = {
+		death = {
+			death_reason = death_murder
+		}
+	}
+}
+
+extra_daylamites_2 = {
+	name = "Vandaspagan"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = 160298
+	trait = murderer #killed an Abbasid tax collector 
+	742.4.4 = {
+		birth = yes
+	}
+	815.1.1 = {
+		death = yes
+	}
+}
+
+extra_daylamites_3 = {
+	name = "Vandaurmid"
+	dynasty_house = house_karen
+	rite = "mazdayasna"
+	culture = daylamite
+	father = extra_daylamites_2
+	780.6.4 = {
+		birth = yes
+	}
+	824.3.7 = {
+		death = {
+			death_reason = death_murder
+			killer = 45110 #Maziar Karenid
+		}
+	}
+}
+
+extra_daylamites_4 = {
+	name = "GurdzA_d"
+	dynasty_house = house_karen
+	rite = hanafi 
+	culture = daylamite
+	father = 160296
+	813.6.4 = {
+		birth = yes
+	}
+	858.5.7 = {
+		death = {
+			death_reason = death_horrible_disease
+		}
+	}
+}
+
+extra_daylamites_5 = {
+	name = "Vandaurmid" #historical, but unknown name 
+	dynasty_house = house_karen
+	rite = hanafi
+	culture = daylamite
+	father = 45107
+	860.6.4 = {
+		birth = yes
+	}
+	905.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character fictional_daylamites_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_daylamites_2 removed - the mod defines a character with the same ID
+
+persian_scholars_2 = { #Bahmanyar
+	name = "Bahmanyar"
+	rite = mazdayasna
+	culture = "daylamite"
+	father = 220994
+	dynasty_house = house_bavandid
+	trait = education_learning_3
+	trait = erudite
+	trait = intellect_good_1
+	trait = journaller 
+	trait = temperate
+	997.1.3 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		employer = 3042 #Malik Shah 
+		effect = {
+	 		learn_language_of_culture = culture:sogdian
+		}	
+	}
+	1066.12.1 = {
+		death = yes 
+	}
+}
+

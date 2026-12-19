@@ -26,8 +26,6 @@
  dambro_prefix:0 "Dambro"
  # Yue - Tai-Chinese Hybrid // Could also be 'Taiyue' or 'Daiyue' instead
  yue_name:0 "Daiyue"
- yue_collective_noun:0 "Daiyues"
- yue_prefix:0 "Daiyue"
  # Paktai - Tai-Malay Hybrid
  paktai_name:0 "Paktai"
  paktai_collective_noun:0 "Paktais"
@@ -86,16 +84,12 @@
  haidong_prefix:0 "Haidong"
  # Jin - Chinese-Tungusic (Jurchen) Hybrid
  jin_name:0 "Jin"
- jin_collective_noun:0 "Jins"
- jin_prefix:0 "Jin"
  # Xia - Chinese-Tangut Hybrid
  xia_name:0 "Xia"
  xia_collective_noun:0 "Xias"
  xia_prefix:0 "Xia"
  # Hakka - Chinese-Mien Speaker Hybrid
  hakka_name:0 "Hakka"
- hakka_collective_noun:0 "Hakkas"
- hakka_prefix:0 "Hakka"
  # Peranakan - Malayic-Chinese/Mien Speaker Hybrid
  peranakan_name:0 "Peranakan"
  peranakan_collective_noun:0 "Peranakans"

@@ -1,0 +1,215 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+### Pre 965 Alans
+#
+# roa 1.21: character 146205 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146206 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146207 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146208 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146209 removed - the mod defines a character with the same ID
+# roa 1.21: character 163118 removed - the mod defines a character with the same ID
+# roa 1.21: character 183223 removed - the mod defines a character with the same ID
+
+### Kingdom of Alania 965-1238
+#
+#"Oseti" (?) dynasty
+# roa 1.21: character 41592 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20662 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 9956 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 9953 removed - the mod defines a character with the same ID
+
+#Bagratoni Alans
+# roa 1.21: character 9957 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 9959 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 41550 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216524 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 466516 removed - the mod defines a character with the same ID
+
+#Post David Soslan Alan kings (likely placeholders)
+# roa 1.21: character 302270 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93037 removed - the mod defines a character with the same ID
+# roa 1.21: character 93038 removed - the mod defines a character with the same ID
+# roa 1.21: character 93039 removed - the mod defines a character with the same ID
+# roa 1.21: character 93047 removed - the mod defines a character with the same ID
+
+### Other Alans
+#
+# roa 1.21: character 122502 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20664 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20665 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20666 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 216540 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 222659 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 222671 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228060 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228063 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228064 removed - the mod defines a character with the same ID
+# roa 1.21: character 194425 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228065 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228073 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228074 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 41593 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 41594 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 480160 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 480170 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 480180 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 480210 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93035 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93036 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 194409 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93040 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93041 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93042 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93043 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93044 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93045 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93046 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 194416 removed - the mod defines a character with the same ID
+# roa 1.21: character 194415 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 93048 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 9958 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 74027 removed - the mod defines a character with the same ID
+# roa 1.21: character 74028 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183224 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183225 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183226 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183227 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183228 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183229 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183230 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183231 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183232 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183233 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183234 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183235 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183236 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183237 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183238 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183239 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183240 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183241 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183242 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183245 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183246 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183247 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 183248 removed - the mod defines a character with the same ID
+# roa 1.21: character 194372 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146210 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146211 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146212 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 146213 removed - the mod defines a character with the same ID
+
+# roa 1.21: character alan_sarir_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character alan_sarir_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character alan_sarir_3 removed - the mod defines a character with the same ID
+
+fictional_alans_1 = { #herder 1178
+	name = "Ber"
+	culture = alan
+	rite = byzantine_rite
+	1141.1.1 = {
+		birth = yes
+	}
+	1192.1.1 = {
+		death = yes
+	}
+}
+
+fictional_alans_2 = { #herder 1066
+	name = "Rosmag"
+	culture = alan
+	rite = byzantine_rite
+	1026.4.15 = {
+		birth = yes
+	}
+	1054.7.16 = {
+		rite = byzantine_rite
+	}
+	1083.1.1 = {
+		death = yes
+	}
+}
+
+fictional_alans_3 = { #herder 867
+	name = "Lak"
+	culture = alan
+	rite = tengri_pagan
+	809.4.5 = {
+		birth = yes
+	}
+	876.1.1 = {
+		death = yes
+	}
+}

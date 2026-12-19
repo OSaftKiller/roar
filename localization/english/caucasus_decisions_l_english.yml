@@ -158,7 +158,7 @@
  align_circassian_church_decision:0 "Align $circassian_christianity$"
  align_circassian_church_decision_desc:0 "The political situation in the Northern Caucasus is always in flux, and we must adapt, choosing our loyalties carefully.\n\n"
  align_circassian_church_decision_desc.communion:0 "Currently, [GetFaithByKey('circassian_christianity').GetName] is in communion with [GetFaithByKey('circassian_christianity').GetReligiousHeadTitle.GetName]."
- align_circassian_church_decision_desc.idependent:0 "Currently, [GetFaithByKey('circassian_christianity').GetName] is independent, with its own [GetFaithByKey('circassian_christianity').GetReligiousHeadTitle.GetName]"
+ align_circassian_church_decision_desc.independent:0 "Currently, [GetFaithByKey('circassian_christianity').GetName] is independent, with its own [GetFaithByKey('circassian_christianity').GetReligiousHeadTitle.GetName]"
  align_circassian_church_decision_tooltip:0 "$align_circassian_church_decision$"
  align_circassian_church_decision_second_step:0 "$align_circassian_church_decision$"
  align_circassian_church_decision_confirm:0 "$align_circassian_church_decision$"
@@ -223,7 +223,6 @@
  restore_ani_cathedral_decision_desc:0 "After conquest of Ani by Muslims, its once famed cathedral has been transformed into a mosque and its silver cross stolen. The change has left Christian inhabitans in silent fury - it is without a doubt that they would welcome the return of their cathderal to its previous state."
  restore_ani_cathedral_decision_confirm:0 "Glory to God!"
  restore_ani_cathedral_decision_tooltip:0 "Restore Cathedral of Ani to its previous state"
- restore_ani_cathedral_effect:0 "Ani Cathedral Restored"
  restore_ani_cathedral_effect_tooltip:0 "Restore Cathedral of Ani to its former status"
 
  caucasus_build_tower_decision:0 "Build Vainakh Tower"

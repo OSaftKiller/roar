@@ -82,14 +82,19 @@
 	culture = volhynian
 	rite = slavic_pagan
 	holding = tribal_holding
-	special_building_slot = hotin_fort_01
+	special_district_slot = hotin_fort_01_district
 	950.1.1 = {
 		culture = russian
 		holding = castle_holding
 	}
 	1000.1.1 = {
 		rite = byzantine_rite
-		special_building = hotin_fort_01
+		districts = { # roa: hotin_fort_01
+			district = {
+				type = hotin_fort_01_district
+				level = 1
+			}
+		}
 	}
 }
 5041 = {	#Tetina

@@ -1,4 +1,4 @@
-# k_malwa
+﻿# k_malwa
 ## d_dadhipadra ###################################
 ### c_ujjayini
 
@@ -26,11 +26,16 @@
 	# Sonagiri AKA Swarnagiri is a site of multiple Digambar Jain temples dating from the 9th century onwards, especially popular among those practicing self-discipline
 	holding = church_holding
 
-	special_building_slot = sonagiri_temple_01
+	special_district_slot = sonagiri_temple_01_district
 
 	# History
 	800.1.1 = {
-		special_building = sonagiri_temple_01
+		districts = { # roa: sonagiri_temple_01
+			district = {
+				type = sonagiri_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 3322 = {	# Sironj AKA Sengar Raj
@@ -47,11 +52,16 @@
 	# Sanchi is a town which houses Sanchi Stupa, a Buddhist complex famous for its Great Stupa
 	holding = church_holding
 
-	special_building_slot = sanchi_01
+	special_district_slot = sanchi_01_district
 
 	# History
 	800.1.1 = {
-		special_building = sanchi_01
+		districts = { # roa: sanchi_01
+			district = {
+				type = sanchi_01_district
+				level = 1
+			}
+		}
 	}
 }
 3324 = {	# Bhojpur
@@ -138,10 +148,15 @@
 
 	# History
 	769.1.1 = {
-		special_building_slot = iron_pillar_of_dhar_01
+		special_district_slot = iron_pillar_of_dhar_01_district
 	}
 	1000.1.1 = {
-		special_building = iron_pillar_of_dhar_01
+		districts = { # roa: iron_pillar_of_dhar_01
+			district = {
+				type = iron_pillar_of_dhar_01_district
+				level = 1
+			}
+		}
 	}
 }
 
@@ -229,8 +244,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = ajanta_caves_01
-		special_building = ajanta_caves_01
+		special_district_slot = ajanta_caves_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = ajanta_caves_01_district level = 1 }
+		}
 	}
 }
 
@@ -265,8 +282,13 @@
 	# Misc
 	culture = malvi
 	rite = svetambara
-	special_building_slot = ujjayini_temple_city_01
-	special_building = ujjayini_temple_city_01
+	special_district_slot = ujjayini_temple_city_01_district
+	districts = { # roa: ujjayini_temple_city_01
+		district = {
+			type = ujjayini_temple_city_01_district
+			level = 1
+		}
+	}
 	# History
 
 }
@@ -291,11 +313,16 @@
 	culture = malvi
 	rite = smartism		# needs to have large svetambara minority too
 	holding = castle_holding
-	special_building_slot = khajuraho_01
+	special_district_slot = khajuraho_01_district
 
 	# History
 	1000.1.1 = {
-		special_building = khajuraho_01
+		districts = { # roa: khajuraho_01
+			district = {
+				type = khajuraho_01_district
+				level = 1
+			}
+		}
 	}
 }
 

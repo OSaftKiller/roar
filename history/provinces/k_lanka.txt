@@ -42,7 +42,12 @@
 
 	# History
 	867.1.1 = {
-		special_building = ratnapura_mines_01
+		districts = { # roa: ratnapura_mines_01
+			district = {
+				type = ratnapura_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 
@@ -99,7 +104,12 @@
 
 	# History
 	867.1.1 = {
-		special_building = generic_university
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 }
 3285 = {	# Vavuniya
@@ -110,8 +120,13 @@
 3282 = {	# Dambulla
 	holding = church_holding
 
-	special_building_slot = dambulla_cave_temple_01
-	special_building = dambulla_cave_temple_01
+	special_district_slot = dambulla_cave_temple_01_district
+	districts = { # roa: dambulla_cave_temple_01
+		district = {
+			type = dambulla_cave_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -163,8 +178,13 @@
 3272 = {	# Kutiraimalai
 	holding = city_holding
 
-	special_building_slot = mahamevnaw_01
-	special_building = mahamevnaw_01
+	special_district_slot = mahamevnaw_01_district
+	districts = { # roa: mahamevnaw_01
+		district = {
+			type = mahamevnaw_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

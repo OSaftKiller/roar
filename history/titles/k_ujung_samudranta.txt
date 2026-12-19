@@ -1,4 +1,4 @@
-# k_ujung_samudranta
+﻿# k_ujung_samudranta
 ## d_doberai
 c_soren = {
 	860.1.1 = {
@@ -24,6 +24,9 @@ c_maybrat = {
 	860.1.1 = {
 		government = anarchist_government
 	}
+	867.1.1 = { holder = papuan_kepalaburung_01_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_maybrat.
+	1066.1.1 = { holder = papuan_kepalaburung_10_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_maybrat.
+	1178.1.1 = { holder = papuan_kepalaburung_20_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_maybrat.
 }
 c_abun = {
 	860.1.1 = {
@@ -44,6 +47,9 @@ c_wamesa = {
 	860.1.1 = {
 		government = anarchist_government
 	}
+	867.1.1 = { holder = papuan_kepalaburung_01_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_bintuni.
+	1066.1.1 = { holder = papuan_kepalaburung_10_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_bintuni.
+	1178.1.1 = { holder = papuan_kepalaburung_20_fic } # roa: Vanilla 1.21.2 c_kepala_burung includes b_bintuni.
 }
 
 

@@ -1,4 +1,4 @@
-##### USED #####
+﻿##### USED #####
 ## ayodhya - one of the 'Sapta Puri' ; legendary birthplace and capital of Rama
 ## dwarka - one of the 'Sapta Puri' ; part of the 'Krishna pilgrimage circuit' and important site of Krishna worship
 ## haridwar - one of the 'Sapta Puri' ; tied to 'Kumbha Mela' pilgrimage ; said to be one of four sites where drops of 'amrita' spilled
@@ -255,7 +255,7 @@ jogulamba = {
 
 	county_holder_character_modifier = {
 		name = holy_site_jogulamba_effect_name
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 }
 kamakhya = {
@@ -403,7 +403,7 @@ amne_machin = {
 
 	county_holder_character_modifier = {
 		name = holy_site_amne_machin_effect_name
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 }
 namtso = {
@@ -445,7 +445,7 @@ hastinapur = {
 
 	county_holder_character_modifier = {
 		name = holy_site_hastinapur_effect_name
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_culture_opinion = 5
 	}
 }

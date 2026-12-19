@@ -1,26 +1,4 @@
-﻿### RICE borrowed
-rice_doctrine_horse_sacrifice = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = special_doctrine_rice_doctrine_horse_sacrifice
-	}
-}
-
-rice_doctrine_kava_role = {
-	category = "main_group"
-
-	is_available_on_create = {
-        OR = {
-            religion_tag = micronesian_religion
-            religion_tag = melanesian_religion
-            #religion_tag = papuan_religion
-            religion_tag = polynesian_religion
-        }
-		# Do it via on_actions
-	}
-}
-
+﻿# roa: Register the RICE groups whose doctrines have CK3 1.21 group links.
 is_austroasiatic_faith = {
 	category = "special"
 	
@@ -54,53 +32,7 @@ rice_doctrine_buddhist_canon = {
 	}
 }
 
-rice_doctrine_dualist_ritual_purification = {
-	category = "main_group"
 
-	is_available_on_create = {
-        OR = {
-            religion_tag = dualism_religion
-            has_doctrine = tenet_gnosticism
-        }
-		# Do it via on_actions
-	}
-}
-
-rice_doctrine_late_manicheism_support = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_support
-	}
-
-	doctrine_types = {
-		special_doctrine_rice_doctrine_late_manicheism_support
-	}
-}
-
-rice_doctrine_late_manicheism_reform = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_reform
-	}
-
-	doctrine_types = {
-		special_doctrine_rice_doctrine_late_manicheism_reform
-	}
-}
-
-rice_doctrine_late_manicheism_abandon = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_abandon
-	}
-
-	doctrine_types = {
-		special_doctrine_rice_doctrine_late_manicheism_abandon
-	}
-}
 
 rice_doctrine_west_papuan_ancestor_focus = {
 	category = "main_group"
@@ -138,23 +70,95 @@ rice_doctrine_zoroastrian_yazatas = {
 	}
 }
 
+# roa: Inactive RICE groups. Restore only with matching doctrine_group_type links.
+# See RICE_COMPATIBILITY.md for the source files and conversion steps.
 
-rice_zun_hephthalite_warriors = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = rice_zun_hephthalite_warriors_doctrine
-	}
+# rice_doctrine_horse_sacrifice = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = special_doctrine_rice_doctrine_horse_sacrifice
+# 	}
+# }
 
-	doctrine_types = {
-		rice_zun_hephthalite_warriors_doctrine
-	}
-}
+# rice_doctrine_late_manicheism_support = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_support
+# 	}
+#
+# 	doctrine_types = {
+# 		special_doctrine_rice_doctrine_late_manicheism_support
+# 	}
+# }
 
-rice_zun_hephthalite_culture = {
-	category = "special"
-	
-	is_available_on_create = {
-		has_doctrine = rice_zun_hephthalite_culture_doctrine
-	}
-}
+# rice_doctrine_late_manicheism_reform = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_reform
+# 	}
+#
+# 	doctrine_types = {
+# 		special_doctrine_rice_doctrine_late_manicheism_reform
+# 	}
+# }
+
+# rice_doctrine_late_manicheism_abandon = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = special_doctrine_rice_doctrine_late_manicheism_abandon
+# 	}
+#
+# 	doctrine_types = {
+# 		special_doctrine_rice_doctrine_late_manicheism_abandon
+# 	}
+# }
+
+# rice_zun_hephthalite_warriors = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = rice_zun_hephthalite_warriors_doctrine
+# 	}
+#
+# 	doctrine_types = {
+# 		rice_zun_hephthalite_warriors_doctrine
+# 	}
+# }
+
+# rice_zun_hephthalite_culture = {
+# 	category = "special"
+#
+# 	is_available_on_create = {
+# 		has_doctrine = rice_zun_hephthalite_culture_doctrine
+# 	}
+# }
+
+# rice_doctrine_dualist_ritual_purification = {
+# 	category = "main_group"
+#
+# 	is_available_on_create = {
+#         OR = {
+#             religion_tag = dualism_religion
+#             has_tenet = tenet_gnosticism
+#         }
+# 		# Do it via on_actions
+# 	}
+# }
+
+# rice_doctrine_kava_role = {
+# 	category = "main_group"
+#
+# 	is_available_on_create = {
+#         OR = {
+#             religion_tag = micronesian_religion
+#             religion_tag = melanesian_religion
+#             #religion_tag = papuan_religion
+#             religion_tag = polynesian_religion
+#         }
+# 		# Do it via on_actions
+# 	}
+# }

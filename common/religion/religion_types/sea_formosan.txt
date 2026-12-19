@@ -255,6 +255,7 @@
 		ReligiousText2 = formosa_animism_religious_text_2
 		ReligiousText3 = formosa_animism_religious_text_3
 		ReligiousHeadName = formosa_animism_religious_head_title
+		ReligiousHeadNameFemale = formosa_animism_religious_head_title # roa
 		ReligiousHeadTitleName = formosa_animism_religious_head_title_name
 		DevoteeMale = formosa_animism_devotee
 		DevoteeMalePlural = formosa_animism_devotee_plural

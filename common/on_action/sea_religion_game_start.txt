@@ -11,12 +11,12 @@
 # 				if = {
 # 					limit = {
 # 						OR = {
-# 							has_doctrine = tenet_eastern_syncretism
-# 							has_doctrine = tenet_sinitic_syncretism
-# 							has_doctrine = tenet_unreformed_syncretism
-# 							has_doctrine = tenet_christian_syncretism
-# 							has_doctrine = tenet_islamic_syncretism
-# 							has_doctrine = tenet_jewish_syncretism
+# 							has_tenet = tenet_eastern_syncretism
+# 							has_tenet = tenet_sinitic_syncretism
+# 							has_tenet = tenet_unreformed_syncretism
+# 							has_tenet = tenet_christian_syncretism
+# 							has_tenet = tenet_islamic_syncretism
+# 							has_tenet = tenet_jewish_syncretism
 # 						}
 # 						NOT = {
 # 							this = faith:alan_pagan
@@ -52,11 +52,11 @@
 # 						add_doctrine = tenet_literalism
 # 					}
 # 					else_if = {
-# 						limit = { NOT = { has_doctrine = tenet_adaptive } }
+# 						limit = { NOT = { has_tenet = tenet_adaptive } }
 # 						add_doctrine = tenet_adaptive
 # 					}
 # 					else_if = {
-# 						limit = { NOT = { has_doctrine = tenet_communal_identity } }
+# 						limit = { NOT = { has_tenet = tenet_communal_identity } }
 # 						add_doctrine = tenet_communal_identity
 # 					}
 # 				}

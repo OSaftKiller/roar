@@ -39,7 +39,6 @@ RICE_tarim_basin_mogao_caves = {
 		base = 100
 	}
 	
-	type = special
 	
 	flag = travel_point_of_interest_religious
 }
@@ -84,7 +83,6 @@ RICE_tarim_basin_bezeklik_caves = {
 		base = 100
 	}
 	
-	type = special
 	
 	flag = travel_point_of_interest_religious
 }
@@ -129,7 +127,6 @@ RICE_tarim_basin_kizil_caves = {
 		base = 100
 	}
 	
-	type = special
 	
 	flag = travel_point_of_interest_religious
 }
@@ -150,7 +147,7 @@ RICE_tarim_basin_khotan_jade_deposits_01 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "special_buildings/mines.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -166,26 +163,22 @@ RICE_tarim_basin_khotan_jade_deposits_01 = {
 	cost_gold = expensive_building_tier_3_cost
 
 	province_modifier = {
-		monthly_income = copper_mine_building_tax_tier_1
+		monthly_mining_tax = copper_mine_building_tax_tier_1 # roa 1.21: monthly_income is character-only
 		stationed_siege_weapon_siege_value_mult = high_maa_siege_value_tier_1
 	}
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 		prosperity_growth_factor = 0.05
 	}
 	
 	next_building = RICE_tarim_basin_khotan_jade_deposits_02
 
-	province_culture_modifier = {
-		parameter = cupellation_mine_building_bonuses
-		tax_mult = innovation_cupellation_mine_tax_bonus_value
-	}
+	# roa: 1.21 applies the Cupellation mining bonus directly through the innovation.
 
 	ai_value = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 	flag = special_mine
@@ -203,7 +196,7 @@ RICE_tarim_basin_khotan_jade_deposits_02 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "special_buildings/mines.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -218,25 +211,21 @@ RICE_tarim_basin_khotan_jade_deposits_02 = {
 	cost_gold = expensive_building_tier_4_cost
 	
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_2
+		monthly_mining_tax = silver_mine_building_tax_tier_2 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.1
-		tax_mult = 0.1
+		all_tax_mult = 0.1
 	}
 	
 	next_building = RICE_tarim_basin_khotan_jade_deposits_03
 	
-	province_culture_modifier = {
-		parameter = cupellation_mine_building_bonuses
-		tax_mult = innovation_cupellation_mine_tax_bonus_value
-	}
+	# roa: 1.21 applies the Cupellation mining bonus directly through the innovation.
 
 	ai_value = {
 		base = 100
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_economic
 	flag = special_mine
@@ -254,7 +243,7 @@ RICE_tarim_basin_khotan_jade_deposits_03 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "special_buildings/mines.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -269,26 +258,22 @@ RICE_tarim_basin_khotan_jade_deposits_03 = {
 	cost_gold = expensive_building_tier_5_cost
 	
 	province_modifier = {
-		monthly_income = copper_mine_building_tax_tier_3
+		monthly_mining_tax = copper_mine_building_tax_tier_3 # roa 1.21: monthly_income is character-only
 		stationed_siege_weapon_siege_value_mult = high_maa_siege_value_tier_3
 	}
 	county_modifier = {
-		tax_mult = 0.15
+		all_tax_mult = 0.15
 		prosperity_growth_factor = 0.15
 	}
 	
 	next_building = RICE_tarim_basin_khotan_jade_deposits_04
 	
-	province_culture_modifier = {
-		parameter = cupellation_mine_building_bonuses
-		tax_mult = innovation_cupellation_mine_tax_bonus_value
-	}
+	# roa: 1.21 applies the Cupellation mining bonus directly through the innovation.
 
 	ai_value = {
 		base = 100
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_economic
 	flag = special_mine
@@ -306,7 +291,7 @@ RICE_tarim_basin_khotan_jade_deposits_04 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "special_buildings/mines.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -321,24 +306,20 @@ RICE_tarim_basin_khotan_jade_deposits_04 = {
 	cost_gold = expensive_building_tier_6_cost
 	
 	province_modifier = {
-		monthly_income = copper_mine_building_tax_tier_4
+		monthly_mining_tax = copper_mine_building_tax_tier_4 # roa 1.21: monthly_income is character-only
 		stationed_siege_weapon_siege_value_mult = high_maa_siege_value_tier_4
 	}
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 	}
 	
-	province_culture_modifier = {
-		parameter = cupellation_mine_building_bonuses
-		tax_mult = innovation_cupellation_mine_tax_bonus_value
-	}
+	# roa: 1.21 applies the Cupellation mining bonus directly through the innovation.
 	
 	ai_value = {
 		base = 100
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_economic
 	flag = special_mine
@@ -373,15 +354,15 @@ RICE_tarim_basin_dafo_temple = {
 	character_modifier = {
 		monthly_piety = 0.3
 		monthly_dynasty_prestige_mult = 0.05
-		#monthly_county_control_growth_factor = 0.1
+		#monthly_control_change_mult = 0.1
 		legitimacy_gain_mult = 0.1
 		zealot_opinion = 10
 	}
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
-		tax_mult = 0.1
+		all_tax_mult = 0.1
 		prosperity_growth_factor = 0.1
 		prosperity_growth = 0.1
 	}
@@ -394,7 +375,6 @@ RICE_tarim_basin_dafo_temple = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_religious
 }

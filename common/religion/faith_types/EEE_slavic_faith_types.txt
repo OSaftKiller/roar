@@ -1,4 +1,4 @@
-slavic_pagan = {
+﻿slavic_pagan = {
 	main_rite = slavic_pagan
 	faith_details = {
 		religion = slavic_religion

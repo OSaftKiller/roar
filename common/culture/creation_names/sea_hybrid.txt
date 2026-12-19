@@ -457,12 +457,12 @@ dao_viet = { # Dao Viet - Mienic-Viet hybrid
 	trigger = {
 		OR = {
 			AND = {
-				scope:culture = { has_cultural_pillar = heritage_vietic }
+				scope:culture = { has_cultural_pillar = heritage_viet }
 				scope:other_culture = { has_cultural_pillar = heritage_mien }
 			}
 			AND = {
 				scope:culture = { has_cultural_pillar = heritage_mien }
-				scope:other_culture = { has_cultural_pillar = heritage_vietic }
+				scope:other_culture = { has_cultural_pillar = heritage_viet }
 			}
 		}
 	}
@@ -473,7 +473,7 @@ mien_viet = { # Mien Viet - Khmer-Viet hybrid
 	trigger = {
 		OR = {
 			AND = {
-				scope:culture = { has_cultural_pillar = heritage_vietic }
+				scope:culture = { has_cultural_pillar = heritage_viet }
 				scope:other_culture = {
 					OR = {
 						this = culture:khmer
@@ -488,7 +488,7 @@ mien_viet = { # Mien Viet - Khmer-Viet hybrid
 						any_parent_culture_or_above = { this = culture:khmer }
 					}
 				}
-				scope:other_culture = { has_cultural_pillar = heritage_vietic }
+				scope:other_culture = { has_cultural_pillar = heritage_viet }
 			}
 		}
 	}
@@ -590,10 +590,10 @@ taitho = { # Tai Thổ - Tai-Vietic Speaker Hybrid
 		OR = {
 			AND = {
 				scope:culture = { has_cultural_pillar = heritage_tai }
-				scope:other_culture = { has_cultural_pillar = heritage_vietic }
+				scope:other_culture = { has_cultural_pillar = heritage_viet }
 			}
 			AND = {
-				scope:culture = { has_cultural_pillar = heritage_vietic }
+				scope:culture = { has_cultural_pillar = heritage_viet }
 				scope:other_culture = { has_cultural_pillar = heritage_tai }
 			}
 		}
@@ -694,12 +694,12 @@ viet_tay = { # Tây - Vietic-Frankish Hybrid; Tây Bồi Pidgin French
 	trigger = {
 		OR = {
 			AND = {
-				scope:culture = { has_cultural_pillar = heritage_vietic }
+				scope:culture = { has_cultural_pillar = heritage_viet }
 				scope:other_culture = { has_cultural_pillar = heritage_frankish }
 			}
 			AND = {
 				scope:culture = { has_cultural_pillar = heritage_frankish }
-				scope:other_culture = { has_cultural_pillar = heritage_vietic }
+				scope:other_culture = { has_cultural_pillar = heritage_viet }
 			}
 		}
 	}

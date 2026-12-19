@@ -1,4 +1,4 @@
-# Overwrites of vanilla characters
+﻿# Overwrites of vanilla characters
 
 #Kannaura vassals - fictional placeholders
 304952 = {

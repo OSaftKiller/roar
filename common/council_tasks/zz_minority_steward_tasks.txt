@@ -1,4 +1,4 @@
-
+﻿
 task_promote_culture = {
 	position = councillor_steward
 
@@ -9,6 +9,18 @@ task_promote_culture = {
 	restart_on_finish = yes
 	highlight_own_realm = yes
 
+	# roa: Apply the vanilla restriction for unlanded republics.
+	is_shown = {
+		scope:councillor_liege = {
+			trigger_if = {
+				limit = {
+					government_has_flag = government_is_republic
+				}
+				is_landed = yes
+			}
+		}
+	}
+
 	asset = {
 		icon = "gfx/interface/icons/council_task_types/task_promote_culture.dds"
 		background = "gfx/interface/buttons/button_round_bg.dds"
@@ -18,7 +30,7 @@ task_promote_culture = {
 	
 	effect_desc = {
 		desc = {
-			desc = task_promote_culture_effect_desc
+			desc = roa_promote_culture_stages
 			triggered_desc = {
 				trigger = {
 					scope:councillor_liege = {
@@ -34,7 +46,7 @@ task_promote_culture = {
 					trigger_if = {
 						limit = { exists = scope:county }
 						scope:county = {
-							culture != scope:councillor_liege.culture
+							county_has_specific_large_culture_minority = { CULTURE = scope:councillor_liege.culture }
 						}
 						NOT = {
 							scope:councillor_liege.culture = {
@@ -62,7 +74,7 @@ task_promote_culture = {
 						}
 					}
 				}
-				desc = task_promote_culture_improve_county_opinion
+				desc = task_promote_culture_improve_popular_opinion
 			}
 			triggered_desc = {
 				trigger = {
@@ -132,7 +144,8 @@ task_promote_culture = {
 
 		add = steward_promote_culture_contextual_bonuses
 		
-		if = { # prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		# roa: Restore the 1.21 settlement penalty for culture promotion.
+		if = { # Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
 				scope:county = {
@@ -144,7 +157,18 @@ task_promote_culture = {
 				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
-		
+		if = {
+			limit = { exists = scope:county.title_province }
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:county.title_province.province_size_level
+					multiply = promote_culture_settlement_size_penalty_step
+				}
+				desc = STEWARD_PROMOTE_CULTURE_SETTLEMENT_SIZE
+			}
+		}
+
 		# Conversion speed game rules
 		if = {
 			limit = {
@@ -527,66 +551,46 @@ task_promote_culture = {
 	}
 
 	on_finish_task_county = {
-		scope:councillor_liege = {
-			if = {
-				limit = {	
-					NOT = {
-						culture = {
-							is_hybrid_culture = yes
-							any_parent_culture = {
-								this = scope:county.culture
-							}
-						}
-					}
-					culture = scope:county.culture
-				}
-				if = {
-					limit = {
-						top_liege != this
-					}
-					add_character_flag = {
-						flag = no_ai_culture_convert
-						years = 60
-					}
-				}
-				else = {
-					add_character_flag = {
-						flag = no_ai_culture_convert
-						years = 30
-					}
-				}
-			}
-		}
+		# roa: Keep working through both minority stages. Only a majority change ends the task.
 		scope:county = {
-			# set_county_culture = scope:councillor_liege.culture
-            culture = { save_scope_as = old_culture }
-            promote_culture_minority_effect = {
-                CULTURE = scope:councillor_liege.culture
-            }
+			culture = { save_scope_as = roa_previous_culture }
+			save_scope_value_as = { name = roa_acceptance_impact value = culture_conversion_acceptance_impact }
+			promote_culture_minority_effect = { CULTURE = scope:councillor_liege.culture }
+		}
+		if = {
+			limit = {
+				exists = scope:roa_previous_culture
+				scope:county.culture = scope:councillor_liege.culture
+				scope:county.culture != scope:roa_previous_culture
+			}
 			if = {
 				limit = {
 					NOT = {
 						scope:councillor_liege.culture = {
 							is_hybrid_culture = yes
-							any_parent_culture = {
-								this = scope:old_culture
-							}
+							any_parent_culture = { this = scope:roa_previous_culture }
 						}
 					}
-                    culture = scope:councillor_liege.culture
 				}
-				culture = {
+				scope:councillor_liege = {
+					if = {
+						limit = { top_liege != this }
+						add_character_flag = { flag = no_ai_culture_convert years = 60 }
+					}
+					else = {
+						add_character_flag = { flag = no_ai_culture_convert years = 30 }
+					}
+				}
+				scope:roa_previous_culture = {
 					change_cultural_acceptance = {
 						target = scope:councillor_liege.culture
-						value = culture_conversion_acceptance_impact
+						value = scope:roa_acceptance_impact
 						desc = cultural_acceptance_loss_promote_culture
 					}
 				}
 			}
+			scope:councillor = { start_default_task = yes }
 		}
-		# scope:councillor = {
-		# 	start_default_task = yes
-		# }
 	}
 
 	monthly_on_action = task_promote_culture_side_effects
@@ -764,8 +768,20 @@ task_promote_minority = {
 	county_target = realm
 	ai_county_target = realm
 	task_progress = task_progress_percentage
-	restart_on_finish = yes
+	restart_on_finish = no # roa: Each selected group is processed once.
 	highlight_own_realm = yes
+
+	# roa: Apply the vanilla restriction for unlanded republics.
+	is_shown = {
+		scope:councillor_liege = {
+			trigger_if = {
+				limit = {
+					government_has_flag = government_is_republic
+				}
+				is_landed = yes
+			}
+		}
+	}
 
 	asset = {
 		icon = "gfx/interface/icons/council_task_types/task_promote_minority.dds"
@@ -777,7 +793,7 @@ task_promote_minority = {
 	effect_desc = {
 		triggered_desc = {
 			trigger = { exists = scope:county.var:rite_to_convert }
-			desc = task_promote_minority_effect_desc_rite
+			desc = task_promote_minority_effect_desc_faith
 		}
 		triggered_desc = {
 			trigger = { exists = scope:county.var:culture_to_convert }
@@ -804,7 +820,7 @@ task_promote_minority = {
 						}
 					}
 				}
-				desc = task_promote_culture_improve_county_opinion
+				desc = task_promote_culture_improve_popular_opinion
 			}
 			triggered_desc = {
 				trigger = {
@@ -876,6 +892,7 @@ task_promote_minority = {
 		add = steward_promote_culture_contextual_bonuses
 		## Bonuses
 
+		# roa: Restore the 1.21 settlement penalty for culture promotion.
 		if = { # Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
@@ -888,6 +905,17 @@ task_promote_minority = {
 				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
 			}
 		}
+		if = {
+			limit = { exists = scope:county.var:culture_to_convert exists = scope:county.title_province }
+			multiply = {
+				value = 1
+				subtract = {
+					value = scope:county.title_province.province_size_level
+					multiply = promote_culture_settlement_size_penalty_step
+				}
+				desc = STEWARD_PROMOTE_CULTURE_SETTLEMENT_SIZE
+			}
+		}
 
 		# Conversion speed game rules
 		if = {
@@ -895,11 +923,11 @@ task_promote_minority = {
 				OR = {
 					AND = {
 						has_game_rule = slower_culture_conversion_speed
-						exists = var:culture_to_convert
+						exists = scope:county.var:culture_to_convert
 					}
 					AND = {
 						has_game_rule = slower_faith_conversion_speed
-						exists = var:rite_to_convert
+						exists = scope:county.var:rite_to_convert
 					}
 				}
 			}
@@ -913,11 +941,11 @@ task_promote_minority = {
 				OR = {
 					AND = {
 						has_game_rule = significantly_slower_culture_conversion_speed
-						exists = var:culture_to_convert
+						exists = scope:county.var:culture_to_convert
 					}
 					AND = {
 						has_game_rule = significantly_slower_faith_conversion_speed
-						exists = var:rite_to_convert
+						exists = scope:county.var:rite_to_convert
 					}
 				}
 			}
@@ -931,11 +959,11 @@ task_promote_minority = {
 				OR = {
 					AND = {
 						has_game_rule = faster_culture_conversion_speed
-						exists = var:culture_to_convert
+						exists = scope:county.var:culture_to_convert
 					}
 					AND = {
 						has_game_rule = faster_faith_conversion_speed
-						exists = var:rite_to_convert
+						exists = scope:county.var:rite_to_convert
 					}
 				}
 			}
@@ -949,11 +977,11 @@ task_promote_minority = {
 				OR = {
 					AND = {
 						has_game_rule = significantly_faster_culture_conversion_speed
-						exists = var:culture_to_convert
+						exists = scope:county.var:culture_to_convert
 					}
 					AND = {
 						has_game_rule = significantly_faster_faith_conversion_speed
-						exists = var:rite_to_convert
+						exists = scope:county.var:rite_to_convert
 					}
 				}
 			}
@@ -989,6 +1017,7 @@ task_promote_minority = {
 				OR = {
 					# Has minorities that aren't your own rite
 					AND = {
+						scope:councillor_liege = { NOT = { has_realm_law_flag = disable_minority_faith_promotion } }
 						county_has_rite_minority = yes
 						OR = {
 							any_in_list = {
@@ -1004,6 +1033,7 @@ task_promote_minority = {
 
 					#...Or aren't your own culture
 					AND = {
+						scope:councillor_liege = { NOT = { has_realm_law_flag = disable_minority_culture_promotion } }
 						county_has_culture_minority = yes
 						OR = {
 							any_in_list = {
@@ -1084,8 +1114,10 @@ task_promote_minority = {
 	}
 
 	on_cancel_task_county = {
-		remove_variable = rite_to_convert
-		remove_variable = culture_to_convert
+		scope:county = {
+			remove_variable = rite_to_convert
+			remove_variable = culture_to_convert
+		}
 	}
 }
 
@@ -1096,7 +1128,7 @@ task_expel_cultural_minority = {
 	county_target = realm
 	ai_county_target = realm
 	task_progress = task_progress_percentage
-	restart_on_finish = yes
+	restart_on_finish = no # roa: Each selected group is processed once.
 	highlight_own_realm = yes
 
 	asset = {
@@ -1142,7 +1174,7 @@ task_expel_cultural_minority = {
 
 		add = steward_promote_culture_contextual_bonuses
 		
-		if = { # Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		if = { # Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 			limit = {
 				exists = scope:county
 				scope:county = {
@@ -1151,7 +1183,7 @@ task_expel_cultural_minority = {
 			}
 			add = {
 				value = scope:county.promote_culture_prosperity_penalty
-				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
+				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
 			}
 		}
 		
@@ -1268,5 +1300,9 @@ task_expel_cultural_minority = {
 		scope:county = {
 			remove_variable = culture_to_expel
 		}
+	}
+
+	on_cancel_task_county = {
+		scope:county = { remove_variable = culture_to_expel }
 	}
 }

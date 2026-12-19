@@ -13,21 +13,18 @@
 				if = {
 					limit = { has_holding_type = tribal_holding }
 					set_holding_type = castle_holding
-					add_province_modifier = {
-						modifier = converted_to_feudal_county_modifier
-						years = 10
-					}
+					# add_province_modifier converted_to_feudal_county_modifier # roa 1.21: modifier no longer exists
 				}
 			}
 		}
-		change_government = chinese_government
+		change_government = meritocratic_government # roa 1.21: chinese_government no longer exists
 		#Start off crown authorities.
 		if = {
 			limit = {highest_held_title_tier = tier_empire}
-			add_realm_law_skip_effects = bureaucratic_authority_0
+			# add_realm_law_skip_effects = bureaucratic_authority_0 # roa 1.21: law no longer exists
 		}
 		else = {
-			add_realm_law_skip_effects = bureaucratic_vassal_authority_0
+			# add_realm_law_skip_effects = bureaucratic_vassal_authority_0 # roa 1.21: law no longer exists
 		}
 		custom_tooltip = all_holding_will_change
 		hidden_effect = {
@@ -51,14 +48,14 @@
 		}
 	}
 	else = {
-		change_government = chinese_government
+		change_government = meritocratic_government # roa 1.21: chinese_government no longer exists
 		#Start off crown authorities.
 		if = {
 			limit = {highest_held_title_tier = tier_empire}
-			add_realm_law_skip_effects = bureaucratic_authority_0
+			# add_realm_law_skip_effects = bureaucratic_authority_0 # roa 1.21: law no longer exists
 		}
 		else = {
-			add_realm_law_skip_effects = bureaucratic_vassal_authority_0
+			# add_realm_law_skip_effects = bureaucratic_vassal_authority_0 # roa 1.21: law no longer exists
 		}
 	}
 
@@ -95,15 +92,12 @@
 					if = {
 						limit = { has_holding_type = tribal_holding }
 						set_holding_type = castle_holding
-						add_province_modifier = {
-							modifier = converted_to_feudal_county_modifier
-							years = 10
-						}
+						# add_province_modifier converted_to_feudal_county_modifier # roa 1.21: modifier no longer exists
 					}
 				}
 			}
-			change_government = chinese_government
-			add_realm_law_skip_effects = bureaucratic_authority_0
+			change_government = meritocratic_government # roa 1.21: chinese_government no longer exists
+			# add_realm_law_skip_effects = bureaucratic_authority_0 # roa 1.21: law no longer exists
 		}
 	}
 }
@@ -119,10 +113,7 @@ feudalize_into_islamic_effect = {
 			if = {
 				limit = { has_holding_type = tribal_holding }
 				set_holding_type = castle_holding
-				add_province_modifier = {
-					modifier = converted_to_feudal_county_modifier
-					years = 10
-				}
+				# add_province_modifier converted_to_feudal_county_modifier # roa 1.21: modifier no longer exists
 			}
 		}
 	}
@@ -242,7 +233,7 @@ unite_nusantara_decision_effect = {
 
 	title:e_srivijaya = { add_to_list = nusantara_empire }
 	title:e_kalimantan = { add_to_list = nusantara_empire }
-	title:e_maluku = { add_to_list = nusantara_empire }
+	# roa: k_maluku is already de jure part of e_nusantara.
 	title:e_java = { add_to_list = nusantara_empire }
 	title:e_majapahit = { add_to_list = nusantara_empire }
 
@@ -268,10 +259,6 @@ unite_nusantara_decision_effect = {
 		if = {
 			limit = { has_title = title:e_kalimantan }
 			destroy_title = title:e_kalimantan
-		}
-		if = {
-			limit = { has_title = title:e_maluku }
-			destroy_title = title:e_maluku
 		}
 	}
 }
@@ -305,7 +292,9 @@ reform_nanyue_decision_effect = {
 		title:d_tribhuvanadevi = { set_de_jure_liege_title = title:k_viet }
 	}
 	title:k_viet = { set_de_jure_liege_title = title:e_nanyue }
-	title:k_nanyue_china = { set_de_jure_liege_title = title:e_nanyue }
+	# roa: The old Nanyue kingdom is split between Lingnan and Lingxi.
+	title:k_lingnan = { set_de_jure_liege_title = title:e_nanyue }
+	title:k_lingxi = { set_de_jure_liege_title = title:e_nanyue }
 
 	if = {
 		limit = { has_title = title:e_dai_viet }
@@ -575,6 +564,7 @@ reform_indo_hellenism_effect = {
 				limit = { faith:indo_hellenism = { has_doctrine = doctrine_spiritual_head } } # Zoroastrian
 				religion = religion:zoroastrianism_religion
 			}
+			trigger_else = { always = no } # roa 1.21: trigger_else_if requires a trigger_else
 		}
 		save_scope_as = county
 		promote_rite_minority_effect = {
@@ -585,8 +575,8 @@ reform_indo_hellenism_effect = {
 
 greco_buddhism_effect = {
 	faith:indo_hellenism = {
-		remove_doctrine = tenet_adaptive
-		add_doctrine = tenet_dharmic_pacifism
+		remove_tenet = tenet_adaptive # roa 1.21
+		add_tenet = tenet_dharmic_pacifism # roa 1.21
 		#add_doctrine = doctrine_right_to_rule_rajadharma
 		add_doctrine = special_doctrine_is_buddhist_faith
 	}
@@ -594,8 +584,8 @@ greco_buddhism_effect = {
 
 greco_hinduism_effect = {
 	faith:indo_hellenism = {
-		remove_doctrine = tenet_adaptive
-		add_doctrine = tenet_monasticism
+		remove_tenet = tenet_adaptive # roa 1.21
+		add_doctrine = doctrine_monasticism_encouraged # roa 1.21: tenet_monasticism no longer exists
 		#add_doctrine = doctrine_right_to_rule_rajadharma
 		add_doctrine = special_doctrine_is_hinduism_faith
 		add_doctrine = sampradaya_vaishnavism_doctrine
@@ -617,14 +607,14 @@ greco_zoroastrianism_effect = {
 		faith:indo_hellenism = {
 			save_scope_as = faith
 		}
-		create_head_of_faith_title_effect = yes
+		force_create_head_of_faith_title_effect = yes # roa: creation checked above
 	}
 }
 
 indo_greek_flexibility = {
 	faith:indo_hellenism = {
 		#add_doctrine = doctrine_right_to_rule_divine
-		add_doctrine = tenet_unreformed_syncretism
+		add_tenet = tenet_unreformed_syncretism # roa 1.21
 	}
 }
 
@@ -756,7 +746,7 @@ unite_nasrani_decision_effect = {
 		title:d_sinhala = { set_de_jure_liege_title = title:k_nasrani }
 
 		struggle:RICE_sri_lanka_struggle ?= {
-			set_faith_as_involved = rite:nasrani
+			set_faith_as_involved = rite:nasrani.faith # roa 1.21
 		}
 	}
 	if = {
@@ -768,16 +758,16 @@ unite_nasrani_decision_effect = {
 	every_held_title = {
 		limit = {
 			tier = tier_barony
-			is_holy_site_of = rite:nasrani
+			is_holy_site_of = rite:nasrani.faith
 		}
-		county = { set_county_faith = rite:nasrani }
+		county = { set_county_rite = rite:nasrani }
 	}
 	custom_tooltip = nasrani_growth_tt
 	hidden_effect = {
 		every_realm_county = {
 			limit = {
 				NOT = {
-					any_in_de_jure_hierarchy = { is_holy_site_of = rite:nasrani }
+					any_in_de_jure_hierarchy = { is_holy_site_of = rite:nasrani.faith }
 				}
 			}
 			save_scope_as = county

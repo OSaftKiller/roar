@@ -1,0 +1,121 @@
+﻿# roa: Use the same target eligibility check in the Circassian raid decision and its event.
+
+# The sponsor is root. The victim must personally hold a county that event 042 can raid.
+roa_circassian_raid_target_trigger = {
+	is_alive = yes
+	is_landed = yes
+	NOR = {
+		this = root
+		is_allied_to = root
+		is_vassal_of = root
+	}
+	any_held_title = {
+		title_tier = county
+		any_county_province = { is_coastal = yes }
+	}
+}
+
+# roa: Mirror the 1.21 faith_conversion rule before the decision pays out.
+roa_can_embrace_mtielta_trigger = {
+	rite:mtielta = {
+		is_rite_enabled = yes
+		can_convert_to_rite = yes
+		faith = { save_temporary_scope_as = roa_mtielta_faith }
+	}
+	faith.religious_head != root
+	trigger_if = {
+		limit = { pam_is_antipope_trigger = yes }
+		custom_tooltip = {
+			text = is_antipope_blocked_tt
+			always = no
+		}
+	}
+	is_in_ongoing_great_holy_war = no
+	scope:roa_mtielta_faith.main_rite= {
+		is_rite_enabled = yes
+		can_convert_to_rite = yes
+	}
+
+	# Can't (or shouldn't) convert to faiths that are meant to be resurrected via decision, event, etc.
+	custom_tooltip = {
+		text = faith_conversion_cost_conversion_blocked_till_decision_taken
+		NOT = {
+			scope:roa_mtielta_faith = { has_variable = block_conversion_till_decision_taken }
+		}
+	}
+	custom_tooltip = {
+		text = faith_conversion_cost_conversion_blocked_till_nebulous_circumstances
+		NOT = {
+			scope:roa_mtielta_faith = { has_variable = block_conversion_till_nebulous_circumstances }
+		}
+	}
+
+	# The realm teaches its own State Rite: converting to its faith skips the recency and knowledge gates
+	trigger_if = {
+		limit = {
+			exists = top_liege.primary_title.state_rite
+			scope:roa_mtielta_faith = top_liege.primary_title.state_rite.faith
+		}
+		always = yes
+	}
+	trigger_else = {
+		custom_tooltip = {
+			text = faith_conversion_recently_converted
+			NOT = {
+				has_character_flag = faith_conversion_recently_converted
+			}
+		}
+
+		OR = {
+			AND = {
+				faith.religion = scope:roa_mtielta_faith.religion
+				"knows_rite_level(scope:roa_mtielta_faith.main_rite)" > pam_same_religion_rite_knowledge_requirement
+			}
+			"knows_rite_level(scope:roa_mtielta_faith.main_rite)" > pam_other_religion_rite_knowledge_requirement
+		}
+	}
+}
+
+# roa: Check the vanilla rite rule when no faith change is needed.
+roa_mtielta_entry_trigger = {
+	is_adult = yes
+	is_proto_hof_trigger = no
+	trigger_if = {
+		limit = { faith = rite:mtielta.faith }
+		rite:mtielta = { save_temporary_scope_as = roa_target_rite }
+		faith.religious_head != root
+		trigger_if = {
+			limit = { pam_is_antipope_trigger = yes }
+			custom_tooltip = {
+				text = is_antipope_blocked_tt
+				always = no
+			}
+		}
+		is_in_ongoing_great_holy_war = no
+		scope:roa_target_rite = {
+			is_rite_enabled = yes
+			can_convert_to_rite = yes
+		}
+		faith = scope:roa_target_rite.faith
+
+		# The realm teaches its own State Rite: adopting it skips the recency and knowledge gates
+		trigger_if = {
+			limit = {
+				exists = top_liege.primary_title.state_rite
+				scope:roa_target_rite = top_liege.primary_title.state_rite
+			}
+			always = yes
+		}
+		trigger_else = {
+			custom_tooltip = {
+				text = faith_conversion_recently_converted
+				NOT = {
+					has_character_flag = faith_conversion_recently_converted
+				}
+			}
+
+			"knows_rite_level(scope:roa_target_rite)" > pam_same_faith_rite_knowledge_requirement
+		}
+	}
+	trigger_else = { roa_can_embrace_mtielta_trigger = yes }
+}

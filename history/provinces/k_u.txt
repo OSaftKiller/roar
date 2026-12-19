@@ -115,11 +115,16 @@
 	641.1.1 = {
 		# Songtsen Gampo promotes Buddhism
 		rite = lamaism
-		special_building_slot = potala_palace_01
-		special_building = potala_palace_01
+		special_district_slot = potala_palace_01_district
+		districts = { # roa: potala_palace_01
+			district = {
+				type = potala_palace_01_district
+				level = 1
+			}
+		}
 	}
 	1066.1.1 = {
-		special_building_slot = potala_palace_02
+		special_district_slot = potala_palace_01_district
 	}
 }
 9237 = {	# Lhasa
@@ -132,8 +137,8 @@
 				limit = {
 					has_tgp_dlc_trigger = yes
 				}
-				add_special_building_slot = lhasa_market_01
-				add_special_building = lhasa_market_01
+				add_special_district_slot = lhasa_market_01_district
+				add_special_district = lhasa_market_01_district
 			}
 		}
 	}
@@ -144,8 +149,13 @@
 	# History
 	652.1.1 = {
 		# Songtsen Gampo promotes Buddhism
-		special_building_slot = jokhang_monastery_01
-		special_building = jokhang_monastery_01
+		special_district_slot = jokhang_monastery_01_district
+		districts = { # roa: jokhang_monastery_01
+			district = {
+				type = jokhang_monastery_01_district
+				level = 1
+			}
+		}
 	}
 }
 9246 = {	# Doilungdeqen
@@ -153,8 +163,13 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = pabonka_hermitage_01
-		special_building = pabonka_hermitage_01
+		special_district_slot = pabonka_hermitage_01_district
+		districts = { # roa: pabonka_hermitage_01
+			district = {
+				type = pabonka_hermitage_01_district
+				level = 1
+			}
+		}
 	}
 }
 9245 = {	# Quxu

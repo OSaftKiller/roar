@@ -415,7 +415,12 @@
 	rite = dhyana
 
 	holding = castle_holding
-	buildings = { castle_04 }
+	districts = { # roa: castle level
+		district = {
+			type = castle_holding_district
+			level = 4
+		}
+	}
 
 #	special_building_slot = temple_of_literature
 #
@@ -429,14 +434,24 @@
 
 	# Make Temple of Literature a duchy building?
 
-	special_building_slot = citadel_thang_long_01
+	special_district_slot = citadel_thang_long_01_district
 
 	# History
 	866.1.1 = {
-		special_building = citadel_thang_long_01
+		districts = { # roa: citadel_thang_long_01
+			district = {
+				type = citadel_thang_long_01_district
+				level = 1
+			}
+		}
 	}
 	1011.1.1 = {
-		special_building = citadel_thang_long_02
+		districts = { # roa: citadel_thang_long_02
+			district = {
+				type = citadel_thang_long_01_district
+				level = 2
+			}
+		}
 	}
 }
 18068 = { # b_thach_that
@@ -448,10 +463,15 @@
 18395 = { # b_luy_lau
 	holding = church_holding
 
-	special_building_slot = dau_temple_01
+	special_district_slot = dau_temple_01_district
 	# History
 	187.1.1 = {
-		special_building = dau_temple_01
+		districts = { # roa: dau_temple_01
+			district = {
+				type = dau_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 18078 = { # b_do_dong_giang
@@ -621,11 +641,16 @@
 	rite = moism
 
 	holding = tribal_holding
-	special_building_slot = generic_gold_mines_01
+	special_district_slot = generic_gold_mines_01_district
 
 	# History
 	1020.1.1 = {
-		special_building = generic_gold_mines_01
+		districts = { # roa: generic_gold_mines_01
+			district = {
+				type = generic_gold_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 18307 = { # b_tu_lang

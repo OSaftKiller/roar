@@ -54,7 +54,7 @@ culture_acceptance_baseline = {
 			}
 		}
 		else_if = {
-			limit = { has_same_heritage_family_as_trigger = { TARGET = scope:culture } }
+			limit = { has_same_heritage_family_as = { TARGET = scope:culture } }
 			add = {
 				value = same_heritage_family_cultural_acceptance
 				desc = ACCEPTANCE_BASELINE_HERITAGE_FAMILY
@@ -79,7 +79,7 @@ culture_acceptance_baseline = {
 			}
 		}
 		else_if = {
-			limit = { has_same_language_group_as_trigger = { TARGET = scope:culture } }
+			limit = { has_same_language_group_as = { TARGET = scope:culture } }
 			add = {
 				value = same_language_group_cultural_acceptance
 				desc = ACCEPTANCE_BASELINE_LANGUAGE_GROUP
@@ -246,8 +246,8 @@ culture_acceptance_baseline = {
 
 				any_culture_county = {
 					percent >= 0.5
-					title_province = {
-						religion = {
+					title_province ?= { # roa 1.21: landless county titles have no province
+						religion ?= {
 							is_in_family = rf_eastern
 						}
 					}
@@ -255,8 +255,8 @@ culture_acceptance_baseline = {
 				scope:culture = {
 					any_culture_county = {
 						percent >= 0.5
-						title_province = {
-							religion = {
+						title_province ?= { # roa 1.21: landless county titles have no province
+							religion ?= {
 								is_in_family = rf_eastern
 							}
 						}
@@ -280,8 +280,8 @@ culture_acceptance_baseline = {
 				}
 				any_culture_county = {
 					percent >= 0.5
-					title_province = {
-						faith = {
+					title_province ?= { # roa 1.21: landless county titles have no province
+						faith ?= {
 							has_doctrine = doctrine_pluralism_pluralistic
 						}
 					}
@@ -289,8 +289,8 @@ culture_acceptance_baseline = {
 				scope:culture = {
 					any_culture_county = {
 						percent >= 0.5
-						title_province = {
-							faith = {
+						title_province ?= { # roa 1.21: landless county titles have no province
+							faith ?= {
 								has_doctrine = doctrine_pluralism_pluralistic
 							}
 						}

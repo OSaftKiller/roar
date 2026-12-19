@@ -1,5 +1,7 @@
-﻿# Top province in list is start point; bottom province is end point
-# Provinces don't need to be immediately neighboring each other. If provinces 01, 02, 03, 04, 05, and 06 are in a row, and you want to connect 01 and 06, you can enter in just 01 and 06 and a straight line will be drawn between 01 and 06. 
+﻿# roa 1.21: vanilla silk road arrows; province IDs without pixels on the mod map removed (3).
+# The remaining vanilla province IDs do not necessarily match the mod geography - redo for the mod map.
+# Top province in list is start point; bottom province is end point
+# Provinces don't need to be immediately neighboring each other. If provinces 01, 02, 03, 04, 05, and 06 are in a row, and you want to connect 01 and 06, you can enter in just 01 and 06 and a straight line will be drawn between 01 and 06.
 # Anything in-between is there just to make the line look nicer
 
 # PRIMARY: China > Central Asia (Chang'an > Kashgar).
@@ -37,14 +39,12 @@ first = {
 	}
 }
 
-# PRIMARY: Central Asia > Transcaspia (Dunhuang > Khiva)
+# PRIMARY: Central Asia > Transcaspia (Dunhuang > Gurganj)
 second = {
 	is_primary = yes
 	arrow_type = "silkRoadArrow"
 	provinces = {
 		9476 # Dunhuang
-		9475
-		7997
 		7990
 		7989
 		7988
@@ -72,18 +72,17 @@ second = {
 		4441
 		4443
 		4450
-		4452 # Khiva
+		4456 # Gurganj
 	}
 }
 
-# PRIMARY: Transcaspia > Occident (Khiva > Dvin). Via inland route across the Caucasus.
+# PRIMARY: Transcaspia > Occident (Gurganj > Dvin). Via inland route across the Caucasus.
 third = {
 	is_primary = yes
 	arrow_type = "silkRoadArrow"
 
 	provinces = {
-		4452 # Khiva
-		4456
+		4456 # Gurganj
 		4458
 		7090
 		623
@@ -94,9 +93,7 @@ third = {
 		7231
 		618
 		5317
-		5346
-		17245
-		17194
+		5313
 		620 # Itil
 		605 # Beksima
 		5315
@@ -272,7 +269,7 @@ eighth = {
 		9614
 		9616
 		1438
-		# 7958
+		7958
 		7959
 		1439 # Kashgar
 	}
@@ -497,8 +494,6 @@ twentieth = {
 twentyfirst = {
 	arrow_type = "silkRoadArrow"
 	provinces = {
-		16679 # Dali
-		16837
 		9316
 		9314
 		9310 # Gonjo

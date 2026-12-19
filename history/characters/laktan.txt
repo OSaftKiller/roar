@@ -1,0 +1,36 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Laktanid
+# roa 1.21: character 302425 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 302426 removed - the mod defines a character with the same ID
+# roa 1.21: character 302427 removed - the mod defines a character with the same ID
+# roa 1.21: character 302428 removed - the mod defines a character with the same ID
+# roa 1.21: character 302429 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 302430 removed - the mod defines a character with the same ID
+# roa 1.21: character 302431 removed - the mod defines a character with the same ID
+# roa 1.21: character 302432 removed - the mod defines a character with the same ID
+# roa 1.21: character 302433 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 302434 removed - the mod defines a character with the same ID
+# roa 1.21: character 302435 removed - the mod defines a character with the same ID
+# roa 1.21: character 302436 removed - the mod defines a character with the same ID
+# roa 1.21: character 302437 removed - the mod defines a character with the same ID
+# roa 1.21: character 302438 removed - the mod defines a character with the same ID
+# roa 1.21: character 302439 removed - the mod defines a character with the same ID
+# roa 1.21: character 302440 removed - the mod defines a character with the same ID
+# roa 1.21: character 302441 removed - the mod defines a character with the same ID
+# roa 1.21: character 302442 removed - the mod defines a character with the same ID
+
+#Taiket
+# roa 1.21: character 302608 removed - the mod defines a character with the same ID
+# roa 1.21: character 302609 removed - the mod defines a character with the same ID
+# roa 1.21: character 302610 removed - the mod defines a character with the same ID
+# roa 1.21: character 302611 removed - the mod defines a character with the same ID
+# roa 1.21: character 302612 removed - the mod defines a character with the same ID
+# roa 1.21: character 302613 removed - the mod defines a character with the same ID
+# roa 1.21: character 302614 removed - the mod defines a character with the same ID
+# roa 1.21: character 302615 removed - the mod defines a character with the same ID
+
+#Herders
+# roa 1.21: character fictional_laktans_1 removed - the mod defines a character with the same ID

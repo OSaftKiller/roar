@@ -1,0 +1,1271 @@
+﻿# roa 1.21: vanilla 1.21 province history for county capitals that had no culture in the mod history.
+# Only provinces whose colour in definition.csv is identical to vanilla (same place on the map).
+
+# from vanilla history/provinces/k_shannan.txt
+8973 = { #HUANGGANG
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = tea_district
+				level = 3
+				buildings = {
+					tea_charcoal_burners_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = tea_district
+				level = 5
+				buildings = {
+					tea_charcoal_burners_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+8977 = { #QICHUN
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = tea_district
+				level = 3
+				buildings = {
+					minor_grazing_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = tea_district
+				level = 6
+				buildings = {
+					minor_grazing_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+					farming_fields_1
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+8978 = { #HANYANG
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = hemp_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_1
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = hemp_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = hemp_district
+				level = 6
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+8981 = { #ANLU
+	culture = han
+	rite = pundarika
+	holding = castle_holding
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = tea_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1000.1.1 = {
+		rite = dhyana
+	}
+	1066.1.1 = {
+		rite = dhyana
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = tea_district
+				level = 3
+				buildings = {
+					tea_charcoal_burners_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = tea_district
+				level = 6
+				buildings = {
+					tea_charcoal_burners_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					village_butcher_1
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10017 = { #FANGLING
+	culture = han
+	rite = shangqing
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = mine_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 5
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					mustering_grounds_1
+					archery_ranges_1
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10032 = { #CHANGSHOU
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = forestry_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 3
+				buildings = {
+					charcoal_production_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = forestry_district
+				level = 6
+				buildings = {
+					charcoal_production_2
+					forest_glass_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					archery_ranges_1
+					militia_camps_1
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10034 = { #SUI
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = stone_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = stone_district
+				level = 3
+				buildings = {
+					dyes_local_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = stone_district
+				level = 5
+				buildings = {
+					dyes_local_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 3
+				buildings = {
+					militia_camps_1
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10040 = { #RANG
+	culture = han
+	rite = shangqing
+	holding = castle_holding
+	districts = {
+		district = {
+			type = mine_district
+		}
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 5
+				buildings = {
+					jewellers_workshop_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10043 = { #XIANGYANG
+	culture = han
+	rite = pundarika
+	holding = castle_holding
+	# History
+
+	867.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					communal_wells_2
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 2
+				buildings = {
+					fabric_market_2
+				}
+			}
+		}
+
+	}
+	1000.1.1 = {
+		rite = dhyana
+	}
+	1066.1.1 = {
+		province_size = 5
+		rite = dhyana
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					local_hemp_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+					burgage_plots_2
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					wholesale_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 5
+				buildings = {
+					local_hemp_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					communal_wells_2
+					burgage_plots_2
+					noble_townhouses_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					fabric_market_2
+					livestock_market_2
+				}
+			}
+		}
+
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10046 = { #WUDANG
+	culture = han
+	rite = shangqing
+	holding = castle_holding
+	special_district_slot = wudang_mountain_temples_01_district
+
+	647.1.1 = {
+		districts = {
+			district = {
+				type = wudang_mountain_temples_01_district
+				level = 1
+			}
+		}
+	}
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = dyes_district
+				level = 2
+			}
+			district = {
+				type = wudang_mountain_temples_01_district
+				level = 1
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1066.1.1 = {
+		rite = daoxue
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 3
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = wudang_mountain_temples_01_district
+				level = 1
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = dyes_district
+				level = 5
+				buildings = {
+					minor_forestry_2
+				}
+			}
+			district = {
+				type = wudang_mountain_temples_01_district
+				level = 1
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_guannei.txt
+10123 = { #DINGAN
+	culture = han
+	rite = mantrayana
+	holding = castle_holding
+	# History
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	1000.1.1 = {
+		rite = sukhavati
+	}
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = military_district
+				level = 2
+				buildings = {
+					mustering_grounds_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_training_grounds_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					cheesemaker_2
+					butchery_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10395 = { #JIANGXIA
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+	districts = {
+		district = {
+			type = mine_district
+		}
+	}
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = mine_district
+				level = 3
+				buildings = {
+					tool_smith_2
+				}
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					suburb_2
+				}
+			}
+		}
+
+	}
+	1066.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_larder_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 4
+				buildings = {
+					tool_smith_3
+				}
+			}
+
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					suburb_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					fabric_market_2
+					merchant_lodging_houses_1
+				}
+			}
+		}
+
+	}
+	1178.1.1 = {
+		province_size = 5
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_citadel_2
+				}
+			}
+			district = {
+				type = mine_district
+				level = 6
+				buildings = {
+					tool_smith_2
+					weapon_armor_smith_2
+}
+			}
+
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					civic_projects_2
+				}
+			}
+			district = {
+				type = market_district
+				level = 3
+				buildings = {
+					fabric_market_2
+					livestock_market_2
+				}
+			}
+		}
+
+	}
+}
+
+# from vanilla history/provinces/k_shannan.txt
+10399 = { #BALING
+	culture = han
+	rite = pundarika
+	holding = castle_holding
+	# History
+
+	867.1.1 = {
+		province_size = 4
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+
+	}
+	1000.1.1 = {
+		rite = daoxue
+	}
+	1066.1.1 = {
+		rite = daoxue
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_great_hall_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 2
+				buildings = {
+					city_watch_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 2
+				buildings = {
+					travellers_inns_2
+				}
+			}
+		}
+	}
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_great_hall_2
+					castle_larder_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 6
+				buildings = {
+					butchery_2
+				}
+			}
+			district = {
+				type = walls_district
+				level = 3
+				buildings = {
+					city_watch_2
+					gatehouses_2
+				}
+			}
+			district = {
+				type = urban_housing_district
+				level = 3
+				buildings = {
+					civic_projects_2
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_kuizhou.txt
+10414 = { #NANCHUAN
+	culture = hmong
+	rite = dab_qhuas
+	holding = tribal_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = tribal_holding_district
+				level = 2
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 4
+				buildings = {
+				}
+			}
+			district = {
+				type = tribal_economy_prestige_district
+				level = 2
+				buildings = {
+				}
+			}
+		}
+	}
+
+}
+
+# from vanilla history/provinces/k_shannan.txt
+13025 = { #BIYANG_1
+	culture = han
+	rite = dhyana
+	holding = castle_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = cattle_district
+				level = 2
+			}
+			district = {
+				type = military_district
+				buildings = {
+				}
+			}
+		}
+	}
+
+	1066.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 2
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 3
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 2
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = castle_holding_district
+				level = 3
+				buildings = {
+					castle_garrison_2
+				}
+			}
+			district = {
+				type = cattle_district
+				level = 5
+				buildings = {
+					seasonal_labor_shared_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+				buildings = {
+					roadside_inns_1
+				}
+			}
+		}
+	}
+
+}

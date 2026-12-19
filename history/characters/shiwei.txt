@@ -1,0 +1,261 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+####
+#Quick search
+
+################################################
+#Category
+# roa 1.21: character nn_WIP_shiwei_AA removed - the mod defines a character with the same ID
+
+# roa 1.21: character nn_WIP_shiwei_AB removed - the mod defines a character with the same ID
+
+# roa 1.21: character nn_WIP_shiwei_AC removed - the mod defines a character with the same ID
+
+# roa 1.21: character nn_WIP_shiwei_BA removed - the mod defines a character with the same ID
+
+# roa 1.21: character nn_WIP_shiwei_BB removed - the mod defines a character with the same ID
+
+# roa 1.21: character nn_WIP_shiwei_BC removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character poho_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lingxi_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character ruzhe_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character heichezi_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character mengwu_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_qingxingan_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_sushen_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_19 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_20 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_21 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_22 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_23 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_24 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_25 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_26 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_27 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_28 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_29 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_30 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_31 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_32 removed - the mod defines a character with the same ID
+
+# roa 1.21: character shiwei_herder_33 removed - the mod defines a character with the same ID

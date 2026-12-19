@@ -6,7 +6,7 @@
 	discover_innovation = innovation_mustering_grounds
 	discover_innovation = innovation_bannus
 	discover_innovation = innovation_wootz_steel
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 }
 950.1.1 = {
 	discover_innovation = innovation_motte
@@ -26,7 +26,7 @@
 	discover_innovation = innovation_house_soldiers
 	#
 	discover_innovation = innovation_hereditary_rule
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_royal_prerogative
 	discover_innovation = innovation_manorialism
 	discover_innovation = innovation_currency_02

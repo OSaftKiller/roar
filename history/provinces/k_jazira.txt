@@ -1,4 +1,4 @@
-
+﻿
 ## These two should go to k_syria ##
 4869 = {	# Edessa
 	# Misc
@@ -27,10 +27,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			#camel_farms_01
-			regimental_grounds_01
-			pastures_01
+		# roa: Legacy regimental_grounds_01, pastures_01
+		districts = { # roa: 1.21 district history
+			district = { type = military_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1120.1.1 = { rite = hanafi }
@@ -350,9 +350,10 @@
 	# History
 	867.1.1 = {
 		# Just to make the Azariqas last a little longer.
-		buildings = {
-			watchtowers_02
-			military_camps_02
+		# roa: Legacy watchtowers_02, military_camps_02
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 2 }
+			district = { type = military_district level = 2 }
 		}
 	}
 	870.1.1 = { rite = hanafi }

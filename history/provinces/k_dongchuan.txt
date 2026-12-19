@@ -139,7 +139,12 @@
 		}
 		9729 = {	# b_gongjing
 			holding = city_holding
-			special_building = zigong_mines_01
+			districts = { # roa: zigong_mines_01
+				district = {
+					type = zigong_mines_01_district
+					level = 1
+				}
+			}
 		}
 		10222 = {	# b_yingling
 			holding = church_holding

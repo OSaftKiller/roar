@@ -3716,6 +3716,7 @@ e_caucasia = {
 		capital = c_shirvan
 	
 		d_shirvan = {
+			market_capital = b_baku # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 85 117 30 }
 
 			capital = c_shirvan

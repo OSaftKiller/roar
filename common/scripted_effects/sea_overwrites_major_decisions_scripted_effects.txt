@@ -479,10 +479,10 @@ revive_armenian_empire_decision_scripted_effect = {
 					limit = { is_titular = title:k_vaspurakan }
 					title:d_arran = { set_de_jure_liege_title = title:k_armenian_principality }
 				}
-				else = { title:d_diyarbakr = { set_de_jure_liege_title = title:k_vaspurakan } }
+				else = { title:d_arran = { set_de_jure_liege_title = title:k_vaspurakan } }
 			}
 			else = {
-				else = { title:d_diyarbakr = { set_de_jure_liege_title = title:k_syunik } }
+				title:d_arran = { set_de_jure_liege_title = title:k_syunik } # roa: Arran fallback
 			}
 		}
 	}
@@ -714,7 +714,7 @@ form_majapahit_empire_decision_scripted_effect = {
 	hidden_effect = {
 		title:k_yavakadvipa = { save_scope_as = javanese_yavakadvipa }
 		title:d_SUM_palembang = { save_scope_as = javanese_palembang }
-		title:d_JAV_taruma = { save_scope_as = javanese_taruma }
+		title:d_sunda = { save_scope_as = javanese_taruma } # roa: Sundapura is in d_sunda.
 		title:d_JAV_mataram = { save_scope_as = javanese_mataram }
 		title:c_JAV_madura = { save_scope_as = javanese_madura }
 		title:e_majapahit = { save_scope_as = javanese_majapahit_empire }
@@ -768,11 +768,11 @@ form_majapahit_empire_decision_scripted_effect = {
 		}
 		if = {
 			limit = {
-				title:d_JAV_taruma = {
+				title:d_sunda = {
 					NOT = { target_is_de_jure_liege_or_above = title:k_yavakadvipa }
 				}
 			}
-			title:d_JAV_taruma = { set_de_jure_liege_title = title:k_yavakadvipa }
+			title:d_sunda = { set_de_jure_liege_title = title:k_yavakadvipa }
 		}
 		if = {
 			limit = {

@@ -19,7 +19,7 @@ thang_long_citadel_01 = {
 
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		all_tax_mult = 0.15
 	}
 	county_modifier = {
 		prosperity_growth = 0.2
@@ -42,7 +42,6 @@ thang_long_citadel_01 = {
 		}
 	}
 
-	type = duchy_capital
 }
 
 ###############################
@@ -66,14 +65,13 @@ dujiangyan_01 = {
 		prosperity_growth = 0.2
 	}
 	province_modifier = {
-		monthly_income = 5
+		monthly_generic_tax = 5 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
 		base = 100
 	}
 
-	type = duchy_capital
 }
 
 ################
@@ -96,7 +94,7 @@ daming_palace_01 = {
 
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		all_tax_mult = 0.15
 	}
 	county_modifier = {
 		prosperity_growth = 0.2
@@ -119,7 +117,6 @@ daming_palace_01 = {
 		}
 	}
 
-	type = duchy_capital
 }
 
 #################
@@ -142,7 +139,7 @@ luoyang_palace_01 = {
 
 	duchy_capital_county_modifier = {
 		levy_size = 0.15
-		tax_mult = 0.15
+		all_tax_mult = 0.15
 	}
 	county_modifier = {
 		prosperity_growth = 0.2
@@ -165,7 +162,6 @@ luoyang_palace_01 = {
 		}
 	}
 
-	type = duchy_capital
 }
 
 ########
@@ -201,17 +197,16 @@ baray_01 = {
 		#character_capital_county_monthly_prosperity_growth_add = 0.2
 	}
 	duchy_capital_county_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 	province_modifier = {
-		monthly_income = good_building_tax_tier_2
+		monthly_generic_tax = good_building_tax_tier_2 # roa 1.21: monthly_income is character-only
 	}
 
 	next_building = baray_02
 
-	type_icon = "icon_structure_sacred_pool.dds"
+	type_icon = "regular_buildings/sacred_pool.dds"
 
-	type = duchy_capital
 
 	ai_value = {
 		base = 20
@@ -253,15 +248,14 @@ baray_02 = {
 		#character_capital_county_monthly_prosperity_growth_add = 0.4
 	}
 	duchy_capital_county_modifier = {
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 	province_modifier = {
-		monthly_income = good_building_tax_tier_3
+		monthly_generic_tax = good_building_tax_tier_3 # roa 1.21: monthly_income is character-only
 	}
 
 	next_building = baray_03
 
-	type = duchy_capital
 
 	ai_value = {
 		base = 20
@@ -303,13 +297,12 @@ baray_03 = {
 		#character_capital_county_monthly_prosperity_growth_add = 0.6
 	}
 	duchy_capital_county_modifier = {
-		county_opinion_add = 15
+		popular_opinion_add = 15
 	}
 	province_modifier = {
-		monthly_income = good_building_tax_tier_4
+		monthly_generic_tax = good_building_tax_tier_4 # roa 1.21: monthly_income is character-only
 	}
 
-	type = duchy_capital
 
 	flag = fully_upgraded_duchy_capital_building
 
@@ -337,7 +330,7 @@ svetitskhoveli_cathedral = {
 
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_etchmiadzin_cathedral.dds" #temporary
+	type_icon = "special_buildings/etchmiadzin_cathedral.dds" #temporary
 
 	can_construct_potential = {
 		barony ?= title:b_mtskheta
@@ -369,18 +362,18 @@ svetitskhoveli_cathedral = {
 		monthly_dynasty_prestige_mult = 0.05
 		holy_order_hire_cost_mult = -0.1
 		clergy_opinion = 5
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier = {
-		tax_mult = 0.1
+		all_tax_mult = 0.1
 		prosperity_growth_factor = 0.15
 		prosperity_growth = 0.1
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 
 	province_modifier = {
-		monthly_income = 0.4
+		monthly_generic_tax = 0.4 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -391,7 +384,6 @@ svetitskhoveli_cathedral = {
 		}
 	}
 
-	type = duchy_capital
 
 	flag = travel_point_of_interest_religious
 }

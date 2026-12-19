@@ -20,12 +20,17 @@
 
 	# History
 	605.1.1 = {
-		special_building_slot = senty_church
+		special_district_slot = senty_church_district
 	}
 	965.1.1 = {
 		rite = mtielta
 		holding = church_holding
-		special_building = senty_church
+		districts = { # roa: senty_church
+			district = {
+				type = senty_church_district
+				level = 1
+			}
+		}
 	}
 }
 16200 = {	# Pxiua
@@ -108,7 +113,7 @@
 	culture = alan
 	rite = alan_pagan
 	holding = tribal_holding
-	special_building_slot = tkhapsh_khajokh_01
+	special_district_slot = tkhapsh_khajokh_01_district
 
 	# History
 	1178.1.1 = {
@@ -140,7 +145,12 @@
 	culture = alan
 	rite = alan_pagan
 	holding = church_holding
-	special_building = mount_elbrus_01
+	districts = { # roa: mount_elbrus_01
+		district = {
+			type = mount_elbrus_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

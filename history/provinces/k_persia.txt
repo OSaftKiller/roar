@@ -9,23 +9,29 @@
 	# History
 	771.1.1 = {
 		# original Friday Mosque of Ishafan built
-		special_building_slot = the_friday_mosque_01
+		special_district_slot = the_friday_mosque_01_district
 	}
 	841.1.1 = {
 		# new larger mosque built during the reign of al-Mu'tasim
-		special_building = the_friday_mosque_01
+		districts = { # roa: the_friday_mosque_01
+			district = {
+				type = the_friday_mosque_01_district
+				level = 1
+			}
+		}
 	}
 	867.1.1 = {
-		buildings = {
-			cereal_fields_01
-			barracks_01
+		# roa: Legacy cereal_fields_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1066.1.1 = {
-		buildings = {
-			cereal_fields_02
-			barracks_01
-			#hunting_grounds_01
+		# roa: Legacy cereal_fields_02, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 2 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1178.1.1 = { rite = hanafi }
@@ -292,9 +298,10 @@
 	# History
 	864.1.1 = { rite = imami }
 	1066.1.1 = {
-		buildings = {
-			hunting_grounds_01
-			barracks_01
+		# roa: Legacy hunting_grounds_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1178.1.1 = { rite = hanafi }
@@ -354,8 +361,8 @@
 			limit = {
 				has_tgp_dlc_trigger = yes
 			}
-			add_special_building_slot = hamadan_bazaar_01
-			add_special_building = hamadan_bazaar_01
+			add_special_district_slot = hamadan_bazaar_01_district
+			add_special_district = hamadan_bazaar_01_district
 		}
 	}
 
@@ -420,7 +427,12 @@
 	culture = persian
 	rite = mazdayasna
 	holding = castle_holding
-	special_building = maharloo_lake_01
+	districts = { # roa: maharloo_lake_01
+		district = {
+			type = maharloo_lake_01_district
+			level = 1
+		}
+	}
 
 	# History
 	800.1.1 = { rite = shafii }
@@ -524,7 +536,12 @@
 	culture = kurdish
 	rite = ismaili
 	holding = castle_holding
-	special_building = tomb_of_cyrus_01
+	districts = { # roa: tomb_of_cyrus_01
+		district = {
+			type = tomb_of_cyrus_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1160.1.1 = {
@@ -606,21 +623,24 @@
 	# History
 	790.1.1 = { rite = shafii }
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 	1066.1.1 = {		
-		buildings = {
-			common_tradeport_02
-			pastures_01
+		# roa: Legacy common_tradeport_02, pastures_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 2 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1178.1.1 = {
 		rite = hanafi
-		buildings = {
-			common_tradeport_03
-			pastures_01
+		# roa: Legacy common_tradeport_03, pastures_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 3 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -640,8 +660,9 @@
 	# History
 	790.1.1 = { rite = shafii }
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 	1178.1.1 = { rite = hanafi }
@@ -820,7 +841,12 @@
 	culture = kurdish
 	rite = shafii
 	holding = castle_holding
-	special_building = falak_ol_aflak_citadel_01
+	districts = { # roa: falak_ol_aflak_citadel_01
+		district = {
+			type = falak_ol_aflak_citadel_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1178.1.1 = { rite = hanafi }

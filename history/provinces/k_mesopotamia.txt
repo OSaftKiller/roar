@@ -98,13 +98,19 @@
 	# History
 	867.1.1 = {
 		holding = castle_holding
-		special_building = palace_of_ctesiphon_01
+		districts = { # roa: palace_of_ctesiphon_01
+			district = {
+				type = palace_of_ctesiphon_01_district
+				level = 1
+			}
+		}
 	}
 
 	1066.1.1 = {
-		buildings = {
-			castle_02
-			orchards_01
+		# roa: Legacy castle_02, orchards_01
+		districts = { # roa: 1.21 district history
+			district = { type = castle_holding_district level = 2 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -201,8 +207,13 @@
 	# History
 	867.1.1 = {
 		holding = castle_holding
-		special_building_slot = holy_site_great_mosque_of_samarra_01
-		special_building = holy_site_great_mosque_of_samarra_01
+		special_district_slot = holy_site_great_mosque_of_samarra_01_district
+		districts = { # roa: holy_site_great_mosque_of_samarra_01
+			district = {
+				type = holy_site_great_mosque_of_samarra_01_district
+				level = 1
+			}
+		}
 	}
 	1066.1.1 = {
 		culture = levantine
@@ -349,19 +360,23 @@
 	# History
 	867.1.1 = {
 		holding = castle_holding
-		special_building = house_of_wisdom_01
-		buildings = {
-			castle_02
-			orchards_01
+		districts = { # roa: house_of_wisdom_01
+			district = {
+				type = house_of_wisdom_01_district
+				level = 1
+			}
+		# roa: Legacy castle_02, orchards_01
+
+			district = { type = castle_holding_district level = 2 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1066.1.1 = {
 		rite = hanafi
-		buildings = {
-			castle_02
-			orchards_02
-			cereal_fields_01
-			#camel_farms_01
+		# roa: Legacy castle_02, orchards_02, cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = castle_holding_district level = 2 }
+			district = { type = villages_district level = 2 }
 		}
 	}
 }
@@ -481,8 +496,9 @@
 	# History
 	850.1.1 = { rite = ismaili }
 	867.1.1 = {
-		buildings = {
-			plantations_01
+		# roa: Legacy plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	930.1.1 = { rite = qarmatian }
@@ -501,14 +517,18 @@
 	850.1.1 = {
 		holding = castle_holding
 		rite = ismaili
-		special_building_slot = holy_site_imam_ali_mosque_01
-		special_building = holy_site_imam_ali_mosque_01
+		special_district_slot = holy_site_imam_ali_mosque_01_district
+		districts = { # roa: holy_site_imam_ali_mosque_01
+			district = {
+				type = holy_site_imam_ali_mosque_01_district
+				level = 1
+			}
+		}
 	}
 	1066.1.1 = {
-		buildings = {
-			plantations_01
-			#pastures_01
-			cereal_fields_01
+		# roa: Legacy plantations_01, cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1250.1.1 = { rite = imami }
@@ -703,10 +723,10 @@
 	# History
 	850.1.1 = { rite = ismaili }
 	1066.1.1 = {
-		buildings = {
-			orchards_01
-			common_tradeport_01
-			#camel_farms_01
+		# roa: Legacy orchards_01, common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = market_district level = 1 }
 		}
 	}
 	1250.1.1 = { rite = imami }
@@ -750,8 +770,9 @@
 	# History
 	850.1.1 = { rite = ismaili }
 	867.1.1 = {
-		buildings = {
-			orchards_01
+		# roa: Legacy orchards_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	930.1.1 = { rite = qarmatian }

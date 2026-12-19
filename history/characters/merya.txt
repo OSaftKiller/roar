@@ -1,0 +1,13 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#
+#Meryas in 867
+# roa 1.21: character 194150 removed - the mod defines a character with the same ID
+# roa 1.21: character 194151 removed - the mod defines a character with the same ID
+# roa 1.21: character 159711 removed - the mod defines a character with the same ID
+# roa 1.21: character 159713 removed - the mod defines a character with the same ID
+# roa 1.21: character 159714 removed - the mod defines a character with the same ID
+#
+# roa 1.21: character 302224 removed - the mod defines a character with the same ID
+#
+# roa 1.21: character 302225 removed - the mod defines a character with the same ID
+# roa 1.21: character 302226 removed - the mod defines a character with the same ID

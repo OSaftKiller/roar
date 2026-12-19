@@ -38,7 +38,7 @@ ccu_startup_debug = {
 				save_scope_as = problem_culture
 				every_player = {
 					send_interface_message = {
-						type = event_steward_task_bad
+						type = event_steward_bad # roa 1.21: renamed in vanilla
 						title = ccu_debug_culture_heritage_group
 						desc = ccu_debug_culture_heritage_group_desc
 					}
@@ -49,7 +49,7 @@ ccu_startup_debug = {
 				save_scope_as = problem_culture
 				every_player = {
 					send_interface_message = {
-						type = event_steward_task_bad
+						type = event_steward_bad # roa 1.21: renamed in vanilla
 						title = ccu_debug_culture_heritage_family
 						desc = ccu_debug_culture_heritage_family_desc
 					}
@@ -60,7 +60,7 @@ ccu_startup_debug = {
 				save_scope_as = problem_culture
 				every_player = {
 					send_interface_message = {
-						type = event_steward_task_bad
+						type = event_steward_bad # roa 1.21: renamed in vanilla
 						title = ccu_debug_culture_language_group
 						desc = ccu_debug_culture_language_group_desc
 					}
@@ -71,7 +71,7 @@ ccu_startup_debug = {
 				save_scope_as = problem_culture
 				every_player = {
 					send_interface_message = {
-						type = event_steward_task_bad
+						type = event_steward_bad # roa 1.21: renamed in vanilla
 						title = ccu_debug_culture_language_family
 						desc = ccu_debug_culture_language_family_desc
 					}

@@ -1,0 +1,629 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+han_xu_pengcheng_jie = { # 徐玠
+	dynasty = dyn_pengcheng_xu_5F90
+	name = "Jie_73A0"
+	culture = han
+	rite = jingxue
+	868.1.1 = { birth = yes }
+	943.1.1 = { death = yes }
+}
+
+han_qushan_xu_chao = { # 徐超
+	dynasty = dyn_qushan_xu_5F90
+	name = "Chao_8D85"
+	culture = han
+	rite = jingxue
+	802.1.1 = { birth = yes } # hypothetical
+	853.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_zhi = { # 徐志
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhi_5FD7"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_chao
+	834.1.1 = { birth = yes } # hypothetical
+	880.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_wen = { # 徐温
+	dynasty = dyn_qushan_xu_5F90
+	name = "Wen_6EAB"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhi
+	trait = education_intrigue_3
+	trait = education_martial_prowess_2
+	trait = ambitious
+	trait = paranoid
+	trait = deceitful
+	862.1.1 = { birth = yes } # hypothetical
+	#867.1.1 = {
+		#employer = han_qushan_xu_zhi
+	#}
+	908.6.9 = { # Killed his emperor
+		trait = murderer
+	}
+	927.11.20 = { death = { death_reason = death_pneumonic } }
+}
+
+han_qushan_xu_female_0 = { # 徐氏 出家
+	dynasty = dyn_qushan_xu_5F90
+	name = "Shi_6C0F"
+	culture = han
+	rite = dhyana
+	father = han_qushan_xu_wen
+	female = yes
+	trait = devoted
+	884.1.1 = { birth = yes } # hypothetical
+	924.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_zhixun_8A13 = { # 徐知训
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhixun_77E5_8A13"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	trait = education_martial_2
+	trait = arrogant
+	trait = ambitious
+	trait = deceitful
+	890.1.1 = { birth = yes } # hypothetical
+	918.7.24 = { death = { death_reason = death_murder } } # be killed by 朱瑾
+}
+
+han_qushan_xu_zhixun_8A62 = { # 徐知询
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhixun_77E5_8A62"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	trait = education_martial_2
+	trait = arrogant
+	trait = ambitious
+	trait = paranoid
+	891.1.1 = { birth = yes } # hypothetical
+	934.7.7 = { death = yes }
+}
+
+han_qushan_xu_guangde = { # 广德公主 嫁李建勋
+	dynasty = dyn_qushan_xu_5F90
+	name = "Guangde_5EE3_5FB7"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	female = yes
+	894.1.1 = { birth = yes } # hypothetical
+	910.1.1 = {
+		add_spouse = han_li_guangling_ehuang
+	}
+	945.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_zhijian = { # 徐知谏
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhijian_77E5_8AEB"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	trait = education_intrigue_2
+	trait = content
+	895.1.1 = { birth = yes } # hypothetical
+	931.10.28 = { death = yes }
+}
+
+han_qushan_xu_female_1 = { # 徐氏 嫁王崇文
+	dynasty = dyn_qushan_xu_5F90
+	name = "Shi_6C0F"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	female = yes
+	896.1.1 = { birth = yes } # hypothetical
+	918.1.1 = {
+		add_spouse = han_wang_lujiang_chongwen
+	}
+	952.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_zhizheng = { # 徐知证
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhizheng_77E5_8B49"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	trait = education_martial_2
+	trait = twin
+	904.1.1 = { birth = yes }
+	947.4.9 = { death = yes }
+}
+
+han_qushan_xu_zhie = { # 徐知谔
+	dynasty = dyn_qushan_xu_5F90
+	name = "Zhie_77E5_8AE4"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_wen
+	trait = education_martial_3
+	trait = twin
+	905.1.1 = { birth = yes }
+	939.6.4 = { death = yes }
+}
+
+han_qushan_xu_jingchu = { # 徐景楚
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingchu_666F_695A"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhijian
+	916.1.1 = { birth = yes } # hypothetical
+	940.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingyou = { # 徐景游
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingyou_666F_904A"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhijian
+	918.1.1 = { birth = yes } # hypothetical
+	969.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingliao = { # 徐景辽
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingliao_666F_907C"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhijian
+	920.1.1 = { birth = yes } # hypothetical
+	971.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingyun = { # 徐景运
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingyun_666F_904B"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	922.1.1 = { birth = yes } # hypothetical
+	971.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingshu = { # 徐景述
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingshu_666F_8FF0"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	923.1.1 = { birth = yes } # hypothetical
+	975.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingjin = { # 徐景进
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingjin_666F_9032"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	924.1.1 = { birth = yes } # hypothetical
+	977.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingkui = { # 徐景逵
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingkui_666F_9035"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	925.1.1 = { birth = yes } # hypothetical
+	980.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingdi = { # 徐景迪
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingdi_666F_8FEA"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	926.6.1 = { birth = yes } # hypothetical
+	982.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingmai = { # 徐景迈
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingmai_666F_9081"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	927.1.1 = { birth = yes } # hypothetical
+	978.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingxun = { # 徐景逊
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingxun_666F_905C"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	928.6.1 = { birth = yes } # hypothetical
+	981.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingmiao = { # 徐景邈
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingmiao_666F_9088"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	929.1.1 = { birth = yes } # hypothetical
+	973.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingyi = { # 徐景逸
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingyi_666F_9038"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	930.6.1 = { birth = yes } # hypothetical
+	977.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_jingtiao = { # 徐景迢
+	dynasty = dyn_qushan_xu_5F90
+	name = "Jingtiao_666F_8FE2"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_zhie
+	932.1.1 = { birth = yes } # hypothetical
+	990.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_yuanyu = { # 徐元榆
+	dynasty = dyn_qushan_xu_5F90
+	name = "Yuanyu_5143_6986"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_jingxun
+	953.1.1 = { birth = yes } # hypothetical
+	1013.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_tianxi = { # 徐天锡
+	dynasty = dyn_qushan_xu_5F90
+	name = "Tianxi_5929_932B"
+	culture = han
+	rite = jingxue
+	father = han_qushan_xu_yuanyu
+	985.1.1 = { birth = yes } # hypothetical
+	1033.4.30 = { death = yes }
+}
+
+han_qushan_xu_liangzuo = { # 徐良佐
+	dynasty = dyn_qushan_xu_5F90
+	name = "Liangzuo_826F_4F50"
+	culture = han
+	rite = daoxue
+	father = han_qushan_xu_tianxi # unknown but possible
+	trait = education_learning_4
+	trait = intellect_good_1
+	trait = lifestyle_poet
+	trait = content
+	1008.1.1 = { birth = yes } # hypothetical
+	1038.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 2100
+		}
+	}
+	1082.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_deyong = { # 徐德用
+	dynasty = dyn_qushan_xu_5F90
+	name = "Deyong_5FB7_7528" # unknown but possible
+	culture = han
+	rite = daoxue
+	father = han_qushan_xu_liangzuo
+	1047.1.1 = { birth = yes } # hypothetical
+	1066.1.1 = {
+		employer = han_qushan_xu_liangzuo
+		effect = { # hypothetical
+			tgp_pass_provincial_exam_effect = yes
+		}
+	}
+	1099.1.1 = { death = yes } # hypothetical
+}
+
+han_qushan_xu_female_2 = { # 徐氏
+	dynasty = dyn_qushan_xu_5F90
+	name = "Shi_6C0F"
+	culture = han
+	rite = daoxue
+	father = han_qushan_xu_liangzuo
+	female = yes
+	1050.1.1 = { birth = yes } # hypothetical
+	1066.1.1 = {
+		employer = han_qushan_xu_liangzuo
+	}
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_9209 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10601 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11744 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11167 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5730 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6285 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6338 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6463 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6949 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7423 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8260 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8271 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9292 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10577 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9736 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10951 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12441 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13255 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10826 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8771 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9895 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11125 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11775 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10322 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12945 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13606 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13702 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3302 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1087 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1364 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1583 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1924 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2750 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3279 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_132 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_198 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_281 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_375 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_535 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_543 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_712 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_850 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2817 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3744 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11422 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4758 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11075 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13491 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11316 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12036 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12791 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11103 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11662 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12600 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13257 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2639 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5389 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6030 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6647 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6734 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6735 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6772 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6819 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6914 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4779 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5583 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6711 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7821 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5128 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5866 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6988 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9042 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9821 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9823 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10541 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6671 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7852 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4132 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5775 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6448 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8051 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10814 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7453 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11495 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13138 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11315 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7404 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9269 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1844 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2814 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8957 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11080 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3526 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7701 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9444 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10533 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11772 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12451 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12744 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3512 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12505 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8194 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10725 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13139 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11678 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12646 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6104 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12314 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11039 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8574 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9962 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10755 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11971 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12603 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3341 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4888 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character han_90000 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5549 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6075 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7205 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8651 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9377 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9435 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9436 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9479 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7076 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8077 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9817 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10942 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11494 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11614 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12131 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12764 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13071 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2894 removed - the mod defines a character with the same ID
+

@@ -234,10 +234,7 @@ c_angkor = {
 		holder = sea_khmer_jayavarman_2 # Jayadevi I
 	}
 	# 707 AD - Kingdom of Chenla divided into Land and Water Chenla Kingdoms
-	713.1.1 = {
-		# temporary until history gets filled
-		holder = 0
-	}
+	# roa: omitted holder = 0 on 713.1.1 because on-map counties cannot be destroyed.
 	#
 	802.1.1 = {
 		holder = khmer_varman_10 # Jayavarman II
@@ -316,10 +313,7 @@ c_lingapura = {
 		holder = sea_khmer_jayavarman_2 # Jayadevi I
 	}
 	# 707 AD - Kingdom of Chenla divided into Land and Water Chenla Kingdoms
-	713.1.1 = {
-		# temporary until history gets filled
-		holder = 0
-	}
+	# roa: omitted holder = 0 on 713.1.1 because on-map counties cannot be destroyed.
 	#
 	802.1.1 = {
 		holder = khmer_varman_10 # Jayavarman II

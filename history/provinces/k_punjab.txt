@@ -1,4 +1,4 @@
-# k_punjab
+﻿# k_punjab
 ## d_multan ###################################
 ### c_multan
 1338 = {	# Multan
@@ -7,8 +7,13 @@
 
 	holding = castle_holding
 
-	special_building_slot = sea_multan_sun_temple_01
-	special_building = sea_multan_sun_temple_01
+	special_district_slot = sea_multan_sun_temple_01_district
+	districts = { # roa: sea_multan_sun_temple_01
+		district = {
+			type = sea_multan_sun_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1000.1.1 = {
@@ -81,17 +86,27 @@
 			limit = {
 				has_tgp_dlc_trigger = yes
 			}
-			add_special_building_slot = lahur_bazaar_01
-			add_special_building = lahur_bazaar_01
+			add_special_district_slot = lahur_bazaar_01_district
+			add_special_district = lahur_bazaar_01_district
 		}
 	}
 
 	# History
 	867.1.1 = {
-		buildings = { castle_02 }
+		districts = { # roa: castle level
+			district = {
+				type = castle_holding_district
+				level = 2
+			}
+		}
 	}
 	1066.1.1 = {
-		buildings = { castle_04 }
+		districts = { # roa: castle level
+			district = {
+				type = castle_holding_district
+				level = 4
+			}
+		}
 	}
 }
 3418 = {	# Kasur
@@ -181,8 +196,10 @@
 3435 = {	# Jhelum
 	#holding = 
 
-	special_building_slot = RICE_pamir_khewra_salt_mines_01
-	special_building = RICE_pamir_khewra_salt_mines_01
+	special_district_slot = RICE_pamir_khewra_salt_mines_01_district
+	districts = { # roa: 1.21 district history
+		district = { type = RICE_pamir_khewra_salt_mines_01_district level = 1 }
+	}
 
 	# History
 }
@@ -240,8 +257,13 @@
 	# Takht-i-Bahi was a buddhist monastery founded in the 1st century CE
 	holding = church_holding
 
-	special_building_slot = takht_i_bahi_01
-	special_building = takht_i_bahi_01
+	special_district_slot = takht_i_bahi_01_district
+	districts = { # roa: takht_i_bahi_01
+		district = {
+			type = takht_i_bahi_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -722,8 +744,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = katas_raj_temples_01
-		special_building = katas_raj_temples_01
+		special_district_slot = katas_raj_temples_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = katas_raj_temples_01_district level = 1 }
+		}
 	}
 }
 

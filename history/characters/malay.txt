@@ -1,0 +1,346 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF PRE-SAILENDRA/SHAILENDRA SRIVIJAYA KINGS
+# {
+
+# roa 1.21: character malay_oldsrivijaya_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_oldsrivijaya_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_oldsrivijaya_03 removed - the mod defines a character with the same ID
+
+# }
+# END OF PRE-SAILENDRA/SHAILENDRA SRIVIJAYA KINGS
+################################################
+
+################################################
+# START OF PADMAVAMSA
+# {
+
+# roa 1.21: character malay_padmavamsa_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_padmavamsa_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_padmavamsa_03 removed - the mod defines a character with the same ID
+
+# }
+# END OF PADMAVAMSA
+################################################
+
+################################################
+# START OF MAHAWANGSA
+# Fictional dynasty name, the line itself is uncertain
+# Some tales of Langkasuka & Kedah being descended from the same folk character
+# So we base it on that, but it's very loose
+# {
+
+## Kedah
+# roa 1.21: character malay_kedah_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kedah_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kedah_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kedah_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kedah_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kedah_20_fic removed - the mod defines a character with the same ID
+
+## Langkasuka
+# roa 1.21: character malay_langkasuka_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_langkasuka_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_langkasuka_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF MAHAWANGSA
+################################################
+
+################################################
+# START OF OTHER HISTO DYNASTIES
+# {
+
+# roa 1.21: character malay_soma_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_soma_02 removed - the mod defines a character with the same ID
+
+# }
+# END OF OTHER HISTO DYNASTIES
+################################################
+
+
+################################################
+# START OF SUMATRA PLACEHOLDER RULERS
+# Due to lack of proper data, lots of our rulers are going to be fictionals
+# All those in this section are fictional characters
+# {
+
+## Palembang & East Sumatra
+# roa 1.21: character malay_palembang_20_fic removed - the mod defines a character with the same ID
+
+## Jambi & Karang Brahi
+# roa 1.21: character malay_jambi_10_fic removed - the mod defines a character with the same ID
+
+## Lambri / Lamuri
+# roa 1.21: character malay_lambri_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lambri_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lambri_20_fic removed - the mod defines a character with the same ID
+
+## Perlak
+# Some sources claim Islamic kingdom & sultans as soon as our timeframe, but it doesn't seem to match with lots of other sources
+# Thus we go with fictionals
+
+# roa 1.21: character malay_perlak_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_perlak_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_perlak_20_fic removed - the mod defines a character with the same ID
+
+## Panai
+# roa 1.21: character malay_panai_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_panai_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_panai_20_fic removed - the mod defines a character with the same ID
+
+## Rokan
+# roa 1.21: character malay_rokan_01_fic removed - the mod defines a character with the same ID
+
+## Barus
+# roa 1.21: character malay_barus_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_barus_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_barus_20_fic removed - the mod defines a character with the same ID
+
+## Bangka-Belitung
+# roa 1.21: character malay_bangkabelitung_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_bangkabelitung_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_bangkabelitung_20_fic removed - the mod defines a character with the same ID
+
+## Melayu / Dharmasraya & Muara Takus
+# roa 1.21: character malay_dharmasraya_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_muaratakus_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_melayu_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_melayu_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_melayu_21 removed - the mod defines a character with the same ID
+
+## Indragiri
+# roa 1.21: character malay_indragiri_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_indragiri_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_indragiri_20_fic removed - the mod defines a character with the same ID
+
+## Lingga
+# roa 1.21: character malay_lingga_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lingga_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lingga_20_fic removed - the mod defines a character with the same ID
+
+## Lampung / East Sumatra / Pasemah
+# roa 1.21: character malay_eastsumatra_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_pasemah_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lampung_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lampung_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_lampung_20_fic removed - the mod defines a character with the same ID
+
+#Pekanbaru
+# roa 1.21: character malay_pekanbaru_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_pekanbaru_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_pekanbaru_20_fic removed - the mod defines a character with the same ID
+
+#Kampar & Meranti
+# roa 1.21: character malay_kampar_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_meranti_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kampar_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_kampar_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF SUMATRA PLACEHOLDER RULERS
+################################################
+
+################################################
+# START OF MALAYSIA PLACEHOLDER RULERS
+# Due to lack of proper data, lots of our rulers are going to be fictionals
+# All those in this section are fictional characters
+# {
+
+## Pahang
+# roa 1.21: character malay_pahang_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_pahang_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_pahang_20_fic removed - the mod defines a character with the same ID
+
+#Kelantan
+# roa 1.21: character malay_kelantan_20_fic removed - the mod defines a character with the same ID
+
+## Gangganegara
+# roa 1.21: character malay_gangganera_01_fic removed - the mod defines a character with the same ID
+
+## Gelanggi & Johor
+# roa 1.21: character malay_gelanggi_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_gelanggi_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_gelanggi_20_fic removed - the mod defines a character with the same ID
+
+## Semantan
+# roa 1.21: character malay_semantan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_semantan_10_fic removed - the mod defines a character with the same ID
+
+## Riau islands
+# roa 1.21: character malay_riauisl_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_riauisl_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_riauisl_20_fic removed - the mod defines a character with the same ID
+
+## Tambralingga/Tambralinga & Takua Pa/Pan Pan
+# roa 1.21: character malay_panpan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tambralinga_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tambralinga_10_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF MALAYSIA PLACEHOLDER RULERS
+################################################
+
+################################################
+# START OF SUMATRA TRIBALS
+# Due to lack of proper data, we don't know much about these territories in our timeframe
+# All those in  section are fictional characters
+# {
+
+#Minangkabau
+# roa 1.21: character malay_minangkabau_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_minangkabau_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_minangkabau_20_fic removed - the mod defines a character with the same ID
+
+#Bengkulu
+# roa 1.21: character malay_bengkulu_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_bengkulu_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_bengkulu_20_fic removed - the mod defines a character with the same ID
+
+#Riak Nan Berbedur
+# roa 1.21: character malay_rnberbedur_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_rnberbedur_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_rnberbedur_20_fic removed - the mod defines a character with the same ID
+
+##Nias
+# roa 1.21: character malay_nias_01_fic removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character malay_nias_02_fic removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character malay_nias_03_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF SUMATRA TRIBALS
+################################################
+
+################################################
+# START OF PLACEHOLDER MALAY RULERS IN BORNEO
+# No proper data for early rulers in Borneo
+# All those in this section are fictional characters
+# {
+
+# Tanjungpura
+# roa 1.21: character malay_tanjungpura_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_12_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malay_tanjungpura_13_fic removed - the mod defines a character with the same ID
+
+# c_sambas
+# roa 1.21: character malays_sambas_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_12_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character malays_sambas_13_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER MALAY RULERS IN BORNEO
+################################################
+
+################################################
+
+# roa 1.21: character mentawai_1 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character mentawai_2 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character mentawai_3 removed - the mod defines a character with the same ID
+
+

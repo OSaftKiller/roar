@@ -1,5 +1,4 @@
-﻿# might just mkae k_armenia be = to k_ayrarat at least in kingdom name
-k_ayrarat = {
+﻿k_ayrarat = {
 	867.1.1 = { change_prosperity_level = 5 }
 	1066.1.1 = { change_prosperity_level = 8 }
 	1178.1.1 = { change_prosperity_level = 24 }
@@ -1675,7 +1674,6 @@ c_basiani = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
-					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}

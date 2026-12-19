@@ -8,7 +8,7 @@
 
 # chinese_administration_type = {
 # 	display_mode = tree
-# 	icon = prosperity
+# 	icon = development_icon
 # 	is_shown = { scope:vassal = { has_government = chinese_government } }
 # 	obligation_levels = {
 # 		chinese_administration_type_civil = {

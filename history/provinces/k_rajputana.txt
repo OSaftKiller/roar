@@ -1,4 +1,4 @@
-# 1130 - Mandavyapura
+﻿# 1130 - Mandavyapura
 1130 = {	# 1130 - Mandavyapura
 
 	# Misc
@@ -18,7 +18,7 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = gwalior_fort_01
+		special_district_slot = gwalior_fort_01_district
 	}
 }
 
@@ -70,7 +70,7 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = chittorgarh_01
+		special_district_slot = chittorgarh_01_district
 	}
 }
 
@@ -94,7 +94,7 @@
 
 	# History
 	867.1.1 = {
-		special_building_slot = zawar_mines_01
+		special_district_slot = zawar_mines_01_district
 	}
 }
 
@@ -171,7 +171,7 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = ranthambore_01
+		special_district_slot = ranthambore_01_district
 	}
 }
 
@@ -654,7 +654,12 @@
 	# History
 
 	867.1.1 = {
-		special_building = khetri_mines_01
+		districts = { # roa: khetri_mines_01
+			district = {
+				type = khetri_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 

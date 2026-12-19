@@ -1,4 +1,4 @@
-# 1118 - Manyapura
+﻿# 1118 - Manyapura
 1118 = {	# 1118 - Manyapura
 
 	# County Title
@@ -88,7 +88,12 @@
 	rite = digambara
 
     holding = castle_holding
-    buildings = { castle_04 }
+	districts = { # roa: castle level
+		district = {
+			type = castle_holding_district
+			level = 4
+		}
+	}
 
 	# History
 	1066.1.1 = {
@@ -191,8 +196,13 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = pattadakal_01
-		special_building = pattadakal_01
+		special_district_slot = pattadakal_01_district
+		districts = { # roa: pattadakal_01
+			district = {
+				type = pattadakal_01_district
+				level = 1
+			}
+		}
 	}
 
 }
@@ -337,7 +347,7 @@
 	# Misc
 	culture = kannada
 	rite = shaivism
-	special_building_slot = alampur_jogulamba_temple_01
+	special_district_slot = alampur_jogulamba_temple_01_district
 	# History
 	#1336.1.1 = { b_vijayanagara = castle }
 	#1336.1.1 = { capital = b_vijayanagara }
@@ -803,9 +813,11 @@
 	rite = yapaniya
 
 	# History
-	special_building_slot = gammateshwara_statue_01
+	special_district_slot = gammateshwara_statue_01_district
 	983.1.1 = {
-		special_building = gammateshwara_statue_01
+		districts = { # roa: 1.21 district history
+			district = { type = gammateshwara_statue_01_district level = 1 }
+		}
 	}
 }
 
@@ -1004,8 +1016,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = kanakagiri_tirth_01
-		special_building = kanakagiri_tirth_01
+		special_district_slot = kanakagiri_tirth_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = kanakagiri_tirth_01_district level = 1 }
+		}
 	}
 }
 

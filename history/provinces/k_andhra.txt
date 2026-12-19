@@ -1,4 +1,4 @@
-# k_andhra
+﻿# k_andhra
 ## d_udayagiri ###################################
 ### c_palakka
 1122 = {	# Udayagiri
@@ -39,8 +39,13 @@
 
 	holding = castle_holding
 
-	special_building_slot = amaravati_stupa_01
-	special_building = amaravati_stupa_01
+	special_district_slot = amaravati_stupa_01_district
+	districts = { # roa: amaravati_stupa_01
+		district = {
+			type = amaravati_stupa_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1000.1.1 = {
@@ -74,7 +79,7 @@
 	# Mallikarjuna Swamy AKA Srisailam is a temple dedicated to the deities Shiva and Parvati
 	holding = church_holding
 
-	special_building_slot = mallikarjuna_temple_01
+	special_district_slot = mallikarjuna_temple_01_district
 
 	# History
 	# the temple dates to 2nd century CE, though most renovations are from 14th-15th century
@@ -125,7 +130,7 @@
 # 1415 - Pithapuram
 1415 = {	# 1415 - Pithapuram
 	culture = telugu
-	rite = shrautism
+	rite = shaivism # roa: Vanilla capital rite.
 
 	# History
 }
@@ -144,7 +149,7 @@
 	rite = shaivism
 
 	holding = castle_holding
-	special_building_slot = kollur_mines_01
+	special_district_slot = kollur_mines_01_district
 
 	# History
 }

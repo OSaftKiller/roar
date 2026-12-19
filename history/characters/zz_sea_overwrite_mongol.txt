@@ -7406,9 +7406,8 @@ mpo_mongol_1 = {
 	}
 	1175.1.1 = {
 		effect = {
-			set_relation_friend = {
-				reason = friend_generic_history target = character:125501 #Temujin
-			} # TODO_MPO Blood brother?
+			# roa 1.21: relation already set elsewhere ("Scripted relation already exists")
+			# set_relation_friend = { reason = friend_generic_history target = character:125501 } #Temujin
 		}
 	}
 	1176.1.1 = {

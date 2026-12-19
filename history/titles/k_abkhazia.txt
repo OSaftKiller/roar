@@ -1588,7 +1588,7 @@ c_kvemo_svaneti = {
 	}
 	1008.1.1 = {
 		holder = sea_marushidze_2
-		de_jure_liege = k_georgia
+		# roa: d_svaneti already joins k_georgia on this date. Keep the county under its duchy.
 		government = tribal_government
 	}
 	1015.1.1 = {

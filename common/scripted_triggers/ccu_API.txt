@@ -5,7 +5,11 @@
 # Sample Usage: culture:xxx = { has_same_heritage_group_as = { TARGET = culture:yyy } }
 
 has_same_heritage_group_as = {
-	var:heritage_group = { compare_value = $TARGET$.var:heritage_group }
+	# roa: compare stored numbers only when both cultures have the variable.
+	ccu_has_same_variable_trigger = {
+		TARGET = $TARGET$
+		VARIABLE = heritage_group
+	}
 }
 
 ###################################################################
@@ -15,7 +19,11 @@ has_same_heritage_group_as = {
 # Sample Usage: culture:xxx = { has_same_heritage_family_as = { TARGET = culture:yyy } }
 
 has_same_heritage_family_as = {
-	var:heritage_family = { compare_value = $TARGET$.var:heritage_family }
+	# roa: compare stored numbers only when both cultures have the variable.
+	ccu_has_same_variable_trigger = {
+		TARGET = $TARGET$
+		VARIABLE = heritage_family
+	}
 }
 ###################################################################
 # Purpose: Checks if two culture share a heritage group
@@ -74,7 +82,11 @@ has_same_language_branch_as_trigger = {
 # Sample Usage: culture:xxx = { has_same_language_group_as = { TARGET = culture:yyy } }
 
 has_same_language_group_as = {
-	var:language_group = { compare_value = $TARGET$.var:language_group }
+	# roa: compare stored numbers only when both cultures have the variable.
+	ccu_has_same_variable_trigger = {
+		TARGET = $TARGET$
+		VARIABLE = language_group
+	}
 }
 
 ###################################################################
@@ -84,7 +96,11 @@ has_same_language_group_as = {
 # Sample Usage: culture:xxx = { has_same_language_family_as = { TARGET = culture:yyy } }
 
 has_same_language_family_as = {
-	var:language_family = { compare_value = $TARGET$.var:language_family }
+	# roa: compare stored numbers only when both cultures have the variable.
+	ccu_has_same_variable_trigger = {
+		TARGET = $TARGET$
+		VARIABLE = language_family
+	}
 }
 
 ###################################################################
@@ -108,7 +124,9 @@ has_same_dialect_continuum_as_trigger = {
 # Sample Usage: culture:xxx = { is_in_language_union_with_trigger = { TARGET = culture:yyy } }
 
 is_in_language_union_with_trigger = {
-	NOT = { var:language_union = flag:none }
+	# roa 1.21: CCU variables are numbers and "none" means unset; comparing them with flag:none is a type error
+	has_variable = language_union
+	$TARGET$ = { has_variable = language_union }
 	var:language_union = $TARGET$.var:language_union
 }
 
@@ -155,10 +173,7 @@ ccu_has_same_variable_with_flag_none_trigger = {
 			has_variable = $VARIABLE$
 			$TARGET$ = { has_variable = $VARIABLE$ }
 		}
-		NOR = {
-			var:$VARIABLE$ = flag:none
-			$TARGET$.var:$VARIABLE$ = flag:none
-		}
+		# roa 1.21: the variables are numbers ("none" = unset, checked above); flag:none comparisons removed
 		var:$VARIABLE$ = $TARGET$.var:$VARIABLE$
 	}
 	trigger_else = { always = no }

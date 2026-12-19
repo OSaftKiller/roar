@@ -1378,6 +1378,9 @@ c_al-asa = {
 		holder = 74035
 	}
 	#
+	932.1.1 = {
+		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
+	}
 	#
 	1066.1.1 = {	#Fictional
 		holder = 218009
@@ -1427,6 +1430,9 @@ c_dhofar = {
 		holder = 74036
 	}
 	#
+	932.1.1 = {
+		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
+	}
 	#
 	1066.1.1 = {
 		liege = "d_kirman"

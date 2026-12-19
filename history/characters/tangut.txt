@@ -1,0 +1,688 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character 12200 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 12201 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 12202 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 12204 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 12205 removed - the mod defines a character with the same ID
+
+#khitan
+# roa 1.21: character 206608 removed - the mod defines a character with the same ID
+# roa 1.21: character 206609 removed - the mod defines a character with the same ID
+# roa 1.21: character 206615 removed - the mod defines a character with the same ID
+
+#tangut
+# roa 1.21: character 206723 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206616 removed - the mod defines a character with the same ID
+# roa 1.21: character 206617 removed - the mod defines a character with the same ID
+# roa 1.21: character 206618 removed - the mod defines a character with the same ID
+# roa 1.21: character 206619 removed - the mod defines a character with the same ID
+# roa 1.21: character 206620 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206621 removed - the mod defines a character with the same ID
+# roa 1.21: character 206622 removed - the mod defines a character with the same ID
+# roa 1.21: character 206623 removed - the mod defines a character with the same ID
+# roa 1.21: character 206624 removed - the mod defines a character with the same ID
+# roa 1.21: character 206625 removed - the mod defines a character with the same ID
+# roa 1.21: character 206626 removed - the mod defines a character with the same ID
+# roa 1.21: character 206627 removed - the mod defines a character with the same ID
+# roa 1.21: character 206628 removed - the mod defines a character with the same ID
+# roa 1.21: character 206629 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206630 removed - the mod defines a character with the same ID
+# roa 1.21: character 206631 removed - the mod defines a character with the same ID
+# roa 1.21: character 206632 removed - the mod defines a character with the same ID
+# roa 1.21: character 206633 removed - the mod defines a character with the same ID
+# roa 1.21: character 206634 removed - the mod defines a character with the same ID
+# roa 1.21: character 206635 removed - the mod defines a character with the same ID
+# roa 1.21: character 206636 removed - the mod defines a character with the same ID
+# roa 1.21: character 206637 removed - the mod defines a character with the same ID
+# roa 1.21: character 206639 removed - the mod defines a character with the same ID
+# roa 1.21: character 206640 removed - the mod defines a character with the same ID
+# roa 1.21: character 206641 removed - the mod defines a character with the same ID
+# roa 1.21: character 206642 removed - the mod defines a character with the same ID
+# roa 1.21: character 206643 removed - the mod defines a character with the same ID
+# roa 1.21: character 206644 removed - the mod defines a character with the same ID
+# roa 1.21: character 206645 removed - the mod defines a character with the same ID
+# roa 1.21: character 206646 removed - the mod defines a character with the same ID
+# roa 1.21: character 206647 removed - the mod defines a character with the same ID
+# roa 1.21: character 206648 removed - the mod defines a character with the same ID
+# roa 1.21: character 206649 removed - the mod defines a character with the same ID
+# roa 1.21: character 206650 removed - the mod defines a character with the same ID
+# roa 1.21: character 206651 removed - the mod defines a character with the same ID
+# roa 1.21: character 206652 removed - the mod defines a character with the same ID
+# roa 1.21: character 206653 removed - the mod defines a character with the same ID
+# roa 1.21: character 206654 removed - the mod defines a character with the same ID
+# roa 1.21: character 206655 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206656 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206657 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206658 removed - the mod defines a character with the same ID
+# roa 1.21: character 206659 removed - the mod defines a character with the same ID
+# roa 1.21: character 206660 removed - the mod defines a character with the same ID
+# roa 1.21: character 206661 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206662 removed - the mod defines a character with the same ID
+# roa 1.21: character 206663 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206664 removed - the mod defines a character with the same ID
+# roa 1.21: character 206665 removed - the mod defines a character with the same ID
+# roa 1.21: character 206666 removed - the mod defines a character with the same ID
+# roa 1.21: character 206667 removed - the mod defines a character with the same ID
+# roa 1.21: character 206668 removed - the mod defines a character with the same ID
+# roa 1.21: character 206669 removed - the mod defines a character with the same ID
+# roa 1.21: character 206670 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206671 removed - the mod defines a character with the same ID
+# roa 1.21: character 206672 removed - the mod defines a character with the same ID
+# roa 1.21: character 206673 removed - the mod defines a character with the same ID
+# roa 1.21: character 206674 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206675 removed - the mod defines a character with the same ID
+# roa 1.21: character 206676 removed - the mod defines a character with the same ID
+# roa 1.21: character 206677 removed - the mod defines a character with the same ID
+# roa 1.21: character 206678 removed - the mod defines a character with the same ID
+# roa 1.21: character 206679 removed - the mod defines a character with the same ID
+# roa 1.21: character 206680 removed - the mod defines a character with the same ID
+# roa 1.21: character 206681 removed - the mod defines a character with the same ID
+# roa 1.21: character 206682 removed - the mod defines a character with the same ID
+# roa 1.21: character 206683 removed - the mod defines a character with the same ID
+# roa 1.21: character 206684 removed - the mod defines a character with the same ID
+# roa 1.21: character 206685 removed - the mod defines a character with the same ID
+# roa 1.21: character 206686 removed - the mod defines a character with the same ID
+# roa 1.21: character 206687 removed - the mod defines a character with the same ID
+# roa 1.21: character 206688 removed - the mod defines a character with the same ID
+# roa 1.21: character 206689 removed - the mod defines a character with the same ID
+# roa 1.21: character 206690 removed - the mod defines a character with the same ID
+# roa 1.21: character 206691 removed - the mod defines a character with the same ID
+# roa 1.21: character 206692 removed - the mod defines a character with the same ID
+# roa 1.21: character 206693 removed - the mod defines a character with the same ID
+# roa 1.21: character 206694 removed - the mod defines a character with the same ID
+# roa 1.21: character 206695 removed - the mod defines a character with the same ID
+# roa 1.21: character 206696 removed - the mod defines a character with the same ID
+# roa 1.21: character 206697 removed - the mod defines a character with the same ID
+# roa 1.21: character 206698 removed - the mod defines a character with the same ID
+# roa 1.21: character 206699 removed - the mod defines a character with the same ID
+# roa 1.21: character 206700 removed - the mod defines a character with the same ID
+# roa 1.21: character 206701 removed - the mod defines a character with the same ID
+# roa 1.21: character 206702 removed - the mod defines a character with the same ID
+# roa 1.21: character 206703 removed - the mod defines a character with the same ID
+# roa 1.21: character 206704 removed - the mod defines a character with the same ID
+# roa 1.21: character 206705 removed - the mod defines a character with the same ID
+# roa 1.21: character 206706 removed - the mod defines a character with the same ID
+# roa 1.21: character 206707 removed - the mod defines a character with the same ID
+# roa 1.21: character 206708 removed - the mod defines a character with the same ID
+# roa 1.21: character 206709 removed - the mod defines a character with the same ID
+# roa 1.21: character 206710 removed - the mod defines a character with the same ID
+# roa 1.21: character 206711 removed - the mod defines a character with the same ID
+# roa 1.21: character 206712 removed - the mod defines a character with the same ID
+# roa 1.21: character 206713 removed - the mod defines a character with the same ID
+# roa 1.21: character 206714 removed - the mod defines a character with the same ID
+# roa 1.21: character 206715 removed - the mod defines a character with the same ID
+# roa 1.21: character 206716 removed - the mod defines a character with the same ID
+# roa 1.21: character 206717 removed - the mod defines a character with the same ID
+# roa 1.21: character 206718 removed - the mod defines a character with the same ID
+# roa 1.21: character 206719 removed - the mod defines a character with the same ID
+# roa 1.21: character 206720 removed - the mod defines a character with the same ID
+# roa 1.21: character 206721 removed - the mod defines a character with the same ID
+# roa 1.21: character 206722 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206724 removed - the mod defines a character with the same ID
+# roa 1.21: character 206725 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206726 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206727 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206728 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 206729 removed - the mod defines a character with the same ID
+# roa 1.21: character 206730 removed - the mod defines a character with the same ID
+# roa 1.21: character 206731 removed - the mod defines a character with the same ID
+# roa 1.21: character 206732 removed - the mod defines a character with the same ID
+# roa 1.21: character 206733 removed - the mod defines a character with the same ID
+# roa 1.21: character 206734 removed - the mod defines a character with the same ID
+# roa 1.21: character 206735 removed - the mod defines a character with the same ID
+# roa 1.21: character 206736 removed - the mod defines a character with the same ID
+# roa 1.21: character 206737 removed - the mod defines a character with the same ID
+# roa 1.21: character 206738 removed - the mod defines a character with the same ID
+# roa 1.21: character 206739 removed - the mod defines a character with the same ID
+# roa 1.21: character 206740 removed - the mod defines a character with the same ID
+# roa 1.21: character 206741 removed - the mod defines a character with the same ID
+# roa 1.21: character 206742 removed - the mod defines a character with the same ID
+# roa 1.21: character 206743 removed - the mod defines a character with the same ID
+# roa 1.21: character 206744 removed - the mod defines a character with the same ID
+# roa 1.21: character 206745 removed - the mod defines a character with the same ID
+# roa 1.21: character 206746 removed - the mod defines a character with the same ID
+# roa 1.21: character 206747 removed - the mod defines a character with the same ID
+# roa 1.21: character 206748 removed - the mod defines a character with the same ID
+# roa 1.21: character 206749 removed - the mod defines a character with the same ID
+# roa 1.21: character 206750 removed - the mod defines a character with the same ID
+# roa 1.21: character 206751 removed - the mod defines a character with the same ID
+# roa 1.21: character 206752 removed - the mod defines a character with the same ID
+# roa 1.21: character 206753 removed - the mod defines a character with the same ID
+# roa 1.21: character 206754 removed - the mod defines a character with the same ID
+# roa 1.21: character 206755 removed - the mod defines a character with the same ID
+# roa 1.21: character 206756 removed - the mod defines a character with the same ID
+# roa 1.21: character 206757 removed - the mod defines a character with the same ID
+# roa 1.21: character 206758 removed - the mod defines a character with the same ID
+# roa 1.21: character 206759 removed - the mod defines a character with the same ID
+# roa 1.21: character 206760 removed - the mod defines a character with the same ID
+# roa 1.21: character 206761 removed - the mod defines a character with the same ID
+# roa 1.21: character 206762 removed - the mod defines a character with the same ID
+# roa 1.21: character 206763 removed - the mod defines a character with the same ID
+# roa 1.21: character 206764 removed - the mod defines a character with the same ID
+# roa 1.21: character 206765 removed - the mod defines a character with the same ID
+# roa 1.21: character 206766 removed - the mod defines a character with the same ID
+# roa 1.21: character 206767 removed - the mod defines a character with the same ID
+# roa 1.21: character 206768 removed - the mod defines a character with the same ID
+# roa 1.21: character 206769 removed - the mod defines a character with the same ID
+# roa 1.21: character 206770 removed - the mod defines a character with the same ID
+# roa 1.21: character 206771 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059995 removed - the mod defines a character with the same ID
+# roa 1.21: character 206772 removed - the mod defines a character with the same ID
+# roa 1.21: character 206773 removed - the mod defines a character with the same ID
+# roa 1.21: character 206774 removed - the mod defines a character with the same ID
+# roa 1.21: character 206775 removed - the mod defines a character with the same ID
+# roa 1.21: character 206776 removed - the mod defines a character with the same ID
+# roa 1.21: character 206777 removed - the mod defines a character with the same ID
+# roa 1.21: character 206778 removed - the mod defines a character with the same ID
+# roa 1.21: character 206779 removed - the mod defines a character with the same ID
+# roa 1.21: character 206780 removed - the mod defines a character with the same ID
+# roa 1.21: character 206781 removed - the mod defines a character with the same ID
+# roa 1.21: character 206782 removed - the mod defines a character with the same ID
+# roa 1.21: character 206783 removed - the mod defines a character with the same ID
+# roa 1.21: character 206784 removed - the mod defines a character with the same ID
+# roa 1.21: character 206785 removed - the mod defines a character with the same ID
+# roa 1.21: character 206786 removed - the mod defines a character with the same ID
+# roa 1.21: character 206787 removed - the mod defines a character with the same ID
+# roa 1.21: character 206788 removed - the mod defines a character with the same ID
+# roa 1.21: character 206789 removed - the mod defines a character with the same ID
+# roa 1.21: character 206790 removed - the mod defines a character with the same ID
+# roa 1.21: character 206791 removed - the mod defines a character with the same ID
+# roa 1.21: character 206792 removed - the mod defines a character with the same ID
+# roa 1.21: character 206793 removed - the mod defines a character with the same ID
+# roa 1.21: character 206794 removed - the mod defines a character with the same ID
+# roa 1.21: character 206795 removed - the mod defines a character with the same ID
+# roa 1.21: character 206796 removed - the mod defines a character with the same ID
+# roa 1.21: character 206797 removed - the mod defines a character with the same ID
+# roa 1.21: character 206798 removed - the mod defines a character with the same ID
+# roa 1.21: character 206799 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059994 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059993 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059992 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059991 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059990 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059989 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059987 removed - the mod defines a character with the same ID
+# roa 1.21: character 206807 removed - the mod defines a character with the same ID
+# roa 1.21: character 206808 removed - the mod defines a character with the same ID
+# roa 1.21: character 206809 removed - the mod defines a character with the same ID
+# roa 1.21: character 206810 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 1059988 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059996 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059997 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 1059998 removed - the mod defines a character with the same ID
+# roa 1.21: character 1059999 removed - the mod defines a character with the same ID
+
+#Tangut Governors of Xining - fictional placeholders
+# roa 1.21: character 305973 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305974 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305975 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305976 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305977 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305978 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 305979 removed - the mod defines a character with the same ID
+
+#Mongol vassals of Xingjing - fictional placeholders
+# roa 1.21: character tangut0001 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0002 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0003 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0004 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0005 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0006 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0007 removed - the mod defines a character with the same ID
+
+#Tangut Liangzhou Vassals - fictional placeholders
+# roa 1.21: character tangut0008 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0009 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0010 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0011 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0012 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0013 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0014 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0015 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0016 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0017 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0018 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0019 removed - the mod defines a character with the same ID
+
+#Tangut Ganzhou Vassals - fictional placeholders
+# roa 1.21: character tangut0020 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0021 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0022 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0023 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0024 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0025 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0026 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0027 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0028 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0029 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0030 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0031 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0032 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0033 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0034 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0035 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0036 removed - the mod defines a character with the same ID
+
+#Tangut Suzhou Vassals - fictional placeholders
+# roa 1.21: character tangut0037 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0038 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0039 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0040 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0041 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0042 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0043 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0044 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0045 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0046 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0047 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0048 removed - the mod defines a character with the same ID
+
+#Tangut Yijinai Vassals - fictional placeholders
+# roa 1.21: character tangut0049 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0050 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0051 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0052 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0053 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0054 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0055 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0056 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0057 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0058 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0059 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0060 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0061 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0062 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0063 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0064 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0065 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0066 removed - the mod defines a character with the same ID
+
+#Tangut Shazhou Vassals - fictional placeholders
+# roa 1.21: character tangut0067 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0068 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0069 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0070 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0071 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0072 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0073 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0074 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0075 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0076 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0077 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0078 removed - the mod defines a character with the same ID
+
+#Tangut Guazhou Vassals - fictional placeholders
+# roa 1.21: character tangut0079 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0080 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0081 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0082 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0083 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0084 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0085 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0086 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0087 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0088 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0089 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut0090 removed - the mod defines a character with the same ID
+
+# LIANG
+
+# roa 1.21: character tangut_liang_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_liang_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_liang_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_liang_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_liang_5 removed - the mod defines a character with the same ID
+
+# TUOBA
+
+# roa 1.21: character tangut_tuoba_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_tuoba_2 removed - the mod defines a character with the same ID
+
+### YELI
+
+# roa 1.21: character tangut_yeli_1 removed - the mod defines a character with the same ID
+
+# WEIMING
+
+# roa 1.21: character tangut_weiming_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_weiming_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tangut_weiming_3 removed - the mod defines a character with the same ID
+
+# MOZANG
+
+# roa 1.21: character tangut_mozang_1 removed - the mod defines a character with the same ID
+
+# Luo - 罗
+
+# roa 1.21: character tangut_luo_1 removed - the mod defines a character with the same ID
+tangut_liu_1 = {
+	name = "Mou_67D0"
+	dynasty = dyn_tangut_liu
+	rite = avatamsaka
+	culture = han
+	1105.1.1 = { birth = yes }
+	1152.1.1 = { death = yes }
+}
+tangut_liu_2 = {
+	name = "Sizhong_601D_5FE0" #刘思忠
+	dynasty = dyn_tangut_liu
+	rite = avatamsaka
+	culture = han
+	father = tangut_liu_1
+	1135.1.1 = { birth = yes }
+	1195.1.1 = { death = yes }
+}
+tangut_liu_3 = {
+	name = "Jinzhong_9032_5FE0" #刘进忠
+	dynasty = dyn_tangut_liu
+	rite = avatamsaka
+	culture = han
+	father = tangut_liu_1
+	1138.1.1 = { birth = yes }
+	1198.1.1 = { death = yes }
+}
+tangut_liu_4 = {
+	name = "Zhizhong_6267_5FE0" #刘执忠
+	dynasty = dyn_tangut_liu
+	rite = avatamsaka
+	culture = han
+	father = tangut_liu_1
+	1140.1.1 = { birth = yes }
+	1190.1.1 = { death = yes }
+}
+tangut_yang_1 = {
+	name = "Mou_67D0"
+	dynasty = dyn_tangut_yang
+	rite = avatamsaka
+	culture = han
+	1120.1.1 = { birth = yes }
+	1169.1.1 = { death = yes }
+}
+tangut_yang_2 = {
+	name = "Yanjing_5F66_656C" #杨彦敬
+	dynasty = dyn_tangut_yang
+	rite = avatamsaka
+	culture = han
+	father = tangut_yang_1
+	1145.1.1 = { birth = yes }
+	1205.1.1 = { death = yes }
+}
+tangut_yang_3 = {
+	name = "Yanhe_5F66_548C" #杨彦和 宣德郎
+	dynasty = dyn_tangut_yang
+	rite = avatamsaka
+	culture = han
+	father = tangut_yang_1
+	1150.1.1 = { birth = yes }
+	1215.1.1 = { death = yes }
+}
+tangut_yang_4 = {
+	name = "Yanzhi_5F65_76F4"  #杨彦直
+	dynasty = dyn_tangut_yang
+	rite = avatamsaka
+	culture = han
+	father = tangut_yang_1
+	1151.1.1 = { birth = yes }
+	1211.1.1 = { death = yes }
+}
+tangut_gao_1 = { #高逸 高令公 西夏大都督府尹
+	name = "Yi_9038"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	trait = education_stewardship_2
+	trait = loyal
+	trait = unyielding_defender
+	1130.1.1 = { birth = yes }
+	1188.1.1 = { death = yes }
+}
+tangut_gao_2 = {  #高良惠 右丞相
+	name = "Lianghui_826F_60E0"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	trait = education_stewardship_3
+	trait = intellect_good_1 #内镇百官，外励将士
+	trait = loyal
+	father = tangut_gao_1
+	1167.1.1 = { birth = yes }
+	1226.1.1 = { death = yes }
+}
+tangut_gao_3 = {  #高惠德
+	name = "Huide_60E0_5FB7"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	father = tangut_gao_2
+	1185.1.1 = { birth = yes }
+	1237.1.1 = { death = yes }
+}
+tangut_gao_4 = {  #高智耀
+	name = "Zhiyao_667A_8000"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	father = tangut_gao_3
+	1206.1.1 = { birth = yes }
+	1271.1.1 = { death = yes }
+}
+tangut_gao_5 = {  #高睿
+	name = "Rui_53E1"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	father = tangut_gao_4
+	1249.1.1 = { birth = yes }
+	1314.1.1 = { death = yes }
+}
+tangut_gao_6 = {  #纳麟
+	name = "Nalin_7EB3_9CDE"
+	dynasty = dyn_tangut_gao
+	rite = avatamsaka
+	culture = han
+	father = tangut_gao_5
+	1290.1.1 = { birth = yes }
+	1359.1.1 = { death = yes }
+}
+tangut_su_1 = {
+	name = "Mou_67D0"
+	dynasty = dyn_tangut_su
+	rite = avatamsaka
+	culture = han
+	1102.1.1 = { birth = yes }
+	1152.1.1 = { death = yes }
+}
+tangut_su_2 = { #苏执义
+	name = "Zhiyi_6267_4E49"
+	dynasty = dyn_tangut_su
+	rite = avatamsaka
+	culture = han
+	father = tangut_su_1
+	1120.1.1 = { birth = yes }
+	1180.1.1 = { death = yes }
+}
+tangut_su_3 = { #苏执礼
+	name = "Zhili_57F7_79AE"
+	dynasty = dyn_tangut_su
+	rite = avatamsaka
+	culture = han
+	father = tangut_su_1
+	1132.1.1 = { birth = yes }
+	1190.1.1 = { death = yes }
+}
+#榆林窟 29 窟 赵麻玉功德窟
+tangut_zhao_1 = {
+	name = "Mou_67D0"
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	trait = education_martial_2
+	1120.1.1 = { birth = yes }
+	1170.1.1 = { death = yes }
+}
+tangut_zhao_2 = {
+	name = "Zuyu_7956_7389"
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	father = tangut_zhao_1
+	trait = education_martial_2
+	1140.1.1 = { birth = yes }
+	1205.1.1 = { death = yes }
+}
+tangut_zhao_3 = {
+	name = "Mayu_9EBB_7389" #赵麻玉 沙州监军
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	father = tangut_zhao_1
+	trait = education_martial_3
+	trait = strong
+	trait = brave
+	1144.1.1 = { birth = yes }
+	1200.1.1 = { death = yes }
+}
+tangut_zhao_4 = { #赵讹玉
+	name = "Eyu_8BA8_7389"
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	father = tangut_zhao_1
+	1157.1.1 = { birth = yes }
+	1210.1.1 = { death = yes }
+}
+tangut_zhao_5 = {
+	name = "Meiliyu_6CA1_529B_7389"
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	father = tangut_zhao_4
+	1177.1.1 = { birth = yes }
+	1240.1.1 = { death = yes }
+}
+tangut_zhao_6 = {
+	name = "Mou_67D0"
+	dynasty = dyn_tangut_zhao
+	rite = avatamsaka
+	culture = tangut
+	father = tangut_zhao_1
+	1147.1.1 = { birth = yes }
+	1215.1.1 = { death = yes }
+}

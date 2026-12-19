@@ -1,4 +1,4 @@
-### Komi
+﻿### Komi
 sea_palniks_01 = {
 	name = "Chichayka"
 	dynasty = 2001061	#Palniks

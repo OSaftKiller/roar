@@ -1,4 +1,4 @@
-religious_minorities = {
+﻿religious_minorities = {
 	default = religious_minorities_lenient
 	cumulative = no
 	flag = minorities_law

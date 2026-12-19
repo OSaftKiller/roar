@@ -4,11 +4,16 @@
 			culture = han
 			rite = jingxue
 			holding = castle_holding
-			special_building_slot = giant_wild_goose_pagoda_01
+			special_district_slot = giant_wild_goose_pagoda_01_district
 			
 			# History
 			652.1.1 = {
-				special_building = giant_wild_goose_pagoda_01
+				districts = { # roa: giant_wild_goose_pagoda_01
+					district = {
+						type = giant_wild_goose_pagoda_01_district
+						level = 1
+					}
+				}
 			}
 			1000.1.1 = {
 				rite = yogacara
@@ -19,11 +24,16 @@
 		}
 		10149 = {	# b_lantian
 			holding = church_holding
-			special_building_slot = lantian_mines_01
+			special_district_slot = lantian_mines_01_district
 			
 			# History
 			867.1.1 = {
-				special_building = lantian_mines_01
+				districts = { # roa: lantian_mines_01
+					district = {
+						type = lantian_mines_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		10148 = {	# b_zhouzhi
@@ -34,18 +44,23 @@
 					limit = {
 						has_tgp_dlc_trigger = yes
 					}
-					add_special_building_slot = changan_market_01
-					add_special_building = changan_market_01
+					add_special_district_slot = changan_market_01_district
+					add_special_district = changan_market_01_district
 				}
 			}
 		}
 		10151 = {	# b_liquan
 			holding = castle_holding
-			special_building_slot = qianling_mausoleum_01
+			special_district_slot = qianling_mausoleum_01_district
 			
 			# History
 			684.1.1 = { # When emperor Gaozong's tomb was completed
-				special_building = qianling_mausoleum_01
+				districts = { # roa: qianling_mausoleum_01
+					district = {
+						type = qianling_mausoleum_01_district
+						level = 1
+					}
+				}
 			}
 		}
 	###c_huayin # HUAZHOU 1
@@ -124,7 +139,12 @@
 			culture = han
 			rite = mantrayana
 			holding = castle_holding
-			special_building = kaibao_mines_01
+			districts = { # roa: kaibao_mines_01
+				district = {
+					type = kaibao_mines_01_district
+					level = 1
+				}
+			}
 			# History
 			1000.1.1 = {
 				rite = sukhavati

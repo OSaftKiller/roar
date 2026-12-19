@@ -15,9 +15,9 @@ can_hunt_trigger = {
 		}
 	}
 	custom_tooltip = {
-		text = hunt_faith_cannot_hunt_parameter_tt
+		text = hunt_cannot_hunt_rite_parameter_tt # roa 1.21
 		NOT = {
-			faith = { has_doctrine_parameter = cannot_hunt }
+			rite = { rite_has_doctrine = special_doctrine_nothing_of_the_slain } # roa 1.21: vanilla 1.21
 		}
 	}
 }
@@ -161,7 +161,6 @@ hunt_animal_wolf_trigger = {
 			geographical_region = world_africa_west
 			# no grey wolves distribution
 			geographical_region = world_southeast_asia
-			geographical_region = world_southern_china
 		}
 		OR = {
 			terrain = hills
@@ -358,10 +357,7 @@ hunt_animal_steppe_trigger = { # Saiga/etc.
 
 hunt_animal_big_available_trigger = {
 	OR = {
-		OR = {
-			has_building_or_higher = hunting_grounds_01
-			has_building_or_higher = royal_forest_01
-		}
+		has_hunting_district_or_building = yes # roa 1.21: vanilla 1.21
 		AND = {
 			trigger_if = {
 				limit = { exists = county }
@@ -400,10 +396,7 @@ hunt_animal_big_available_trigger = {
 
 hunt_animal_small_available_trigger = {
 	OR = {
-		OR = {
-			has_building_or_higher = hunting_grounds_01
-			has_building_or_higher = royal_forest_01
-		}
+		has_hunting_district_or_building = yes # roa 1.21: vanilla 1.21
 		AND = {
 			trigger_if = {
 				limit = { exists = county }
@@ -928,7 +921,7 @@ hunt_pertinent_hostile_trigger = {
 }
 
 hunt_dharmic_pacificist_trigger = {
-	rite = { rite_has_doctrine = tenet_dharmic_pacifism }
+	rite = { rite_has_tenet = tenet_dharmic_pacifism }
 	NOT = { has_trait = cynical }
 }
 
@@ -1120,5 +1113,38 @@ hunt_is_nerge_type = {
 activity_is_nerge_type = {
 	scope:activity ?= {
 		hunt_is_nerge_type = yes
+	}
+}
+
+# roa: restore the 1.21 trigger used by vanilla hunt scripts.
+allowed_to_hunt_trigger = {
+	custom_tooltip = {
+		text = hunt_cannot_hunt_parameter_tt
+		NOT = {
+			culture = { has_cultural_parameter = cannot_hunt }
+		}
+	}
+	custom_tooltip = {
+		text = hunt_cannot_hunt_rite_parameter_tt
+		NOT = {
+			rite = { rite_has_doctrine = special_doctrine_nothing_of_the_slain }
+		}
+	}
+}
+
+# roa: restore the 1.21 trigger used by vanilla hunt scripts.
+hunt_option_costs_gold_trigger = {
+	NOR = {
+		government_has_flag = government_is_nomadic
+		has_character_flag = free_hunt
+		AND = {
+			has_character_flag = free_falconry
+			scope:special_option ?= flag:hunt_type_falconry
+		}
+		government_has_flag = government_is_mandala
+		AND = {
+			house ?= { has_house_aspiration_parameter = hunts_costs_treasury }
+			has_treasury = yes
+		}
 	}
 }

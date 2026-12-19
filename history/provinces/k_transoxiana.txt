@@ -1,4 +1,4 @@
-# k_transoxiana
+﻿# k_transoxiana
 ## d_soghd ###################################
 ### c_bukhara
 4394 = {	#Bukhara
@@ -8,17 +8,22 @@
 
 	# History
 	450.1.1 = {
-		special_building = ark_of_bukhara_01
+		districts = { # roa: ark_of_bukhara_01
+			district = {
+				type = ark_of_bukhara_01_district
+				level = 1
+			}
+		}
 	}
 	900.1.1 = {
 		rite = hanafi
 		culture = tajik
 	}
 	1066.1.1 = {
-		buildings = {
-			watchtowers_01
-			#pastures_01
-			military_camps_01
+		# roa: Legacy watchtowers_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1230.1.1 = { culture = turkish }
@@ -164,20 +169,23 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			cereal_fields_01
-			plantations_01
+		# roa: Legacy cereal_fields_01, plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
-		special_building_slot = shah_i_zinda_01
+		special_district_slot = shah_i_zinda_01_district
 	}
 	900.1.1 = { culture = tajik }	
 	1066.1.1 = {		
-		buildings = {
-			cereal_fields_01
-			plantations_02
-			#watchtowers_01
+		# roa: Legacy cereal_fields_01, plantations_02
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 2 }
+
+			district = {
+				type = shah_i_zinda_01_district
+				level = 1
+			}
 		}
-		special_building = shah_i_zinda_01
 	}
 	1230.1.1 = { culture = turkish }
 }
@@ -207,7 +215,12 @@
 
 	# History
 	1.1.1 = {
-		special_building = sar_i_sang_mines_01 #famous lapis lazuli mine, in use since prehistorical times
+		districts = { # roa: sar_i_sang_mines_01
+			district = {
+				type = sar_i_sang_mines_01_district
+				level = 1
+			}
+		} #famous lapis lazuli mine, in use since prehistorical times
 	}
 	1060.1.1 = {
 		rite = ismaili
@@ -263,7 +276,12 @@
 
 	# History
 	1.1.1 = {
-		special_building = RICE_pamir_ruby_mines_01
+		districts = { # roa: RICE_pamir_ruby_mines_01
+			district = {
+				type = RICE_pamir_ruby_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 4361 = {	#Dar-i-Tubbat
@@ -531,10 +549,10 @@
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			curtain_walls_01
-			#pastures_01
-			hunting_grounds_01
+		# roa: Legacy curtain_walls_01, hunting_grounds_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1230.1.1 = { culture = mongol }
@@ -645,10 +663,10 @@
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			cereal_fields_01
-			#hunting_grounds_01
-			barracks_01
+		# roa: Legacy cereal_fields_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1240.1.1 = { #FP3 change from 1060 - the turkification of the area was only completed after the Mongol conquest
@@ -749,8 +767,8 @@
 			limit = {
 				has_tgp_dlc_trigger = yes
 			}
-			add_special_building_slot = khiva_bazaar_01
-			add_special_building = khiva_bazaar_01
+			# roa 1.21: removed - special building does not exist in 1.21: add_special_district_slot = khiva_bazaar_01_district
+			# roa 1.21: removed - special building does not exist in 1.21: add_special_district = khiva_bazaar_01_district
 		}
 	}
 

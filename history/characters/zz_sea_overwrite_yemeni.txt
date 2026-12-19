@@ -1,4 +1,4 @@
-# Overwrites of vanilla characters
+﻿# Overwrites of vanilla characters
 
 #dynasty = 1042164 # Yufirid => needs to be turned into himyarite oen if we ever add them
 188735 = {

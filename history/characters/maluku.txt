@@ -1,0 +1,316 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF PLACEHOLDER RULERS IN HALMAHERA
+# No data on Halmahera persons of interest before colonization
+# {
+
+#Ternate
+# roa 1.21: character maluku_ternate_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_ternate_11_fic removed - the mod defines a character with the same ID
+
+#Tidore
+# roa 1.21: character maluku_tidore_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_tidore_11_fic removed - the mod defines a character with the same ID
+
+#Bacan
+# roa 1.21: character maluku_bacan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_bacan_11_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN HALMAHERA
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN d_maluku
+# No data on Seram persons of interest before colonization
+# {
+
+#Seram
+# roa 1.21: character maluku_seram_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_seram_11_fic removed - the mod defines a character with the same ID
+
+#Raja Ampat
+# roa 1.21: character maluku_rajaampat_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_rajaampat_11_fic removed - the mod defines a character with the same ID
+
+#Buru-sula
+# roa 1.21: character maluku_burusula_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_burusula_11_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN d_maluku
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN TIMOR
+# No data on Timor persons of interest before colonization
+# {
+
+#Sonba'i
+# roa 1.21: character maluku_sonbai_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_sonbai_12_fic removed - the mod defines a character with the same ID
+
+#Wehale
+# roa 1.21: character maluku_wehale_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_wehale_11_fic removed - the mod defines a character with the same ID
+
+#Barat Daya
+# roa 1.21: character maluku_baratdaya_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_baratdaya_11_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN TIMOR
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN LESSER SUNDA
+# No data on Lesser Sunda persons of interest before colonization
+# {
+
+#Galiyao
+# roa 1.21: character maluku_galiyao_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_galiyao_11_fic removed - the mod defines a character with the same ID
+
+#Nusa Nipa
+# roa 1.21: character maluku_nusanipa_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character maluku_nusanipa_12_fic removed - the mod defines a character with the same ID
+
+#Humba
+# roa 1.21: character fictional_humba_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_humba_11_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN LESSER SUNDA
+################################################

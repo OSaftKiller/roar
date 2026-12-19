@@ -1,0 +1,38 @@
+﻿# roa 1.21: vanilla 1.21 languages missing from ROAR's older 00_language.txt.
+# language_arpitan: used by the vanilla culture arpitan; both: learned by vanilla starting merchants.
+
+language_arpitan = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_arpitan
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_arpitan }
+			multiply = 10
+		}
+	}
+	
+	color = arpitan
+}
+
+language_hmongic = {
+	type = language
+	is_shown = {
+		language_is_shown_trigger = {
+			LANGUAGE = language_hmongic
+		}
+	}
+	ai_will_do = {
+		value = 10
+		if = {
+			limit = { has_cultural_pillar = language_hmongic }
+			multiply = 10
+		}
+	}
+	
+	color = sinhala	
+}

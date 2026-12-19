@@ -2263,7 +2263,7 @@
 	history_override_priority = 1000
 	name="Chandrapida"
 	dynasty=2003038 # Khapula
-	rite = lamaminaro_paganism
+	rite = minaro_pagan # roa: Same rite as his father and son.
 	culture="nuristani" #Dardic
 	father=304737
 	1080.1.1={

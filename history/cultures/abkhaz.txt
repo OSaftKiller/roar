@@ -14,11 +14,15 @@
 	#
 }
 
-950.1.1  = {
+936.1.1 = {
 	discover_innovation = innovation_catapult
 	discover_innovation = innovation_barracks
 	#
 	discover_innovation = innovation_prosperity_01
+	#
+}
+
+950.1.1  = {
 	discover_innovation = innovation_city_planning
 	discover_innovation = innovation_casus_belli
 	#

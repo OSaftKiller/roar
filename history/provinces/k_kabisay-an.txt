@@ -1,4 +1,4 @@
-# k_kabisay-an
+﻿# k_kabisay-an
 ## d_panay ###################################
 ### c_PHI_panay
 15811 = { # Irong Irong
@@ -6,11 +6,16 @@
 	rite = dayawism
 
 	holding = tribal_holding
-	special_building_slot = generic_university
+	special_district_slot = generic_university_district
 
 	# History
 	1050.1.1 = { # Bothoan Oral "Community Academy"
-		special_building = generic_university
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 	1060.1.1 = {
 		culture = bisayan

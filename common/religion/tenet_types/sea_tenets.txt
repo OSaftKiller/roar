@@ -9,15 +9,15 @@ tenet_headhunting = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				trigger = { religion_tag = kaharingan_religion }
+				trigger = { rite_religion_tag = kaharingan_religion } # roa: name uses rite scope
 				desc = tenet_headhunting_dayak_name
 			}
 			triggered_desc = {
-				trigger = { religion_tag = dayawism_religion }
+				trigger = { rite_religion_tag = dayawism_religion } # roa: name uses rite scope
 				desc = tenet_headhunting_filipino_name
 			}
 			triggered_desc = {
-				trigger = { faith = faith:nias_animism_faith }
+				trigger = { faith = faith:nias_animism }
 				desc = tenet_headhunting_nias_name
 			}
 			desc = tenet_headhunting_name
@@ -26,9 +26,9 @@ tenet_headhunting = {
 
 	can_pick = {
 		NOR = {
-			rite_religion_tag = christianity_religion
-			rite_religion_tag = judaism_religion
-			rite_religion_tag = islam_religion
+			religion_tag = christianity_religion
+			religion_tag = judaism_religion
+			religion_tag = islam_religion
 		}
 		custom_description = {
 			text = incompatible_tenet_pacifism_trigger
@@ -51,7 +51,7 @@ tenet_headhunting = {
 	piety_cost = {
 		if = {
 			limit = {
-				has_doctrine = pagan_hostility_doctrine
+				rite_has_doctrine = pagan_hostility_doctrine
 			}
 			value = faith_tenet_cost_mid
 		}
@@ -106,13 +106,13 @@ tenet_dhammavicaya = {
 
 		# Multiplier for keeping same tenet
 		if = {
-			limit = { has_doctrine = tenet_dhammavicaya }
+			limit = { has_tenet = tenet_dhammavicaya }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
 
 	can_pick = {
-		rite_religion_tag = buddhism_religion
+		religion_tag = buddhism_religion
 	}
 
 	traits = {
@@ -145,7 +145,7 @@ tenet_dhammavicaya = {
 
 # For Umboh - Sacred Waters
 	# Faster conversion in coastal counties
-	# +15% Prsoperity Growth
+	# +15% Development Growth
 	# +30% Levy Size in coastal
 	# +10% Holding Taxes
 	# embark speed/cost
@@ -184,7 +184,7 @@ tenet_spirit_guides = {
 		spirit_possession_active
 	}
 
-	personal_tenet_modifier = {
+	personal_tenet_parameters = { # roa: these are tenet parameters in 1.21
 		tenet_adorcism_curse_enemy
 		tenet_adorcism_seek_war_aid
 	}

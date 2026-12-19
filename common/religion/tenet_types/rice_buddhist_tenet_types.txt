@@ -19,7 +19,7 @@ tenet_rice_personalism = {
 
 		# Multiplier for keeping same tenet
 		if = {
-			limit = { has_doctrine = tenet_rice_personalism }
+			limit = { has_tenet = tenet_rice_personalism }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
@@ -54,7 +54,7 @@ tenet_rice_flawed_arhats = {
 
 		# Multiplier for keeping same tenet
 		if = {
-			limit = { has_doctrine = tenet_rice_flawed_arhats }
+			limit = { has_tenet = tenet_rice_flawed_arhats }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
@@ -85,7 +85,7 @@ tenet_rice_meritorious_merchant_donors = {
 		}
 		else_if = {
 			limit = {
-				has_doctrine = pagan_hostility_doctrine
+				rite_has_doctrine = pagan_hostility_doctrine
 			}
 			value = faith_tenet_cost_high
 		}
@@ -95,7 +95,7 @@ tenet_rice_meritorious_merchant_donors = {
 
 		# Multiplier for keeping same tenet
 		if = {
-			limit = { has_doctrine = tenet_rice_meritorious_merchant_donors }
+			limit = { has_tenet = tenet_rice_meritorious_merchant_donors }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
@@ -134,7 +134,7 @@ tenet_rice_all_dharmas_exist = {
 
 		# Multiplier for keeping same tenet
 		if = {
-			limit = { has_doctrine = tenet_rice_all_dharmas_exist }
+			limit = { has_tenet = tenet_rice_all_dharmas_exist }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}

@@ -5,11 +5,11 @@
 	piety_cost = {
 		value = faith_doctrine_cost_mid
 		if = {
-			limit = { has_doctrine = rice_bon_deities_old_doctrine }
+			limit = { rite_has_doctrine = rice_bon_deities_old_doctrine }
 			multiply = 0
 		}
 		else_if = {
-			limit = { has_doctrine = rice_bon_deities_new_doctrine }
+			limit = { rite_has_doctrine = rice_bon_deities_new_doctrine }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
@@ -25,11 +25,11 @@ rice_bon_deities_new_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_mid
 		if = {
-			limit = { has_doctrine = rice_bon_deities_new_doctrine }
+			limit = { rite_has_doctrine = rice_bon_deities_new_doctrine }
 			multiply = 0
 		}
 		else_if = {
-			limit = { has_doctrine = rice_bon_deities_old_doctrine }
+			limit = { rite_has_doctrine = rice_bon_deities_old_doctrine }
 			multiply = faith_unchanged_doctrine_cost_mult
 		}
 	}
@@ -38,7 +38,7 @@ rice_bon_deities_new_doctrine = {
 	# 	custom_description = {
 	# 		text = incompatible_tenet_other_syncretism_trigger
 	# 		NOT = {
-	# 			doctrine:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
+	# 			tenet:tenet_eastern_syncretism = { is_in_list = selected_doctrines }
 	# 		}
 	# 	}
 	# }

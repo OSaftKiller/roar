@@ -1,4 +1,4 @@
-# k_gazaria
+﻿# k_gazaria
 ## d_tmutarakan ###################################
 ### c_tmutarakan
 598 = { 	#  Tmutarakan
@@ -48,7 +48,7 @@
 	culture = circassian
 	rite = circassian_pagan
 	holding = tribal_holding
-	special_building_slot = tkhapsh_khajokh_01
+	special_district_slot = tkhapsh_khajokh_01_district
 }
 16911 = {	# Cumaliy
 	holding = none
@@ -149,14 +149,16 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_01
-			military_camps_01
+		# roa: Legacy common_tradeport_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }
@@ -177,14 +179,16 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_01
-			military_camps_01
+		# roa: Legacy common_tradeport_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }
@@ -196,8 +200,9 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 }
@@ -232,13 +237,12 @@
 	culture = bolghar
 	rite = tengri_pagan
 	holding = nomad_holding
-	special_building_slot = tkhapsh_khajokh_01
+	special_district_slot = tkhapsh_khajokh_01_district
 
 	# History
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
-		}
+		# roa: Legacy common_tradeport_01
+		# roa: No settled districts for nomad holdings.
 	}
 	1000.1.1 = {
 		culture = cuman

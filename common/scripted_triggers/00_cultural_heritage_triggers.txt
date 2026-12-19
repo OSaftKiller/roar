@@ -197,3 +197,12 @@ culture_has_slavic_heritage_pillar_trigger = {
 		}
 	}
 }
+
+# roa: expose the mod's regional checks in the scopes used by 1.21.
+has_east_asian_heritage_pillar_trigger = {
+	has_cultural_parameter = heritage_family_east_asian
+}
+
+culture_has_north_east_asian_heritage_pillar_trigger = {
+	culture = { has_north_east_asian_heritage_pillar_trigger = yes }
+}

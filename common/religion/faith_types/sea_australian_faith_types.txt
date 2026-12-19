@@ -1,4 +1,4 @@
-tagai = {
+﻿tagai = {
 	main_rite = tagai
 	faith_details = {
 		religion = australian_religion

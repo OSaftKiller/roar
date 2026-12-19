@@ -1,4 +1,4 @@
-# 904 - Amorha
+﻿# 904 - Amorha
 904 = {	# 904 - Amorha
 
 	# Misc
@@ -205,7 +205,12 @@
 	rite = vaishnavism
 
     holding = castle_holding
-    buildings = { castle_04 }
+	districts = { # roa: castle level
+		district = {
+			type = castle_holding_district
+			level = 4
+		}
+	}
 	# History
 
 }
@@ -239,8 +244,13 @@
 
 	holding = castle_holding
 
-	special_building_slot = sravasti_01
-	special_building = sravasti_01
+	special_district_slot = sravasti_01_district
+	districts = { # roa: sravasti_01
+		district = {
+			type = sravasti_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1000.1.1 = {

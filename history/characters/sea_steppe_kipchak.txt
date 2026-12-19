@@ -1,4 +1,4 @@
-roa_kipchak01 = {
+﻿roa_kipchak01 = {
 	name = "Kubasar"
 	culture = "kipchak"
 	rite = tengri_pagan

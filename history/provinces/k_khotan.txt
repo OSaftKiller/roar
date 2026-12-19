@@ -1,4 +1,4 @@
-# k_kotan
+﻿# k_kotan
 ## d_khotan
 ### c_khotan
 1440 = {	# b_khotan
@@ -47,8 +47,10 @@
 	}
 }
 15545 = { # b_bugaiwilik
-	special_building_slot = RICE_tarim_basin_khotan_jade_deposits_01
-	special_building = RICE_tarim_basin_khotan_jade_deposits_01
+	special_district_slot = RICE_tarim_basin_khotan_jade_deposits_01_district
+	districts = { # roa: 1.21 district history
+		district = { type = RICE_tarim_basin_khotan_jade_deposits_01_district level = 1 }
+	}
 }
 17543 = { # b_mazar_tagh
 }
@@ -288,8 +290,13 @@
 	rite = sarvastivada
 	holding = castle_holding
 
-	special_building_slot = RICE_tarim_basin_kizil_caves
-	special_building = RICE_tarim_basin_kizil_caves
+	special_district_slot = RICE_tarim_basin_kizil_caves_district
+	districts = { # roa: RICE_tarim_basin_kizil_caves
+		district = {
+			type = RICE_tarim_basin_kizil_caves_district
+			level = 1
+		}
+	}
 
 	# History
 	870.1.1 = {

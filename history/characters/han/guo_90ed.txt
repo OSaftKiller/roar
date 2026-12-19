@@ -1,0 +1,374 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character han_4381 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4895 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5782 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6359 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6492 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7000 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2790 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3178 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4471 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4751 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5532 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6411 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13090 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5118 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5626 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5857 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6962 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8010 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9276 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11627 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12982 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13487 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13645 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10382 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11487 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12188 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12231 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12364 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12910 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6850 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12449 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5436 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6789 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8054 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8964 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9137 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1768 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2157 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2597 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2847 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3269 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3399 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3789 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4511 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8502 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4824 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5762 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6410 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8056 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9897 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10716 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11337 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12179 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12801 removed - the mod defines a character with the same ID
+
+han_taiyuan_guo_1 = { # 郭缊
+	name = "Yun_7DFC"
+	dynasty = guo_90ED_24
+	rite = jingxue
+	culture = han
+	180.1.1 = { birth = yes } # hypothetical
+	230.1.1 = { death = yes } # hypothetical
+}
+
+han_taiyuan_guo_2 = { # 郭淮
+	name = "Huai_6DEE"
+	dynasty = guo_90ED_24
+	rite = jingxue
+	culture = han
+	father = han_taiyuan_guo_1
+	200.1.1 = { birth = yes } # hypothetical
+	255.2.23 = { death = yes }
+}
+
+han_taiyuan_guo_3 = { # 郭配
+	name = "Pei_914D"
+	dynasty = guo_90ED_24
+	rite = jingxue
+	culture = han
+	father = han_taiyuan_guo_1
+	205.1.1 = { birth = yes } # hypothetical
+	260.1.1 = { death = yes } # hypothetical
+}
+
+han_taiyuan_guo_4 = { # 郭槐
+	name = "Huai_69D0"
+	dynasty = guo_90ED_24
+	rite = jingxue
+	culture = han
+	female = yes
+	father = han_taiyuan_guo_3
+	237.1.1 = { birth = yes }
+	296.1.1 = { death = yes }
+}
+
+han_taiyuan_guo_5 = { # 郭氏
+	name = "Shi_6C0F"
+	dynasty = guo_90ED_24
+	rite = jingxue
+	culture = han
+	female = yes
+	father = han_taiyuan_guo_3
+	238.1.1 = { birth = yes } # hypothetical
+	300.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_1363 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1996 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2934 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3466 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3925 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8851 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12920 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1588 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1875 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1877 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2237 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2307 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8406 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10106 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11265 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11872 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11873 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12221 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12529 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12608 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12642 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12660 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12730 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12829 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13264 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13265 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13372 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13387 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13396 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10052 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8584 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9404 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10033 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10751 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11735 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1082 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1351 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1965 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2333 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2798 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3618 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3909 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6729 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8740 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9519 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9554 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4459 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4288 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4722 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5015 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5074 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5640 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7082 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8807 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9639 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10435 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4351 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7996 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1705 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2038 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2808 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3280 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3306 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3369 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2293 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3146 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7513 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9951 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10558 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3061 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6038 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4578 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5020 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6109 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7498 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8407 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6294 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3030 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3455 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11176 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11777 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8793 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8789 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1784 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7923 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6973 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8130 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12416 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12027 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12075 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12158 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6685 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8742 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6809 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6596 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4470 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4857 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5747 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7217 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8462 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1697 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2224 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2632 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3070 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6296 removed - the mod defines a character with the same ID
+

@@ -1,4 +1,4 @@
-bugaism = {
+﻿bugaism = {
 	main_rite = bugaism
 	faith_details = {
 		religion = shamanism_religion

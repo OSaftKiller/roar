@@ -1,4 +1,4 @@
-# k_tamilakam
+﻿# k_tamilakam
 ## d_pandya_nadu ###################################
 ### c_madurai
 1112 = {	# Madurai
@@ -9,8 +9,13 @@
 	holding = castle_holding
 
 	# Meenakshi Temple
-	special_building_slot = madurai_temple_01
-	special_building = madurai_temple_01
+	special_district_slot = madurai_temple_01_district
+	districts = { # roa: madurai_temple_01
+		district = {
+			type = madurai_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1066.1.1 = {
@@ -27,7 +32,7 @@
 	# considered to be one of the holiest places in India for Hindus and is part of the Char Dham pilgrimage
 	holding = church_holding
 
-	special_building_slot = ramanathaswamy_temple_01
+	special_district_slot = ramanathaswamy_temple_01_district
 
 	# History
 }
@@ -48,8 +53,13 @@
 	holding = castle_holding
 
 	# Subramaniya Swamy Temple - placed here rather than in Madurai for sake of space
-	special_building_slot = subramaniya_swamy_temple_01
-	special_building = subramaniya_swamy_temple_01
+	special_district_slot = subramaniya_swamy_temple_01_district
+	districts = { # roa: subramaniya_swamy_temple_01
+		district = {
+			type = subramaniya_swamy_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -84,12 +94,17 @@
 	holding = city_holding
 
 	# Dhandayuthapani Swamy Temple in Palani
-	special_building_slot = dhandayuthapani_temple_01
+	special_district_slot = dhandayuthapani_temple_01_district
 
 	# History
 	250.1.1 = {
 		# built somewhere between 2nd and 5th century CE by Chera Dynasty
-		special_building = dhandayuthapani_temple_01
+		districts = { # roa: dhandayuthapani_temple_01
+			district = {
+				type = dhandayuthapani_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 7805 = {	# Tiruppur
@@ -114,8 +129,13 @@
 	holding = church_holding
 
 	# Solaimalai Murugan Temple - placed here rather than in Madurai for sake of space
-	special_building_slot = arulmigu_solaimalai_temple_01
-	special_building = arulmigu_solaimalai_temple_01
+	special_district_slot = arulmigu_solaimalai_temple_01_district
+	districts = { # roa: arulmigu_solaimalai_temple_01
+		district = {
+			type = arulmigu_solaimalai_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -136,14 +156,24 @@
 
 	holding = castle_holding
 
-	special_building_slot = brihadeeswarar_temple_01
+	special_district_slot = brihadeeswarar_temple_01_district
 
 	# History
 	867.1.1 = {
-		buildings = { castle_04 }
+		districts = { # roa: castle level
+			district = {
+				type = castle_holding_district
+				level = 4
+			}
+		}
 	}
 	1066.1.1 = {
-		special_building = brihadeeswarar_temple_01
+		districts = { # roa: brihadeeswarar_temple_01
+			district = {
+				type = brihadeeswarar_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 7835 = {	# Tirukoilur
@@ -239,7 +269,7 @@
 	# historically significant port city ; capital of Chera dynasty ; sacked by Chola in 11th century
 	# central site for St Thomas Church ; according to legends also site of the first Indian mosque
 	culture = malayali
-	rite = shrautism
+	rite = srikula_shaktism # roa: Vanilla capital rite.
 
 	holding  = castle_holding
 
@@ -338,11 +368,16 @@
 
 	holding = castle_holding
 
-	special_building_slot = kailasanathar_temple_01
+	special_district_slot = kailasanathar_temple_01_district
 
 	# History
 	700.1.1 = {
-		special_building = kailasanathar_temple_01
+		districts = { # roa: kailasanathar_temple_01
+			district = {
+				type = kailasanathar_temple_01_district
+				level = 1
+			}
+		}
 	}
 	1066.1.1 = {
 		rite = vaishnavism
@@ -463,8 +498,13 @@
 	holding = church_holding
 
 	# nearby is temple-town of Tirumala
-	special_building_slot = venkateswara_temple_01
-	special_building = venkateswara_temple_01
+	special_district_slot = venkateswara_temple_01_district
+	districts = { # roa: venkateswara_temple_01
+		district = {
+			type = venkateswara_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

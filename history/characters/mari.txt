@@ -1,0 +1,22 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#
+#
+# roa 1.21: character 194147 removed - the mod defines a character with the same ID
+# roa 1.21: character 194148 removed - the mod defines a character with the same ID
+# roa 1.21: character 194149 removed - the mod defines a character with the same ID
+# roa 1.21: character 160114 removed - the mod defines a character with the same ID
+# roa 1.21: character 160115 removed - the mod defines a character with the same ID
+# roa 1.21: character 159712 removed - the mod defines a character with the same ID
+# roa 1.21: character 160116 removed - the mod defines a character with the same ID
+# roa 1.21: character 160118 removed - the mod defines a character with the same ID
+# roa 1.21: character 160117 removed - the mod defines a character with the same ID
+# roa 1.21: character 160119 removed - the mod defines a character with the same ID
+##
+# roa 1.21: character 302267 removed - the mod defines a character with the same ID
+# roa 1.21: character 302268 removed - the mod defines a character with the same ID
+# roa 1.21: character 302269 removed - the mod defines a character with the same ID
+
+#MPO fictional Maris
+# roa 1.21: character fictional_maris_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_maris_2 removed - the mod defines a character with the same ID

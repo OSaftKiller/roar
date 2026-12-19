@@ -28,8 +28,13 @@
 
 	holding = castle_holding
 
-	special_building_slot = sharada_peeth_01
-	special_building = sharada_peeth_01
+	special_district_slot = sharada_peeth_01_district
+	districts = { # roa: sharada_peeth_01
+		district = {
+			type = sharada_peeth_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

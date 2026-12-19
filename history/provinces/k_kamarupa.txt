@@ -17,8 +17,13 @@
 815 = { 	# Pragyotisapura
 	holding = city_holding
 
-	special_building_slot = kamakhya_temple_01
-	special_building = kamakhya_temple_01
+	special_district_slot = kamakhya_temple_01_district
+	districts = { # roa: kamakhya_temple_01
+		district = {
+			type = kamakhya_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

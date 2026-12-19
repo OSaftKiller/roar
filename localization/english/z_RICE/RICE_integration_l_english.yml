@@ -2,26 +2,26 @@
 # Crossplay Stuff
  RICE_india_land_grant_nasrani_option:0 "#Bold $indian_catholic_adherent_plural$#!"
  RICE_india_land_grant_nasrani_option_desc:0 "$RICE_india_land_grant_nasrani_option$"
- RICE_india_land_grant_nasrani_option_tooltip:0 "$EFFECT_LIST_BULLET$ Get the [GetModifier('RICE_india_land_grant_christian_character_modifier').GetNameWithTooltip] [character_modifier|E] for #V 10#! years\n$EFFECT_LIST_BULLET$ Every $indian_catholic_adj$ [county|E] gains a [county_modifier|E] reducing [tax|E] but increasing [prosperity_growth|E]\n$EFFECT_LIST_BULLET$ If you do not follow a $christianity_religion_adj$ [faith|E], the [modifier|E] grants extra [prosperity_growth|E]. If you do, it grants extra [county_opinion|E]."
- RICE_india_land_grant_christian_character_modifier: "Gave [RICE_land_grants|E] to $christianity_religion_adj$ Religious Institutions"
+ RICE_india_land_grant_nasrani_option_tooltip:0 "$EFFECT_LIST_BULLET$ Get the [GetModifier('RICE_india_land_grant_christian_character_modifier').GetNameWithTooltip] [character_modifier|E] for #V 10#! years\n$EFFECT_LIST_BULLET$ Every $indian_catholic_adj$ [county|E] gains a [county_modifier|E] reducing [tax|E] but increasing [county_prosperity_growth|E]\n$EFFECT_LIST_BULLET$ If you do not follow a $christianity_religion_adj$ [faith|E], the [modifier|E] grants extra [county_prosperity_growth|E]. If you do, it grants extra [county_opinion|E]."
+ RICE_india_land_grant_christian_character_modifier: "Gave land grants to $christianity_religion_adj$ Religious Institutions"
  RICE_india_land_grant_christian_county_same_modifier: "$christianity_religion_adj$ Land Grants"
- RICE_india_land_grant_christian_county_same_modifier_desc: "Local $christianity_religion_adj$ rulers recently gave $christianity_religion_adj$ temples and monasteries some [RICE_land_grants|E] here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
+ RICE_india_land_grant_christian_county_same_modifier_desc: "Local $christianity_religion_adj$ rulers recently gave $christianity_religion_adj$ temples and monasteries some land grants here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
  RICE_india_land_grant_christian_county_strong_same_modifier: "Major $RICE_india_land_grant_christian_county_same_modifier$"
  RICE_india_land_grant_christian_county_strong_same_modifier_desc: "$RICE_india_land_grant_christian_county_same_modifier_desc$"
  RICE_india_land_grant_christian_county_different_modifier: "$christianity_religion_adj$ Land Grants"
- RICE_india_land_grant_christian_county_different_modifier_desc: "Local non-$christianity_religion_adj$ rulers recently gave $christianity_religion_adj$ temples and monasteries some [RICE_land_grants|E] here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
+ RICE_india_land_grant_christian_county_different_modifier_desc: "Local non-$christianity_religion_adj$ rulers recently gave $christianity_religion_adj$ temples and monasteries some land grants here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
  RICE_india_land_grant_christian_county_strong_different_modifier: "Major $RICE_india_land_grant_christian_county_different_modifier$"
  RICE_india_land_grant_christian_county_strong_different_modifier_desc: "$RICE_india_land_grant_christian_county_different_modifier_desc$"
  RICE_india_land_grant_kochinim_option:0 "#Bold $malabarism_adherent_plural$#!"
  RICE_india_land_grant_kochinim_option_desc:0 "$RICE_india_land_grant_kochinim_option$"
- RICE_india_land_grant_kochinim_option_tooltip:0 "$EFFECT_LIST_BULLET$ Get the [GetModifier('RICE_india_land_grant_jewish_character_modifier').GetNameWithTooltip] [character_modifier|E] for #V 10#! years\n$EFFECT_LIST_BULLET$ Every $judaism_religion_adj$ [county|E] gains a [county_modifier|E] reducing [tax|E] but increasing [prosperity_growth|E]\n$EFFECT_LIST_BULLET$ If you do not follow a $judaism_religion_adj$ [faith|E], the [modifier|E] grants extra [prosperity_growth|E]. If you do, it grants extra [county_opinion|E]."
- RICE_india_land_grant_jewish_character_modifier: "Gave [RICE_land_grants|E] to $judaism_religion_adj$ Religious Institutions"
+ RICE_india_land_grant_kochinim_option_tooltip:0 "$EFFECT_LIST_BULLET$ Get the [GetModifier('RICE_india_land_grant_jewish_character_modifier').GetNameWithTooltip] [character_modifier|E] for #V 10#! years\n$EFFECT_LIST_BULLET$ Every $judaism_religion_adj$ [county|E] gains a [county_modifier|E] reducing [tax|E] but increasing [county_prosperity_growth|E]\n$EFFECT_LIST_BULLET$ If you do not follow a $judaism_religion_adj$ [faith|E], the [modifier|E] grants extra [county_prosperity_growth|E]. If you do, it grants extra [county_opinion|E]."
+ RICE_india_land_grant_jewish_character_modifier: "Gave land grants to $judaism_religion_adj$ Religious Institutions"
  RICE_india_land_grant_jewish_county_same_modifier: "$judaism_religion_adj$ Land Grants"
- RICE_india_land_grant_jewish_county_same_modifier_desc: "Local $judaism_religion_adj$ rulers recently gave $judaism_religion_adj$ temples and monasteries some [RICE_land_grants|E] here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
+ RICE_india_land_grant_jewish_county_same_modifier_desc: "Local $judaism_religion_adj$ rulers recently gave $judaism_religion_adj$ temples and monasteries some land grants here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
  RICE_india_land_grant_jewish_county_strong_same_modifier: "Major $RICE_india_land_grant_jewish_county_same_modifier$"
  RICE_india_land_grant_jewish_county_strong_same_modifier_desc: "$RICE_india_land_grant_jewish_county_same_modifier_desc$"
  RICE_india_land_grant_jewish_county_different_modifier: "$judaism_religion_adj$ Land Grants"
- RICE_india_land_grant_jewish_county_different_modifier_desc: "Local non-$judaism_religion_adj$ rulers recently gave $judaism_religion_adj$ temples and monasteries some [RICE_land_grants|E] here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
+ RICE_india_land_grant_jewish_county_different_modifier_desc: "Local non-$judaism_religion_adj$ rulers recently gave $judaism_religion_adj$ temples and monasteries some land grants here. The revenue and people of these lands now belong to these institutions, as they expand agriculture and integrate these frontier regions into the realm's economic and political sphere of influence."
  RICE_india_land_grant_jewish_county_strong_different_modifier: "Major $RICE_india_land_grant_jewish_county_different_modifier$"
  RICE_india_land_grant_jewish_county_strong_different_modifier_desc: "$RICE_india_land_grant_jewish_county_different_modifier_desc$"
  tt_nasrani_united:0 "The [GetFaithByKey('nasrani').GetName] have been united"
@@ -56,18 +56,8 @@
 
 
 # Buddhism stuf
- buddhism_divine_realm:0 "an auspicious rebirth"
- buddhism_divine_realm_2:0 "$buddhism_divine_realm$" # Optional translation alt
- buddhism_divine_realm_3:0 "$buddhism_divine_realm$" # Optional translation alt
- buddhism_negative_afterlife:0 "an inauspicious rebirth"
- buddhism_negative_afterlife_2:0 "$buddhism_negative_afterlife$" # Optional translation alt
- buddhism_negative_afterlife_3:0 "$buddhism_negative_afterlife$" # Optional translation alt
 
 # I don't think there's anything wrong with the original use of "Tibetan" in vanilla, but I prefer to change it to make it easier to distinguish when talking about Tibetan culture/heritage in-game vs the Bön faith
- bon_religion:1 "Bön"
- bon_religion_adj:1 "Bönpo"
- bon_religion_adherent:1 "Bönpo"
- bon_religion_adherent_plural:1 "Bönpos"
 
 # Geographical regions
  RICE_nile_river_valley:0 "the Nile Valley"
@@ -359,7 +349,6 @@
 # Tarim Basin - Dynasties/Names
  Wentong:0 "Wentong"
  Jifeng:0 "Jifeng"
- Tongxin:0 "Tongxin"
  Zaiqing:0 "Zaiqing"
  Wuzhen:0 "Wuzhen"
  dynn_yin:0 "Yin"
@@ -367,14 +356,12 @@
  Sengtong:0 "Sengtong"
  Huixin:0 "Huixin"
  Shende:0 "Shende"
- Wenzi:0 "Wenzi"
  Fengda:0 "Fengda"
  Wenzhong:0 "Wenzhong"
  Shenkou:0 "Shenkou"
  Dingzi:0 "Dingzi"
  Zhongyi:0 "Zhongyi"
  Zhongxin:0 "Zhongxin"
- Yingda:0 "Yingda"
  #dynn_An:0 "An"
  Hanjun:0 "Hanjun"
  Xiuhua:0 "Xiuhua"
@@ -385,7 +372,6 @@
  Wenche:0 "Wenche"
  Runying:0 "Runying"
  Yanxing:0 "Yanxing"
- Yansi:0 "Yansi"
  Yanhui:0 "Yanhui"
  Yanli:0 "Yanli"
  Huaiguan:0 "Huaiguan"

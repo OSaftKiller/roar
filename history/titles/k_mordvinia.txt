@@ -951,6 +951,15 @@ c_yulovo = {
 	1200.1.2 = {
 		holder = 302283		#fictional Iskender
 	}
+	1240.1.2 = {
+		holder = burtasid_1337_grandfather		#fictional Khalim
+	}
+	1280.1.2 = {
+		holder = burtasid_1337_father		#fictional Akhtiyar
+	}
+	1310.1.2 = {
+		holder = burtasid_1337		#fictional Salikh
+	}
 }
 
 
@@ -1021,6 +1030,15 @@ c_serdosk = {
 	}
 	1200.1.2 = {
 		holder = 302283		#fictional Iskender
+	}
+	1240.1.2 = {
+		holder = burtasid_1337_grandfather		#fictional Khalim
+	}
+	1280.1.2 = {
+		holder = burtasid_1337_father		#fictional Akhtiyar
+	}
+	1310.1.2 = {
+		holder = burtasid_1337		#fictional Salikh
 	}
 }
 

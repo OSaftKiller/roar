@@ -1,4 +1,5 @@
-﻿
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+
 # Tobinitai culture
 ainu = {
 	color = ainu
@@ -66,7 +67,7 @@ emishi = {
 
 	name_list = name_list_emishi
 
-	coa_gfx = { ainu_group_coa_gfx japanese_coa_gfx }
+	coa_gfx = { ainu_group_coa_gfx mongol_coa_gfx steppe_coa_gfx }
 	building_gfx = { emishi_building_gfx japanese_building_gfx }
 	clothing_gfx = { emishi_clothing_gfx ainu_clothing_gfx }
 	unit_gfx = { emishi_unit_gfx japanese_unit_gfx }

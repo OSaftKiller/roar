@@ -1,4 +1,4 @@
-# k_pontus
+﻿# k_pontus
 ## d_chaldia ###################################
 ### c_trebizond
 678 = { 	# Trebizond
@@ -11,10 +11,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_02
-			curtain_walls_01
-			#pastures_01
+		# roa: Legacy common_tradeport_02, curtain_walls_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 2 }
+			district = { type = walls_district level = 1 }
 		}
 	}
 }
@@ -56,8 +56,13 @@
 
 	# History
 	642.1.1 = {
-		special_building_slot = sumela_monastery_01
-		special_building = sumela_monastery_01
+		special_district_slot = sumela_monastery_01_district
+		districts = { # roa: sumela_monastery_01
+			district = {
+				type = sumela_monastery_01_district
+				level = 1
+			}
+		}
 	}
 }
 

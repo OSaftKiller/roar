@@ -1,5 +1,5 @@
-# from 00_courtier_guest_management_effects
-pool_character_prosperity_effect = {
+﻿# from 00_courtier_guest_management_effects
+pool_character_development_effect = {
 	###POSIBLE EFFECTS###
 	# Increase a low skill
 	# Get married

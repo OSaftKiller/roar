@@ -119,121 +119,121 @@ RICE_india_land_grant_christian_character_modifier = {
 
 RICE_india_land_grant_buddhist_county_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.05
 	prosperity_growth_factor = 0.05
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_hindu_county_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.05
 	prosperity_growth_factor = 0.05
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_jain_county_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.05
 	prosperity_growth_factor = 0.05
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_christian_county_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.05
 	prosperity_growth_factor = 0.05
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_buddhist_county_strong_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_india_land_grant_hindu_county_strong_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_india_land_grant_jain_county_strong_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_india_land_grant_christian_county_strong_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_india_land_grant_buddhist_county_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_hindu_county_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
 }
 
 RICE_india_land_grant_jain_county_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
 }
 
 RICE_india_land_grant_christian_county_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
 }
 
 RICE_india_land_grant_buddhist_county_strong_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.2
 	prosperity_growth_factor = 0.2
 }
 
 RICE_india_land_grant_hindu_county_strong_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.2
 	prosperity_growth_factor = 0.2
 }
 
 RICE_india_land_grant_jain_county_strong_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.2
 	prosperity_growth_factor = 0.2
 }
 
 RICE_india_land_grant_jewish_county_strong_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.2
 	prosperity_growth_factor = 0.2
 }
@@ -245,30 +245,30 @@ RICE_india_land_grant_jewish_character_modifier = {
 
 RICE_india_land_grant_jewish_county_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.05
 	prosperity_growth_factor = 0.05
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_india_land_grant_jewish_county_strong_same_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_india_land_grant_jewish_county_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.15
+	all_tax_mult = -0.15
 	prosperity_growth = 0.1
 	prosperity_growth_factor = 0.1
 }
 
 RICE_india_land_grant_jewish_county_strong_different_modifier = {
 	icon = piety_positive
-	tax_mult = -0.3
+	all_tax_mult = -0.3
 	prosperity_growth = 0.2
 	prosperity_growth_factor = 0.2
 }
@@ -280,14 +280,14 @@ RICE_magadha_rajgir_hot_springs_buddhist = {
 
 RICE_greenland_indigenous_social = {
 	icon = compass_positive
-	county_opinion_add = 5
+	popular_opinion_add = 5
 	prosperity_growth_factor = 0.1
 }
 
 RICE_greenland_indigenous_political = {
 	icon = prestige_positive
-	monthly_county_control_growth_add = 0.1
-	monthly_county_control_growth_factor = 0.25
+	monthly_control_change = 0.1
+	monthly_control_change_mult = 0.25
 }
 
 RICE_greenland_indigenous_military = {
@@ -356,13 +356,13 @@ RICE_yazidi_bull_sacrifice_modifier_learning = {
 RICE_yazidi_tiwaf_religious_modifier = {
 	icon = piety_positive
 	build_gold_cost = -0.1
-	county_opinion_add = 5
+	popular_opinion_add = 5
 }
 
 RICE_yazidi_tiwaf_community_modifier = {
 	icon = family_positive
 	build_gold_cost = -0.05
-	county_opinion_add = 10
+	popular_opinion_add = 10
 }
 
 RICE_yarsani_jam_host_small_modifier = {

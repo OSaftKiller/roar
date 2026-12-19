@@ -1,4 +1,4 @@
-# k_arabia
+﻿# k_arabia
 ## d_jawf ###################################
 ### c_al_jawf
 6178 = {	#AL-JAWF
@@ -93,9 +93,9 @@
 	rite = shafii
 	holding = castle_holding
 	1066.1.1 = {
-		buildings = {
-			watchtowers_02
-			outposts_01
+		# roa: Legacy watchtowers_02, outposts_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 2 }
 		}
 	}
 }
@@ -167,8 +167,13 @@
 
 	# History
 	622.1.1 = {
-		special_building_slot = holy_site_prophetic_mosque_01
-		special_building = holy_site_prophetic_mosque_01
+		special_district_slot = holy_site_prophetic_mosque_01_district
+		districts = { # roa: holy_site_prophetic_mosque_01
+			district = {
+				type = holy_site_prophetic_mosque_01_district
+				level = 1
+			}
+		}
 	}
 }
 6211 = {	#AS-SAYAA
@@ -260,20 +265,26 @@
 
 	# History
 	630.1.1 = {
-		special_building_slot = holy_site_great_mosque_of_mecca_01
+		special_district_slot = holy_site_great_mosque_of_mecca_01_district
 	}
 	638.1.1 = {
-		special_building = holy_site_great_mosque_of_mecca_01
+		districts = { # roa: holy_site_great_mosque_of_mecca_01
+			district = {
+				type = holy_site_great_mosque_of_mecca_01_district
+				level = 1
+			}
+		}
 	}
 	867.1.1 = {
-		buildings = {
-			plantations_01
+		# roa: Legacy plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1066.1.1 = {
-		buildings = {
-			plantations_01
-			cereal_fields_01
+		# roa: Legacy plantations_01, cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -554,9 +565,10 @@
 	}
 	1066.1.1 = {
 		rite = imami
-		buildings = {
-			common_tradeport_01
-			military_camps_01
+		# roa: Legacy common_tradeport_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }
@@ -603,9 +615,10 @@
 		rite = imami
 	}
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_02
-			camel_farms_01
+		# roa: Legacy common_tradeport_02, camel_farms_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 2 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -718,9 +731,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			hill_forts_01
-			common_tradeport_02
+		# roa: Legacy hill_forts_01, common_tradeport_02
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = market_district level = 2 }
 		}
 	}
 }
@@ -755,9 +769,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_01
-			plantations_01
+		# roa: Legacy common_tradeport_01, plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }

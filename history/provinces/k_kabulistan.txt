@@ -1,4 +1,4 @@
-# k_kabulistan
+﻿# k_kabulistan
 ## d_kabul ###################################
 ### c_kabul
 4504 = {	# Kabul
@@ -26,11 +26,16 @@
 
 	holding = castle_holding
 
-	special_building_slot = buddhas_of_bamian_01
+	special_district_slot = buddhas_of_bamian_01_district
 
 	# History
 	769.1.1 = {
-		special_building = buddhas_of_bamian_01
+		districts = { # roa: buddhas_of_bamian_01
+			district = {
+				type = buddhas_of_bamian_01_district
+				level = 1
+			}
+		}
 	}
 	1000.1.1 = {
 		rite = mahayana
@@ -45,11 +50,16 @@
 }
 4345 = {	# Panjhir
 	holding = castle_holding
-	special_building_slot = pansjhir_mines_01
+	special_district_slot = pansjhir_mines_01_district
 
 	# History
 	867.1.1 = {
-		special_building = pansjhir_mines_01
+		districts = { # roa: pansjhir_mines_01
+			district = {
+				type = pansjhir_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 4346 = {	# Jarbaya

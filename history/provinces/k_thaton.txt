@@ -112,10 +112,15 @@
 
             # History
             860.1.1 = {
-                special_building_slot = shwedagon_pagoda_01
+                special_district_slot = shwedagon_pagoda_01_district
             }
 			900.1.1 = {
-				special_building = shwedagon_pagoda_01
+				districts = { # roa: shwedagon_pagoda_01
+					district = {
+						type = shwedagon_pagoda_01_district
+						level = 1
+					}
+				}
 			}
         }
         15581 = { # b_hlegu

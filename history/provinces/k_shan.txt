@@ -72,11 +72,16 @@
 			culture = shan
 		}
 
-		special_building_slot = mogok_mines_01
+		special_district_slot = mogok_mines_01_district
 
 		# History
 		867.1.1 = {
-			special_building = mogok_mines_01
+			districts = { # roa: mogok_mines_01
+				district = {
+					type = mogok_mines_01_district
+					level = 1
+				}
+			}
 		}
 	}
 	15039  = { # b_mabein

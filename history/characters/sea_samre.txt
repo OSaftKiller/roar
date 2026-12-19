@@ -1,4 +1,4 @@
-### Fictional Placeholders
+﻿### Fictional Placeholders
 
 sea_pearic_phnom_kravanh_01_fic = {
 	name = "Sopheap"

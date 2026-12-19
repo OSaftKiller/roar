@@ -1,0 +1,352 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF PLACEHOLDER RULERS IN KUTAI
+# Data exists for rulers of Kutai, but it's not necessarily 100% accurate
+# Chars in this section can be considered semi-historical (unless they have the "_fic" tag)
+# Especially their DoB and DoD are very sketchy ; we leave most of out-of-bookmarks characters with their very long lifespans since it doesn't affect gameplay, but it's likely not very accurate
+# {
+
+# roa 1.21: character dayak_segara_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_06a_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_09a_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_11a_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_14a_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_16a_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_segara_19 removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN KUTAI
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN BRUNEI / PO-NI
+# All those in this section are fictional characters
+# {
+
+# roa 1.21: character dayak_brunei_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_brunei_11_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN BRUNEI / PO-NI
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN SANTUBONG & IBAN
+# All those in this section are fictional characters
+# {
+
+#Santubong
+# roa 1.21: character dayak_santubong_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_santubong_11_fic removed - the mod defines a character with the same ID
+
+#Iban
+# roa 1.21: character dayak_iban_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_iban_02_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN SANTUBONG & IBAN
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN WESTERN TRIBAL AREAS BORNEO
+# All those in this section are fictional characters
+# {
+
+#Sintang
+# roa 1.21: character dayak_sintang_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sintang_11_fic removed - the mod defines a character with the same ID
+
+#Rajang
+# roa 1.21: character dayak_rajang_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_rajang_11_fic removed - the mod defines a character with the same ID
+
+#Tanah Taman
+# roa 1.21: character dayak_tanahtaman_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tanahtaman_12_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN WESTERN TRIBAL AREAS BORNEO
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN SOUTHERN TRIBAL AREAS BORNEO
+# All those in this section are fictional characters
+# {
+
+#Nan Sarunai / Tabalung
+# roa 1.21: character dayak_tabalung_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_tabalung_11_fic removed - the mod defines a character with the same ID
+
+#Taiao
+# roa 1.21: character dayak_taiao_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_taiao_02_fic removed - the mod defines a character with the same ID
+
+#Banjar
+# roa 1.21: character dayak_banjar_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_banjar_11_fic removed - the mod defines a character with the same ID
+
+#Sampit
+# roa 1.21: character dayak_sampit_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_04_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_05_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_06_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_07_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_08_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_09_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_sampit_12_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN SOUTHERN TRIBAL AREAS BORNEO
+################################################
+
+################################################
+# START OF PLACEHOLDER RULERS IN NORTHERN TRIBAL AREAS BORNEO
+# All those in this section are fictional characters
+# {
+
+#Berau
+# roa 1.21: character dayak_berau_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_berau_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_berau_20_fic removed - the mod defines a character with the same ID
+
+#Kudat
+# roa 1.21: character dayak_kudat_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_kudat_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_kudat_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_kudat_20_fic removed - the mod defines a character with the same ID
+
+#Lahad Datu
+# roa 1.21: character dayak_lahaddatu_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_lahaddatu_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_lahaddatu_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_lahaddatu_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_lahaddatu_21_fic removed - the mod defines a character with the same ID
+
+#Menjelutung
+# roa 1.21: character dayak_menjelutung_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_menjelutung_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_menjelutung_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_menjelutung_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_menjelutung_21_fic removed - the mod defines a character with the same ID
+
+#Nabawan
+# roa 1.21: character dayak_nabawan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_nabawan_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_nabawan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_nabawan_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_nabawan_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character dayak_nabawan_21_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF PLACEHOLDER RULERS IN NORTHERN TRIBAL AREAS BORNEO
+################################################

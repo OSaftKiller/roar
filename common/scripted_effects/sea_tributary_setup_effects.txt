@@ -1,23 +1,23 @@
 ﻿
 ROA_setup_confederation_effect = {
-	#title:c_abzakhia.holder = {
-	#	title:c_temir.holder = { add_to_list = circassia_confederates }
-	#	title:c_uerp.holder = { add_to_list = circassia_confederates }
-	#	title:c_labeshkhua.holder = { add_to_list = circassia_confederates }
-	#	title:c_abazinia.holder = { add_to_list = circassia_confederates }
-	#	title:c_sapakhi.holder = { add_to_list = circassia_confederates }
-	#	title:c_labezhi.holder = { add_to_list = circassia_confederates }
-	#	title:c_boletuqo.holder = { add_to_list = circassia_confederates }
-	#	title:c_miyequap.holder = { add_to_list = circassia_confederates }
-	#	title:c_papagi.holder = { add_to_list = circassia_confederates }
-	#	title:c_janeqo.holder = { add_to_list = circassia_confederates }
-	#	title:c_siba.holder = { add_to_list = circassia_confederates }
-	#	title:c_hatuqo.holder = { add_to_list = circassia_confederates }
-	#	title:c_khegayk.holder = { add_to_list = circassia_confederates }
-	#	title:c_zikhopol.holder = { add_to_list = circassia_confederates }
-	#	title:c_aghuchips.holder = { add_to_list = circassia_confederates }
-	#	title:c_tuahy.holder = { add_to_list = circassia_confederates }
-	#	title:c_brijeqo.holder = { add_to_list = circassia_confederates }
+	#title:c_abzakhia.holder ?= {
+	#	title:c_temir.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_uerp.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_labeshkhua.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_abazinia.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_sapakhi.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_labezhi.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_boletuqo.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_miyequap.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_papagi.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_janeqo.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_siba.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_hatuqo.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_khegayk.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_zikhopol.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_aghuchips.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_tuahy.holder ?= { add_to_list = circassia_confederates }
+	#	title:c_brijeqo.holder ?= { add_to_list = circassia_confederates }
 	#
 	#	add_character_flag = {
 	#		flag = forming_confederation
@@ -41,7 +41,7 @@ ROA_setup_confederation_effect = {
 		limit = {
 			game_start_date >= 1178.1.1
 		}
-		title:c_kyz-yar.holder = {
+		title:c_kyz-yar.holder ?= {
 	
 			add_character_modifier = {
 				modifier = mpo_confederation_member_modifier
@@ -50,9 +50,9 @@ ROA_setup_confederation_effect = {
 			capital_county ?= {
 				change_county_fertility = major_county_fertility_level_gain
 			}
-			title:c_khortytsia.holder = { add_to_list = white_cumania_confederates }
-			title:d_kizilyedisan.holder = { add_to_list = white_cumania_confederates }
-			title:d_crimea.holder = { add_to_list = white_cumania_confederates }
+			title:c_khortytsia.holder ?= { add_to_list = white_cumania_confederates }
+			title:d_kizilyedisan.holder ?= { add_to_list = white_cumania_confederates }
+			title:d_crimea.holder ?= { add_to_list = white_cumania_confederates }
 	
 			add_character_flag = {
 				flag = forming_confederation
@@ -85,7 +85,7 @@ ROA_setup_confederation_effect = {
 			remove_character_flag = forming_confederation
 		}
 	
-		title:d_don_valley.holder = {
+		title:d_don_valley.holder ?= {
 	
 			add_character_modifier = {
 				modifier = mpo_confederation_member_modifier
@@ -94,11 +94,11 @@ ROA_setup_confederation_effect = {
 			capital_county ?= {
 				change_county_fertility = major_county_fertility_level_gain
 			}
-			title:d_tana.holder = { add_to_list = black_cumania_confederates }
-			title:d_khopyor.holder = { add_to_list = black_cumania_confederates }
-			title:d_azov.holder = { add_to_list = black_cumania_confederates }
-			title:d_sarkel.holder = { add_to_list = black_cumania_confederates }
-			title:d_khazaria.holder = { add_to_list = black_cumania_confederates }
+			title:d_tana.holder ?= { add_to_list = black_cumania_confederates }
+			title:d_khopyor.holder ?= { add_to_list = black_cumania_confederates }
+			title:d_azov.holder ?= { add_to_list = black_cumania_confederates }
+			title:d_sarkel.holder ?= { add_to_list = black_cumania_confederates }
+			title:d_khazaria.holder ?= { add_to_list = black_cumania_confederates }
 	
 			add_character_flag = {
 				flag = forming_confederation
@@ -167,677 +167,677 @@ ROA_setup_tributaries_effect = {
 }
 
 ROA_nominal_tributary_effect = {
-	tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 0 }
-	tributary_contract_set_obligation_level = { type = default_tributary_levies level = 0 }
-	tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 1 }
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_steppe has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 0 } } # roa 1.21: obligation only exists in these contract groups
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled } } tributary_contract_set_obligation_level = { type = default_tributary_levies level = 0 } } # roa 1.21: obligation only exists in these contract groups
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 1 } } # roa 1.21: obligation only exists in these contract groups
 }
 
 ROA_weaker_tribute_effect = {
-	tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 }
-	tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 1 }
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_steppe has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 } } # roa 1.21: obligation only exists in these contract groups
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 1 } } # roa 1.21: obligation only exists in these contract groups
 }
 
 ROA_have_10_and_leave_me_be_effect = {
-	tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 }
-	tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 0 }
-	tributary_contract_set_obligation_level = { type = default_tributary_levies level = 0 }
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_steppe has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_taxes level = 1 } } # roa 1.21: obligation only exists in these contract groups
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled has_subject_contract_group = tributary_subjugated has_subject_contract_group = tributary_wanua } } tributary_contract_set_obligation_level = { type = default_tributary_prestige level = 0 } } # roa 1.21: obligation only exists in these contract groups
+	if = { limit = { OR = { has_subject_contract_group = tributary_settled } } tributary_contract_set_obligation_level = { type = default_tributary_levies level = 0 } } # roa 1.21: obligation only exists in these contract groups
 }
 
 ROA_867_tributary_setup_effect = {
 
 	#### Magyars
-	title:k_magyar.holder = {
+	title:k_magyar.holder ?= {
 		save_scope_as = suzerain
-		title:c_kherson.holder = {
+		title:c_kherson.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Oghuz
-	title:k_oghuz_il.holder = {
+	title:k_oghuz_il.holder ?= {
 		save_scope_as = suzerain
-		title:c_kos_uba.holder = {
+		title:c_kos_uba.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_mugodzhar_hills.holder = {
+		title:c_mugodzhar_hills.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_tumar.holder = {
+		title:c_tumar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_chumkar_kia.holder = {
+		title:c_chumkar_kia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_turgay.holder = {
+		title:c_turgay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_jilali.holder = {
+		title:c_jilali.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_murun_tomis.holder = {
+		title:c_murun_tomis.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_akkityk.holder = {
+		title:c_akkityk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kos-buwak.holder = {
+		title:c_kos-buwak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_bekdas.holder = {
+		title:c_bekdas.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_garabogazkol.holder = {
+		title:c_garabogazkol.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_qyzylustyurt.holder = {
+		title:c_qyzylustyurt.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_jamantau.holder = {
+		title:c_jamantau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_airyuk.holder = {
+		title:c_airyuk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_terekli.holder = {
+		title:c_terekli.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_sagiz.holder = {
+		title:c_sagiz.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_atyrau.holder = {
+		title:c_atyrau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_aral_karakum.holder = {
+		title:c_aral_karakum.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Pechenegs
-	title:d_pecheneg.holder = {
+	title:d_pecheneg.holder ?= {
 		save_scope_as = suzerain
-		title:c_yaitsk.holder = {
+		title:c_yaitsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Zhetysu
-	title:k_zhetysu.holder = {
+	title:k_zhetysu.holder ?= {
 		save_scope_as = suzerain
-		title:d_illiq.holder = {
+		title:d_illiq.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_bayanjurek.holder = {
+		title:c_bayanjurek.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_saryesik.holder = {
+		title:c_saryesik.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Qirgiz
-	title:e_kirghiz_khanate.holder = {
+	title:e_kirghiz_khanate.holder ?= {
 		save_scope_as = suzerain
-		title:d_khamar-daban.holder = {
+		title:d_khamar-daban.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_otuken.holder = {
+		title:d_otuken.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ovorkhangai.holder = {
+		title:d_ovorkhangai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_altaigobi.holder = {
+		title:d_altaigobi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_altai.holder = {
+		title:d_altai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ubsunur.holder = {
+		title:d_ubsunur.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tannu_ola.holder = {
+		title:d_tannu_ola.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_qasar-qurug.holder = {
+		title:d_qasar-qurug.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ogrash.holder = {
+		title:d_ogrash.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_khentii.holder = {
+		title:d_khentii.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_gorkhon.holder = {
+		title:c_gorkhon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_inzagata.holder = {
+		title:c_inzagata.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_sagay.holder = {
+		title:d_sagay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_biryus.holder = {
+		title:d_biryus.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ubins.holder = {
+		title:c_ubins.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kolyvan.holder = {
+		title:c_kolyvan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kulunda.holder = {
+		title:c_kulunda.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_tomsk.holder = {
+		title:c_tomsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_arik_usun.holder = {
+		title:c_arik_usun.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Kimek
-	title:k_kipchak.holder = {
+	title:k_kipchak.holder ?= {
 		save_scope_as = suzerain
-		title:d_lanikaz.holder = {
+		title:d_lanikaz.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kurgan.holder = {
+		title:c_kurgan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_jitikul.holder = {
+		title:c_jitikul.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kush-murun.holder = {
+		title:c_kush-murun.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_shchuchinsk.holder = {
+		title:c_shchuchinsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_sabakyul.holder = {
+		title:c_sabakyul.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_karasu.holder = {
+		title:c_karasu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kulan_utmas.holder = {
+		title:c_kulan_utmas.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_atbasar.holder = {
+		title:c_atbasar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kaska.holder = {
+		title:c_kaska.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_teniz.holder = {
+		title:c_teniz.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ulytau.holder = {
+		title:c_ulytau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_astana.holder = {
+		title:c_astana.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_jangyztau.holder = {
+		title:c_jangyztau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_petropavl.holder = {
+		title:c_petropavl.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_betpa.holder = {
+		title:c_betpa.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_manaka.holder = {
+		title:c_manaka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_emil.holder = {
+		title:c_emil.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_uliuty.holder = {
+		title:c_uliuty.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ku_jeku.holder = {
+		title:c_ku_jeku.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_uch_katyn.holder = {
+		title:c_uch_katyn.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Srivijaya
-	title:e_srivijaya.holder = {
+	title:e_srivijaya.holder ?= {
 		save_scope_as = suzerain
-		title:d_BOR_tanjungpura.holder = {
+		title:d_BOR_tanjungpura.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_panai.holder = {
+		title:c_SUM_panai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_wijayapura.holder = {
+		title:d_wijayapura.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_sunda.holder = {
+		title:d_sunda.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_langkasuka.holder = {
+		title:d_MAL_langkasuka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_pahang.holder = {
+		title:d_MAL_pahang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_gangganegara.holder = {
+		title:c_MAL_gangganegara.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_kedah.holder = {
+		title:d_MAL_kedah.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_terang.holder = {
+		title:c_MAL_terang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_takola.holder = {
+		title:d_THAI_takola.holder ?= { # roa: renamed from d_takola
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_bangka-belitung.holder = {
+		title:c_SUM_bangka-belitung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_SUM_jambi.holder = {
+		title:d_SUM_jambi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_indragiri.holder = {
+		title:c_SUM_indragiri.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_rokan.holder = {
+		title:c_SUM_rokan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Kambuja
-	#title:e_kambujadesa.holder = {
+	#title:e_kambujadesa.holder ?= {
 		#save_scope_as = suzerain
-		#title:c_pailin.holder = {
+		#title:c_pailin.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_vyadhapura.holder = {
+		#title:d_vyadhapura.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_kottinagara.holder = {
+		#title:d_kottinagara.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_mondulkiri.holder = {
+		#title:c_mondulkiri.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_samraong.holder = {
+		#title:c_samraong.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_battambang.holder = {
+		#title:d_battambang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	### Nanzhao
 	# Lishui
-	#title:k_dali.holder = {
+	#title:k_dali.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_kengtung.holder = {
+		#title:d_kengtung.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_meng_laa.holder = {
+		#title:c_meng_laa.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_phongsali.holder = {
+		#title:d_phongsali.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_chiang_hung.holder = {
+		#title:c_chiang_hung.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_mongkawng.holder = {
+		#title:c_mongkawng.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_mongyang.holder = {
+		#title:c_mongyang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_guangdang.holder = {
+		#title:c_guangdang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_luang_nam_tha.holder = {
+		#title:d_luang_nam_tha.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_muang_thaeng.holder = {
+		#title:d_muang_thaeng.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_tu_long.holder = {
+		#title:c_tu_long.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_bao_lac.holder = {
+		#title:c_bao_lac.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_ni_jiao.holder = {
+		#title:c_ni_jiao.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Haripunjaya
-	#title:d_haripunjaya.holder = {
+	#title:d_haripunjaya.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_tak.holder = {
+		#title:d_tak.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_ban_yaeng.holder = {
+		#title:c_ban_yaeng.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_tak.holder = {
+		#title:d_tak.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Lavapura
-	title:d_lop_buri.holder = {
+	title:d_lop_buri.holder ?= {
 		save_scope_as = suzerain
-		title:c_u_thong.holder = {
+		title:c_u_thong.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_dong_si_mahosot.holder = {
+		title:c_dong_si_mahosot.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_singhapura.holder = {
+		title:c_singhapura.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_si_thep.holder = {
+		title:c_si_thep.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Yongchang
-	#title:d_yongchang.holder = {
+	#title:d_yongchang.holder ?= {
 		#save_scope_as = suzerain
-		#title:c_guangdang.holder = {
+		#title:c_guangdang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Yinsheng
-	title:d_kainan.holder = {
+	title:d_kainan.holder ?= {
 		save_scope_as = suzerain
-		title:d_kengtung.holder = {
+		title:d_kengtung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_phongsali.holder = {
+		title:d_phongsali.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_chiang_hung.holder = {
+		title:c_chiang_hung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_meng_laa.holder = {
+		title:c_meng_laa.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Shan
-	title:d_yawnghwe.holder = {
+	title:d_yawnghwe.holder ?= {
 		save_scope_as = suzerain
-		title:c_yawnghwe.holder = {
+		title:c_yawnghwe.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:c_laikha.holder = {
+	title:c_laikha.holder ?= {
 		save_scope_as = suzerain
-		title:c_mongkung.holder = {
+		title:c_mongkung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_north_shan.holder = {
+	title:d_north_shan.holder ?= {
 		save_scope_as = suzerain
-		title:c_manglon.holder = {
+		title:c_manglon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_kengtung.holder = {
+	title:d_kengtung.holder ?= {
 		save_scope_as = suzerain
-		title:c_chiang_hung.holder = {
+		title:c_chiang_hung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:c_chiang_hung.holder = {
+	title:c_chiang_hung.holder ?= {
 		save_scope_as = suzerain
-		title:c_meng_laa.holder = {
+		title:c_meng_laa.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Mon
-	title:d_thaton.holder = {
+	title:d_thaton.holder ?= {
 		save_scope_as = suzerain
-		title:c_pegu.holder = {
+		title:c_pegu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_hpapun.holder = {
+		title:c_hpapun.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:c_hpa_an.holder = {
+	title:c_hpa_an.holder ?= {
 		save_scope_as = suzerain
-		title:c_kawkareik.holder = {
+		title:c_kawkareik.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Annam
-	title:k_jinghai.holder = {
+	title:k_jinghai.holder ?= {
 		save_scope_as = suzerain
-		title:d_nong.holder = {
+		title:d_nong.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_thuy_vi.holder = {
+		title:c_thuy_vi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_lo.holder = {
+		title:c_lo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_tra_lan.holder = {
+		title:c_tra_lan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_quynh_nhai.holder = {
+		title:c_quynh_nhai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_yen_lo.holder = {
+		title:c_yen_lo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Khazar Tributaries
-	title:e_caspian-pontic_steppe.holder = {
+	title:e_caspian-pontic_steppe.holder ?= {
 		save_scope_as = suzerain
-		title:c_pereyaslavl.holder = {
+		title:c_pereyaslavl.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_romen.holder = {
+		title:c_romen.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_chernigov.holder = {
+		title:c_chernigov.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kursk.holder = {
+		title:c_kursk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kozelsk.holder = {
+		title:c_kozelsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_novosil.holder = {
+		title:c_novosil.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_voronezh.holder = {
+		title:c_voronezh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_mordvinia.holder = {
+		title:d_mordvinia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_moksha.holder = {
+		title:d_moksha.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_burtasia.holder = {
+		title:d_burtasia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_volga_bulgaria.holder = {
+		title:d_volga_bulgaria.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_boguchar.holder = {
+		title:c_boguchar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_yegorlyk.holder = {
+		title:c_yegorlyk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_arzgir.holder = {
+		title:c_arzgir.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_elista.holder = {
+		title:c_elista.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Caucasus
-	title:k_abkhazia.holder = {
+	title:k_abkhazia.holder ?= {
 		save_scope_as = suzerain
-		title:c_mdamuaa.holder = {
+		title:c_mdamuaa.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_zemo_svaneti.holder = {
+		title:c_zemo_svaneti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_misimianeti.holder = {
+		title:c_misimianeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kvemo_svaneti.holder = {
+		title:c_kvemo_svaneti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:d_kakheti.holder = {
+	title:d_kakheti.holder ?= {
 		save_scope_as = suzerain
-		title:c_pkhoeti.holder = {
+		title:c_pkhoeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:d_arran.holder = {
+	title:d_arran.holder ?= {
 		save_scope_as = suzerain
-		title:c_elni.holder = {
+		title:c_elni.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kapalak.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_weaker_tribute_effect
-		}
-	}
-	title:d_shirvan.holder = {
-		save_scope_as = suzerain
-		title:c_shahdagh.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect = yes
-		}
-		title:c_kuba.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-		}
-		title:d_derbent.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_weaker_tribute_effect
-		}
-	}
-	title:e_byzantium.holder = {
-		save_scope_as = suzerain
-		title:d_zichia.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect = yes
-		}
-		title:c_khegayk.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect = yes
-		}
-	}
-	title:e_arabia.holder = {
-		save_scope_as = suzerain
-		title:d_turuberan.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_weaker_tribute_effect = yes
-		}
-		title:k_armenian_principality.holder = {
+		title:c_kapalak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
 	}
-	title:k_armenian_principality.holder = {
+	title:d_shirvan.holder ?= {
 		save_scope_as = suzerain
-		title:d_taron.holder = {
+		title:c_shahdagh.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+		title:c_kuba.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_derbent.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_weaker_tribute_effect = yes
+		}
+	}
+	title:e_byzantium.holder ?= {
+		save_scope_as = suzerain
+		title:d_zichia.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+		title:c_khegayk.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+	}
+	title:e_arabia.holder ?= {
+		save_scope_as = suzerain
+		title:d_turuberan.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_weaker_tribute_effect = yes
+		}
+		title:k_armenian_principality.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_weaker_tribute_effect = yes
+		}
+	}
+	title:k_armenian_principality.holder ?= {
+		save_scope_as = suzerain
+		title:d_taron.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
 	}	
-	title:e_caspian-pontic_steppe.holder = {
+	title:e_caspian-pontic_steppe.holder ?= {
 		save_scope_as = suzerain
-		title:c_abzakhia.holder = {
+		title:c_abzakhia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_boletuqo.holder = {
+		title:c_boletuqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_brijeqo.holder = {
+		title:c_brijeqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_hatuqo.holder = {
+		title:c_hatuqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_janeqo.holder = {
+		title:c_janeqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_labezhi.holder = {
+		title:c_labezhi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_miyequap.holder = {
+		title:c_miyequap.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_papagi.holder = {
+		title:c_papagi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_sapakhi.holder = {
+		title:c_sapakhi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_siba.holder = {
+		title:c_siba.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:d_chechnya.holder = {
+		title:d_chechnya.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:d_khundzeti.holder = {
+		title:d_khundzeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_dargia.holder = {
+		title:c_dargia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kara-kaitag.holder = {
+		title:c_kara-kaitag.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_gazi-kumukh.holder = {
+		title:c_gazi-kumukh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:k_caucasus.holder = {
+		title:k_caucasus.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
@@ -886,9 +886,9 @@ ROA_867_tributary_setup_effect = {
 	}
 
 	### Misc Tributaries
-	title:c_chatigama.holder = {
+	title:c_chatigama.holder ?= {
 		save_scope_as = suzerain
-		title:c_karmanta.holder = {
+		title:c_karmanta.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
@@ -898,143 +898,143 @@ ROA_867_tributary_setup_effect = {
 ROA_936_tributary_setup_effect = {
 
 	#### Oghuz
-	title:k_oghuz_il.holder = {
+	title:k_oghuz_il.holder ?= {
 		save_scope_as = suzerain
-		title:d_ouzoy.holder = {
+		title:d_ouzoy.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_atyrau.holder = {
+		title:d_atyrau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_qoshagyl.holder = {
+		title:c_qoshagyl.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_mangyshlak.holder = {
+		title:c_mangyshlak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_mugodzhar_hills.holder = {
+		title:c_mugodzhar_hills.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_manatau.holder = {
+		title:c_manatau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_jilali.holder = {
+		title:c_jilali.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_basagha.holder = {
+		title:c_basagha.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_terekli.holder = {
+		title:c_terekli.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_barsuki.holder = {
+		title:c_barsuki.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_achu.holder = {
+		title:c_achu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_aral_karakum.holder = {
+		title:c_aral_karakum.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kos-buwak.holder = {
+		title:c_kos-buwak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_turgay.holder = {
+		title:d_turgay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_turgay.holder = {
+	title:d_turgay.holder ?= {
 		save_scope_as = suzerain
-		title:c_murun_tomis.holder = {
+		title:c_murun_tomis.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_transcaspiana.holder = {
+	title:d_transcaspiana.holder ?= {
 		save_scope_as = suzerain
-		title:c_qyzylustyurt.holder = {
+		title:c_qyzylustyurt.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_garabogazkol.holder = {
+		title:c_garabogazkol.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Zhetysu
-	title:k_zhetysu.holder = {
+	title:k_zhetysu.holder ?= {
 		save_scope_as = suzerain
-		title:d_illiq.holder = {
+		title:d_illiq.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_bayanjurek.holder = {
+		title:c_bayanjurek.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_saryesik.holder = {
+		title:c_saryesik.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Yenesei
-	title:k_yenesei.holder = {
+	title:k_yenesei.holder ?= {
 		save_scope_as = suzerain
-		title:d_songualtai.holder = {
+		title:d_songualtai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tuva.holder = {
+		title:d_tuva.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_shoria.holder = {
+		title:d_shoria.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_biryus.holder = {
+		title:d_biryus.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_sagay.holder = {
+		title:d_sagay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tofalar.holder = {
+		title:d_tofalar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Pechenegs
-	title:k_pechenegs.holder = {
+	title:k_pechenegs.holder ?= {
 		save_scope_as = suzerain
-		title:d_pereyaslavl.holder = {
+		title:d_pereyaslavl.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_terebovl.holder = {
+		title:c_terebovl.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_bukovina.holder = {
+		title:d_bukovina.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Srivijaya
-	title:e_srivijaya.holder = {
+	title:e_srivijaya.holder ?= {
 		save_scope_as = suzerain
-		title:d_SUM_jambi.holder = {
+		title:d_SUM_jambi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_bangka-belitung.holder = {
+		title:c_SUM_bangka-belitung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_johor.holder = {
+		title:c_MAL_johor.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_gangganegara.holder = {
+		title:c_MAL_gangganegara.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_pahang.holder = {
+		title:d_MAL_pahang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_kedah.holder = {
+		title:d_MAL_kedah.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_langkasuka.holder = {
+		title:d_MAL_langkasuka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_terang.holder = {
+		title:c_MAL_terang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
@@ -1042,244 +1042,244 @@ ROA_936_tributary_setup_effect = {
 	#### Champa
 
 	#### Kambuja
-	#title:e_kambujadesa.holder = {
+	#title:e_kambujadesa.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_kottinagara.holder = {
+		#title:d_kottinagara.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_mondulkiri.holder = {
+		#title:c_mondulkiri.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_battambang.holder = {
+		#title:d_battambang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_canasapura.holder = {
+		#title:d_canasapura.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_maha_sarakham.holder = {
+		#title:c_maha_sarakham.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_shrestapura.holder = {
+		#title:d_shrestapura.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_sekong.holder = {
+		#title:d_sekong.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	#### Lavo
-	title:d_lop_buri.holder = {
+	title:d_lop_buri.holder ?= {
 		save_scope_as = suzerain
-		title:c_u_thong.holder = {
+		title:c_u_thong.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_singhapura.holder = {
+		title:c_singhapura.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_pribpri.holder = {
+		title:c_pribpri.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_dong_si_mahosot.holder = {
+		title:c_dong_si_mahosot.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_si_thep.holder = {
+		title:c_si_thep.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Liao
-	title:e_great_liao.holder = {
+	title:e_great_liao.holder ?= {
 		save_scope_as = suzerain
-		title:k_hedong.holder = {
+		title:k_hedong.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_kherlen.holder = {
+		title:d_kherlen.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_shira-ke_er.holder = {
+		title:d_shira-ke_er.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_wuluo.holder = {
+		title:d_wuluo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_hulan.holder = {
+		title:d_hulan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_hoewon.holder = {
+		title:d_hoewon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# China
 	#title:e_celestia_china.holder
-	title:h_china.holder = {
+	title:h_china.holder ?= {
 		save_scope_as = suzerain
-		title:d_hexi.holder = {
+		title:d_hexi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		# title:d_xiasui_china.holder = {
+		# title:d_xiasui_china.holder ?= {
 		# 	break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		# }
 	}
 
 	# Sri Gotapura
-	#title:e_kambujadesa.holder = {
+	#title:e_kambujadesa.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_nakhon_phanom.holder = {
+		#title:d_nakhon_phanom.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Caucasus
-	title:k_abkhazia.holder = {
+	title:k_abkhazia.holder ?= {
 		save_scope_as = suzerain
-		title:c_mdamuaa.holder = {
+		title:c_mdamuaa.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_zemo_svaneti.holder = {
+		title:c_zemo_svaneti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_misimianeti.holder = {
+		title:c_misimianeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kvemo_svaneti.holder = {
+		title:c_kvemo_svaneti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:d_kakheti.holder = {
+	title:d_kakheti.holder ?= {
 		save_scope_as = suzerain
-		title:c_pkhoeti.holder = {
+		title:c_pkhoeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:k_arran.holder = {
+	title:k_arran.holder ?= {
 		save_scope_as = suzerain
 		title:c_elni = {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
 		title:c_kapalak = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_weaker_tribute_effect
-		}
-	}
-	title:d_shirvan.holder = {
-		save_scope_as = suzerain
-		title:c_shahdagh.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
-		}
-		title:c_kuba.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-		}
-		title:d_derbent.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_weaker_tribute_effect
-		}
-	}
-	title:k_ayrarat.holder = {
-		save_scope_as = suzerain
-		title:d_taron.holder = {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
 	}
-	title:e_caspian-pontic_steppe.holder = {
+	title:d_shirvan.holder ?= {
 		save_scope_as = suzerain
-		title:c_abzakhia.holder = {
+		title:c_shahdagh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_boletuqo.holder = {
+		title:c_kuba.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
 		}
-		title:c_brijeqo.holder = {
+		title:d_derbent.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_weaker_tribute_effect = yes
 		}
-		title:c_hatuqo.holder = {
+	}
+	title:k_ayrarat.holder ?= {
+		save_scope_as = suzerain
+		title:d_taron.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_weaker_tribute_effect = yes
 		}
-		title:c_janeqo.holder = {
+	}
+	title:e_caspian-pontic_steppe.holder ?= {
+		save_scope_as = suzerain
+		title:c_abzakhia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_labezhi.holder = {
+		title:c_boletuqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_miyequap.holder = {
+		title:c_brijeqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_papagi.holder = {
+		title:c_hatuqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_sapakhi.holder = {
+		title:c_janeqo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_siba.holder = {
+		title:c_labezhi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:d_chechnya.holder = {
+		title:c_miyequap.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:d_khundzeti.holder = {
+		title:c_papagi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_dargia.holder = {
+		title:c_sapakhi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kara-kaitag.holder = {
+		title:c_siba.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_gazi-kumukh.holder = {
+		title:d_chechnya.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:k_caucasus.holder = {
+		title:d_khundzeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
+		}
+		title:c_dargia.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+		title:c_kara-kaitag.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+		title:c_gazi-kumukh.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
+		}
+		title:k_caucasus.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+			ROA_nominal_tributary_effect = yes
 		}
 		# Khazar Other
-		title:c_voronezh.holder = {
+		title:c_voronezh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_moksha.holder = {
+		title:d_moksha.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_burtasia.holder = {
+		title:d_burtasia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_elista.holder = {
+		title:c_elista.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_arzgir.holder = {
+		title:c_arzgir.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_manych.holder = {
+		title:c_manych.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Misc Tributaries
-	title:c_chatigama.holder = {
+	title:c_chatigama.holder ?= {
 		save_scope_as = suzerain
-		title:c_karmanta.holder = {
+		title:c_karmanta.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
@@ -1289,261 +1289,261 @@ ROA_936_tributary_setup_effect = {
 ROA_1066_tributary_setup_effect = {
 
 	#### Cumania
-	title:d_itil.holder = {
+	title:d_itil.holder ?= {
 		save_scope_as = suzerain
-		title:c_saray.holder = {
+		title:c_saray.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_pecheneg.holder = {
+	title:d_pecheneg.holder ?= {
 		save_scope_as = suzerain
-		title:c_yaitsk.holder = {
+		title:c_yaitsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ukek.holder = {
+		title:c_ukek.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:k_pontic_steppe.holder = {
+	title:k_pontic_steppe.holder ?= {
 		save_scope_as = suzerain
-		title:c_manych.holder = {
+		title:c_manych.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Qirgiz
-	title:k_yenesei.holder = {
+	title:k_yenesei.holder ?= {
 		save_scope_as = suzerain
-		title:d_songualtai.holder = {
+		title:d_songualtai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_biryus.holder = {
+		title:d_biryus.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tofalar.holder = {
+		title:d_tofalar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tuva.holder = {
+		title:d_tuva.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_shoria.holder = {
+		title:d_shoria.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_sagay.holder = {
+		title:d_sagay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Kimek
-	title:d_alakol.holder = {
+	title:d_alakol.holder ?= {
 		save_scope_as = suzerain
-		title:c_torangy_kul.holder = {
+		title:c_torangy_kul.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_agairik.holder = {
+		title:c_agairik.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_narym_DZU.holder = {
+		title:c_narym_DZU.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Pechenegs
-	title:k_pechenegs.holder = {
+	title:k_pechenegs.holder ?= {
 		save_scope_as = suzerain
-		title:c_lower_dniepr.holder = {
+		title:c_lower_dniepr.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Bashkirs
-	title:d_bugurslan.holder = {
+	title:d_bugurslan.holder ?= {
 		save_scope_as = suzerain
-		title:c_kbumak.holder = {
+		title:c_kbumak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_atamansku.holder = {
+		title:c_atamansku.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Pagan
-	title:k_pagan.holder = {
+	title:k_pagan.holder ?= {
 		save_scope_as = suzerain
-		#title:d_arakan.holder = {
+		#title:d_arakan.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		title:c_hsipaw.holder = {
+		title:c_hsipaw.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_north_shan.holder = {
+		title:d_north_shan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_mongpai.holder = {
+		title:d_mongpai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kale.holder = {
+		title:c_kale.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		#title:c_bhamo.holder = {
+		#title:c_bhamo.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		title:c_nong_lu.holder = {
+		title:c_nong_lu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_rew.holder = {
+		title:c_rew.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_pashu.holder = {
+		title:c_pashu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
-	title:c_kale.holder = {
+	title:c_kale.holder ?= {
 		save_scope_as = suzerain
-		title:c_thaungdut.holder = {
+		title:c_thaungdut.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
-	#title:c_takon.holder = {
+	#title:c_takon.holder ?= {
 		#save_scope_as = suzerain
-		#title:c_mongyang.holder = {
+		#title:c_mongyang.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Kambuja
-	#title:e_kambujadesa.holder = {
+	#title:e_kambujadesa.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_lop_buri.holder = {
+		#title:d_lop_buri.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_koh_kong.holder = {
+		#title:d_koh_kong.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_mondulkiri.holder = {
+		#title:c_mondulkiri.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_nakhon_phanom.holder = {
+		#title:d_nakhon_phanom.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_nong_khai.holder = {
+		#title:d_nong_khai.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_mahasay.holder = {
+		#title:d_mahasay.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_sekong.holder = {
+		#title:d_sekong.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Liao
-	title:e_great_liao.holder = {
+	title:e_great_liao.holder ?= {
 		save_scope_as = suzerain
 		#title:e_celestia_china.holder
-		title:h_china.holder = {
+		title:h_china.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_have_10_and_leave_me_be_effect = yes
 		}
-		title:k_xia.holder = {
+		title:k_xia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_have_10_and_leave_me_be_effect = yes
 		}		
-		title:d_hoewon.holder = {
+		title:d_hoewon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_arkhara.holder = {
+		title:d_arkhara.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_aigun_china.holder = {
+		title:c_aigun_china.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_nonni.holder = {
+		title:d_nonni.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_kulusutai.holder = {
+		title:d_kulusutai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_kiyat.holder = {
+		title:d_kiyat.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_wuluo.holder = {
+		title:d_wuluo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_hulan.holder = {
+		title:d_hulan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_shira-ke_er.holder = {
+		title:d_shira-ke_er.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_kherlen.holder = {
+		title:d_kherlen.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_khamar-daban.holder = {
+		title:d_khamar-daban.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_selenge.holder = {
+		title:c_selenge.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_qasar-qurug.holder = {
+		title:d_qasar-qurug.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tannu_ola.holder = {
+		title:d_tannu_ola.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ubsunur.holder = {
+		title:d_ubsunur.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_altai.holder = {
+		title:d_altai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_altaigobi.holder = {
+		title:d_altaigobi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_otuken.holder = {
+		title:d_otuken.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_tuula.holder = {
+		title:c_tuula.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ogrash.holder = {
+		title:c_ogrash.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_hulan.holder = {
+		title:c_hulan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_yichun.holder = {
+		title:c_yichun.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ujumuchin.holder = {
+		title:d_ujumuchin.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_dingxiang.holder = {
+		title:c_dingxiang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_mangasiin.holder = {
+		title:c_mangasiin.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ulungu.holder = {
+		title:c_ulungu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_qinggil.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-		}
-	}
-
-	title:d_wuluo.holder = {
-		save_scope_as = suzerain
-		title:c_dongshi.holder = {
+		title:c_qinggil.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
-	title:c_suwen.holder = {
+	title:d_wuluo.holder ?= {
 		save_scope_as = suzerain
-		title:c_namu.holder = {
+		title:c_dongshi.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+	}
+
+	title:c_suwen.holder ?= {
+		save_scope_as = suzerain
+		title:c_namu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
@@ -1640,43 +1640,43 @@ ROA_1066_tributary_setup_effect = {
 	}
 
 	# Chola hold over Srivijaya
-	title:k_tamilakam.holder = {
+	title:k_tamilakam.holder ?= {
 		save_scope_as = suzerain
-		title:d_MAL_kedah.holder = {
+		title:d_MAL_kedah.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:k_palembang.holder = {
+		title:k_palembang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_gangganegara.holder = {
+		title:c_MAL_gangganegara.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_panai.holder = {
+		title:d_panai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_SUM_aceh.holder = {
+		title:d_SUM_aceh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_langkasuka.holder = {
+		title:d_MAL_langkasuka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_melaka.holder = {
+		title:d_MAL_melaka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_melaka.holder = {
+		title:c_MAL_melaka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_MAL_kelang.holder = {
+		title:c_MAL_kelang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
-	title:k_palembang.holder = {
+	title:k_palembang.holder ?= {
 		save_scope_as = suzerain
-		title:c_SUM_bangka-belitung.holder = {
+		title:c_SUM_bangka-belitung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		# title:c_JAV_cimanuk.holder = {
+		# title:c_JAV_cimanuk.holder ?= {
 		#	break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		# }
 	}
@@ -1684,117 +1684,117 @@ ROA_1066_tributary_setup_effect = {
 	# Melayu
 
 	# Dai Viet
-	title:e_dai_viet.holder = {
+	title:e_dai_viet.holder ?= {
 		save_scope_as = suzerain
-		title:d_muong.holder = {
+		title:d_muong.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_van_ban.holder = {
+		title:c_van_ban.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Dali
-	#title:k_dali.holder = {
+	#title:k_dali.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_muang_thaeng.holder = {
+		#title:d_muang_thaeng.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_van_ban.holder = {
+		#title:c_van_ban.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_kengtung.holder = {
+		#title:d_kengtung.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_chiang_hung.holder = {
+		#title:c_chiang_hung.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_phongsali.holder = {
+		#title:d_phongsali.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_vunsanh.holder = {
+		#title:c_vunsanh.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_thuy_vi.holder = {
+		#title:c_thuy_vi.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Caucasus
-	title:d_kakheti.holder = {
+	title:d_kakheti.holder ?= {
 		save_scope_as = suzerain
-		title:c_pkhoeti.holder = {
+		title:c_pkhoeti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:e_persia.holder = {
+	title:e_persia.holder ?= {
 		save_scope_as = suzerain
-		title:d_derbent.holder = {
+		title:d_derbent.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_shahdagh.holder = {
+		title:c_shahdagh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-			ROA_nominal_tributary_effect
+			ROA_nominal_tributary_effect = yes
 		}
-		title:c_kuba.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-		}
-		title:d_kakheti.holder = {
+		title:c_kuba.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_transcaspiana.holder = {
+		title:d_kakheti.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+		title:d_transcaspiana.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_transcaspiana.holder = {
+	title:d_transcaspiana.holder ?= {
 		save_scope_as = suzerain
-		title:c_buzachi.holder = {
+		title:c_buzachi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Rus
-	title:d_novgorod.holder = {
+	title:d_novgorod.holder ?= {
 		save_scope_as = suzerain
-		title:c_vodi.holder = {
+		title:c_vodi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Wallachia and Moldavia
-	title:k_pechenegs.holder = {
+	title:k_pechenegs.holder ?= {
 		save_scope_as = suzerain
-		title:c_campulung.holder = {
+		title:c_campulung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_polovragi.holder = {
+		title:c_polovragi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_giurgiu.holder = {
+		title:c_giurgiu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_bucuresti.holder = {
+		title:c_bucuresti.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_buzau.holder = {
+		title:c_buzau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_severin.holder = {
+		title:c_severin.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_iasi.holder = {
+		title:c_iasi.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_galati.holder = {
+		title:c_galati.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Misc Tributaries
-	title:c_chatigama.holder = {
+	title:c_chatigama.holder ?= {
 		save_scope_as = suzerain
-		title:c_karmanta.holder = {
+		title:c_karmanta.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}
@@ -1804,304 +1804,304 @@ ROA_1066_tributary_setup_effect = {
 ROA_1178_tributary_setup_effect = {
 
 	#### Cumania
-	title:c_khortytsia.holder = {
+	title:c_khortytsia.holder ?= {
 		save_scope_as = suzerain
-		title:c_lozova.holder = {
+		title:c_lozova.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_azov.holder = {
+	title:d_azov.holder ?= {
 		save_scope_as = suzerain
-		title:c_psije.holder = {
+		title:c_psije.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_grune.holder = {
+		title:c_grune.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_yegorlyk.holder = {
+		title:c_yegorlyk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_kizilyedisan.holder = {
+	title:d_kizilyedisan.holder ?= {
 		save_scope_as = suzerain
-		title:c_tigheci.holder = {
+		title:c_tigheci.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_itil.holder = {
+	title:d_itil.holder ?= {
 		save_scope_as = suzerain
-		title:c_zhankala.holder = {
+		title:c_zhankala.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_pecheneg.holder = {
+	title:d_pecheneg.holder ?= {
 		save_scope_as = suzerain
-		title:c_yaitsk.holder = {
+		title:c_yaitsk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ukek.holder = {
-			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
-		}
-	}
-	title:d_khazaria.holder = {
-		save_scope_as = suzerain
-		title:c_elista.holder = {
+		title:c_ukek.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_tana.holder = {
+	title:d_khazaria.holder ?= {
 		save_scope_as = suzerain
-		title:c_kuzeytorg.holder = {
+		title:c_elista.holder ?= {
+			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
+		}
+	}
+	title:d_tana.holder ?= {
+		save_scope_as = suzerain
+		title:c_kuzeytorg.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Kipchak
-	title:d_kokturgay.holder = {
+	title:d_kokturgay.holder ?= {
 		save_scope_as = suzerain
-		title:c_achu.holder = {
+		title:c_achu.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Kimek
-	title:d_jinghiz.holder = {
+	title:d_jinghiz.holder ?= {
 		save_scope_as = suzerain
-		title:c_jinghiz.holder = {
+		title:c_jinghiz.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_degelen.holder = {
+	title:d_degelen.holder ?= {
 		save_scope_as = suzerain
-		title:c_ak-taylak.holder = {
+		title:c_ak-taylak.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_tekar.holder = {
+		title:c_tekar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Keraits
-	title:k_otuken.holder = {
+	title:k_otuken.holder ?= {
 		save_scope_as = suzerain
-		title:d_kiyat.holder = {
+		title:d_kiyat.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	#### Qirgiz
-	title:k_yenesei.holder = {
+	title:k_yenesei.holder ?= {
 		save_scope_as = suzerain
-		title:d_songualtai.holder = {
+		title:d_songualtai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_biryus.holder = {
+		title:d_biryus.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tofalar.holder = {
+		title:d_tofalar.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_tuva.holder = {
+		title:d_tuva.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_shoria.holder = {
+		title:d_shoria.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_sagay.holder = {
+		title:d_sagay.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Kara Qitai
-	title:e_kara_khitai.holder = {
+	title:e_kara_khitai.holder ?= {
 		save_scope_as = suzerain
-		title:k_syr_darya.holder = {
+		title:k_syr_darya.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_ferghana.holder = {
+		title:d_ferghana.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_betpaqdala.holder = {
+		title:d_betpaqdala.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_karatau.holder = {
+		title:c_karatau.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Jin
-	title:e_jin.holder = {
+	title:e_jin.holder ?= {
 		save_scope_as = suzerain
-		title:d_hulan.holder = {
+		title:d_hulan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_anwon.holder = {
+		title:d_anwon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_wuluo.holder = {
+		title:d_wuluo.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_yongwon.holder = {
+		title:d_yongwon.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_namhae.holder = {
+		title:d_namhae.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	### Bashkirs
-	title:d_bugurslan.holder = {
+	title:d_bugurslan.holder ?= {
 		save_scope_as = suzerain
-		title:c_sakmara.holder = {
+		title:c_sakmara.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_atamansku.holder = {
+		title:c_atamansku.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Melayu/Dharmasraya
-	title:k_malayadvipa.holder = {
+	title:k_malayadvipa.holder ?= {
 		save_scope_as = suzerain
-		title:d_MAL_melaka.holder = {
+		title:d_MAL_melaka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:k_palembang.holder = {
+		title:k_palembang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_langkasuka.holder = {
+		title:d_MAL_langkasuka.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_THAI_tambralinga.holder = {
+		title:d_THAI_tambralinga.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_kedah.holder = {
+		title:d_MAL_kedah.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_panai.holder = {
+		title:d_panai.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_SUM_bangka-belitung.holder = {
+		title:c_SUM_bangka-belitung.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:d_MAL_pahang.holder = {
+		title:d_MAL_pahang.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		# title:c_JAV_cimanuk.holder = {
+		# title:c_JAV_cimanuk.holder ?= {
 		#	break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		# }
 	}
 
 	### Kambuja
-	#title:e_kambujadesa.holder = {
+	#title:e_kambujadesa.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_lop_buri.holder = {
+		#title:d_lop_buri.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_nong_khai.holder = {
+		#title:d_nong_khai.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_nakhon_phanom.holder = {
+		#title:d_nakhon_phanom.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Nanzhao
-	#title:k_dali.holder = {
+	#title:k_dali.holder ?= {
 		#save_scope_as = suzerain
-		#title:d_chiang_hung.holder = {
+		#title:d_chiang_hung.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:d_muang_thaeng.holder = {
+		#title:d_muang_thaeng.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
-		#title:c_vunsanh.holder = {
+		#title:c_vunsanh.holder ?= {
 			#break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		#}
 	#}
 
 	# Rus
-	title:d_novgorod.holder = {
+	title:d_novgorod.holder ?= {
 		save_scope_as = suzerain
-		title:c_izhora.holder = {
+		title:c_izhora.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_kholmogory.holder = {
+		title:c_kholmogory.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_totma.holder = {
+		title:c_totma.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_shenkursk.holder = {
+		title:c_shenkursk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_opolye.holder = {
+	title:d_opolye.holder ?= {
 		save_scope_as = suzerain
-		title:c_kunozh.holder = {
+		title:c_kunozh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_ustyug.holder = {
+		title:c_ustyug.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Caucasus
-	title:d_chechnya.holder = {
+	title:d_chechnya.holder ?= {
 		save_scope_as = suzerain
-		title:c_tindia.holder = {
+		title:c_tindia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
-		title:c_didoya.holder = {
+		title:c_didoya.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:d_shirvan.holder = {
+	title:d_shirvan.holder ?= {
 		save_scope_as = suzerain
-		title:c_shahdagh.holder = {
+		title:c_shahdagh.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:d_zichia.holder = {
+	title:d_zichia.holder ?= {
 		save_scope_as = suzerain
-		title:d_khegayk.holder = {
+		title:d_khegayk.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_sadzy.holder = {
+		title:c_sadzy.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
-		title:c_zichia.holder = {
+		title:c_zichia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:d_kassogia.holder = {
+	title:d_kassogia.holder ?= {
 		save_scope_as = suzerain
-		title:c_labeshkhua.holder = {
+		title:c_labeshkhua.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
-	title:k_caucasus.holder = {
+	title:k_caucasus.holder ?= {
 		save_scope_as = suzerain
-		title:c_abazinia.holder = {
+		title:c_abazinia.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
 
 	# Persia
-	title:k_persia.holder = {
+	title:k_persia.holder ?= {
 		save_scope_as = suzerain
-		title:k_adurbadagan.holder = {
+		title:k_adurbadagan.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_nominal_tributary_effect = yes
 		}
 	}
-	title:k_adurbadagan.holder = {
+	title:k_adurbadagan.holder ?= {
 		save_scope_as = suzerain
-		title:k_daylam.holder = {
+		title:k_daylam.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 		}
 	}
@@ -2140,9 +2140,9 @@ ROA_1178_tributary_setup_effect = {
 	}
 
 	### Misc Tributaries
-	title:c_chatigama.holder = {
+	title:c_chatigama.holder ?= {
 		save_scope_as = suzerain
-		title:c_karmanta.holder = {
+		title:c_karmanta.holder ?= {
 			break_subject_contract_and_establish_tributary_effect = { SUZERAIN = scope:suzerain TRIBUTARY = this }
 			ROA_weaker_tribute_effect = yes
 		}

@@ -698,9 +698,7 @@ c_tiande = {
 	860.1.1={
 		holder = li_674E_zhuye_1
 	}
-	868.1.1 = {
-		holder = 0
-	}
+	# roa: omitted holder = 0 on 868.1.1 because on-map counties cannot be destroyed.
 	1066.1.1 = {
 		holder = tangut0021
 		government = meritocratic_government
@@ -742,9 +740,7 @@ c_lxj_fengzhou = {
 		holder = han_3025
 		liege = d_tiande
 	}
-	868.1.1 = {
-		holder = 0
-	}
+	# roa: omitted holder = 0 on 868.1.1 because on-map counties cannot be destroyed.
 	1066.1.1 = {
 		holder = tangut0021
 		government = meritocratic_government
@@ -786,9 +782,7 @@ c_keyimen = {
 		liege = "d_tiande"
 		holder = han_3025
 	}
-	868.1.1 = {
-		holder = 0
-	}
+	# roa: omitted holder = 0 on 868.1.1 because on-map counties cannot be destroyed.
 	1066.1.1 = {
 		holder = tangut0021
 		government = meritocratic_government

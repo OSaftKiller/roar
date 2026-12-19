@@ -239,11 +239,16 @@ rite = shamanism
 
 	# History
 	756.1.1 = {
-		buildings = {
-			castle_02
-			curtain_walls_03
-		}
-		special_building = generic_university #Jujagam/Zhouzijian
+		# roa: Legacy castle_02, curtain_walls_03
+		districts = { # roa: 1.21 district history
+			district = { type = castle_holding_district level = 2 }
+			district = { type = walls_district level = 3 }
+
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		} #Jujagam/Zhouzijian
 	}
 	1050.1.1 = {
 		culture = jurchen

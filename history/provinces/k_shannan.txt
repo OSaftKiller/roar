@@ -1,4 +1,4 @@
-##d_jingnan ###################################
+﻿##d_jingnan ###################################
 	###c_jiangling # JIANGLING
 		10022 = {	# JIANGLING
 			culture = han
@@ -65,7 +65,12 @@
 		}
 		10025 = {	# CILI
 			holding = city_holding
-			special_building = wulingyuan_01
+			districts = { # roa: wulingyuan_01
+				district = {
+					type = wulingyuan_01_district
+					level = 1
+				}
+			}
 		}
 		13054 = {	# ANXIANG
 			holding = church_holding

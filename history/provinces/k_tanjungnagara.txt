@@ -1,4 +1,4 @@
-# k_tanjungnagara
+﻿# k_tanjungnagara
 ## d_BOR_tanjungpura ###################################
 ### c_tanjungpura
 18433 = {	# Tanjungpura
@@ -162,7 +162,7 @@
 
 	holding = tribal_holding
 
-	special_building_slot = generic_gold_mines_01
+	special_district_slot = generic_gold_mines_01_district
 }
 17282 = {	# Seluas
 	holding = none

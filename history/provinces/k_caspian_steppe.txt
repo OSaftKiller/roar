@@ -11,10 +11,8 @@
 		rite = kabarism
 	}
 	867.1.1 = {
-		buildings = {
-			war_camps_01
-			market_villages_01
-		}
+		# roa: Legacy war_camps_01, market_villages_01
+		# roa: No settled districts for nomad holdings.
 	}
 	1040.1.1 = {
 		holding = castle_holding

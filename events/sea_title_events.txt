@@ -612,7 +612,7 @@ sea_title_event.0001 = {
 		highest_held_title_tier >= tier_duchy
 		NOT = { has_character_flag = has_regnal_name }
 		OR = {
-			culture = { has_name_list = name_list_chamic }
+			culture = { has_cultural_pillar = heritage_chamic } # roa 1.21: name_list_chamic does not exist
 			culture = { has_name_list = name_list_khmer }
 		}
 	}
@@ -621,7 +621,7 @@ sea_title_event.0001 = {
 		if = {
 			limit = {
 				OR = {
-					culture = { has_name_list = name_list_chamic }
+					culture = { has_cultural_pillar = heritage_chamic } # roa 1.21: name_list_chamic does not exist
 					culture = { has_name_list = name_list_khmer }
 				}
 			}

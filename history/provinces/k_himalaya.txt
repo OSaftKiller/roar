@@ -1,4 +1,4 @@
-# 9087 - Dehradun
+﻿# 9087 - Dehradun
 9087 = {	# 9087 - Dehradun
 
 	# Misc
@@ -44,8 +44,13 @@
 	# Misc
 	culture = nepali
 	rite = shaivism
-	special_building_slot = kedarnath_temple_01
-	special_building = kedarnath_temple_01
+	special_district_slot = kedarnath_temple_01_district
+	districts = { # roa: kedarnath_temple_01
+		district = {
+			type = kedarnath_temple_01_district
+			level = 1
+		}
+	}
 	holding = castle_holding
 
 	# History
@@ -59,8 +64,13 @@
 	# Misc
 	culture = nepali
 	rite = shaivism
-	special_building_slot = badrinath_temple_01
-	special_building = badrinath_temple_01
+	special_district_slot = badrinath_temple_01_district
+	districts = { # roa: badrinath_temple_01
+		district = {
+			type = badrinath_temple_01_district
+			level = 1
+		}
+	}
 	holding = castle_holding
 
 	# History
@@ -280,8 +290,13 @@
 
 	holding = church_holding #The Buddha's Birthplace
 
-	special_building_slot = maya_devi_temple_01
-	special_building = maya_devi_temple_01
+	special_district_slot = maya_devi_temple_01_district
+	districts = { # roa: maya_devi_temple_01
+		district = {
+			type = maya_devi_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1000.1.1 = {

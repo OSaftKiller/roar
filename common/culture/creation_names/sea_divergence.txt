@@ -1,10 +1,11 @@
 ﻿# Used in definition order
+# roa: use the Philippine and Sumatran successor titles documented in 00_landed_titles.
 
 # Central Philippine Divergences
 ilonggo = {
 	trigger = {
 		OR = {
-			capital_county = title:c_oton
+			capital_county = title:c_PHI_panay
 			capital_county = title:c_dumangas
 		}
 		culture = { has_cultural_pillar = language_filipino }
@@ -27,7 +28,7 @@ karaya = {
 waray = {
 	trigger = {
 		capital_county = {
-			title:d_east_bisaya = {
+			title:d_PHI_visayas = {
 				is_de_jure_liege_or_above_target = prev
 			}
 		}
@@ -40,7 +41,7 @@ waray = {
 
 tausug = {
 	trigger = {
-		capital_county = title:c_sug
+		capital_county = title:c_PHI_sulu
 		culture = { has_cultural_pillar = language_filipino }
 		any_sub_realm_county = {
   			culture = { has_cultural_pillar = language_filipino }
@@ -52,7 +53,7 @@ tausug = {
 # Sumatran divergences
 minang = {
 	trigger = {
-		capital_county.duchy = title:d_minangkabau
+		capital_county.duchy = title:d_SUM_minangkabau
 		culture = { has_cultural_pillar = language_malay }
 		any_sub_realm_county = {
   			culture = { has_cultural_pillar = language_malay }
@@ -64,9 +65,9 @@ komering = {
 	trigger = {
 		capital_county = {
 			OR = {
-				this = title:c_pagaralam
-				this = title:c_indralaya
-				this = title:c_cengal
+				this = title:c_SUM_pasemah
+				this = title:c_SUM_ogan
+				this = title:c_SUM_east_sumatra
 			}
 		}
 		culture = culture:lampung
@@ -78,7 +79,7 @@ komering = {
 
 basemah = {
 	trigger = {
-		capital_county.duchy = title:d_basemah
+		capital_county.duchy = title:d_SUM_basemah
 		culture = { has_cultural_pillar = language_malay }
 		any_sub_realm_county = {
   			culture = { has_cultural_pillar = language_malay }

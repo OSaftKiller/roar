@@ -1,4 +1,5 @@
-﻿# Apparently these overwrites are necessary so that game is less buggy? Perhaps some could be scrapped
+﻿# roa 1.21: vanilla 1.21 traditions; the mod only adds exclusions against its own traditions (marked # roa).
+# The previous versions were 1.17/1.18 copies with parameters of the removed building system.
 
 tradition_maritime_mercantilism = {
 	category = realm
@@ -8,27 +9,46 @@ tradition_maritime_mercantilism = {
 		1 = mediterranean
 		4 = ship.dds
 	}
-
+	
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_thalassocratic
+		}
 		custom_description = {
 			text = culture_on_coast_desc
 			any_culture_county = {
 				has_coastal_province = yes
 			}
 		}
-		NOT = { has_cultural_tradition = tradition_thalassocratic }
+		trigger_if = {
+			limit = {
+				OR = {
+					NOT = { exists = scope:replacing }
+					NOT = { scope:replacing = culture_tradition:tradition_monsoon_traders }
+				}
+			}
+			NOT = {
+				has_cultural_tradition = tradition_monsoon_traders
+			}
+		}
 	}
-
+	
 	parameters = {
-		next_level_trade_ports = yes
-		maritime_mercantilism_coastal_holdings = yes
+		next_level_port_districts = yes
+		maritime_mercantilism_coastal_districts = yes
 		maritime_mercantilism_avaricious_bonus = yes
 	}
 	character_modifier = {
-		republic_government_vassal_opinion = 10
-		sea_travel_danger = low_sea_danger_reduction
+		republic_government_vassal_opinion = 5
+		maritime_tax_mult = 0.1
+		commerce_tax_mult = 0.1
+		trade_route_length_add = 3
+		trade_capacity_mult = 0.1
+		port_district_district_build_speed = -0.1
+		port_district_district_build_gold_cost = -0.1
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -75,11 +95,11 @@ tradition_maritime_mercantilism = {
 					desc = inspired_by_culture_desc
 				}
 			}
-
+			
 			multiply = tradition_replacement_cost_if_relevant
 		}
 	}
-
+	
 	ai_will_do = {
 		value = 100
 		if = {
@@ -135,11 +155,7 @@ tradition_loyal_soldiers = {
 		1 = mena
 		4 = hostages.dds
 	}
-
-	can_pick = {
-		NOT = { has_cultural_tradition = tradition_disloyal_subjects }
-	}
-
+	
 	parameters = {
 		doesnt_care_about_culture_faith_in_factions = yes
 		wants_to_learn_liege_language = yes
@@ -153,9 +169,9 @@ tradition_loyal_soldiers = {
 		opinion_of_liege = 10
 	}
 	county_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -187,12 +203,10 @@ tradition_loyal_soldiers = {
 						NOT = {
 							any_ruler = {
 								count >= 3
-								culture = prev
+								culture_filter = root
 								primary_title.tier >= tier_county
-								is_independent_ruler = no
-								NOT = {
-									culture = liege.culture
-								}
+								top_liege != this
+								culture != liege.culture
 							}
 						}
 					}
@@ -228,11 +242,11 @@ tradition_loyal_soldiers = {
 					desc = inspired_by_culture_desc
 				}
 			}
-
+			
 			multiply = tradition_replacement_cost_if_relevant
 		}
 	}
-
+	
 	ai_will_do = {
 		value = 200
 		if = {
@@ -240,6 +254,13 @@ tradition_loyal_soldiers = {
 				is_divergent_culture = no
 			}
 			multiply = 0
+		}
+	}
+
+	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_disloyal_subjects
 		}
 	}
 }
@@ -255,10 +276,8 @@ tradition_horse_lords = {
 
 	is_shown = {
 		OR = {
-			any_parent_culture = {
-				has_cultural_tradition = tradition_horse_lords
-			}
-			has_cultural_parameter = heritage_group_altaic
+			has_cultural_pillar = heritage_mongolic
+			has_cultural_pillar = heritage_turkic
 		}
 		NOT = {
 			has_dlc_feature = khans_of_the_steppe
@@ -266,6 +285,10 @@ tradition_horse_lords = {
 	}
 
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_horses_like_clouds
+		}
 		custom_description = {
 			text = culture_in_steppe_desc
 			any_culture_county = {
@@ -275,17 +298,16 @@ tradition_horse_lords = {
 				}
 			}
 		}
-		NOT = {
-			has_cultural_tradition = tradition_horses_like_clouds
-		}
 	}
 
 	parameters = {
 		unlock_maa_horse_archers = yes
+		perk_tactician_archer_cavalry = yes
 		can_recruit_open_specialist = yes
-		unlock_horse_pastures_building = yes
+		unlock_horse_archer_paddocks_building = yes
 		steppe_hunt_success_chance = yes
 		unlock_voluntary_laampdom = yes
+		training_grounds_cavalry_horse_need = yes
 	}
 
 	character_modifier = {
@@ -365,7 +387,7 @@ tradition_agrarian = {
 			culture_tradition:tradition_intensive_farming = { is_in_list = traits }
 		}
 	}
-
+	
 	can_pick = {
 		custom_tooltip = {
 			text = culture_in_farmlands_or_floodplains_terrain_desc
@@ -373,7 +395,6 @@ tradition_agrarian = {
 				county_has_province_with_terrain = {
 					terrain = farmlands
 					terrain = floodplains
-					terrain = plains
 				}
 			}
 		}
@@ -386,29 +407,29 @@ tradition_agrarian = {
 			}
 		}
 	}
-
+	
 	parameters = {
 		content_trait_more_common = yes
 		martial_education_worse_outcomes = yes
 		hard_working_traits_more_valued = yes
+		agrarian_villages_building_slot = yes
+		agrarian_villages_maa_maintenance = yes
 	}
 	character_modifier = {
 		men_at_arms_recruitment_cost = 0.25
 		prowess = -2
 		floodplains_travel_danger = floodplains_medium_danger_reduction
+		trade_category_cereals_xp_gain_mult = 0.1
+		trade_category_cereals_buy_price_mult = -0.01
 	}
 	county_modifier = {
-		farmlands_prosperity_growth_factor = 0.3
-		farmlands_construction_gold_cost = -0.1
-		floodplains_prosperity_growth_factor = 0.3
-		floodplains_construction_gold_cost = -0.1
-		plains_prosperity_growth_factor = 0.3
-		plains_construction_gold_cost = -0.1
-		farmlands_levy_size = 0.1
-		floodplains_levy_size = 0.1
-		plains_levy_size = 0.1
+		agricultural_tax_mult = 0.15
+		villages_district_district_build_gold_cost = -0.1
+		manor_houses_district_district_build_gold_cost = -0.1
+		religious_community_district_district_build_gold_cost = -0.1
+		urban_housing_district_district_build_gold_cost = 0.1
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -433,7 +454,6 @@ tradition_agrarian = {
 							county_has_province_with_terrain = {
 								terrain = farmlands
 								terrain = floodplains
-								terrain = plains
 							}
 						}
 					}
@@ -470,7 +490,6 @@ tradition_agrarian = {
 							county_has_province_with_terrain = {
 								terrain = farmlands
 								terrain = floodplains
-								terrain = plains	# this might break balance
 							}
 						}
 					}
@@ -497,23 +516,23 @@ tradition_mountaineers = {
 		1 = western
 		4 = mountain.dds
 	}
-
+	
 	is_shown = { #Replaced by Horn Mountain Skirmishing & Caucasian Wolves
 		NOR = {
 			has_cultural_pillar = heritage_somalian
 			has_cultural_pillar = heritage_east_african
-			this = culture:georgian
-			any_parent_culture_or_above = {
-				this = culture:georgian
-			}
+			culture_is_or_has_ancestor_trigger = { CULTURE = culture:georgian }
 			has_cultural_tradition = tradition_caucasian_wolves
 			has_cultural_tradition = tradition_horn_mountain_skirmishing
-			has_cultural_tradition = tradition_caucasian_tenacity
-			has_cultural_tradition = tradition_heirs_of_illuminator
 		}
 	}
 
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_caucasian_tenacity
+			has_cultural_tradition = tradition_heirs_of_illuminator
+		}
 		culture_not_pacifistic_trigger = yes
 		custom_description = {
 			text = culture_in_mountains_desc
@@ -661,11 +680,14 @@ tradition_horn_mountain_skirmishing = {
 		NOR = {
 			has_cultural_tradition = tradition_mountaineers
 			has_cultural_tradition = tradition_caucasian_wolves
-			has_cultural_tradition = tradition_caucasian_tenacity
-			has_cultural_tradition = tradition_heirs_of_illuminator
 		}
 	}
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_caucasian_tenacity
+			has_cultural_tradition = tradition_heirs_of_illuminator
+		}
 		custom_description = {
 			text = culture_in_mountains_desc
 			any_culture_county = {
@@ -676,12 +698,14 @@ tradition_horn_mountain_skirmishing = {
 			}
 		}
 	}
-
+	
 	parameters = {
 		unlock_maa_horn_warrior = yes
+		perk_tactician_skirmishers = yes
 		rough_terrain_expert_trait_more_common = yes
 		mountain_trait_bonuses = yes
 		can_recruit_mountain_specialist = yes
+		mountain_skirmishing_castle_skirmisher_control = yes
 	}
 	province_modifier = {
 		mountains_levy_size = 0.1
@@ -693,7 +717,7 @@ tradition_horn_mountain_skirmishing = {
 		mountains_travel_danger = mountains_medium_danger_reduction
 		desert_mountains_travel_danger = desert_mountains_medium_danger_reduction
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -740,7 +764,7 @@ tradition_horn_mountain_skirmishing = {
 					desc = inspired_by_culture_desc
 				}
 			}
-
+			
 			multiply = tradition_replacement_cost_if_relevant
 		}
 	}
@@ -774,53 +798,51 @@ tradition_caucasian_wolves = {
 		1 = mena
 		4 = mountain.dds
 	}
-
-	#For Kartvel cultures (Georgians, Megrel, etc) this replaces the Mountaineers and Highland Warriors tradition
+	
+	#For Georgians this replaces the Mountaineers tradition
 	is_shown = {
-		has_cultural_pillar = heritage_caucasian
+		culture_is_or_has_ancestor_trigger = { CULTURE = culture:georgian }
 		NOR = {
 			has_cultural_tradition = tradition_mountaineers
-			has_cultural_tradition = tradition_highland_warriors
 			has_cultural_tradition = tradition_horn_mountain_skirmishing
-			has_cultural_tradition = tradition_caucasian_tenacity
-			has_cultural_tradition = tradition_heirs_of_illuminator
 		}
 	}
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_caucasian_tenacity
+			has_cultural_tradition = tradition_heirs_of_illuminator
+		}
 		custom_description = {
-			text = culture_in_mountains_or_hills_desc
+			text = culture_in_mountains_desc
 			any_culture_county = {
 				county_has_province_with_terrain = {
 					terrain = mountains
-					terrain = hills
 					terrain = desert_mountains
 				}
 			}
 		}
 	}
-
+	
 	parameters = {
 		unlock_maa_monaspa = yes
+		perk_tactician_heavy_cavalry = yes
 		rough_terrain_expert_trait_more_common = yes
 		mountain_trait_bonuses = yes
-		hill_trait_bonuses = yes
 		can_recruit_mountain_specialist = yes
-		can_recruit_hill_specialist = yes
+		training_grounds_cavalry_horse_need = yes
 	}
 	province_modifier = {
 		mountains_levy_size = 0.1
 		desert_mountains_levy_size = 0.1
-		hills_levy_size = 0.1
 		mountains_supply_limit_mult = 0.25
 		desert_mountains_supply_limit_mult = 0.25
-		hills_supply_limit_mult = 0.25
 	}
 	character_modifier = {
 		mountains_travel_danger = mountains_medium_danger_reduction
 		desert_mountains_travel_danger = desert_mountains_medium_danger_reduction
-		hills_travel_danger = hills_low_danger_reduction
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -848,7 +870,6 @@ tradition_caucasian_wolves = {
 							percent >= 0.3
 							county_has_province_with_terrain = {
 								terrain = mountains
-								terrain = hills
 								terrain = desert_mountains
 							}
 						}
@@ -869,13 +890,13 @@ tradition_caucasian_wolves = {
 					desc = inspired_by_culture_desc
 				}
 			}
-
+			
 			multiply = tradition_replacement_cost_if_relevant
 		}
 	}
 
 	ai_will_do = {
-		value = 1000
+		value = 1000 
 		if = {
 			limit = {
 				NOT = {
@@ -884,7 +905,6 @@ tradition_caucasian_wolves = {
 							culture = scope:character.culture
 							county_has_province_with_terrain = {
 								terrain = mountains
-								terrain = hills
 								terrain = desert_mountains
 							}
 						}
@@ -904,16 +924,7 @@ tradition_isolationist = {
 		1 = mediterranean
 		4 = noble.dds
 	}
-
-	can_pick = {
-		# Mutually exclusive with other Isolationist
-		NOR = {
-			culture_tradition:tradition_endogamous = { is_in_list = traits }
-			culture_tradition:tradition_tgp_inward_perfection = { is_in_list = traits }
-			culture_tradition:tradition_cultural_primacy = { is_in_list = traits }
-		}
-	}
-
+	
 	parameters = {
 		courtiers_less_likely_to_leave_same_culture_court = yes
 		dislikes_marrying_outside_of_culture = yes
@@ -928,15 +939,16 @@ tradition_isolationist = {
 	}
 	character_modifier = {
 		diplomatic_range_mult = -0.25
-		same_culture_opinion = 5
 		
 		ai_war_chance = -0.5
 		ai_war_cooldown = 5
+		
+		trade_route_length_add = -2
 	}
 	county_modifier = {
-		monthly_county_control_growth_add = 0.5
+		monthly_control_change_when_below_baseline_add = 0.5
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {
@@ -978,9 +990,9 @@ tradition_isolationist = {
 			}
 			if = {
 				limit = {
-					OR = {
-						has_variable = defensive_traditionalist_discount
-						has_variable = aggressive_traditionalist_discount
+					has_variable = {
+						name = defensive_traditionalist_discount
+						name = aggressive_traditionalist_discount
 					}
 				}
 				add = {
@@ -1000,6 +1012,14 @@ tradition_isolationist = {
 			}
 			
 			multiply = tradition_replacement_cost_if_relevant
+		}
+	}
+	
+	can_pick = {
+		# Mutually exclusive with other Isolationist
+		NOR = {
+			culture_tradition:tradition_tgp_inward_perfection = { is_in_list = traits }
+			culture_tradition:tradition_cultural_primacy = { is_in_list = traits }
 		}
 	}
 
@@ -1036,7 +1056,7 @@ tradition_mountaineer_ruralism = {
 		NOR = {
 			has_cultural_tradition = tradition_himalayan_settlers
 			has_cultural_tradition = tradition_mountain_homes
-			has_cultural_tradition = tradition_highland_tower_architects
+			has_cultural_tradition = tradition_tgp_mountain_island
 			any_culture_county = {
 				title_province = {
 					geographical_region = world_himalaya
@@ -1046,9 +1066,21 @@ tradition_mountaineer_ruralism = {
 	}
 
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_highland_tower_architects
+		}
 		has_cultural_pillar = heritage_west_slavic
 		NOT = {
 			has_cultural_tradition = tradition_mountain_homes
+		}
+		custom_tooltip = {
+			text = cannot_have_tradition_himalayan_settlers
+			NOT = { culture_tradition:tradition_himalayan_settlers = { is_in_list = traits } }
+		}
+		custom_tooltip = {
+			text = cannot_have_tradition_tgp_mountain_island
+			NOT = { culture_tradition:tradition_tgp_mountain_island = { is_in_list = traits } }
 		}
 		custom_description = {
 			text = culture_in_mountains_desc
@@ -1063,21 +1095,26 @@ tradition_mountaineer_ruralism = {
 
 	parameters = {
 		unlock_maa_zbrojnosh = yes
-		quarries_building_bonuses = yes
-		hill_farms_building_bonuses = yes
+		perk_tactician_heavy_infantry = yes
 		rough_terrain_expert_trait_more_common = yes
 		mountain_trait_bonuses = yes
 		can_recruit_mountain_specialist = yes
+		mountaineer_ruralism_mountain_production = yes
+		mountaineer_ruralism_castle_defender = yes
 	}
 
 	character_modifier = {
 		mountains_travel_danger = mountains_high_danger_reduction
 		hills_travel_danger = hills_high_danger_reduction
+		trade_good_silver_buy_price_mult = -0.0075
 	}
 
 	county_modifier = {
 		hills_prosperity_growth_factor = 0.1
 		mountains_prosperity_growth_factor = 0.1
+	}
+	province_modifier = {
+		mining_tax_mult = 0.1
 	}
 
 	cost = {
@@ -1175,12 +1212,14 @@ tradition_highland_warriors = {
 		NOR = {
 			has_cultural_pillar = heritage_west_african
 			has_cultural_tradition = tradition_upland_skirmishing
-			has_cultural_tradition = tradition_heirs_of_illuminator
-			has_cultural_tradition = tradition_caucasian_wolves
-			has_cultural_tradition = tradition_caucasian_tenacity
 		}
 	}
 	can_pick = {
+		# roa: exclusions with mod traditions (from 99_traditions.txt)
+		NOR = {
+			has_cultural_tradition = tradition_caucasian_tenacity
+			has_cultural_tradition = tradition_heirs_of_illuminator
+		}
 		culture_not_pacifistic_trigger = yes
 		custom_description = {
 			text = culture_in_hills_desc
@@ -1191,7 +1230,7 @@ tradition_highland_warriors = {
 			}
 		}
 	}
-
+	
 	parameters = {
 		rough_terrain_expert_trait_more_common = yes
 		hill_trait_bonuses = yes
@@ -1205,7 +1244,7 @@ tradition_highland_warriors = {
 	character_modifier = {
 		hills_travel_danger = hills_low_danger_reduction
 	}
-
+	
 	cost = {
 		prestige = {
 			add = {

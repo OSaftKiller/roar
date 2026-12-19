@@ -5,7 +5,10 @@
 	add = {
 		value = scope:their_language_counties
 		multiply = 10
-		divide = scope:total_counties
+		divide = { # roa: Courts without counties have no territorial language share.
+			value = scope:total_counties
+			min = 1
+		}
 	}
 	if = {
 		limit = { scope:checking_native_language = no }
@@ -236,7 +239,7 @@
 	else_if = {
 		limit = {
 			scope:checking_native_language = yes
-			NOT = { culture = { has_same_language_group_as_trigger = { TARGET = scope:target.culture } } }
+			NOT = { culture = { has_same_language_group_as = { TARGET = scope:target.culture } } }
 		}
 		multiply = 0.8
 	}

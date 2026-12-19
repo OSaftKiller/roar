@@ -8,6 +8,7 @@ tani = {
 	heritage = heritage_tibetan
 	language = language_tani
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain # roa: settled culture head rule
 
 	traditions = {
 		tradition_himalayan_settlers

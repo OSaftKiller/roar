@@ -368,4 +368,4 @@
 	#
 	#old_surong_puyo = { 51 32 110 }
 	#old_malayic = { 0.3 0.2 0.2 }
-}
+#} # roa: closing brace of the commented-out unused_colours block

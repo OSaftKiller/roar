@@ -1,0 +1,1420 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# Bumthang (Bhutan)
+
+247004 = {
+	name="Sindhu"
+	dynasty=105804 #Chakhar
+	rite = "shaivism"
+	culture="bengali"
+	705.1.1={
+		birth=yes
+	}
+	730.1.1={
+		name="Sendha_Gyalpo"
+	}
+	746.6.1={
+		rite = "vajrayana"
+	}
+	775.1.1={
+		death=yes
+	}
+}
+
+247005 = {
+	name="Tala_Mebar"
+	dynasty=105804 #Chakhar
+	rite = "old_bon"
+	culture="lhomon" #Monpa
+	father=247004
+	728.1.1={
+		birth=yes
+	}
+	746.1.1={
+		death=yes
+	}
+}
+
+247006 = {
+	name="Mangala_Jashi_Kyeden" #One of the five tantric consorts of Padmasambhava
+	female=yes
+	dynasty=105804 #Chakhar
+	rite = "old_bon"
+	culture="lhomon" #Monpa
+	father=247004
+	730.1.1={
+		birth=yes
+	}
+	746.6.1={
+		rite = "vajrayana"
+
+	}
+	810.1.1={
+		death=yes
+	}
+}
+
+247007 = {
+	name="Pemba_Goba"
+	dynasty=105804 #Chakhar
+	rite = "old_bon"
+	culture="lhomon" #Monpa
+	father=247005
+	745.1.1={
+		birth=yes
+	}
+	746.6.1={
+		rite = "vajrayana"
+
+	}
+	793.1.1={
+		death=yes
+	}
+}
+
+247008 = {
+	name="Thubten_Zonpa"
+	dynasty=105804 #Chakhar
+	rite = "vajrayana"
+	culture="lhomon" #Monpa
+	father=247007
+	770.1.1={
+		birth=yes
+	}
+	836.1.1={
+		death=yes
+	}
+}
+
+247009 = {
+	name="Nima_Assam"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247008
+	802.1.1={
+		birth=yes
+	}
+	864.1.1={
+		death=yes
+	}
+}
+
+247010 = {
+	name="Tenzin_Gyaltso"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247009
+	831.1.1={
+		birth=yes
+	}
+	895.1.1={
+		death=yes
+	}
+}
+
+247011 = {
+	name="Lobsang_Tsewang"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247010
+	859.1.1={
+		birth=yes
+	}
+	923.1.1={
+		death=yes
+	}
+}
+
+247012 = {
+	name="Yongten_Nam-kha"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247011
+	888.1.1={
+		birth=yes
+	}
+	955.1.1={
+		death=yes
+	}
+}
+
+247013 = {
+	name="Sangye_Wangdak"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247012
+	913.1.1={
+		birth=yes
+	}
+	973.1.1={
+		death=yes
+	}
+}
+
+247014 = {
+	name="Yeshe_Lhakpa"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247013
+	936.1.1={
+		birth=yes
+	}
+	995.1.1={
+		death=yes
+	}
+}
+
+247015 = {
+	name="Dechan_Zapa"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247014
+	963.1.1={
+		birth=yes
+	}
+	1024.1.1={
+		death=yes
+	}
+}
+
+247016 = {
+	name="Jinpa_Skamar"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247015
+	996.1.1={
+		birth=yes
+	}
+	1057.1.1={
+		death=yes
+	}
+}
+
+247017 = {
+	name="Zenji_Jigme"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247016
+	1024.1.1={
+		birth=yes
+	}
+	1086.1.1={
+		death=yes
+	}
+}
+
+247018 = {
+	name="Ngawang_Rinchen"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247017
+	1055.1.1={
+		birth=yes
+	}
+	1106.1.1={
+		death=yes
+	}
+}
+
+247019 = {
+	name="Kalsang_Zapa"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247018
+	1077.1.1={
+		birth=yes
+	}
+	1134.1.1={
+		death=yes
+	}
+}
+
+247020 = {
+	name="Wangdue_Thokmay"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247019
+	1099.1.1={
+		birth=yes
+	}
+	1163.1.1={
+		death=yes
+	}
+}
+
+247021 = {
+	name="Seba_Yeshe"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247020
+	1125.1.1={
+		birth=yes
+	}
+	1174.1.1={
+		death=yes
+	}
+}
+
+247022 = {
+	name="Michewa_Torma"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247021
+	1148.1.1={
+		birth=yes
+	}
+	1208.1.1={
+		death=yes
+	}
+}
+
+247023 = {
+	name="Pasang_Daivika"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247022
+	1180.1.1={
+		birth=yes
+	}
+	1246.1.1={
+		death=yes
+	}
+}
+
+247024 = {
+	name="Lhamo_Karma"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247023
+	1209.1.1={
+		birth=yes
+	}
+	1289.1.1={
+		death=yes
+	}
+}
+
+247025 = {
+	name="Khandro_Tashi"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247024
+	1246.1.1={
+		birth=yes
+	}
+	1311.1.1={
+		death=yes
+	}
+}
+
+247026 = {
+	name="Jampo_Akar"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247025
+	1275.1.1={
+		birth=yes
+	}
+	1349.1.1={
+		death=yes
+	}
+}
+
+247027 = {
+	name="Chophel_Ketu"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247026
+	1304.1.1={
+		birth=yes
+	}
+	1361.1.1={
+		death=yes
+	}
+}
+
+247028 = {
+	name="Mida_Sonam"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247027
+	1327.1.1={
+		birth=yes
+	}
+	1377.1.1={
+		death=yes
+	}
+}
+
+247029 = {
+	name="Wangchuk_Kalsang"
+	dynasty=105804 #Chakhar
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=247028
+	1350.1.1={
+		birth=yes
+	}
+	1411.1.1={
+		death=yes
+	}
+}
+
+#Paro
+
+247030 = {
+	name="Tsenang"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	815.1.1={
+		birth=yes
+	}
+	881.1.1={
+		death=yes
+	}
+}
+
+247031 = {
+	name="Kundun"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247030
+	843.1.1={
+		birth=yes
+	}
+	916.1.1={
+		death=yes
+	}
+}
+
+247032 = {
+	name="Popo"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247031
+	869.1.1={
+		birth=yes
+	}
+	933.1.1={
+		death=yes
+	}
+}
+
+247033 = {
+	name="Champo"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247032
+	891.1.1={
+		birth=yes
+	}
+	962.1.1={
+		death=yes
+	}
+}
+
+247034 = {
+	name="Dache"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247033
+	929.1.1={
+		birth=yes
+	}
+	987.1.1={
+		death=yes
+	}
+}
+
+247035 = {
+	name="Sonam"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247034
+	956.1.1={
+		birth=yes
+	}
+	1007.1.1={
+		death=yes
+	}
+}
+
+247036 = {
+	name="Jinpa"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247035
+	990.1.1={
+		birth=yes
+	}
+	1050.1.1={
+		death=yes
+	}
+}
+
+247037 = {
+	name="Zigsa"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247036
+	1016.1.1={
+		birth=yes
+	}
+	1062.1.1={
+		death=yes
+	}
+}
+
+247038 = {
+	name="Rinzen"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247037
+	1037.1.1={
+		birth=yes
+	}
+	1088.1.1={
+		death=yes
+	}
+}
+
+247039 = {
+	name="Norbu"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247038
+	1061.1.1={
+		birth=yes
+	}
+	1110.1.1={
+		death=yes
+	}
+}
+
+247040 = {
+	name="Gyaltsen"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247039
+	1086.1.1={
+		birth=yes
+	}
+	1133.1.1={
+		death=yes
+	}
+}
+
+247041 = {
+	name="Palden"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247040
+	1104.1.1={
+		birth=yes
+	}
+	1168.1.1={
+		death=yes
+	}
+}
+
+247042 = {
+	name="Anil"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247041
+	1128.1.1={
+		birth=yes
+	}
+	1183.1.1={
+		death=yes
+	}
+}
+
+247043 = {
+	name="Dhargey"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247042
+	1155.1.1={
+		birth=yes
+	}
+	1209.1.1={
+		death=yes
+	}
+}
+
+247044 = {
+	name="Goba"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247043
+	1184.1.1={
+		birth=yes
+	}
+	1251.1.1={
+		death=yes
+	}
+}
+
+247045 = {
+	name="Tseten"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247044
+	1205.1.1={
+		birth=yes
+	}
+	1277.1.1={
+		death=yes
+	}
+}
+
+247046 = {
+	name="Lhundup"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247045
+	1249.1.1={
+		birth=yes
+	}
+	1298.1.1={
+		death=yes
+	}
+}
+
+247047 = {
+	name="Jigme"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247046
+	1277.1.1={
+		birth=yes
+	}
+	1328.1.1={
+		death=yes
+	}
+}
+
+247048 = {
+	name="Hariti"
+	female=yes
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247047
+	1295.1.1={
+		birth=yes
+	}
+	1345.1.1={
+		death=yes
+	}
+}
+
+247049 = {
+	name="Kamala"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	mother=247048
+	1317.1.1={
+		birth=yes
+	}
+	1381.1.1={
+		death=yes
+	}
+}
+
+247050 = {
+	name="Skamar"
+	dynasty=2003007 #Paro
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=247049
+	1350.1.1={
+		birth=yes
+	}
+	1410.1.1={
+		death=yes
+	}
+}
+
+#Thekung Adek (Lepcha Kings of Eastern Sikkim)
+
+304080 = {
+	name="Thekung_Adek"
+	dynasty=2003006 #Panu
+	rite = "old_bon"
+	culture="lhomon" #Lepcha
+	
+	640.1.1={
+		birth=yes
+	}
+	690.1.1={
+		death=yes
+	}
+}
+
+#Fictional descendants of Thekung Adek
+
+304081 = {
+	name="Dronyer"
+	dynasty=2003006 #Panu
+	rite = "old_bon"
+	culture="lhomon" #Lepcha
+	father=304080 #Thekung Adek
+	
+	670.1.1={
+		birth=yes
+	}
+	736.1.1={
+		death=yes
+	}
+}
+304082 = {
+	name="Minjur"
+	dynasty=2003006 #Panu
+	rite = "old_bon"
+	culture="lhomon" #Lepcha
+	father=304081 #Dronyer
+	
+	690.1.1={
+		birth=yes
+	}
+	747.1.1={
+		rite = "vajrayana"
+	}
+	763.1.1={
+		death=yes
+	}
+}
+304083 = {
+	name="Zhelngo"
+	dynasty=2003006 #Panu
+	rite = "old_bon"
+	culture="lhomon" #Lepcha
+	father=304082 #Minjur
+	
+	710.1.1={
+		birth=yes
+	}
+	747.1.1={
+		rite = "vajrayana"
+	}
+	772.1.1={
+		death=yes
+	}
+}
+304084 = {
+	name="Pekar"
+	dynasty=2003006 #Panu
+	rite = "old_bon"
+	culture="lhomon" #Lepcha
+	father=304083 #Zhelngo
+	
+	730.1.1={
+		birth=yes
+	}
+	747.1.1={
+		rite = "vajrayana"
+	}
+	788.1.1={
+		death=yes
+	}
+}
+304085 = {
+	name="Ngodrup"
+	dynasty=2003006 #Panu
+	rite = "vajrayana"
+	culture="lhomon" #Lepcha
+	father=304084 #Pekar
+	
+	750.1.1={
+		birth=yes
+	}
+	816.1.1={
+		death=yes
+	}
+}
+304086 = {
+	name="Kuengzang"
+	dynasty=2003006 #Panu
+	rite = "vajrayana"
+	culture="lhomon" #Lepcha
+	father=304085 #Ngodrup
+	
+	775.1.1={
+		birth=yes
+	}
+	835.1.1={
+		death=yes
+	}
+}
+304087 = {
+	name="Namlungpa"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304086 #Kuengzang
+	
+	800.1.1={
+		birth=yes
+	}
+	858.1.1={
+		death=yes
+	}
+}
+304088 = {
+	name="Tshewang"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304087 #Namlungpa
+	
+	820.1.1={
+		birth=yes
+	}
+	876.1.1={
+		death=yes
+	}
+}
+304089 = {
+	name="Passang"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304088 #Tshewang
+	
+	850.1.1={
+		birth=yes
+	}
+	905.1.1={
+		death=yes
+	}
+}
+304090 = {
+	name="Jangcchub"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304089 #Passang
+	
+	870.1.1={
+		birth=yes
+	}
+	925.1.1={
+		death=yes
+	}
+}
+304091 = {
+	name="Gyaltshen"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304090 #Passang
+	
+	895.1.1={
+		birth=yes
+	}
+	936.1.1={
+		death=yes
+	}
+}
+304092 = {
+	name="Kuengzang"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304091 #Gyaltshen
+	
+	915.1.1={
+		birth=yes
+	}
+	948.1.1={
+		death=yes
+	}
+}
+304093 = {
+	name="Khedrup"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304092 #Kuengzang
+	
+	940.1.1={
+		birth=yes
+	}
+	995.1.1={
+		death=yes
+	}
+}
+304094 = {
+	name="Zhidhar"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304093 #Khedrup
+	
+	960.1.1={
+		birth=yes
+	}
+	1009.1.1={
+		death=yes
+	}
+}
+304095 = {
+	name="Lyonpo"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304094 #Zhidhar
+	
+	980.1.1={
+		birth=yes
+	}
+	1044.1.1={
+		death=yes
+	}
+}
+304096 = {
+	name="Lhendup"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304095 #Lyonpo
+	
+	1000.1.1={
+		birth=yes
+	}
+	1058.1.1={
+		death=yes
+	}
+}
+304097 = {
+	name="Tamzhing"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304096 #Lhendup
+	
+	1020.1.1={
+		birth=yes
+	}
+	1077.1.1={
+		death=yes
+	}
+}
+304098 = {
+	name="Dronyer"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304097 #Tamzhing
+	
+	1040.1.1={
+		birth=yes
+	}
+	1096.1.1={
+		death=yes
+	}
+}
+304099 = {
+	name="Nob"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304098 #Dronyer
+	
+	1065.1.1={
+		birth=yes
+	}
+	1116.1.1={
+		death=yes
+	}
+}
+304100 = {
+	name="Kinga"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304099 #Nob
+	
+	1090.1.1={
+		birth=yes
+	}
+	1144.1.1={
+		death=yes
+	}
+}
+304101 = {
+	name="Passang"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304100 #Kinga
+	
+	1110.1.1={
+		birth=yes
+	}
+	1168.1.1={
+		death=yes
+	}
+}
+304102 = {
+	name="Lhendup"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304101 #Passang
+	
+	1135.1.1={
+		birth=yes
+	}
+	1196.1.1={
+		death=yes
+	}
+}
+304103 = {
+	name="Ngawang"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304102 #Lhendup
+	
+	1155.1.1={
+		birth=yes
+	}
+	1210.1.1={
+		death=yes
+	}
+}
+304104 = {
+	name="Gongzim"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304103 #Ngawang
+	
+	1180.1.1={
+		birth=yes
+	}
+	1241.1.1={
+		death=yes
+	}
+}
+304105 = {
+	name="Rinchen"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304104 #Gongzim
+	
+	1200.1.1={
+		birth=yes
+	}
+	1263.1.1={
+		death=yes
+	}
+}
+304106 = {
+	name="Phuntsho"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304105 #Rinchen
+	
+	1230.1.1={
+		birth=yes
+	}
+	1281.1.1={
+		death=yes
+	}
+}
+304107 = {
+	name="Dhendup"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304106 #Phuntsho
+	
+	1250.1.1={
+		birth=yes
+	}
+	1299.1.1={
+		death=yes
+	}
+}
+304108 = {
+	name="Ugyen"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304107 #Dhendup
+	
+	1275.1.1={
+		birth=yes
+	}
+	1326.1.1={
+		death=yes
+	}
+}
+304109 = {
+	name="Thekung"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304108 #Ugyen
+	
+	1298.1.1={
+		birth=yes
+	}
+	1353.1.1={
+		death=yes
+	}
+}
+304110 = {
+	name="Jakar"
+	dynasty=2003006 #Panu
+	rite = "lamaism"
+	culture="lhomon" #Lepcha
+	father=304109 #Thekung
+	
+	1320.1.1={
+		birth=yes
+	}
+	1375.1.1={
+		death=yes
+	}
+}
+
+# branch of Purgyal in Tawang - reused IDs from previsous fictional Monyul dynasty
+304112 = {
+	name="Thonglechen"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon"
+	father=247124
+	825.1.1= { birth = yes } # hypothetical
+	893.1.1= { death = yes } # hypothetical
+}
+304113 = {
+	name="Tri_denbe"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon"
+	father=304112
+	849.1.1= { birth = yes } # hypothetical
+	926.1.1= { death = yes } # hypothetical
+}
+304114 = {
+	name="Namkha_Gurta"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon"
+	father=304113
+	899.1.1= { birth = yes } # hypothetical
+	959.1.1= { death = yes } # hypothetical
+}
+304115 = {
+	name="Namsa_Phang"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon"
+	father=304114
+	932.1.1= { birth = yes } # hypothetical
+	992.1.1= { death = yes } # hypothetical
+}
+304116 = {
+	name="Metok"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon"
+	father=304115
+	965.1.1= { birth = yes } # hypothetical
+	1025.1.1= { death = yes } # hypothetical
+}
+304117 = {
+	name="Thokpa"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304116
+	998.1.1= { birth = yes } # hypothetical
+	1058.1.1= { death = yes } # hypothetical
+}
+304118 = {
+	name="Tenpa"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304117
+	1031.1.1= { birth = yes } # hypothetical
+	1091.1.1= { death = yes } # hypothetical
+}
+304119 = {
+	name="Thongpa"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304118
+	1064.1.1= { birth = yes } # hypothetical
+	1124.1.1= { death = yes } # hypothetical
+}
+304120 = {
+	name="Chakna_Dorje"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304119
+	1097.1.1= { birth = yes } # hypothetical
+	1157.1.1= { death = yes } # hypothetical
+}
+304121 = {
+	name="O_"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304120
+	1130.1.1= { birth = yes } # hypothetical
+	1190.1.1= { death = yes } # hypothetical
+}
+304122 = {
+	name="O_drub"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304121
+	1163.1.1= { birth = yes } # hypothetical
+	1223.1.1= { death = yes } # hypothetical
+}
+304123 = {
+	name="Gyentsen"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304122
+	1196.1.1= { birth = yes } # hypothetical
+	1256.1.1= { death = yes } # hypothetical
+}
+304124 = {
+	name="Norbu_Gyelpo"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304123
+	1229.1.1= { birth = yes } # hypothetical
+	1289.1.1= { death = yes } # hypothetical
+}
+304125 = {
+	name="Gyatso"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304124
+	1262.1.1= { birth = yes } # hypothetical
+	1322.1.1= { death = yes } # hypothetical
+}
+304126 = {
+	name="Gyelpo"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304125
+	1295.1.1= { birth = yes } # hypothetical
+	1355.1.1= { death = yes } # hypothetical
+}
+304127 = {
+	name="SO_nam_Peljor"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304126
+	1328.1.1= { birth = yes } # hypothetical
+	1388.1.1= { death = yes } # hypothetical
+}
+304128 = {
+	name="ChO_ku"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304127
+	1361.1.1= { birth = yes } # hypothetical
+	1421.1.1= { death = yes } # hypothetical
+}
+304129 = {
+	name="Tsewang"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	father=304128
+	1394.1.1= { birth = yes } # hypothetical
+	1454.1.1= { death = yes } # hypothetical
+}
+Kala_Wangpo = {
+	name="Kala_Wangpo"
+	dynasty_house=2003008 #Monyul
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	trait = trusting
+	father=247124
+	830.1.1= { birth = yes } # hypothetical
+	846.1.1 = {
+		add_spouse = Hachangmu
+	}
+	851.1.1 = {
+		add_spouse = Drowa_Zangmo
+	}
+	910.1.1= { death = yes } # hypothetical
+}
+Drowa_Zangmo = {
+	name="Drowa_Zangmo"
+	female = yes
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	trait = compassionate
+	trait = zealous
+	trait = generous
+	835.1.1= { birth = yes } # hypothetical
+	862.1.1= { death = { death_reason = death_disappearance } } # hypothetical
+}
+Hachangmu = {
+	name="Hachangmu"
+	female = yes
+	dynasty = dyn_monzhagang
+	rite = old_bon
+	culture="lhomon" #Monpa
+	trait = deceitful
+	trait = arrogant
+	trait = wrathful
+	830.1.1= { birth = yes } # hypothetical
+	867.1.1 = {
+		effect = {
+			imprison = {
+				target = character:Kala_Wangpo
+				type = dungeon
+			}
+			add_character_flag = do_not_generate_starting_family
+		}
+	}
+	870.1.1= { # hypothetical
+		death = {
+			death_reason = death_battle
+			killer = Kuntu_Lekpa
+		}
+	}
+}
+Kuntu_Zangmo = {
+	name="Kuntu_Zangmo"
+	female = yes
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	trait = twin
+	father = Kala_Wangpo
+	mother = Drowa_Zangmo
+	trait = brave
+	trait = zealous
+	851.1.1= { birth = yes } # hypothetical
+	867.1.1 = {
+		employer = Kuntu_Lekpa
+	}
+	900.1.1= { death = yes } # hypothetical
+}
+Kuntu_Lekpa = {
+	name="Kuntu_Lekpa"
+	rite = "lamaism"
+	culture="lhomon" #Monpa
+	trait = twin
+	father = Kala_Wangpo
+	mother = Drowa_Zangmo
+	trait = zealous
+	851.1.1= { birth = yes } # hypothetical
+	900.1.1= { death = yes } # hypothetical
+}
+
+
+#fictional Lhoyul dynasty
+
+# roa 1.21: character 304135 removed - the mod defines a character with the same ID
+# roa 1.21: character 304136 removed - the mod defines a character with the same ID
+# roa 1.21: character 304137 removed - the mod defines a character with the same ID
+# roa 1.21: character 304138 removed - the mod defines a character with the same ID
+# roa 1.21: character 304139 removed - the mod defines a character with the same ID
+# roa 1.21: character 304140 removed - the mod defines a character with the same ID
+# roa 1.21: character 304141 removed - the mod defines a character with the same ID
+# roa 1.21: character 304142 removed - the mod defines a character with the same ID
+# roa 1.21: character 304143 removed - the mod defines a character with the same ID
+# roa 1.21: character 304144 removed - the mod defines a character with the same ID
+# roa 1.21: character 304145 removed - the mod defines a character with the same ID
+# roa 1.21: character 304146 removed - the mod defines a character with the same ID
+# roa 1.21: character 304147 removed - the mod defines a character with the same ID
+# roa 1.21: character 304148 removed - the mod defines a character with the same ID
+# roa 1.21: character 304149 removed - the mod defines a character with the same ID
+# roa 1.21: character 304150 removed - the mod defines a character with the same ID
+# roa 1.21: character 304151 removed - the mod defines a character with the same ID
+# roa 1.21: character 304152 removed - the mod defines a character with the same ID
+# roa 1.21: character 304153 removed - the mod defines a character with the same ID
+# roa 1.21: character 304154 removed - the mod defines a character with the same ID
+# roa 1.21: character 304155 removed - the mod defines a character with the same ID
+# roa 1.21: character 304156 removed - the mod defines a character with the same ID
+
+#fictional Dzayul dynasty
+
+# roa 1.21: character 304157 removed - the mod defines a character with the same ID
+# roa 1.21: character 304158 removed - the mod defines a character with the same ID
+# roa 1.21: character 304159 removed - the mod defines a character with the same ID
+# roa 1.21: character 304160 removed - the mod defines a character with the same ID
+# roa 1.21: character 304161 removed - the mod defines a character with the same ID
+# roa 1.21: character 304162 removed - the mod defines a character with the same ID
+# roa 1.21: character 304163 removed - the mod defines a character with the same ID
+# roa 1.21: character 304164 removed - the mod defines a character with the same ID
+# roa 1.21: character 304165 removed - the mod defines a character with the same ID
+# roa 1.21: character 304166 removed - the mod defines a character with the same ID
+# roa 1.21: character 304167 removed - the mod defines a character with the same ID
+# roa 1.21: character 304168 removed - the mod defines a character with the same ID
+# roa 1.21: character 304169 removed - the mod defines a character with the same ID
+# roa 1.21: character 304170 removed - the mod defines a character with the same ID
+# roa 1.21: character 304171 removed - the mod defines a character with the same ID
+# roa 1.21: character 304172 removed - the mod defines a character with the same ID
+# roa 1.21: character 304173 removed - the mod defines a character with the same ID
+# roa 1.21: character 304174 removed - the mod defines a character with the same ID
+# roa 1.21: character 304175 removed - the mod defines a character with the same ID
+# roa 1.21: character 304176 removed - the mod defines a character with the same ID
+# roa 1.21: character 304177 removed - the mod defines a character with the same ID
+# roa 1.21: character 304178 removed - the mod defines a character with the same ID
+# roa 1.21: character 304179 removed - the mod defines a character with the same ID

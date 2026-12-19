@@ -127,8 +127,7 @@
 	}
 	937.1.1 = {
 		culture = levantine
-		dynasty = 1029123
-		dynasty_house = house_yazidid
+		dynasty_house = house_yazidid # roa: already belongs to dynasty 1029123
 	}
 	956.6.4 = {
 		death = yes
@@ -151,8 +150,7 @@
 	}
 	956.1.1 = {
 		culture = "levantine"
-		dynasty = 1029123
-		dynasty_house = house_yazidid
+		dynasty_house = house_yazidid # roa: already belongs to dynasty 1029123
 	}
 	981.6.1 = {
 		death = yes
@@ -175,8 +173,7 @@
 	}
 	937.1.1 = {
 		culture = "levantine"
-		dynasty = 1029123
-		dynasty_house = house_yazidid
+		dynasty_house = house_yazidid # roa: already belongs to dynasty 1029123
 	}
 	975.1.1 = {
 		death = yes

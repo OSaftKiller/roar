@@ -1,0 +1,7 @@
+﻿# roa 1.21: region used by ROAR's hunt_animal_gaur_trigger (00_hunt_triggers.txt) but defined nowhere.
+# Historical gaur range: Indian subcontinent, Burma and mainland Southeast Asia.
+hunt_animal_gaur_region = {
+	regions = {
+		world_india world_burma world_asia_southeast_mainland
+	}
+}

@@ -12,11 +12,11 @@
 			}
 			text_single = {
 				raw_text = " [GetPlayer.MakeScope.Var('selected_culture').Culture.GetName]"
-				visible = "[ScriptedGui.IsValid( GuiScope.SetRoot( GetPlayer.MakeScope ).End )]"
+				visible = "[GetScriptedGui( 'clear_selected_culture' ).IsValid( GuiScope.SetRoot( GetPlayer.MakeScope ).End )]"
 			}
 			text_single = {
 				raw_text = " [GetPlayer.MakeScope.Var('selected_faith').Rite.GetTextIcon][GetPlayer.MakeScope.Var('selected_faith').Rite.GetName]"
-				visible = "[ScriptedGui.IsValid( GuiScope.SetRoot( GetPlayer.MakeScope ).End ) ]"
+				visible = "[GetScriptedGui( 'clear_selected_faith' ).IsValid( GuiScope.SetRoot( GetPlayer.MakeScope ).End )]"
 			}
 			text_single = {
 				raw_text = " @warning_icon!None"
@@ -56,12 +56,12 @@
 						item = {
 							button_standard = {
 								size = { 64 64 }
-								datacontext = "[Culture.MakeScope]"
+								datacontext = "[Scope.Culture]"
 								datacontext = "[GetScriptedGui( 'select_culture' )]"
 								onclick = "[ScriptedGui.Execute( GuiScope.SetRoot( GetPlayer.MakeScope ).AddScope( 'culture', Scope.Culture.MakeScope ).End ) ]"
 								spacing = 2
 								using = tooltip_ne
-								tooltipwidget = { culture_minorities_tooltip = {} }
+								tooltip = "[Scope.Culture.GetNameNoTooltip]"
 								vbox = {
 									layoutpolicy_horizontal = expanding
 									layoutpolicy_vertical = expanding
@@ -110,12 +110,12 @@
 						item = {
 							button_standard = {
 								size = { 64 64 }
-								datacontext = "[Rite.MakeScope]"
+								datacontext = "[Scope.Rite]"
 								datacontext = "[GetScriptedGui( 'select_faith' )]"
 								onclick = "[ScriptedGui.Execute( GuiScope.SetRoot( GetPlayer.MakeScope ).AddScope( 'faith', Scope.Rite.MakeScope ).End ) ]"
 								spacing = 2
 								using = tooltip_ne
-								tooltipwidget = { rite_minorities_tooltip = {} }
+								tooltip = "[Scope.Rite.GetNameNoTooltip]"
 								vbox = {
 									layoutpolicy_horizontal = expanding
 									layoutpolicy_vertical = expanding

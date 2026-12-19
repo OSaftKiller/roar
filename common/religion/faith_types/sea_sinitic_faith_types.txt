@@ -1,4 +1,4 @@
-shendao = {
+﻿shendao = {
 	# Wuism / Chinese popular religion
 	main_rite = shendao
 	faith_details = {

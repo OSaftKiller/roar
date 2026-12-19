@@ -42,7 +42,7 @@ borobudur_temple_01 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 		prosperity_growth_factor = 0.05
 		prosperity_growth = 0.1
 	}
@@ -51,7 +51,6 @@ borobudur_temple_01 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -90,7 +89,7 @@ borobudur_temple_01 = {
 
 # 	character_modifier = {
 # 		monthly_dynasty_prestige_mult = 0.05
-# 		monthly_county_control_growth_factor = 0.1
+# 		monthly_control_change_mult = 0.1
 # 		monthly_piety = 0.5
 # 		knight_effectiveness_mult = 0.1
 # 	}

@@ -1393,6 +1393,10 @@ c_keriya = {
 	1140.1.1 = {
 		holder = karluk0022
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1160.1.1 = {
+		holder = karluk0023
+	}
 	1180.1.1 = {
 		holder = karluk0024
 	}
@@ -1649,6 +1653,9 @@ c_terek_pass = {
 	}
 	892.1.1 = {
 		holder = 163157
+	}
+	914.1.1 = {
+		holder = 1231633
 	}
 	924.1.1 = {
 		liege = d_ferghana

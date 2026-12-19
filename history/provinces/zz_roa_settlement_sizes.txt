@@ -1,0 +1,1954 @@
+﻿# roa: Settlement sizes only. Leave default size 1 where Vanilla has no override.
+
+# roa: Vanilla 1.21 values matched by barony or equivalent county capital.
+
+108 = { # b_riga
+	1178.1.1 = { province_size = 1 }
+}
+
+534 = { # b_peremyshl
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+536 = { # b_halych
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+545 = { # b_suceava
+	1178.1.1 = { province_size = 2 }
+}
+
+547 = { # b_kiev
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+554 = { # b_chernigov
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+560 = { # b_chersonesus
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+568 = { # b_smolensk
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+572 = { # b_yaroslavl
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+574 = { # b_rostov
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 1 }
+}
+
+580 = { # b_ryazan
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+582 = { # b_vladimir
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+598 = { # b_tmutarakan
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 2 }
+}
+
+601 = { # b_kutaisi
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+607 = { # b_sarkel
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+610 = { # b_bolghar
+	1066.1.1 = { province_size = 3 }
+}
+
+620 = { # b_itil
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+672 = { # b_dvin
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+674 = { # b_derbent
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+678 = { # b_trebizond
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+681 = { # b_ani
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+704 = { # b_theodosiopolis
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+707 = { # b_melitene
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+739 = { # b_sinope
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+759 = { # b_ikonion
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 6 }
+}
+
+760 = { # b_tyana
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+761 = { # b_tarsus
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+833 = { # b_ekdala
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+837 = { # b_gaur
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+867 = { # b_odantapuri
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+873 = { # b_bodh_gaya
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+928 = { # b_konarak
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+1112 = { # b_madurai
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1114 = { # b_mahoyadapuram
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+1115 = { # b_tanjavur
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1117 = { # b_calicut
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+1119 = { # b_kanchipuram
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+1123 = { # b_vengipura
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+1127 = { # b_akruresvara
+	867.1.1 = { province_size = 3 }
+}
+
+1129 = { # b_katak
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1135 = { # b_valabhi
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+1136 = { # b_dvaraka
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1137 = { # b_mansura
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1142 = { # b_pratishthana
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1143 = { # b_kalyani
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1145 = { # b_devagiri
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1149 = { # b_dhara
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1151 = { # b_laksmanavati
+	1178.1.1 = { province_size = 4 }
+}
+
+1154 = { # b_pataliputra
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+1161 = { # b_srinagara
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1163 = { # b_varanasi
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+1172 = { # b_gwalior
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1179 = { # b_sakala
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1186 = { # b_chah
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1197 = { # b_dwarasamudra
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1198 = { # b_vatapi
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 1 }
+}
+
+1210 = { # b_manyakheta
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+1225 = { # b_puri
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1239 = { # b_vijayapura
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1243 = { # b_karnasubarna
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1250 = { # b_ayodhya
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1266 = { # b_somnath
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1271 = { # b_tripuri
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1288 = { # b_ujjayini
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1292 = { # b_anahilapataka
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 7 }
+	1178.1.1 = { province_size = 7 }
+}
+
+1297 = { # b_debul
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1319 = { # b_bikrampur
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1328 = { # b_prayaga
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1338 = { # b_multan
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1342 = { # b_purushapura
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1349 = { # b_vikramapura
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+1356 = { # b_kanyakubja
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1359 = { # b_mathura
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1362 = { # b_lahur
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 7 }
+}
+
+1365 = { # b_indraprastha
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1378 = { # b_urgench
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+1419 = { # b_mithila
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1431 = { # b_otrar
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1438 = { # b_yarkand
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1439 = { # b_kashgar
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+1440 = { # b_khotan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+1444 = { # b_kucha
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+2537 = { # b_lucca
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+3273 = { # b_polonnaruwa
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+3275 = { # b_jaffna
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+3284 = { # b_anuradhapura
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+3380 = { # b_bharuch
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4012 = { # b_tus
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4017 = { # b_nishapur
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 7 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4026 = { # b_damghan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4029 = { # b_gurgan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4045 = { # b_simnan
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4053 = { # b_yazd
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4078 = { # b_kirman
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4088 = { # b_sirjan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4089 = { # b_jiruft
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4106 = { # b_isfahan
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 7 }
+}
+
+4109 = { # b_qom
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4116 = { # b_nihawand
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4118 = { # b_istakhr
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+4177 = { # b_shiraz-farsi
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4180 = { # b_sabur
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+4185 = { # b_hormuz
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4194 = { # b_siraf
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4199 = { # b_firuzabad
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+4204 = { # b_asfuzar
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4215 = { # b_herat
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4225 = { # b_firuzkuh
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4238 = { # b_merv
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 7 }
+}
+
+4256 = { # b_tustar
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4289 = { # b_zaranj
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4305 = { # b_arrajan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4312 = { # b_amul
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4319 = { # b_rayy
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 7 }
+}
+
+4323 = { # b_qazvin
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4333 = { # b_hamadan
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4335 = { # b_balkh
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 6 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4343 = { # b_bamian
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4368 = { # b_termez
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4394 = { # b_bukhara
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 7 }
+}
+
+4404 = { # b_samarkand
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 6 }
+	1178.1.1 = { province_size = 7 }
+}
+
+4418 = { # b_khojand
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4438 = { # b_akhsikath
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4448 = { # b_kath
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4498 = { # b_qandahar
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4500 = { # b_ghazna
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 6 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4504 = { # b_kabul
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4537 = { # b_tabriz
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4543 = { # b_ardabil
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4545 = { # b_maragha
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4771 = { # b_urmiya
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4772 = { # b_salmas
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4777 = { # b_irbil
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+4781 = { # b_kermanshah
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4800 = { # b_hulwan
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4803 = { # b_kirkuk
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4805 = { # b_samarra
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+4821 = { # b_wasit
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4828 = { # b_baghdad
+	867.1.1 = { province_size = 9 }
+	1066.1.1 = { province_size = 6 }
+	1178.1.1 = { province_size = 8 }
+}
+
+4829 = { # b_al-anbar
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4830 = { # b_karbala
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4835 = { # b_takrit
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4840 = { # b_mosul
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+4845 = { # b_nasibin
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4848 = { # b_sinjar
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+4859 = { # b_mayyafariqin
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4867 = { # b_amid
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4869 = { # b_edessa
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4870 = { # b_harran
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+4876 = { # b_raqqa
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+5129 = { # b_polotsk
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+5137 = { # b_novgorod
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+5146 = { # b_pskov
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+5173 = { # b_tver
+	1066.1.1 = { province_size = 1 }
+}
+
+5239 = { # b_suzdal
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+5269 = { # b_kherson
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 3 }
+}
+
+5304 = { # b_balanjar
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 1 }
+}
+
+5311 = { # b_astrakhan
+	1066.1.1 = { province_size = 1 }
+}
+
+5590 = { # b_amaseia
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+5602 = { # b_sebasteia
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+5625 = { # b_anazaribus
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+5703 = { # b_satala
+	1178.1.1 = { province_size = 3 }
+}
+
+5759 = { # b_tbilisi
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+5771 = { # b_baku
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+5777 = { # b_ganja
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+5984 = { # b_amman
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+5992 = { # b_al-kufa
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+6011 = { # b_ahvaz
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+6022 = { # b_basra
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+6134 = { # b_sohar
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+6140 = { # b_nizwa
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+6144 = { # b_muscat
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+6212 = { # b_al-madina
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+6223 = { # b_makka
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+6243 = { # b_najran
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+6276 = { # b_sanaa
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+6280 = { # b_zabid
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+6284 = { # b_taizz
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 1 }
+}
+
+6290 = { # b_aden
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+7154 = { # b_balasaghun
+	840.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+7807 = { # b_uraiyur
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+7834 = { # b_srirangam
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+7837 = { # b_gangaikondacolapuram
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+7838 = { # b_nagapattinam
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+9116 = { # b_kathmandu
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9117 = { # b_bhaktapur
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9237 = { # b_lhasa
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9476 = { # b_shazhou from b_dunhuang_2
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9493 = { # b_jiuquan
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9501 = { # b_jiankang
+	867.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9513 = { # b_zhangye
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+9521 = { # b_guzang
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9550 = { # b_pagan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 7 }
+	1178.1.1 = { province_size = 7 }
+}
+
+9556 = { # b_ava
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+9576 = { # b_vaisali
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9588 = { # b_sriksetra
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 1 }
+}
+
+9596 = { # b_pegu
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9627 = { # b_thaton
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9724 = { # b_panshi
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9730 = { # b_luchuan
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9763 = { # b_fengjie
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9767 = { # b_nanzheng
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+9899 = { # b_Goryeo_Bukgye_Seogyeong
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9906 = { # b_Goryeo_Gaeseong_Gaeseong
+	867.1.1 = { province_size = 5 }
+}
+
+9933 = { # b_Goryeo_Yanggwan_Chungju
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+9937 = { # b_Goryeo_Yanggwan_Gongju
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9949 = { # b_Goryeo_Jeolla_Naju
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9953 = { # b_Goryeo_Jeolla_Jeonju
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+9973 = { # b_Goryeo_Gyeongsang_Gyeongju
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+9984 = { # b_Goryeo_Gyeongsang_Sangju
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+10022 = { # b_jiangling
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 6 }
+}
+
+10028 = { # b_wuling
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+10030 = { # b_mianyang
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+10056 = { # b_lingui
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+10120 = { # b_tongchuan
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+10216 = { # b_chengdu
+	867.1.1 = { province_size = 7 }
+	1066.1.1 = { province_size = 8 }
+	1178.1.1 = { province_size = 8 }
+}
+
+10219 = { # b_jiulong
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+10244 = { # b_maping
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+10269 = { # b_shunzheng
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 6 }
+}
+
+10319 = { # b_tongyi
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+10430 = { # b_changan
+	867.1.1 = { province_size = 9 }
+	1066.1.1 = { province_size = 7 }
+	1178.1.1 = { province_size = 5 }
+}
+
+11342 = { # b_JAV_Mataram
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+11354 = { # b_JAV_Kahuripan
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+11355 = { # b_JAV_Daha
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+11417 = { # b_MAL_Kedah
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+11753 = { # b_Liao_Jianzhou
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+12357 = { # b_chengji
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+13073 = { # b_qushui
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+13107 = { # b_miangu
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+13145 = { # b_shanxi
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+15004 = { # b_SUM_Barus
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+15063 = { # b_THAI_Chaiya
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+15228 = { # b_yichun
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+15417 = { # b_sukhothai
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+15451 = { # b_dagon
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+15829 = { # b_angkor_borey
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+15856 = { # b_vyadhapura
+	867.1.1 = { province_size = 2 }
+}
+
+15900 = { # b_xuanhua
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+15931 = { # b_taraz
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16101 = { # b_SUM_Palembang
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+16136 = { # b_bal_sri_banay from b_panduranga
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16216 = { # b_SUM_Lamuri
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16466 = { # b_SUM_Jambi
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16694 = { # b_battambang
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+16739 = { # b_thala_borivat from b_koh_ker
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+16789 = { # b_hariharalaya from b_angkor
+	867.1.1 = { province_size = 6 }
+	1066.1.1 = { province_size = 7 }
+	1178.1.1 = { province_size = 6 }
+}
+
+16837 = { # b_yonzome from b_dali_1
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 6 }
+	1178.1.1 = { province_size = 5 }
+}
+
+16881 = { # b_nakhon_pathom
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 2 }
+}
+
+16945 = { # b_vijaya
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+17171 = { # b_lop_buri
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17353 = { # b_indrapura from b_dong_duong
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 1 }
+}
+
+17398 = { # b_simhapura
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+17489 = { # b_JAV_Pakuan_Pajajaran
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17717 = { # b_haripunjaya
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17725 = { # b_THAI_Ligor
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17883 = { # b_luang_prabang
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+18086 = { # b_dai_la from b_thang_long
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 7 }
+}
+
+18248 = { # b_qinjiang
+	867.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+18368 = { # b_gianyar from b_IDO_Bedulu
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 3 }
+}
+
+# roa: ROA estimates by holding type, capital rank and prosperity. Reference barony shown per entry.
+
+673 = { # b_shaki from b_kara_khoja
+	867.1.1 = { province_size = 5 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+2589 = { # b_tivoli from b_dagon
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+5725 = { # b_shirak from b_jiande
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9555 = { # b_pakokku from b_ardabil
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+9599 = { # b_dala from b_dagon
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+9628 = { # b_muttama from b_dagon
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+10338 = { # b_lishui_2 from b_gangaikondacolapuram
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+11057 = { # b_tanghay from b_vladimir
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+11086 = { # b_maimbung from b_yaroslavl
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+11277 = { # b_SUM_Batam from b_limerick
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+11358 = { # b_JAV_Lumajang from b_capua
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 2 }
+}
+
+15085 = { # b_anaklia from b_bath
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 1 }
+}
+
+15117 = { # b_xunzaq from b_suceava
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 2 }
+}
+
+15163 = { # b_bayombong from b_vladimir
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+15339 = { # b_hpa_an from b_najran
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+15683 = { # b_phichai from b_ava
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+15753 = { # b_zuozhou from b_walata
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+15775 = { # b_amfoan from b_yaroslavl
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+15910 = { # b_wuli_jiangzhou from b_walata
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+15981 = { # b_wadan_khitan from b_dia
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16019 = { # b_dviradapura from b_hai_dong
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16226 = { # b_PHI_Ma-i from b_benin-city
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16237 = { # b_SUM_Makarti_Jaya from b_tinnis
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16345 = { # b_SUM_Banyuasin from b_wucheng_2
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+16388 = { # b_yongchang from b_yichun
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16399 = { # b_ma_shy from b_dhara
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16446 = { # b_sanggyeong from b_zadar
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16551 = { # b_shengzhou from b_magdeburg
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16562 = { # b_heptala from b_igbo-ukwu
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 1 }
+}
+
+16568 = { # b_isanapura from b_ferrara
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16688 = { # b_phnom_bakheng from b_nablus
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16724 = { # b_makju from b_walata
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+16738 = { # b_phnom_krom from b_kofuku_ji
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16820 = { # b_samut_prakan from b_vijaya
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+16825 = { # b_nokor_pheas from b_tinnis
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16856 = { # b_mahendraparvata from b_tinnis
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+16961 = { # b_yeongju from b_shanxi
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+17007 = { # b_ayutthaya from b_vijaya
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+17154 = { # b_singhapura from b_joto
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+17297 = { # b_si_thep from b_joto
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+17340 = { # b_phayuha_khiri from b_chiang_saen
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+17484 = { # b_loharkot from b_karnasubarna
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17517 = { # b_MAL_Satingpra from b_ile-ife
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+17529 = { # b_awantipora from b_karnasubarna
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17625 = { # b_hpapun from b_najran
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+17632 = { # b_vanystan from b_irbil
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+17646 = { # b_laoag from b_vladimir
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17751 = { # b_jili from b_yichun
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17776 = { # b_sharda from b_karnasubarna
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17796 = { # b_derjan from b_padua
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17838 = { # b_kachaghakaberd from b_liege
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 4 }
+}
+
+17857 = { # b_armavir from b_jiande
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+17890 = { # b_lam_kinh from b_najran
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+17905 = { # b_ngoenyang from b_tunsberg
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+17922 = { # b_chiang_khong from b_tunsberg
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+17974 = { # b_layzan from b_qazvin
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+18005 = { # b_nam_bak from b_dia
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18009 = { # b_bo_hai_khau from b_Goryeo_Yanggwan_Chungju
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+18018 = { # b_klarjeti from b_qazvin
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 4 }
+}
+
+18042 = { # b_limnia from b_faras
+	867.1.1 = { province_size = 2 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 2 }
+}
+
+18046 = { # b_sale from b_nablus
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18071 = { # b_tsopi from b_bremen
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18092 = { # b_myinkaba from b_nablus
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18105 = { # b_mindat from b_dia
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18136 = { # b_hiep_hoa from b_wucheng_2
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+18179 = { # b_pauk from b_carmona
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+18182 = { # b_huu_lung from b_wucheng_2
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 4 }
+	1178.1.1 = { province_size = 5 }
+}
+
+18202 = { # b_vinh_binh from b_dia
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}
+
+18238 = { # b_salingyi from b_carmona
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 1 }
+	1178.1.1 = { province_size = 1 }
+}
+
+18283 = { # b_xiping_2 from b_nanzheng
+	867.1.1 = { province_size = 4 }
+	1066.1.1 = { province_size = 5 }
+	1178.1.1 = { province_size = 5 }
+}
+
+18366 = { # b_ruteng from b_vladimir
+	867.1.1 = { province_size = 1 }
+	1066.1.1 = { province_size = 2 }
+	1178.1.1 = { province_size = 4 }
+}
+
+18433 = { # b_tanjungpura from b_zadar
+	867.1.1 = { province_size = 3 }
+	1066.1.1 = { province_size = 3 }
+	1178.1.1 = { province_size = 3 }
+}

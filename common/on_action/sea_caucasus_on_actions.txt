@@ -49,7 +49,7 @@ thamade_action = {
 			is_ai = yes
 			is_courtier = yes
 		}
-		culture = {
+		culture ?= { # roa 1.21
 			OR = {
 				has_cultural_pillar = heritage_aghvank
 				has_cultural_pillar = heritage_ciscaucasian
@@ -121,14 +121,15 @@ armenian_merchants_action = {
 
 saladin_languages_action = {
 	trigger = {
+		exists = character:226000
 		character:226000 = {
 			is_alive = yes
 		}
 	}
 	effect = {
-		character:226000 = {
-			learn_language = language_turkic
-			learn_language = language_iranian
+		character:226000 ?= {
+			if = { limit = { NOT = { knows_language = language_turkic } } learn_language = language_turkic } # roa 1.21
+			if = { limit = { NOT = { knows_language = language_iranian } } learn_language = language_iranian } # roa 1.21
 		}
 	}
 }
@@ -138,14 +139,14 @@ ildeguzids_action_1178 = {
 		game_start_date >= 1178.1.1
 	}
 	effect = {
-		character:144051 = {
+		character:144051 ?= {
 			set_culture = culture:kipchak
 			give_nickname = nick_shams_al_din
 		}
-		character:144052 = {
+		character:144052 ?= {
 			set_culture = culture:turkish
 		}
-		character:225015 = {
+		character:225015 ?= {
 			set_culture = culture:turkish
 		}
 		character:ildeguzid_1 = {
@@ -158,7 +159,7 @@ ildeguzids_action_1178 = {
 		character:ildeguzid_3 = {
 			set_culture = culture:turkish
 		}
-		character:93295 = {
+		character:93295 ?= {
 			set_culture = culture:turkish
 			add_trait = disinherited
 			add_trait = disputed_heritage
@@ -166,19 +167,19 @@ ildeguzids_action_1178 = {
 			set_mother = character:inanj_khatun
 			set_real_father = character:qutlugh_real_father
 		}
-		character:93296 = {
+		character:93296 ?= {
 			set_culture = culture:turkish
 			set_father = character:144052
 			change_first_name = Abu_Bakr
 			give_nickname = ROA_nick_nusrat_al_din
 		}
-		character:93297 = {
+		character:93297 ?= {
 			set_culture = culture:turkish
 		}
-		character:93298 = {
+		character:93298 ?= {
 			set_culture = culture:turkish
 		}
-		character:93296 = {
+		character:93296 ?= {
 			set_culture = culture:turkish
 		}
 	}
@@ -332,64 +333,64 @@ ildeguzid_nickname_action = {
 
 cappadocian_action = {
 	effect = {
-		character:70502 = {
+		character:70502 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:70501 = {
+		character:70501 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:70500 = {
+		character:70500 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:70499 = {
+		character:70499 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:1712 = {
+		character:1712 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:20534 = {
+		character:20534 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:20536 = {
+		character:20536 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:41318 = {
+		character:41318 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:41319 = {
+		character:41319 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:41320 = {
+		character:41320 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:42000 = {
+		character:42000 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:42001 = {
+		character:42001 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:159278 = {
+		character:159278 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:145147 = {
+		character:145147 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:1734 = {
+		character:1734 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:1735 = {
+		character:1735 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:20525 = {
+		character:20525 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:215523 = {
+		character:215523 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:34428 = {
+		character:34428 ?= {
 			set_culture = culture:cappadocian
 		}
-		character:34429 = {
+		character:34429 ?= {
 			set_culture = culture:cappadocian
 		}
 	}
@@ -681,71 +682,19 @@ abbasid_regnal_beginning_1178 = {
 		game_start_date >= 1178.1.1
 	}
 	effect = {
-		character:3084 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:144064 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:227000 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34022 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34023 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34024 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34025 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:3080 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34014 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34015 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34017 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:34018 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
-		character:3086 = {
-			add_character_flag = {
-				flag = has_regnal_name_abbasid
-			}
-		}
+		character:3084 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:144064 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:227000 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34022 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34023 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34024 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34025 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:3080 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34014 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34015 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34017 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:34018 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
+		character:3086 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abbasid } } # roa 1.21: flags on dead characters error
 	}
 }
 
@@ -870,71 +819,19 @@ abbasid_regnal_check = {
 
 abkhazia_regnal_beginning = {
 	effect = {
-		character:70468 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70465 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:1234366 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:1234366M ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70466 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70467 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70471 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70476 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70474 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70475 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70470 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:1234364 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
-		character:70469 ?= {
-			add_character_flag = {
-				flag = has_regnal_name_abkhazia
-			}
-		}
+		character:70468 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70465 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:1234366 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:1234366M ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70466 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70467 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70471 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70476 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70474 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70475 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70470 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:1234364 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
+		character:70469 ?= { if = { limit = { is_alive = yes } add_character_flag = has_regnal_name_abkhazia } } # roa 1.21: flags on dead characters error
 	}
 }
 
@@ -1108,7 +1005,7 @@ intro_event_action = {
 						culture = culture:ubykh
 					}
 				}
-				trigger_event = ROAintro.001
+				# trigger_event = ROAintro.001 # roa 1.21: intro events no longer exist in ROAR
 			}
 			every_ruler = {
 				limit = {
@@ -1119,7 +1016,7 @@ intro_event_action = {
 						culture = culture:paranakh
 					}
 				}
-				trigger_event = ROAintro.002
+				# trigger_event = ROAintro.002 # roa 1.21: intro events no longer exist in ROAR
 			}
 			every_ruler = {
 				limit = {
@@ -1129,7 +1026,7 @@ intro_event_action = {
 						culture = culture:alan
 					}
 				}
-				trigger_event = ROAintro.003
+				# trigger_event = ROAintro.003 # roa 1.21: intro events no longer exist in ROAR
 			}
 			every_ruler = {
 				limit = {
@@ -1140,7 +1037,7 @@ intro_event_action = {
 						culture = culture:abasgi
 					}
 				}
-				trigger_event = ROAintro.004
+				# trigger_event = ROAintro.004 # roa 1.21: intro events no longer exist in ROAR
 			}
 		}
 	}
@@ -1153,7 +1050,7 @@ caucasus_misc_stuff_action = {
 				game_start_date = 1066.9.15
 			}
 			title:d_mesopotamia.holder = {
-				add_trait = trait_pro_roman
+				# add_trait = trait_pro_roman # roa 1.21: trait does not exist
 			}
 		}
 		if = {
@@ -1161,7 +1058,7 @@ caucasus_misc_stuff_action = {
 				game_start_date = 1178.10.1
 			}
 			title:c_baghk.holder = {
-				add_trait = trait_pro_persian
+				# add_trait = trait_pro_persian # roa 1.21: trait does not exist
 			}
 		}
 	}

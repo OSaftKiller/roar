@@ -30,6 +30,8 @@ c_jawi_jawi = {
 		government = wanua_government
 	}
 	# more history later
+	1066.1.1 = { holder = bisayan_sulu_10_fic } # roa: Vanilla 1.21.2 c_PHI_sulu includes b_PHI_Tawi_Tawi.
+	1178.1.1 = { holder = bisayan_sulu_20_fic } # roa: Vanilla 1.21.2 c_PHI_sulu includes b_PHI_Tawi_Tawi.
 }
 
 

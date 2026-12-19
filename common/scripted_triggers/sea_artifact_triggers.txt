@@ -6,7 +6,7 @@
 # UnitGFX-based triggers
 artifact_use_austronesian_unit_visuals_trigger = {
 	exists = culture
-	culture = { has_unit_gfx = austronesian_unit_gfx }
+	culture = { has_unit_gfx = southeast_asian_unit_gfx } # roa: Regional unit set used by ROA island cultures.
 }
 
 # tamahagane_steel
@@ -14,7 +14,7 @@ artifact_feature_metal_tamahagane_steel_trigger = {
 	exists = scope:wealth
 	exists = scope:owner
 	artifact_value_trigger = { VALUE = scope:wealth MIN = 80 MAX = 999 }
-	artifact_region_trigger = { CHARACTER = scope:owner REGION = material_metal_tamahagane }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_asia_japan }
 }
 
 # guangang_steel
@@ -22,5 +22,5 @@ artifact_feature_metal_guangang_steel_trigger = {
 	exists = scope:wealth
 	exists = scope:owner
 	artifact_value_trigger = { VALUE = scope:wealth MIN = 80 MAX = 999 }
-	artifact_region_trigger = { CHARACTER = scope:owner REGION = material_metal_guangang }
+	artifact_region_trigger = { CHARACTER = scope:owner REGION = world_asia_china }
 }

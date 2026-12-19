@@ -1,4 +1,4 @@
-# k_white_rus
+﻿# k_white_rus
 ## d_grodno ###################################
 ### c_grodno
 161 = {		#GRODNO
@@ -188,10 +188,10 @@
 		rite = byzantine_rite
 	}
 	1066.1.1 = {
-		buildings = {
-			ramparts_01
-			hunting_grounds_01
-			#military_camps_01
+		# roa: Legacy ramparts_01, hunting_grounds_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }

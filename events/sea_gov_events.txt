@@ -1,4 +1,6 @@
-﻿# Anarchist converts to tribalism
+﻿namespace = sea_gov_event # roa 1.21: namespace was missing
+
+# Anarchist converts to tribalism
 sea_gov_event.1000 = {
 	type = character_event
 	title = sea_gov_event.1000.t

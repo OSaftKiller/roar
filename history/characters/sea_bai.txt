@@ -141,7 +141,12 @@ bai010 = {
         birth = yes
     }
     1066.1.1 = {
-        set_primary_title_to = title:c_tonghai
+		effect = { # roa: the title can belong to another ruler at this start.
+			if = {
+				limit = { has_title = title:c_tonghai }
+				set_primary_title_to = title:c_tonghai
+			}
+		}
     }
     1100.1.1 = {
         death = yes

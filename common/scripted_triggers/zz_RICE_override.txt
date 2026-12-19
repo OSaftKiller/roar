@@ -29,7 +29,8 @@ RICE_sicily_culture_is_arabic_trigger = {
 RICE_sicily_faith_is_arabic_trigger = {
 	OR = {
 		religion = religion:islam_religion
-		religion = religion:amazigh_religion
+		# roa: RICE 1.3.0 still embeds Amazigh faiths in 00_amazigh.txt. See RICE_COMPATIBILITY.md.
+		# religion = religion:amazigh_religion
 		religion = religion:semitic_religion
 	}
 }

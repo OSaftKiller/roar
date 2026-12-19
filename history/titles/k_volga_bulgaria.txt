@@ -1,4 +1,4 @@
-k_volga_bulgaria = {
+﻿k_volga_bulgaria = {
 	867.1.1 = { change_prosperity_level = 0 }
 	1066.1.1 = { change_prosperity_level = 0 }
 	1178.1.1 = { change_prosperity_level = 0 }
@@ -969,7 +969,7 @@ c_kazan = {
 		holder = 125606
 	}
 	1164.1.2 = {
-		holder = fictional_bolghars_10	#fictional herder
+		holder = 125607 # roa: Vanilla 1.21.2 c_kazan succession.
 	}
 	1185.1.2 = {
 		holder = 125608

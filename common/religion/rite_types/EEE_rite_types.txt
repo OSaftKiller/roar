@@ -1,4 +1,4 @@
-baltic_pagan = {
+﻿baltic_pagan = {
 	faith = baltic_pagan
 
 	color = { 0.6 0.4 0.3 }

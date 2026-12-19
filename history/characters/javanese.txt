@@ -1,0 +1,383 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF SAILENDRA/SHAILENDRA DYNASTY
+# concerning Sailendra & Sanjaya dynasties, there may be inconsistencies below
+# please note that family ties and dynastic trees of Sailendras/Sanjayas aren't always clear
+# {
+
+# roa 1.21: character javanese_sailendra_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_02a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_03a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_03b removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_04a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_05a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_20 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_21 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_22 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_23 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_24 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_25 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sailendra_26 removed - the mod defines a character with the same ID
+
+# }
+# END OF SAILENDRA/SHAILENDRA DYNASTY
+################################################
+
+################################################
+# START OF SANJAYA DYNASTY
+# offshoot of Sailendra Dyn, possibly the same dyn according to some theories
+# {
+
+# roa 1.21: character javanese_sanjaya_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_01a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_04a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_07a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_13a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_15a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_19 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_sanjaya_20 removed - the mod defines a character with the same ID
+
+# }
+# END OF SANJAYA DYNASTY
+################################################
+
+################################################
+# START OF ISHANA DYNASTY
+# {
+
+# roa 1.21: character javanese_ishana_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_02a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_04a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_09a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13b removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13c removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13d removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_13e removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_19 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_21_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_ishana_22_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF ISHANA DYNASTY
+################################################
+
+################################################
+# START OF WARMADEWA DYNASTY
+# aka Varmadeva ; kings of Bali
+# They may not have been all related to each other
+# {
+
+# roa 1.21: character javanese_warmadewa_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_07 removed - the mod defines a character with the same ID
+
+#Airlangga, set in Ishana dynasty, bro of Marakata Pangkaja & Anak Wungsu
+
+# roa 1.21: character javanese_warmadewa_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_09a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_12 removed - the mod defines a character with the same ID
+
+######## Jaya "dynasty", may be offshoot or different name of Warmadewa dyn, or might just be completely the same
+# roa 1.21: character javanese_warmadewa_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_warmadewa_16 removed - the mod defines a character with the same ID
+
+# }
+# END OF WARMADEWA DYNASTY
+################################################
+
+################################################
+# START OF SILIWANGI DYNASTY
+# One of the characters of this line is attributed to Siliwangi dynasty, a reference to a semi-legendary ruler of Sunda
+# Probably not very historical
+# {
+
+# roa 1.21: character javanese_siliwangi_0 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_00 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_000 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_04w removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_04a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_04b removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_07a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_08a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_07b removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_08b removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_07c removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_siliwangi_08c removed - the mod defines a character with the same ID
+
+# }
+# END OF SILIWANGI DYNASTY
+################################################
+
+################################################
+# START OF MANISRI DYNASTY
+# Unsure of the dynasties for Galuh rulers post-Sanjaya
+# One of the possible rulers for Galuh 784-800 would be Manisri, associated with a Sundanese folk tale, so it's sketchy
+# We're using Manisri's name for the dynasty of Galuh rulers 800-1152, since data about them is scarce
+# These rulers may be somewhat historical, hard to judge because data isn't clear
+# =>They should be though of "mostly-historical" I suppose
+# {
+
+# roa 1.21: character javanese_manisri_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_16a removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_manisri_19 removed - the mod defines a character with the same ID
+
+# }
+# END OF MANISRI DYNASTY
+################################################
+
+################################################
+# START OF OTHER SUNDA DYNASTY
+# Regal History of Sunda is a bit tricky to sift through, and lots of characters have very sketchy data
+# ...including their dynasties which aren't very clear
+# In this section, we add fictional dynasty Gilingwesi for mostly-historical rulers of Sunda
+# {
+
+# roa 1.21: character javanese_gilingwesi_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_gilingwesi_02 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character javanese_gilingwesi_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_gilingwesi_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_gilingwesi_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_gilingwesi_06 removed - the mod defines a character with the same ID
+
+# }
+# END OF OTHER SUNDA DYNASTIES
+################################################
+
+################################################
+# START OF YAVAKADVIPA PLACEHOLDER RULERS
+# {
+
+#Bali
+# roa 1.21: character javanese_bali_01_fic removed - the mod defines a character with the same ID
+
+#Lumajang
+# roa 1.21: character javanese_lumajang_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_lumajang_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_lumajang_03_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_lumajang_04_fic removed - the mod defines a character with the same ID
+
+#Madura
+# roa 1.21: character javanese_madura_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_madura_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_madura_20_fic removed - the mod defines a character with the same ID
+
+#Lombok & Sumbawa (Bima/Mbojo kingdom)
+# roa 1.21: character javanese_mbojo_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_mbojo_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character javanese_mbojo_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF YAVAKADVIPA PLACEHOLDER RULERS
+################################################
+
+# roa 1.21: character mpu_bharada_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character lembong_1 removed - the mod defines a character with the same ID

@@ -1113,7 +1113,13 @@ khmer_varman_9 = {
 		}
 	}
 	867.1.1 = {
-		effect = { set_designated_heir = character:khmer_varman_8 }
+		effect = {
+			# roa: 1.21 allows only direct children as designated heirs.
+			if = {
+				limit = { exists = character:khmer_varman_8 is_parent_of = character:khmer_varman_8 }
+				set_designated_heir = character:khmer_varman_8
+			}
+		}
 	}
 	877.1.1 = {
 		# said to have died when hunting wild elephant

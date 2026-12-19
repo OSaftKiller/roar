@@ -17,7 +17,7 @@
 	discover_innovation = innovation_barracks
 	discover_innovation = innovation_bannus
 	#
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_crop_rotation
 	#
 }
@@ -37,7 +37,7 @@
 	discover_innovation = innovation_house_soldiers
 	#
 	discover_innovation = innovation_armilary_sphere
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_manorialism
 	discover_innovation = innovation_baliffs
 	#

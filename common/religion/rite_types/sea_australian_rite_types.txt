@@ -1,4 +1,4 @@
-tagai = {
+﻿tagai = {
 	faith = tagai
 	icon = tagai
 	color = { 52 235 76 }

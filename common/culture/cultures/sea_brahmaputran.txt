@@ -6,6 +6,7 @@ garo = {
 	heritage = heritage_burman
 	language = language_garo
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain # roa: settled culture head rule
 
 	traditions = {
 		tradition_jungle_dwellers

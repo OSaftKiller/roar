@@ -1,4 +1,4 @@
-tengri_pagan = {
+﻿tengri_pagan = {
 	faith = tengri_pagan
     icon = tengri
 	color = { 0.0 0.2 0.8 }

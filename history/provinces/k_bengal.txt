@@ -6,7 +6,12 @@
 	rite = vajrayana
 
 	holding = castle_holding
-	buildings = { castle_04 }
+	districts = { # roa: castle level
+		district = {
+			type = castle_holding_district
+			level = 4
+		}
+	}
 
 	# History
 }
@@ -373,7 +378,12 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = generic_university
-		special_building = generic_university
+		special_district_slot = generic_university_district
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 }

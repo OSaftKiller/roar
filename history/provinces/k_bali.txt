@@ -8,8 +8,13 @@
 
 	holding = temple_citadel_holding
 
-	special_building_slot = besakih_temple_01	# technically in Karangasem but moved here due to province borders
-	special_building = besakih_temple_01	# built in antiquity
+	special_district_slot = besakih_temple_01_district	# technically in Karangasem but moved here due to province borders
+	districts = { # roa: besakih_temple_01
+		district = {
+			type = besakih_temple_01_district
+			level = 1
+		}
+	}	# built in antiquity
 
 	# History
 	1040.1.1 = {

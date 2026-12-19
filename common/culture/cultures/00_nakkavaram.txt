@@ -1,4 +1,5 @@
-﻿nakkavaram = {
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+nakkavaram = {
 	# Nicobarese AKA Shamhap
 	#color = nakkavaram
 	color = nicobar
@@ -22,7 +23,7 @@
 	coa_gfx = { austronesian_group_coa_gfx burman_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { andaman_clothing_gfx papuan_clothing_gfx southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_30
 	house_coa_mask_offset = { 0.0 0.0 }

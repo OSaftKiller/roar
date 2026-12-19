@@ -40,12 +40,12 @@
 				item = {
 					button_standard = {
 						size = { 64 64 }
-						datacontext = "[Culture.MakeScope]"
+						datacontext = "[Scope.Culture]"
 						datacontext = "[GetScriptedGui( 'select_culture' )]"
 						onclick = "[ScriptedGui.Execute( GuiScope.SetRoot( GetPlayer.MakeScope ).AddScope( 'culture', Scope.Culture.MakeScope ).End ) ]"
 						spacing = 2
 						using = tooltip_ne
-						tooltipwidget = { culture_minorities_tooltip = {} }
+						tooltip = "[Scope.Culture.GetNameNoTooltip]"
 						vbox = {
 							layoutpolicy_horizontal = expanding
 							layoutpolicy_vertical = expanding

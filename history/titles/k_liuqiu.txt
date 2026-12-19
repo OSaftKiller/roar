@@ -1,4 +1,4 @@
-
+﻿
 ### Taiwan
 ## d_liuqiu
 c_amis = {
@@ -142,6 +142,8 @@ c_nankan = {
 		government = wanua_government
 		holder = pepo_fic_1	#fictional
 	}
+	1066.1.1 = { holder = amis_hoanya_08_fic } # roa: Vanilla 1.21.2 c_hoanya includes b_taiwan_taipei.
+	1178.1.1 = { holder = amis_hoanya_11_fic } # roa: Vanilla 1.21.2 c_hoanya includes b_taiwan_taipei.
 }
 
 c_kavalan = {
@@ -153,6 +155,8 @@ c_kavalan = {
 		government = wanua_government
 		holder = kavalan_fic_1	#fictional
 	}
+	1066.1.1 = { holder = amis_pancah_08_fic } # roa: Vanilla 1.21.2 c_amis includes b_taiwan_new_3.
+	1178.1.1 = { holder = amis_pancah_11_fic } # roa: Vanilla 1.21.2 c_amis includes b_taiwan_new_3.
 }
 
 c_kabeyawan = {
@@ -164,4 +168,6 @@ c_kabeyawan = {
 		government = wanua_government
 		holder = paiwan_fic_1	#fictional
 	}
+	1066.1.1 = { holder = amis_siraya_08_fic } # roa: Vanilla 1.21.2 c_siraya includes b_taiwan_pingtung.
+	1178.1.1 = { holder = amis_siraya_11_fic } # roa: Vanilla 1.21.2 c_siraya includes b_taiwan_pingtung.
 }

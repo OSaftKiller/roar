@@ -1,0 +1,335 @@
+﻿# roa 1.21: the Italian communes (republic duchies without provinces) from vanilla 1.21.
+# ROAR overrides 00_landed_titles.txt with an older state that lacks them, so the vanilla
+# merchant and patrician families lost their lieges. Copied unchanged except where marked.
+
+@correct_government_primary_score = 200 # roa 1.21: scripted variables are file-local; value as in vanilla 00_landed_titles.txt
+
+d_commune_firenze = {
+	color = { 232 190 25 }
+	capital = c_firenze
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_ancona = {
+	color = { 245 245 195 }
+	capital = c_ancona
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_lucca = {
+	color = { 235 210 65 }
+	capital = c_lucca
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_ravenna = {
+	color = { 229 165 115 }
+	capital = c_ravenna
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_arezzo = {
+	color = { 230 155 15 }
+	capital = c_arezzo
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_siena = {
+	color = { 205 175 25 }
+	capital = c_siena
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_parma = {
+	color = { 255 160 195 }
+	capital = c_parma
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_mantua = {
+	color = { 215 175 205 }
+	capital = c_mantua
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_cremona = {
+	color = { 220 160 210 }
+	capital = c_cremona
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_brescia = {
+	color = { 170 150 190 }
+	capital = c_brescia
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_modena = {
+	color = { 230 185 185 }
+	capital = c_modena
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_como = {
+	color = { 240 175 255 }
+	capital = c_como
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_pavia = {
+	color = { 200 155 255 }
+	capital = c_pavia
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_bologna = {
+	color = { 209 145 95 }
+	capital = c_bologna
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_ferrara = {
+	color = { 219 125 85 }
+	capital = c_ferrara
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_milan = {
+	color = { 185 120 205 }
+	capital = c_lombardia
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_orvieto = {
+	color = { 197 172 163 }
+	capital = c_orvieto
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_padua = {
+	color = { 130 215 190 }
+	capital = c_padua
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_verona = {
+	color = { 130 215 190 }
+	capital = c_verona
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_treviso = {
+	color = { 130 215 190 }
+	capital = c_treviso
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_roma = {
+	color = { 242 233 156 }
+	capital = c_roma # roa 1.21: ROAR has c_roma instead of c_roma_urbs
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}
+
+d_commune_ragusa = {
+	color = { 170 11 30 }
+	capital = c_ragusa
+	no_automatic_claims = yes
+
+	ai_primary_priority = {
+		if = {
+			limit = {
+				government_has_flag = government_is_republic
+			}
+			add = @correct_government_primary_score
+		}
+	}
+}

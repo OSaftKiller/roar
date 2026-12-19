@@ -1,4 +1,4 @@
-oceanic_animism = {
+﻿oceanic_animism = {
 	faith = oceanic_animism
 	icon = oceanic_animism
 	color = { 21 60 122 }

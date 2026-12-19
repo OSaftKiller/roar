@@ -1,4 +1,4 @@
-### Vanilla Overwrites
+﻿### Vanilla Overwrites
 ### Vaishnava Rites ###
 
 vaishnavism = {

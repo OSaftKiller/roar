@@ -1,4 +1,5 @@
-﻿tai = {
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+tai = {
 	# Central Thai
 	color = tai
 
@@ -21,7 +22,7 @@
 	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { tai_clothing_gfx southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
 	house_coa_mask_scale = { 0.85 0.85 }
@@ -57,8 +58,8 @@ bouxcuengh = {
 
 	coa_gfx = { zhuang_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { chinese_building_gfx }
-	clothing_gfx = { viet_clothing_gfx chinese_clothing_gfx tai_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { viet_clothing_gfx chinese_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
 	house_coa_mask_scale = { 0.85 0.85 }

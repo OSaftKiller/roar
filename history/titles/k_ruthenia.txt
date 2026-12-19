@@ -4,6 +4,7 @@ k_ruthenia = {
 	1066.1.1 = { change_prosperity_level = 7 }
 	1178.1.1 = { change_prosperity_level = 24 }
 
+
 	###Kievan Rus'
 	882.1.2 = {
 		holder = 40606	#Oleg/Helgi the Seer

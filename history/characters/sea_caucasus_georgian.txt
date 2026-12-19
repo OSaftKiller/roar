@@ -2127,7 +2127,13 @@ sea_donauri_4 = {
 		birth = yes
 	}
 	867.1.1 = {
-		effect = { set_designated_heir = character:sea_arevmaneli_1 }
+		effect = {
+			# roa: 1.21 allows only direct children as designated heirs.
+			if = {
+				limit = { exists = character:sea_arevmaneli_1 is_parent_of = character:sea_arevmaneli_1 }
+				set_designated_heir = character:sea_arevmaneli_1
+			}
+		}
 	}
 	881.1.1 = {
 		death = yes

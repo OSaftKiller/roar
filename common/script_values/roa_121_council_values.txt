@@ -1,0 +1,15 @@
+﻿# roa 1.21: replacement for the 1.18 value convert_faith_development_penalty, which no longer exists.
+# Modelled on vanilla promote_culture_prosperity_penalty: prosperity slows conversion (max -90%).
+roa_convert_faith_prosperity_penalty = {
+	value = 0
+	if = {
+		limit = { exists = scope:county }
+		add = scope:councillor.court_chaplain_conversion_base_total
+		add = scope:councillor.court_chaplain_conversion_contextual_bonuses
+		multiply = {
+			subtract = scope:county.prosperity_level
+			divide = 100
+			min = -0.9
+		}
+	}
+}

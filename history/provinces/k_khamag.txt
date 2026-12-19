@@ -124,8 +124,13 @@
 
 	holding = nomad_holding
 
-	special_building_slot = burkhan_khaldun_01
-	special_building = burkhan_khaldun_01
+	special_district_slot = burkhan_khaldun_01_district
+	districts = { # roa: burkhan_khaldun_01
+		district = {
+			type = burkhan_khaldun_01_district
+			level = 1
+		}
+	}
 
 	900.1.1 = {
 		culture = mongol

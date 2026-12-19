@@ -7,7 +7,7 @@
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_vaishnavism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_vaishnavism_doctrine }
 			multiply = 0
 		}
 	}
@@ -27,7 +27,7 @@ sampradaya_shaivism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_shaivism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_shaivism_doctrine }
 			multiply = 0
 		}
 	}
@@ -47,7 +47,7 @@ sampradaya_shaktism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_shaktism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_shaktism_doctrine }
 			multiply = 0
 		}
 	}
@@ -67,7 +67,7 @@ sampradaya_smartism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_smartism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_smartism_doctrine }
 			multiply = 0
 		}
 	}
@@ -93,7 +93,7 @@ sampradaya_saurism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_saurism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_saurism_doctrine }
 			multiply = 0
 		}
 	}
@@ -113,7 +113,7 @@ sampradaya_ganapatism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_ganapatism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_ganapatism_doctrine }
 			multiply = 0
 		}
 	}
@@ -133,7 +133,7 @@ sampradaya_kaumaram_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_kaumaram_doctrine }
+			limit = { rite_has_doctrine = sampradaya_kaumaram_doctrine }
 			multiply = 0
 		}
 	}
@@ -153,7 +153,7 @@ sampradaya_shrautism_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = sampradaya_shrautism_doctrine }
+			limit = { rite_has_doctrine = sampradaya_shrautism_doctrine }
 			multiply = 0
 		}
 	}

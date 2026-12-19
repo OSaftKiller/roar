@@ -1,4 +1,4 @@
-k_tarakan = {
+﻿k_tarakan = {
 	867.1.1 = { change_prosperity_level = 1 }
 	1066.1.1 = { change_prosperity_level = 2 }
 	1178.1.1 = { change_prosperity_level = 3 }
@@ -281,6 +281,8 @@ c_basap = {
 		holder = sea_kayan_basap_01
 	}
 	# more history later
+	1066.1.1 = { holder = dayak_berau_10_fic } # roa: Vanilla 1.21.2 c_BOR_berau includes b_BOR_Sambiliong.
+	1178.1.1 = { holder = dayak_berau_20_fic } # roa: Vanilla 1.21.2 c_BOR_berau includes b_BOR_Sambiliong.
 }
 
 c_BOR_berau = {

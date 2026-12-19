@@ -1,0 +1,80 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character tribal_rongnan_rongnan removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yanzhou_luo_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yanzhou_luo_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yanxun_zhao removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_manzhou_song_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_manzhou_song_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_manzhou_song_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_zangying_xie_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_zangying_xie_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_zangying_xie_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanning_long_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanning_long_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanping_shi_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanping_shi_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_guzhou_xiang_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_guzhou_xiang_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_mahu_dong_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_mahu_dong_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_bozhou removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_bozhou_yang_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_bozhou_yang_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yizhou removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yizhou_ren_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yizhou_ren_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanzhou removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_zhenxi removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanping_li_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_nanping_li_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_luyang removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_sizhou removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_yezhou removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_sijin_tian_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_sijin_tian_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_lingxi removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_shangxi removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_beijiang_peng_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_beijiang_peng_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_tanyang removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_xuzhou_shu_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tribal_xuzhou_shu_2 removed - the mod defines a character with the same ID

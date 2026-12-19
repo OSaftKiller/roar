@@ -377,7 +377,13 @@ sea_bagratuni_taron_1 = {
 		birth = yes
 	}
 	865.1.1 = {
-		effect = { set_designated_heir = character:sea_bagratuni_taron_2 }
+		effect = {
+			# roa: 1.21 allows only direct children as designated heirs.
+			if = {
+				limit = { exists = character:sea_bagratuni_taron_2 is_parent_of = character:sea_bagratuni_taron_2 }
+				set_designated_heir = character:sea_bagratuni_taron_2
+			}
+		}
 	}
 	878.1.1 = {
 		death = yes
@@ -1359,8 +1365,8 @@ sea_gargar_2 = {
 sea_gargar_3 = {
 	history_override_priority = 1000
 	# brother of Gosdantin of Gargar, mentioned in chronicles ; ruler of Marash and father of Ardai
-	name = "Tatoul"
-	#AKA: Thoros/Taphnuz/Taftoc/Tabtoug/Dawt'ouk
+	name = "Thoros"
+	#AKA: Taphnuz/Taftoc/Tabtoug/Dawt'ouk
 	dynasty = armenian_gargar
 	martial = 6
 	diplomacy = 7
@@ -1377,11 +1383,11 @@ sea_gargar_3 = {
 	1060.1.1 = {
 		birth = yes
 	}
-	1087.1.1 = {
+	1086.1.1 = {
 		dynasty_house = house_marash
 	}
 	# failed ploy of Vasil-Dgha and suppression of Armenian lords by Baldwin II of Edessa
-	# failed to pay full dowry and thus marriage between Ardai and Baldwin I was broken
+	# 1117 - failed to pay full dowry and thus marriage between Ardai and Baldwin I was broken
 	# had to flee to Constantinople after forces of Edessa drove him from his domain
 	# part of anit-Crusader faction advocating that the Byzantine Empire reassert its traditional hold on Armenian territories
 	1128.1.1 = {
@@ -3144,6 +3150,7 @@ sea_pahlavuni_2 = {
 	stewardship = 6
 	learning = 6
 	rite = armenian_rite
+	culture = armenian # roa 1.21: culture was missing
 	trait = humble
 	trait = generous # responsible for consturction of bunch of relgiious buildings
 	trait = education_stewardship_2 # held position of tax inspector

@@ -13,7 +13,7 @@
 h_roman_empire = {
 	color = { 167 10 0 }
 
-	capital = c_roma_urbs # Rome
+	capital = c_roma # roa: c_roma_urbs # Rome
 	definite_form = yes
 	can_be_named_after_dynasty = no
 
@@ -25,7 +25,7 @@ h_roman_empire = {
 h_roman_republic = {
 	color = { 201 12 0 }
 
-	capital = c_roma_urbs # Rome
+	capital = c_roma # roa: c_roma_urbs # Rome
 	definite_form = yes
 	can_be_named_after_dynasty = no
 
@@ -1913,7 +1913,7 @@ d_erzerum = {
 d_amalfi = {
 	color = { 140 200 230 }
 
-	capital = c_amalfi
+	capital = c_napoli # roa: c_amalfi
 
 	cultural_names = {
 		name_list_greek = cn_amalphi
@@ -5360,6 +5360,7 @@ e_britannia = {
 	}
 }
 
+# roa: 1.21 titles on the existing ROA provinces. Huy represents Loon.
 e_germany = {
 	color = { 190 200 190 }
 
@@ -5459,29 +5460,21 @@ e_germany = {
 
 					color = { 220 95 95 }
 				}
-			#	b_arbergen = {
-			#		province = 13329
 
-			#		color = { 220 95 95 }
-			#	}
 			}
 			c_verden = {
 				color = { 237 102 135 }
+
 				b_verden = {
 					province = 2794
 
-					color = { 220 95 95 }
+					color = { 237 102 135 }
 				}
 				b_zeven = {
 					province = 2796
 
-					color = { 220 95 95 }
+					color = { 237 102 135 }
 				}
-			#	b_lesum = {
-			#		province = 13330
-
-			#		color = { 237 102 135 }
-			#	}
 			}
 			c_wolpe = {
 				color = { 220 85 80 }
@@ -5627,15 +5620,20 @@ e_germany = {
 
 					color = { 230 175 110 }
 				}
-				b_ahlen = {
-					province = 2672
+			}
+			c_soest = {
+				color = { 208 146 96 }
 
-					color = { 230 175 110 }
-				}
 				b_soest = {
 					province = 2674
 
-					color = { 230 175 110 }
+					color = { 201 141 96 }
+				}
+
+				b_ahlen = {
+					province = 2672
+
+					color = { 201 141 96 }
 				}
 			}
 			c_waldeck = {
@@ -5735,11 +5733,6 @@ e_germany = {
 
 					color = { 220 170 125 }
 				}
-				b_buxtehude = {
-					province = 2803
-
-					color = { 220 170 125 }
-				}
 				b_ahrensburg = {
 					province = 2805
 
@@ -5807,16 +5800,31 @@ e_germany = {
 						name_list_polabian = cn_liubice
 					}
 				}
+
+			}
+			c_eutin = {
+				color = { 201 139 131 }
+
+				cultural_names = {
+					name_list_polabian = cn_utin
+				}
+
+
 				b_femera = {
 					province = 2800
 
-					color = { 172 112 112 }
+					color = { 201 139 131 }
 				}
+			}
+			c_kiel = {
+				color = { 139 90 90 }
+
 				b_kiel = {
 					province = 2801
 
-					color = { 172 112 112 }
+					color = { 126 82 82 }
 				}
+
 			}
 			c_stade = {
 				color = { 175 100 115 }
@@ -5833,6 +5841,11 @@ e_germany = {
 				}
 				b_cuxhaven = {
 					province = 2792
+
+					color = { 175 100 115 }
+				}
+				b_buxtehude = {
+					province = 2803
 
 					color = { 175 100 115 }
 				}
@@ -5986,11 +5999,6 @@ e_germany = {
 
 					color = { 200 60 40 }
 				}
-				b_tiel = {
-					province = 2425
-
-					color = { 200 60 40 }
-				}
 			}
 
 			c_arnhem = {
@@ -6011,6 +6019,11 @@ e_germany = {
 
 					color = { 235 45 30 }
 				}
+				b_tiel = {
+					province = 2425
+
+					color = { 235 45 30 }
+				}
 			}
 
 			c_zutphen = {
@@ -6028,6 +6041,11 @@ e_germany = {
 				}
 				b_bredevoort = {
 					province = 2434
+
+					color = { 195 30 5 }
+				}
+				b_wezel = {
+					province = 2435
 
 					color = { 195 30 5 }
 				}
@@ -6057,6 +6075,7 @@ e_germany = {
 			c_oversticht = {
 				color = { 180 120 10 }
 
+
 				b_zwolle = {
 					province = 2421
 
@@ -6077,10 +6096,24 @@ e_germany = {
 
 					color = { 180 120 10 }
 				}
+			}
+			c_drenthe = {
+				color = { 147 99 15 }
+
 				b_coevorden = {
 					province = 2422
 
-					color = { 180 120 10 }
+					color = { 134 92 13 }
+				}
+				b_assen = {
+					province = 2420
+
+					color = { 134 92 13 }
+				}
+				b_emmen = {
+					province = 2419
+
+					color = { 134 92 13 }
 				}
 			}
 
@@ -6092,16 +6125,7 @@ e_germany = {
 
 					color = { 200 145 40 }
 				}
-				b_assen = {
-					province = 2420
 
-					color = { 200 145 40 }
-				}
-				b_emmen = {
-					province = 2419
-
-					color = { 200 145 40 }
-				}
 				b_steenwijk = {
 					province = 2452
 
@@ -6143,15 +6167,21 @@ e_germany = {
 
 					color = { 205 70 5 }
 				}
+
+			}
+			c_ostringen = {
+				color = { 224 107 19 }
+
 				b_wilhelmshaven = {
 					province = 2437
 
-					color = { 205 70 5 }
+					color = { 234 117 23 }
 				}
+
 				b_varel = {
 					province = 2454
 
-					color = { 205 70 5 }
+					color = { 234 117 23 }
 				}
 			}
 			c_frisia = {
@@ -6218,25 +6248,30 @@ e_germany = {
 
 					color = { 110 110 155 }
 				}
+
 				b_bastogne = {
 					province = 2090
 
 					color = { 110 110 155 }
 				}
-				b_clervaux = {
-					province = 2449
+			}
+			c_vianden = {
+				color = { 122 137 182 }
 
-					color = { 110 110 155 }
-				}
 				b_vianden = {
 					province = 2699
 
-					color = { 110 110 155 }
+					color = { 130 156 201 }
 				}
 				b_diekirch = {
 					province = 2089
 
-					color = { 110 110 155 }
+					color = { 130 156 201 }
+				}
+				b_clervaux = {
+					province = 2449
+
+					color = { 130 156 201 }
 				}
 			}
 			c_bouillon = {
@@ -6247,22 +6282,33 @@ e_germany = {
 
 					color = { 100 110 180 }
 				}
-				b_chiny = {
-					province = 2686
-
-					color = { 100 110 180 }
-				}
-				b_saint_hubert = {
-					province = 2687
-
-					color = { 100 110 180 }
-				}
-				b_virton = {
-					province = 2095
+				b_couvin = {
+					province = 2122
 
 					color = { 100 110 180 }
 				}
 			}
+			c_chiny = {
+				color = { 121 128 204 }
+
+				b_chiny = {
+					province = 2686
+
+					color = { 126 138 226 }
+				}
+				b_virton = {
+					province = 2095
+
+					color = { 126 138 226 }
+				}
+			}
+		}
+
+		d_liege = {
+			color = { 204 101 158 }
+
+			capital = c_liege # Liege
+
 			c_liege = {
 				color = { 90 95 135 }
 
@@ -6271,10 +6317,15 @@ e_germany = {
 
 					color = { 90 95 135 }
 				}
-				b_la_roche = {
-					province = 2094
 
-					color = { 90 95 135 }
+			}
+
+			c_loon = {
+				color = { 98 79 115 }
+
+				cultural_names = {
+					name_list_french = cn_looz
+					name_list_norman = cn_looz
 				}
 				b_huy = {
 					province = 2096
@@ -6282,6 +6333,30 @@ e_germany = {
 					color = { 90 95 135 }
 				}
 			}
+
+			c_stavelot = {
+				color = { 110 91 125 }
+
+				cultural_names = {
+					name_list_franconian = cn_stablo
+					name_list_saxon = cn_stablo
+					name_list_swabian = cn_stablo
+					name_list_bavarian = cn_stablo
+				}
+
+
+				b_la_roche = {
+					province = 2094
+
+					color = { 69 81 103 }
+				}
+				b_saint_hubert = {
+					province = 2687
+
+					color = { 69 81 103 }
+				}
+			}
+
 			c_namur = {
 				color = { 100 95 150 }
 
@@ -6290,13 +6365,9 @@ e_germany = {
 
 					color = { 100 95 150 }
 				}
+
 				b_charleroi = {
 					province = 2116
-
-					color = { 100 95 150 }
-				}
-				b_couvin = {
-					province = 2122
 
 					color = { 100 95 150 }
 				}
@@ -6321,11 +6392,6 @@ e_germany = {
 
 					color = { 110 85 125 }
 				}
-				b_turnhout = {
-					province = 2111
-
-					color = { 110 85 125 }
-				}
 			}
 			c_antwerpen = {
 				color = { 125 85 110 }
@@ -6341,9 +6407,13 @@ e_germany = {
 
 					color = { 125 85 110 }
 				}
-
 				b_breda = {
 					province = 2109
+
+					color = { 125 85 110 }
+				}
+				b_turnhout = {
+					province = 2111
 
 					color = { 125 85 110 }
 				}
@@ -6356,13 +6426,18 @@ e_germany = {
 
 					color = { 110 95 145 }
 				}
-				b_tournai = {
-					province = 2127
+				b_valenciennes = {
+					province = 2119
 
 					color = { 110 95 145 }
 				}
 				b_ath = {
 					province = 2120
+
+					color = { 110 95 145 }
+				}
+				b_tournai = {
+					province = 2127
 
 					color = { 110 95 145 }
 				}
@@ -6375,15 +6450,30 @@ e_germany = {
 
 					color = { 95 80 135 }
 				}
+			}
+			c_avesnes = {
+				color = { 77 68 111 }
+
+
 				b_malboden = {
 					province = 2121
 
-					color = { 95 80 135 }
+					color = { 70 63 106 }
 				}
-				b_valenciennes = {
-					province = 2119
+			}
+			c_taxandria = {
+				color = { 138 105 154 }
 
-					color = { 95 80 135 }
+
+				b_tilburg = {
+					province = 2110
+
+					color = { 176 143 224 }
+				}
+				b_eindhoven = {
+					province = 2100
+
+					color = { 176 143 224 }
 				}
 			}
 		}
@@ -6432,11 +6522,6 @@ e_germany = {
 
 					color = { 130 125 175 }
 				}
-				b_prum = {
-					province = 2684
-
-					color = { 130 125 175 }
-				}
 			}
 			c_cleves = {
 				color = { 165 120 190 }
@@ -6451,11 +6536,6 @@ e_germany = {
 
 					color = { 165 120 190 }
 				}
-				b_wezel = {
-					province = 2435
-
-					color = { 165 120 190 }
-				}
 				b_moers = {
 					province = 2101
 
@@ -6467,16 +6547,6 @@ e_germany = {
 
 				b_maastricht = {
 					province = 2099
-
-					color = { 145 125 195 }
-				}
-				b_eindhoven = {
-					province = 2100
-
-					color = { 145 125 195 }
-				}
-				b_tilburg = {
-					province = 2110
 
 					color = { 145 125 195 }
 				}
@@ -6501,11 +6571,6 @@ e_germany = {
 
 					color = { 90 90 125 }
 				}
-				b_beda = {
-					province = 2085
-
-					color = { 90 90 125 }
-				}
 				b_konz = {
 					province = 2700
 
@@ -6517,6 +6582,21 @@ e_germany = {
 					color = { 90 90 125 }
 				}
 			}
+			c_echternach = {
+				color = { 66 66 100 }
+
+
+				b_beda = {
+					province = 2085
+
+					color = { 51 51 79 }
+				}
+				b_prum = {
+					province = 2684
+
+					color = { 51 51 79 }
+				}
+			}
 			c_nancy = {
 				color = { 65 65 100 }
 
@@ -6525,6 +6605,7 @@ e_germany = {
 
 					color = { 65 65 100 }
 				}
+
 				b_epinal = {
 					province = 2078
 
@@ -6549,6 +6630,7 @@ e_germany = {
 
 					color = { 85 85 140 }
 				}
+
 				b_saarburg = {
 					province = 2698
 
@@ -6627,6 +6709,15 @@ e_germany = {
 			cultural_names = {
 				name_list_french = cn_lower_lorraine
 				name_list_norman = cn_lower_lorraine
+			}
+
+			ai_primary_priority = {
+				if = {
+					limit = {
+						culture = { has_cultural_pillar = heritage_central_germanic }
+					}
+					add = @correct_culture_primary_score
+				}
 			}
 
 			c_cologne = {
@@ -6778,16 +6869,21 @@ e_germany = {
 
 					color = { 24 95 226 }
 				}
-				b_verdun = {
-					province = 2395
-
-					color = { 24 95 226 }
-				}
 				b_argonne = {	#Displayed as Saint-Mihiel
 					province = 2081
 
 					color = { 24 95 226 }
 				}
+			}
+			c_verdun = {
+				color = { 19 54 213 }
+
+				b_verdun = {
+					province = 2395
+
+					color = { 21 39 209 }
+				}
+
 			}
 			c_briey = {
 				color = { 53 132 226 }
@@ -6812,11 +6908,42 @@ e_germany = {
 
 					color = { 15 80 220 }
 				}
+
 				b_toul = {
 					province = 2079
 
 					color = { 15 80 220 }
 				}
+			}
+		}
+	}
+
+	k_swabia = {
+		color = { 200 170 130 }
+
+		capital = c_ulm
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				add = @better_than_the_alternatives_score
+			}
+		}
+	}
+
+	k_franconia = {
+		color = { 170 100 80 }
+
+		capital = c_wurzburg
+
+		ai_primary_priority = {
+			if = {
+				limit = {
+					culture = { has_cultural_pillar = heritage_central_germanic }
+				}
+				add = @better_than_the_alternatives_score
 			}
 		}
 	}
@@ -6848,8 +6975,8 @@ e_germany = {
 
 					color = { 80 90 90 }
 				}
-				b_tegernheim = {
-					province = 2965
+				b_leonsberg = {
+					province = 2963
 
 					color = { 80 90 90 }
 				}
@@ -6858,8 +6985,8 @@ e_germany = {
 
 					color = { 80 90 90 }
 				}
-				b_leonsberg = {
-					province = 2963
+				b_munchsmunster = {
+					province = 2940
 
 					color = { 80 90 90 }
 				}
@@ -6872,13 +6999,8 @@ e_germany = {
 
 					color = { 75 75 75 }
 				}
-				b_aheim = {
-					province = 2946
-
-					color = { 75 75 75 }
-				}
-				b_wolfratshausen = {
-					province = 2947
+				b_freising = {
+					province = 2943
 
 					color = { 75 75 75 }
 				}
@@ -6891,8 +7013,13 @@ e_germany = {
 
 					color = { 60 70 70 }
 				}
-				b_tolz = {
-					province = 2948
+				b_peiting = {
+					province = 2781
+
+					color = { 60 70 70 }
+				}
+				b_hohenschwangau = {
+					province = 2790
 
 					color = { 60 70 70 }
 				}
@@ -6905,15 +7032,71 @@ e_germany = {
 
 					color = { 80 90 100 }
 				}
-				b_freising = {
-					province = 2943
-
-					color = { 80 90 100 }
-				}
 				b_ilmunster = {
 					province = 2939
 
 					color = { 80 90 100 }
+				}
+				b_friedberg = {
+					province = 2779
+
+					color = { 80 90 100 }
+				}
+				b_niederschonenfeld = {
+					province = 2938
+
+					color = { 80 90 100 }
+				}
+			}
+			c_andechs = {
+				color = { 116 87 87 }
+
+				b_lechrain = {
+					province = 2780
+
+					color = { 116 87 87 }
+				}
+
+				b_aheim = {
+					province = 2946
+
+					color = { 116 87 87 }
+				}
+			}
+		}
+
+		d_passau = {
+			color = { 112 120 132 }
+
+			capital = c_passau
+
+			c_passau = {
+				color = { 80 80 80 }
+
+				b_passau = {
+					province = 2960
+
+					color = { 80 80 80 }
+				}
+				b_ortenburg = {
+					province = 2962
+
+					color = { 80 80 80 }
+				}
+			}
+			c_frontenhausen = {
+				color = { 90 90 90 }
+
+				b_frontenhausen = {
+					province = 2959
+
+					color = { 90 90 90 }
+				}
+
+				b_dornberg = {
+					province = 2961
+
+					color = { 90 90 90 }
 				}
 			}
 			c_geisenhausen = {
@@ -6930,30 +7113,6 @@ e_germany = {
 					color = { 75 100 100 }
 				}
 			}
-			c_frontenhausen = {
-				color = { 90 90 90 }
-
-				b_frontenhausen = {
-					province = 2959
-
-					color = { 90 90 90 }
-				}
-				b_dornberg = {
-					province = 2961
-
-					color = { 90 90 90 }
-				}
-				b_ortenburg = {
-					province = 2962
-
-					color = { 90 90 90 }
-				}
-				b_burghausen = {
-					province = 2981
-
-					color = { 90 90 90 }
-				}
-			}
 			c_falkenstein = {
 				color = { 70 80 80 }
 
@@ -6962,53 +7121,30 @@ e_germany = {
 
 					color = { 70 80 80 }
 				}
-				b_marquardstein = {
-					province = 2984
+
+				b_wolfratshausen = {
+					province = 2947
+
+					color = { 70 80 80 }
+				}
+				b_tolz = {
+					province = 2948
 
 					color = { 70 80 80 }
 				}
 			}
-			c_ingolstadt = {
-				color = { 80 80 95 }
+			c_burghausen = {
+				color = { 64 48 50 }
 
-				b_ingolstadt = {
-					province = 2883
+				b_burghausen = {
+					province = 2981
 
-					color = { 80 80 95 }
+					color = { 64 48 50 }
 				}
-				b_munchsmunster = {
-					province = 2940
+				b_marquardstein = {
+					province = 2984
 
-					color = { 80 80 95 }
-				}
-				b_niederschonenfeld = {
-					province = 2938
-
-					color = { 80 80 95 }
-				}
-			}
-			c_passau = {
-				color = { 80 80 80 }
-
-				b_passau = {
-					province = 2960
-
-					color = { 80 80 80 }
-				}
-				b_waldkirchen = {
-					province = 2969
-
-					color = { 80 80 80 }
-				}
-				b_scharding = {
-					province = 2970
-
-					color = { 80 80 80 }
-				}
-				b_deggendorf = {
-					province = 2968
-
-					color = { 80 80 80 }
+					color = { 64 48 50 }
 				}
 			}
 		}
@@ -7031,10 +7167,89 @@ e_germany = {
 
 					color = { 110 100 85 }
 				}
+				b_neumarkt = {
+					province = 2991
+
+					color = { 110 100 85 }
+				}
+			}
+			c_ingolstadt = {
+				color = { 80 80 95 }
+
+				b_ingolstadt = {
+					province = 2883
+
+					color = { 80 80 95 }
+				}
 				b_neue_weissenburg = {
 					province = 2882
 
-					color = { 110 100 85 }
+					color = { 80 80 95 }
+				}
+				b_parsberg = {
+					province = 2987
+
+					color = { 80 80 95 }
+				}
+			}
+			c_parsberg = {
+				color = { 100 90 70 }
+
+				b_sulzbach = {
+					province = 2988
+
+					color = { 100 90 70 }
+				}
+
+				b_kastl = { # roa: use the existing Parsberg province for Kastl.
+					province = 2986
+
+					color = { 100 90 70 }
+				}
+			}
+		}
+
+		d_cham = {
+			color = { 128 96 72 }
+
+			capital = c_hohenburg # Cham
+
+			c_hohenburg = {
+				color = { 120 105 70 }
+
+				b_cham = {
+					province = 2967
+
+					color = { 120 105 70 }
+				}
+				b_hohenburg = {
+					province = 2989
+
+					color = { 120 105 70 }
+				}
+				b_wenzenbach = {
+					province = 2966
+
+					color = { 120 105 70 }
+				}
+			}
+			c_bogen = {
+				color = { 48 64 62 }
+
+				b_tegernheim = {
+					province = 2965
+
+					color = { 48 64 62 }
+				}
+				b_deggendorf = {
+					province = 2968
+
+					color = { 48 64 62 }
+				}
+				b_waldkirchen = {
+					province = 2969
+
+					color = { 48 64 62 }
 				}
 			}
 			c_leuchtenburg = {
@@ -7054,49 +7269,6 @@ e_germany = {
 					province = 2993
 
 					color = { 130 120 105 }
-				}
-			}
-			c_parsberg = {
-				color = { 100 90 70 }
-
-				b_parsberg = {
-					province = 2987
-
-					color = { 100 90 70 }
-				}
-				b_lengenfeld = {
-					province = 2986
-
-					color = { 100 90 70 }
-				}
-				b_sulzbach = {
-					province = 2988
-
-					color = { 100 90 70 }
-				}
-				b_neumarkt = {
-					province = 2991
-
-					color = { 100 90 70 }
-				}
-			}
-			c_hohenburg = {
-				color = { 120 105 70 }
-
-				b_hohenburg = {
-					province = 2989
-
-					color = { 120 105 70 }
-				}
-				b_cham = {
-					province = 2967
-
-					color = { 120 105 70 }
-				}
-				b_wenzenbach = {
-					province = 2966
-
-					color = { 120 105 70 }
 				}
 			}
 		}
@@ -7210,6 +7382,11 @@ e_germany = {
 
 					color = { 120 120 120 }
 				}
+				b_scharding = {
+					province = 2970
+
+					color = { 120 120 120 }
+				}
 			}
 		}
 
@@ -7226,21 +7403,7 @@ e_germany = {
 
 					color = { 50 50 50 }
 				}
-				b_friedberg = {
-					province = 2779
 
-					color = { 50 50 50 }
-				}
-				b_lechrain = {
-					province = 2780
-
-					color = { 50 50 50 }
-				}
-				b_kaufbeuren = {
-					province = 2784
-
-					color = { 50 50 50 }
-				}
 			}
 			c_alpsee = {
 				color = { 45 40 45 }
@@ -7250,13 +7413,9 @@ e_germany = {
 
 					color = { 45 40 45 }
 				}
-				b_peiting = {
-					province = 2781
 
-					color = { 45 40 45 }
-				}
-				b_hohenschwangau = {
-					province = 2790
+				b_kaufbeuren = {
+					province = 2784
 
 					color = { 45 40 45 }
 				}
@@ -7274,11 +7433,6 @@ e_germany = {
 
 					color = { 25 25 25 }
 				}
-				b_memmingen = {
-					province = 2785
-
-					color = { 25 25 25 }
-				}
 			}
 			c_ravensburg = {
 				color = { 65 60 65 }
@@ -7288,7 +7442,11 @@ e_germany = {
 
 					color = { 65 60 65 }
 				}
+				b_memmingen = {
+					province = 2785
 
+					color = { 65 60 65 }
+				}
 				b_bregenz = {
 					province = 2787
 
@@ -7303,6 +7461,7 @@ e_germany = {
 
 					color = { 40 40 40 }
 				}
+
 				b_kirchberg = {
 					province = 2775
 
@@ -7899,7 +8058,7 @@ e_germany = {
 
 					color = { 150 150 150 }
 				}
-				b_besensheim = {
+				b_lorsch = {
 					province = 2736
 
 					color = { 150 150 150 }
@@ -8321,9 +8480,8 @@ e_germany = {
 					color = { 255 220 220 }
 				}
 			}
-			c_sankt_gallen = {
+			c_konstanz = {
 				color = { 230 205 205 }
-
 				b_konstanz = {
 					province = 2054
 
@@ -8641,7 +8799,7 @@ e_germany = {
 
 					color = { 170 110 80 }
 				}
-				b_arnstein = {
+				b_quedlinburg = {
 					province = 2933
 
 					color = { 170 110 80 }
@@ -15183,13 +15341,14 @@ e_italy = {
 			c_cuneo = {
 				color = { 195 130 145 }
 
-				b_cuneo = {
-					province = 2043
+				# roa: Keep the vanilla castle as county capital.
+				b_saluzzo = {
+					province = 2044
 
 					color = { 195 130 145 }
 				}
-				b_saluzzo = {
-					province = 2044
+				b_cuneo = {
+					province = 2043
 
 					color = { 195 130 145 }
 				}
@@ -15517,13 +15676,14 @@ e_italy = {
 			c_lucca = {
 				color = { 235 210 65 }
 
-				b_lucca = {
-					province = 2537
+				# roa: Keep the vanilla castle as county capital.
+				b_pistorja = { #Pistoia
+					province = 2538
 
 					color = { 235 210 65 }
 				}
-				b_pistorja = { #Pistoia
-					province = 2538
+				b_lucca = {
+					province = 2537
 
 					color = { 235 210 65 }
 				}
@@ -15579,13 +15739,14 @@ e_italy = {
 			c_orbetello = {
 				color = { 250 210 5 }
 
-				b_orbetello = {
-					province = 2569
+				# roa: Keep the vanilla castle as county capital.
+				b_soana = {
+					province = 2570
 
 					color = { 250 210 5 }
 				}
-				b_soana = {
-					province = 2570
+				b_orbetello = {
+					province = 2569
 
 					color = { 250 210 5 }
 				}
@@ -15887,6 +16048,12 @@ e_italy = {
 			c_casentino = {
 				color = { 209 125 105 }
 
+				# roa: Keep the vanilla castle as county capital.
+				b_camaldoli = {
+					province = 2551
+
+					color = { 209 125 105 }
+				}
 				b_casentino = {
 					province = 2553
 
@@ -15894,11 +16061,6 @@ e_italy = {
 				}
 				b_montefeltro = {
 					province = 2552
-
-					color = { 209 125 105 }
-				}
-				b_camaldoli = {
-					province = 2551
 
 					color = { 209 125 105 }
 				}
@@ -16063,6 +16225,7 @@ e_italy = {
 		}
 
 		d_latium = {
+			market_capital = b_ostia # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 254 245 160 }
 
 			capital = c_roma # Rome
@@ -16070,6 +16233,12 @@ e_italy = {
 			c_roma = {
 				color = { 242 233 156 }
 
+				# roa: Keep the vanilla castle as county capital.
+				b_vaticano = {
+					province = 2577
+
+					color = { 242 233 156 }
+				}
 				b_roma = {
 					province = 2575
 
@@ -16077,11 +16246,6 @@ e_italy = {
 				}
 				b_ostia = {
 					province = 2576
-
-					color = { 242 233 156 }
-				}
-				b_vaticano = {
-					province = 2577
 
 					color = { 242 233 156 }
 				}
@@ -16125,6 +16289,12 @@ e_italy = {
 			c_tivoli = {
 				color = { 242 253 136 }
 
+				# roa: Keep the vanilla castle as county capital.
+				b_segni = {
+					province = 2591
+
+					color = { 242 253 136 }
+				}
 				b_tivoli = {
 					province = 2589
 
@@ -16132,11 +16302,6 @@ e_italy = {
 				}
 				b_velletri = {
 					province = 2590
-
-					color = { 242 253 136 }
-				}
-				b_segni = {
-					province = 2591
 
 					color = { 242 253 136 }
 				}
@@ -19523,6 +19688,7 @@ e_wendish_empire = {
 			}
 		}
 
+		# roa: 1.21 Mecklenburg and Rugen on the original provinces.
 		d_nordmark = { #Mecklenburg
 			color = { 162 160 110 }
 
@@ -19548,77 +19714,49 @@ e_wendish_empire = {
 						name_list_polabian = cn_veligrad
 					}
 				}
-				b_ratzeburg = {
-					province = 2806
 
-					color = { 165 165 115 }
 
-					cultural_names = {
-						name_list_polabian = cn_racisburg
-					}
+			}
+			c_schwerin = {
+				color = { 197 198 139 }
+
+				cultural_names = {
+					name_list_polabian = cn_zwierzyn
 				}
+
 				b_schwerin = {
 					province = 2808
 
-					color = { 165 165 115 }
+					color = { 221 221 154 }
 
 					cultural_names = {
 						name_list_polabian = cn_zwierzyn
 					}
 				}
+
 				b_parchim = {
 					province = 2813
 
-					color = { 165 165 115 }
+					color = { 221 221 154 }
 				}
 			}
-			c_wolgast = {
-				color = { 165 185 122 }
+			c_ratzeburg = {
+				color = { 183 189 132 }
 
 				cultural_names = {
-					name_list_polabian = cn_circipania
+					name_list_polabian = cn_racisburg
 				}
 
-				b_wolgast = {
-					province = 2817
+				b_ratzeburg = {
+					province = 2806
 
-					color = { 165 185 122 }
+					color = { 187 194 135 }
 
 					cultural_names = {
-						name_list_polabian = cn_voligost
+						name_list_polabian = cn_racisburg
 					}
 				}
-				b_griefswald = {
-					province = 2816
 
-					color = { 165 185 122 }
-				}
-			}
-			c_rugen = {
-				color = { 163 162 145 }
-
-				cultural_names = {
-					name_list_polabian = cn_rana
-					name_list_polish = cn_rana
-					name_list_pommeranian = cn_rana
-				}
-
-				b_rugen = {
-					province = 2811
-
-					color = { 163 162 145 }
-
-					cultural_names = {
-						name_list_polabian = cn_arkona
-						name_list_polish = cn_arkona
-						name_list_pommeranian = cn_arkona
-					}
-				}
-				b_stralsund = {
-					province = 2810
-
-					color = { 163 162 145 }
-				}
 			}
 			c_rostock = {
 				color = { 145 162 132 }
@@ -19636,15 +19774,8 @@ e_wendish_empire = {
 						name_list_polabian = cn_roztoc
 					}
 				}
-				b_gustrow = {
-					province = 2819
 
-					color = { 145 162 132 }
 
-					cultural_names = {
-						name_list_polabian = cn_guscerov
-					}
-				}
 			}
 			c_werle = {
 				color = { 170 185 140 }
@@ -19668,10 +19799,90 @@ e_wendish_empire = {
 
 					color = { 170 185 140 }
 				}
+				b_gustrow = {
+					province = 2819
+
+					color = { 170 185 140 }
+
+					cultural_names = {
+						name_list_polabian = cn_guscerov
+					}
+				}
+			}
+		}
+		d_rugen = {
+			color = { 121 92 62 }
+
+			capital = c_rugen # Rugen
+
+			cultural_names = {
+				name_list_polabian = cn_rana
+				name_list_polish = cn_rana
+				name_list_pommeranian = cn_rana
+			}
+
+			c_rugen = {
+				color = { 163 162 145 }
+
+				cultural_names = {
+					name_list_polabian = cn_rana
+					name_list_polish = cn_rana
+					name_list_pommeranian = cn_rana
+				}
+
+				b_rugen = {
+					province = 2811
+
+					color = { 163 162 145 }
+
+					cultural_names = {
+						name_list_polabian = cn_arkona
+						name_list_polish = cn_arkona
+						name_list_pommeranian = cn_arkona
+					}
+				}
+
+			}
+
+			c_stralsund = {
+				color = { 134 128 101 }
+
+				b_stralsund = {
+					province = 2810
+
+					color = { 134 128 101 }
+				}
+
+				b_griefswald = {
+					province = 2816
+
+					color = { 134 128 101 }
+				}
+			}
+
+			c_wolgast = {
+				color = { 165 185 122 }
+
+				cultural_names = {
+					name_list_polabian = cn_circipania
+				}
+
+				b_wolgast = {
+					province = 2817
+
+					color = { 165 185 122 }
+
+					cultural_names = {
+						name_list_polabian = cn_voligost
+					}
+				}
+
+
 			}
 		}
 
 		d_pomerelia = {
+			market_capital = b_gdansk # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 80 130 80 }
 
 			#capital = 2830 # Gdansk
@@ -26413,6 +26624,7 @@ e_caspian-pontic_steppe = {
 		}
 
 		d_levedia = {
+			market_capital = b_samar # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 210 160 69 }
 
 			capital = c_kharka
@@ -27487,6 +27699,7 @@ e_caspian-pontic_steppe = {
 			}
 		}
 		d_crimea = {
+			market_capital = b_kerch # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 97 47 16 }
 
 			capital = c_kalos_limen
@@ -30881,6 +31094,7 @@ e_sayan = {
 		color = { 161 161 18 }
 
 		d_tuva = {
+			market_capital = b_xingongshen_TEMP # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 125 161 18 }
 
 			c_hourenshe_TEMP = {
@@ -31118,6 +31332,7 @@ e_sayan = {
 			}
 		}
 		d_qasar-qurug = {
+			market_capital = b_nogon_tolgoy # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 161 125 18 }
 
 			c_nogon = {
@@ -31217,6 +31432,7 @@ e_sayan = {
 			}
 		}
 		d_songualtai = {
+			market_capital = b_katanda # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 161 89 18 }
 
 			c_katanda = {
@@ -36445,6 +36661,7 @@ e_turan = {
 		}
 
 		d_qoksu = {
+			market_capital = b_almaty # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 93 118 20 }
 
 			c_almaty = {
@@ -45858,13 +46075,14 @@ e_france = {
 			c_uses = {
 				color = { 130 120 230 }
 
-				b_montlaur = {
-					province = 2217
+				# roa: Restore the vanilla county capital.
+				b_uses = {
+					province = 2216
 
 					color = { 130 120 230 }
 				}
-				b_uses = {
-					province = 2216
+				b_montlaur = {
+					province = 2217
 
 					color = { 130 120 230 }
 				}
@@ -46494,6 +46712,7 @@ e_france = {
 		}
 
 		d_provence = {
+			market_capital = b_arles # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 145 37 67 }
 
 			capital = c_venaissin # Arles
@@ -46501,6 +46720,12 @@ e_france = {
 			c_venaissin = {
 				color = { 180 30 70 }
 
+				# roa: Restore the vanilla county capital.
+				b_avignon = {
+					province = 2059
+
+					color = { 180 30 70 }
+				}
 				b_arles = {
 					province = 2017
 
@@ -46508,11 +46733,6 @@ e_france = {
 				}
 				b_orange = {
 					province = 2062
-
-					color = { 180 30 70 }
-				}
-				b_avignon = {
-					province = 2059
 
 					color = { 180 30 70 }
 				}
@@ -46525,6 +46745,12 @@ e_france = {
 			c_provence = {
 				color = { 165 50 105 }
 
+				# roa: Restore the vanilla county capital.
+				b_marseille = {
+					province = 2018
+
+					color = { 165 50 105 }
+				}
 				b_toulon = {
 					province = 2019
 
@@ -46537,11 +46763,6 @@ e_france = {
 				}
 				b_castellane = {
 					province = 2025
-
-					color = { 165 50 105 }
-				}
-				b_marseille = {
-					province = 2018
 
 					color = { 165 50 105 }
 				}
@@ -46619,6 +46840,12 @@ e_france = {
 			c_savoie = {
 				color = { 81 8 14 }
 
+				# roa: Restore the vanilla county capital.
+				b_chambery = {
+					province = 2455
+
+					color = { 81 8 14 }
+				}
 				b_moutiers = {
 					province = 2031
 
@@ -46626,11 +46853,6 @@ e_france = {
 				}
 				b_saint_michel_de_maurienne = {
 					province = 2029
-
-					color = { 81 8 14 }
-				}
-				b_chambery = {
-					province = 2455
 
 					color = { 81 8 14 }
 				}
@@ -46759,13 +46981,14 @@ e_france = {
 			c_viennois = {
 				color = { 120 10 80 }
 
-				b_grenoble = {
-					province = 2030
+				# roa: Restore the vanilla county capital.
+				b_vienne = {
+					province = 2033
 
 					color = { 120 10 80 }
 				}
-				b_vienne = {
-					province = 2033
+				b_grenoble = {
+					province = 2030
 
 					color = { 120 10 80 }
 				}
@@ -46783,6 +47006,12 @@ e_france = {
 			c_valentinois = {
 				color = { 195 70 95 }
 
+				# roa: Restore the vanilla county capital.
+				b_valence = {
+					province = 2064
+
+					color = { 195 70 95 }
+				}
 				b_monteil = {
 					province = 8717
 
@@ -46790,11 +47019,6 @@ e_france = {
 				}
 				b_die = {
 					province = 2066
-
-					color = { 195 70 95 }
-				}
-				b_valence = {
-					province = 2064
 
 					color = { 195 70 95 }
 				}
@@ -66376,7 +66600,7 @@ e_bengal = {
 			color = { 35 190 35 }
 
 			capital = c_bikrampur # Bikrampur
-			market_capital = b_chatigama
+			market_capital = b_bikrampur # roa: Use a held barony inside this duchy.
 
 			c_bikrampur = {
 				color = { 35 220 35 }
@@ -76827,6 +77051,7 @@ e_java = {
 		capital = c_JAV_mataram
 
 		d_JAV_mataram = {
+			market_capital = b_JAV_Prambanan # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 123 33 34 }
 
 			capital = c_JAV_mataram
@@ -77213,6 +77438,7 @@ e_java = {
 		capital = c_pakuan_pajajaran
 
 		d_sunda = {
+			market_capital = b_pangguyangan # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 189 181 47 }
 
 			capital = c_pakuan_pajajaran
@@ -91681,6 +91907,7 @@ e_panyupayana = {
 		}
 
 		d_pangasinan = {
+			market_capital = b_agoo # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 150 124 40 }
 
 			capital = c_PHI_pangasinan
@@ -92614,6 +92841,7 @@ e_panyupayana = {
 		capital = c_hoanya
 
 		d_liuqiu = {
+			market_capital = b_taiwan_changhua # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 85 149 57 }
 
 			capital = c_amis
@@ -92953,6 +93181,7 @@ e_nusantara = {
 		}
 
 		d_SuMa_tompotika = {
+			market_capital = b_SUL_Banggai # roa: Anchor this duchy and its routes at a single occupied barony.
 			# d_salua in old RoA
 			color = { 110 170 120 }
 
@@ -93855,6 +94084,7 @@ e_nusantara = {
 			}
 		}
 		d_seram = {
+			market_capital = b_ambon # roa: Anchor this duchy and its routes at a single occupied barony.
 			# d_SuMa_maluku in vanilla
 			color = { 140 30 30 }
 
@@ -94606,6 +94836,7 @@ h_china = {
 			capital = c_qingzhou
 
 			d_ziqing = { # d_ziqing_china + d_denglai_china in old RoA
+				market_capital = b_huang # roa: Anchor this duchy and its routes at a single occupied barony.
 				color = { 210 110 0 }
 
 				capital = c_qingzhou
@@ -94921,6 +95152,7 @@ h_china = {
 				}
 			}
 			d_yuncao = { # d_pucao_china under k_liang_china in old RoA
+				market_capital = b_licheng # roa: Anchor this duchy and its routes at a single occupied barony.
 				color = { 240 170 40 }
 
 				capital = c_yunzhou
@@ -104418,7 +104650,7 @@ e_goryeo = {
 			color = { 5 170 85 }
 
 			capital = c_LIAO_shenyang #c_sheli in old RoA
-			market_capital = b_Liao_Suning
+			market_capital = b_Liao_Zhenzhou # roa: Use a held barony inside this duchy.
 
 			cultural_names = {
 				name_list_balhae = cn_yodong
@@ -105494,6 +105726,7 @@ e_goryeo = {
 		}
 
 		d_tamna = {
+			market_capital = b_Goryeo_Tamna_Tamna # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 45 245 135 }
 
 			capital = c_tamna

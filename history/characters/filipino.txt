@@ -1,0 +1,224 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF TAGALOG PLACEHOLDER RULERS
+# No solid data to set historical rulers
+# Some exceptions with rulers mentionned in this inscription or that report...
+# ...but data about them is still fairly weak
+# {
+
+### Tondo / Namayan / Maynila
+# roa 1.21: character tagalog_tondo_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_tondo_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_tondo_20_fic removed - the mod defines a character with the same ID
+
+### Kalilayan
+# roa 1.21: character tagalog_kalilayan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_kalilayan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_kalilayan_20_fic removed - the mod defines a character with the same ID
+
+### Ma-i / Mait
+# roa 1.21: character tagalog_mai_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_mai_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_mai_20_fic removed - the mod defines a character with the same ID
+
+### Ibalong / Ibalon
+# roa 1.21: character tagalog_ibalong_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_ibalong_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character tagalog_ibalong_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF TAGALOG PLACEHOLDER RULERS
+################################################
+
+################################################
+# START OF ILOKO PLACEHOLDER RULERS
+# No solid data to set historical rulers
+# {
+
+### Pangasinan
+# roa 1.21: character iloko_pangasinan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_pangasinan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_pangasinan_20_fic removed - the mod defines a character with the same ID
+
+### Samtoy
+# roa 1.21: character iloko_samtoy_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_samtoy_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_samtoy_20_fic removed - the mod defines a character with the same ID
+
+### Ivatan
+# roa 1.21: character iloko_ivatan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_ivatan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_ivatan_20_fic removed - the mod defines a character with the same ID
+
+### Igorot
+# roa 1.21: character iloko_igorot_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_igorot_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_igorot_20_fic removed - the mod defines a character with the same ID
+
+### Cagayan Valley
+# roa 1.21: character iloko_cagayanvalley_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_cagayanvalley_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_cagayanvalley_20_fic removed - the mod defines a character with the same ID
+
+### Kasiguranin
+# roa 1.21: character iloko_kasiguranin_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_kasiguranin_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character iloko_kasiguranin_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF ILOKO PLACEHOLDER RULERS
+################################################
+
+################################################
+# START OF BISAYAN PLACEHOLDER RULERS
+# No solid data to set historical rulers
+# {
+
+### Masbate
+# roa 1.21: character bisayan_masbate_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_masbate_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_masbate_20_fic removed - the mod defines a character with the same ID
+
+### Taytay
+# roa 1.21: character bisayan_taytay_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_taytay_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_taytay_20_fic removed - the mod defines a character with the same ID
+
+### South Palawan
+# roa 1.21: character bisayan_southpalawan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_southpalawan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_southpalawan_20_fic removed - the mod defines a character with the same ID
+
+### Buglas
+# roa 1.21: character bisayan_buglas_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_buglas_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_buglas_20_fic removed - the mod defines a character with the same ID
+
+### Bool & Cebu
+# roa 1.21: character bisayan_boolcebu_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_boolcebu_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_boolcebu_20_fic removed - the mod defines a character with the same ID
+
+### Tandaya
+# roa 1.21: character bisayan_tandaya_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_tandaya_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_tandaya_20_fic removed - the mod defines a character with the same ID
+
+### Samar
+# roa 1.21: character bisayan_samar_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_samar_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_samar_20_fic removed - the mod defines a character with the same ID
+
+### Lanao
+# roa 1.21: character bisayan_lanao_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_lanao_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_lanao_20_fic removed - the mod defines a character with the same ID
+
+### Cotabato
+# roa 1.21: character bisayan_cotabato_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_cotabato_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_cotabato_20_fic removed - the mod defines a character with the same ID
+
+### Zamboanga
+# roa 1.21: character bisayan_zamboanga_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_zamboanga_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_zamboanga_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_zamboanga_20_fic removed - the mod defines a character with the same ID
+
+### Maguindanao
+# roa 1.21: character bisayan_maguindanao_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_maguindanao_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_maguindanao_20_fic removed - the mod defines a character with the same ID
+
+### Sulu
+# roa 1.21: character bisayan_sulu_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_sulu_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_sulu_20_fic removed - the mod defines a character with the same ID
+
+### Butuan
+# roa 1.21: character bisayan_butuan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_butuan_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_butuan_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_butuan_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_butuan_13_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_butuan_20_fic removed - the mod defines a character with the same ID
+
+### Calagan
+# roa 1.21: character bisayan_calagan_01_fic removed - the mod defines a character with the same ID
+
+### Mandaya
+# roa 1.21: character bisayan_mandaya_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_mandaya_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_mandaya_20_fic removed - the mod defines a character with the same ID
+
+### Sarangani
+# roa 1.21: character bisayan_sarangani_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_sarangani_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_sarangani_20_fic removed - the mod defines a character with the same ID
+
+### Panay / Madja-as
+# roa 1.21: character bisayan_panay_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_panay_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_panay_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bisayan_panay_20 removed - the mod defines a character with the same ID
+
+# }
+# END OF BISAYAN PLACEHOLDER RULERS
+################################################

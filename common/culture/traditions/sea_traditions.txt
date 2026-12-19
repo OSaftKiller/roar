@@ -706,7 +706,7 @@ tradition_disloyal_subjects = {
 		anarchist_government_opinion = 30
 		opinion_of_liege = -20
 
-		county_opinion_add = -10
+		popular_opinion_add = -10
 		defender_advantage = 5
 	}
 	province_modifier = {
@@ -1610,7 +1610,7 @@ tradition_fondrako = {
 	character_modifier = {
 		title_creation_cost_mult = -0.3
 		tyranny_gain_mult = 0.3
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	parameters = {
@@ -2258,7 +2258,7 @@ tradition_endogamous = {
 		ai_war_cooldown = 5
 	}
 	county_modifier = {
-		monthly_county_control_growth_add = 0.5
+		monthly_control_change = 0.5
 	}
 
 	cost = {

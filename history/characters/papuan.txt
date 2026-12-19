@@ -1,0 +1,59 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF PLACEHOLDER RULERS IN PAPUA
+# No data on Papua persons of interest before colonization
+# {
+
+#Kepala Burung
+# roa 1.21: character papuan_kepalaburung_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_kepalaburung_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_kepalaburung_20_fic removed - the mod defines a character with the same ID
+
+#Sran
+# roa 1.21: character papuan_sran_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_sran_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_sran_20_fic removed - the mod defines a character with the same ID
+
+#Papua Selatan
+# roa 1.21: character papuan_papuaselatan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_papuaselatan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character papuan_papuaselatan_20_fic removed - the mod defines a character with the same ID
+
+#Aru
+# roa 1.21: character papuan_aru_01_fic removed - the mod defines a character with the same ID
+
+papuan_aru_10_fic = {
+	name = "Putra"
+	dynasty = "papuan_buluburung"
+	rite = tolotang
+	culture = papuan
+	1040.1.1 = {
+		birth = yes
+	}
+	1070.1.1 = {
+		death = yes
+	}
+}
+
+papuan_aru_20_fic = {
+	name = "Tombiruo"
+	dynasty = "papuan_buluburung"
+	rite = tolotang
+	culture = papuan
+	1110.1.1 = {
+		birth = yes
+	}
+	1190.1.1 = {
+		death = yes
+	}
+}
+
+# }
+# END OF PLACEHOLDER RULERS IN PAPUA
+################################################

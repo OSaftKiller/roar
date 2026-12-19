@@ -5,7 +5,7 @@
 		inherit_from_dynastic_government = no
 		uses_culture_and_house_head_named_realms = yes
 		use_as_base_on_landed = yes
-		affected_by_prosperity = no
+		affected_by_prosperity = no # roa 1.21
 		always_use_patronym = yes
 	}
 
@@ -20,7 +20,7 @@
 	vassal_contract_group = anarchist_vassal
 
 	character_modifier = {
-		county_opinion_add = 10
+		popular_opinion_add = 10
 
 		title_creation_cost_mult = 10000
 		army_maintenance_mult = -0.5

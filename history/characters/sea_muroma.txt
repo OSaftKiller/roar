@@ -1,4 +1,4 @@
-roa_muroma_000001 = {
+﻿roa_muroma_000001 = {
 	name = "Opanas"
 	rite = erzya_pagan
 	culture = muroma

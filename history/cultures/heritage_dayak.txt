@@ -3,7 +3,7 @@
 850.1.1 = {
 	#
 	discover_innovation = innovation_crop_rotation
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_plenary_assemblies
 }
 

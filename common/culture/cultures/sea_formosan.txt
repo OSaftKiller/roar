@@ -1,4 +1,5 @@
-﻿## In alphabetical order ##
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+## In alphabetical order ##
 
 amis = {
 	# AKA: Pangcah
@@ -26,7 +27,7 @@ amis = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -58,7 +59,7 @@ atayal = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -91,7 +92,7 @@ bunun = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -124,7 +125,7 @@ kavalan = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -156,7 +157,7 @@ paiwan = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -189,7 +190,7 @@ pepo = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -222,7 +223,7 @@ siraya = {
 	coa_gfx = { formosan_group_coa_gfx austronesian_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }

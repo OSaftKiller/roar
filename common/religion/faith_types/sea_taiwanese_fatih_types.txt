@@ -1,4 +1,4 @@
-formosa_animism = {
+﻿formosa_animism = {
 	main_rite = formosa_animism
 	faith_details = {
 		religion = formosa_religion

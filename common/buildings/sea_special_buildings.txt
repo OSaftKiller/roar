@@ -4,7 +4,7 @@
 muaro_jambi_02 = {
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mauro_jambi.dds"
+	type_icon = "special_buildings/mauro_jambi.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -25,18 +25,18 @@ muaro_jambi_02 = {
 		monthly_piety = 0.10
 		monthly_dynasty_prestige_mult = 0.05
 		monthly_lifestyle_xp_gain_mult = 0.1
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 		martial_per_piety_level = 1
 		direct_vassal_opinion = 5
 	}
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 		fort_level = 2
 		levy_size = 0.10
 		travel_danger = -20
 	}
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.1
 		prosperity_growth = 0.05
 	}
@@ -45,7 +45,6 @@ muaro_jambi_02 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 	flag = travel_point_of_interest_martial
@@ -102,18 +101,18 @@ jokhang_monastery_01 = {
 		monthly_piety = 0.25
 		monthly_dynasty_prestige_mult = 0.05
 		different_faith_opinion = 5
-		different_faith_county_opinion_mult = -0.15
-		monthly_county_control_growth_factor = 0.05
+		different_faith_popular_opinion_mult = -0.15
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 		prosperity_growth = 0.15
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -124,7 +123,6 @@ jokhang_monastery_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -180,8 +178,8 @@ jokhang_monastery_01 = {
 # 		monthly_piety = 0.25
 # 		monthly_dynasty_prestige_mult = 0.05
 # 		different_faith_opinion = 5
-# 		different_faith_county_opinion_mult = -0.15
-# 		monthly_county_control_growth_factor = 0.05
+# 		different_faith_popular_opinion_mult = -0.15
+# 		monthly_control_change_mult = 0.05
 # 	}
 
 # 	county_modifier = {
@@ -259,8 +257,8 @@ jokhang_monastery_01 = {
 # 		monthly_piety = 0.25
 # 		monthly_dynasty_prestige_mult = 0.05
 # 		different_faith_opinion = 5
-# 		different_faith_county_opinion_mult = -0.15
-# 		monthly_county_control_growth_factor = 0.05
+# 		different_faith_popular_opinion_mult = -0.15
+# 		monthly_control_change_mult = 0.05
 # 	}
 
 # 	county_modifier = {
@@ -340,18 +338,18 @@ white_horse_temple_01 = {
 		monthly_piety = 0.25
 		monthly_dynasty_prestige_mult = 0.05
 		different_faith_opinion = 5
-		different_faith_county_opinion_mult = -0.15
-		monthly_county_control_growth_factor = 0.05
+		different_faith_popular_opinion_mult = -0.15
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 		prosperity_growth = 0.1
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -362,7 +360,6 @@ white_horse_temple_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -412,7 +409,6 @@ kyoto_palace_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_diplomatic
 }
@@ -432,7 +428,7 @@ prambanan_temple_01 = {
 
 	construction_time = very_slow_construction_time
 	cost_gold = 1000
-	type_icon = "icon_structure_brihadeeswarar_temple.dds"
+	type_icon = "special_buildings/brihadeeswarar_temple.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -461,14 +457,13 @@ prambanan_temple_01 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 	}
 
 	ai_value = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -511,17 +506,17 @@ chongsheng_temple_01 = {
 		monthly_piety = 0.2
 		buddhism_religion_opinion = 5
 		taoism_religion_opinion = 5
-		different_faith_county_opinion_mult = -0.10
-		monthly_county_control_growth_factor = 0.05
+		different_faith_popular_opinion_mult = -0.10
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.1
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -530,7 +525,6 @@ chongsheng_temple_01 = {
 
 	next_building = chongsheng_temple_02
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -568,24 +562,23 @@ chongsheng_temple_02 = {
 		monthly_piety = 0.3
 		buddhism_religion_opinion = 10
 		taoism_religion_opinion = 10
-		different_faith_county_opinion_mult = -0.20
-		monthly_county_control_growth_factor = 0.10
+		different_faith_popular_opinion_mult = -0.20
+		monthly_control_change_mult = 0.10
 	}
 
 	county_modifier = {
-		tax_mult = 0.3
+		all_tax_mult = 0.3
 		prosperity_growth_factor = 0.2
 	}
 
 	province_modifier = {
-		monthly_income = 3
+		monthly_generic_tax = 3 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -606,7 +599,7 @@ zhengguoqu_01 = {
 	cost_gold = 1000
 
 	province_modifier = {
-		monthly_income = 2.5
+		monthly_generic_tax = 2.5 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.3
@@ -617,7 +610,6 @@ zhengguoqu_01 = {
 		base = 100
 	}
 
-	type = special
 
 	#flag = travel_point_of_interest_economic
 }
@@ -649,7 +641,6 @@ china_grand_canal_01 = {
 		base = 100
 	}
 
-	type = special
 
 	#flag = travel_point_of_interest_economic
 }
@@ -678,7 +669,6 @@ china_grand_canal_02 = {
 		base = 100
 	}
 
-	type = special
 
 	#flag = travel_point_of_interest_economic
 }
@@ -690,7 +680,7 @@ china_grand_canal_02 = {
 perlak_forests = {
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_building_logging_camps.dds"
+	type_icon = "resource_buildings/logging_camps.dds"
 
 	can_construct_potential = {
 	}
@@ -711,7 +701,7 @@ perlak_forests = {
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -722,7 +712,6 @@ perlak_forests = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -766,22 +755,21 @@ phrathat_phanom_01 = {
 	character_modifier = {
 		clergy_opinion = 5
 		different_faith_opinion = 5
-		different_faith_county_opinion_mult = -0.10
+		different_faith_popular_opinion_mult = -0.10
 		same_faith_opinion = 5
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 	}
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -825,24 +813,23 @@ phrathat_phanom_02 = {
 	character_modifier = {
 		clergy_opinion = 5
 		different_faith_opinion = 5
-		different_faith_county_opinion_mult = -0.10
+		different_faith_popular_opinion_mult = -0.10
 		same_faith_opinion = 5
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 		prosperity_growth = 0.1
 	}
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -855,7 +842,7 @@ sea_tea_plantation_01 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_plantations.dds"
+	type_icon = "regular_buildings/plantations.dds"
 
 	can_construct_potential = {
 		building_requirement_castle_city_church = { LEVEL = 01 }
@@ -867,7 +854,7 @@ sea_tea_plantation_01 = {
 	cost_gold = expensive_building_tier_3_cost
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_1
+		monthly_mining_tax = silver_mine_building_tax_tier_1 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.05
@@ -879,14 +866,13 @@ sea_tea_plantation_01 = {
 		base = 100
 	}
 
-	type = special
 }
 
 sea_tea_plantation_02 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_plantations.dds"
+	type_icon = "regular_buildings/plantations.dds"
 
 	can_construct = {
 		building_requirement_castle_city_church = { LEVEL = 02 }
@@ -898,7 +884,7 @@ sea_tea_plantation_02 = {
 	cost_gold = expensive_building_tier_4_cost
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_2
+		monthly_mining_tax = silver_mine_building_tax_tier_2 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.1
@@ -910,14 +896,13 @@ sea_tea_plantation_02 = {
 		base = 100
 	}
 
-	type = special
 }
 
 sea_tea_plantation_03 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_plantations.dds"
+	type_icon = "regular_buildings/plantations.dds"
 
 	can_construct = {
 		building_requirement_castle_city_church = { LEVEL = 03 }
@@ -929,7 +914,7 @@ sea_tea_plantation_03 = {
 	cost_gold = expensive_building_tier_5_cost
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_3
+		monthly_mining_tax = silver_mine_building_tax_tier_3 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.15
@@ -941,14 +926,13 @@ sea_tea_plantation_03 = {
 		base = 100
 	}
 
-	type = special
 }
 
 sea_tea_plantation_04 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_plantations.dds"
+	type_icon = "regular_buildings/plantations.dds"
 
 	can_construct = {
 		building_requirement_castle_city_church = { LEVEL = 04 }
@@ -960,7 +944,7 @@ sea_tea_plantation_04 = {
 	cost_gold = expensive_building_tier_6_cost
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_4
+		monthly_mining_tax = silver_mine_building_tax_tier_4 # roa 1.21: monthly_income is character-only
 	}
 	county_modifier = {
 		prosperity_growth_factor = 0.2
@@ -970,7 +954,6 @@ sea_tea_plantation_04 = {
 		base = 100
 	}
 
-	type = special
 }
 
 ##################
@@ -981,7 +964,7 @@ sea_tea_plantation_04 = {
 sea_spice_plantation_01 = {
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_spice_plantation.dds"
+	type_icon = "old_buildings/spice_plantation.dds"
 
 	is_enabled = {
 	}
@@ -991,7 +974,7 @@ sea_spice_plantation_01 = {
 	}
 
 	can_construct_potential = {
-		building_spice_plantation_requirement_terrain = yes
+		county = { has_potential_for_trade_good = trade_good_type:trade_good_spices } # roa: match the vanilla spices district
 		building_requirement_castle_city_church = { LEVEL = 01 }
 	}
 
@@ -1002,7 +985,7 @@ sea_spice_plantation_01 = {
 	}
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_1
+		monthly_mining_tax = silver_mine_building_tax_tier_1 # roa 1.21: monthly_income is character-only
 		stationed_skirmishers_toughness_mult = high_maa_toughness_tier_1
 	}
 
@@ -1012,7 +995,7 @@ sea_spice_plantation_01 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.1
 	}
 
@@ -1022,7 +1005,6 @@ sea_spice_plantation_01 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -1030,7 +1012,7 @@ sea_spice_plantation_01 = {
 sea_spice_plantation_02 = {
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_spice_plantation.dds"
+	type_icon = "old_buildings/spice_plantation.dds"
 
 	is_enabled = {
 	}
@@ -1040,7 +1022,7 @@ sea_spice_plantation_02 = {
 	}
 
 	can_construct = {
-		building_spice_plantation_requirement_terrain  = yes
+		county = { has_potential_for_trade_good = trade_good_type:trade_good_spices } # roa: match the vanilla spices district
 		building_requirement_castle_city_church = { LEVEL = 02 }
 	}
 
@@ -1051,7 +1033,7 @@ sea_spice_plantation_02 = {
 	}
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_2
+		monthly_mining_tax = silver_mine_building_tax_tier_2 # roa 1.21: monthly_income is character-only
 		stationed_skirmishers_toughness_mult = high_maa_toughness_tier_2
 	}
 
@@ -1061,7 +1043,7 @@ sea_spice_plantation_02 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.25
+		all_tax_mult = 0.25
 		prosperity_growth_factor = 0.15
 	}
 
@@ -1071,7 +1053,6 @@ sea_spice_plantation_02 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -1079,7 +1060,7 @@ sea_spice_plantation_02 = {
 sea_spice_plantation_03 = {
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_spice_plantation.dds"
+	type_icon = "old_buildings/spice_plantation.dds"
 
 	is_enabled = {
 	}
@@ -1089,7 +1070,7 @@ sea_spice_plantation_03 = {
 	}
 
 	can_construct = {
-		building_spice_plantation_requirement_terrain  = yes
+		county = { has_potential_for_trade_good = trade_good_type:trade_good_spices } # roa: match the vanilla spices district
 		building_requirement_castle_city_church = { LEVEL = 03 }
 	}
 
@@ -1100,7 +1081,7 @@ sea_spice_plantation_03 = {
 	}
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_3
+		monthly_mining_tax = silver_mine_building_tax_tier_3 # roa 1.21: monthly_income is character-only
 		stationed_skirmishers_toughness_mult = high_maa_toughness_tier_3
 	}
 
@@ -1110,7 +1091,7 @@ sea_spice_plantation_03 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.3
+		all_tax_mult = 0.3
 		prosperity_growth_factor = 0.2
 	}
 
@@ -1120,7 +1101,6 @@ sea_spice_plantation_03 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -1129,7 +1109,7 @@ sea_spice_plantation_04 = {
 
 	construction_time = slow_construction_time
 
-	type_icon = "icon_building_spice_plantation.dds"
+	type_icon = "old_buildings/spice_plantation.dds"
 
 	is_enabled = {
 	}
@@ -1139,7 +1119,7 @@ sea_spice_plantation_04 = {
 	}
 
 	can_construct = {
-		building_spice_plantation_requirement_terrain  = yes
+		county = { has_potential_for_trade_good = trade_good_type:trade_good_spices } # roa: match the vanilla spices district
 		building_requirement_castle_city_church = { LEVEL = 04 }
 	}
 
@@ -1151,7 +1131,7 @@ sea_spice_plantation_04 = {
 	}
 
 	province_modifier = {
-		monthly_income = silver_mine_building_tax_tier_4
+		monthly_mining_tax = silver_mine_building_tax_tier_4 # roa 1.21: monthly_income is character-only
 		stationed_skirmishers_toughness_mult = high_maa_toughness_tier_4
 	}
 
@@ -1161,7 +1141,7 @@ sea_spice_plantation_04 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.35
+		all_tax_mult = 0.35
 		prosperity_growth_factor = 0.25
 	}
 
@@ -1169,7 +1149,6 @@ sea_spice_plantation_04 = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -1208,7 +1187,6 @@ mount_song = {
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1239,13 +1217,13 @@ longmen_grottoes_01 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -1256,7 +1234,6 @@ longmen_grottoes_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -1285,13 +1262,13 @@ tianlongshan_grottoes_01 = {
 	}
 
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth_factor = 0.2
 		prosperity_growth = 0.2
 	}
 
 	province_modifier = {
-		monthly_income = 2
+		monthly_generic_tax = 2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -1302,7 +1279,6 @@ tianlongshan_grottoes_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -1341,7 +1317,7 @@ huaisheng_mosque = { # Huaisheng Mosque built during the life of prophet Muhamma
 
 	character_modifier = {
 	    islam_religion_opinion = 5
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	ai_value = {
@@ -1352,7 +1328,6 @@ huaisheng_mosque = { # Huaisheng Mosque built during the life of prophet Muhamma
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -1369,7 +1344,7 @@ yangguan_pass = {
 
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_kassiopi_castle.dds"
+	type_icon = "special_buildings/kassiopi_castle.dds"
 
 	can_construct_potential = {
 	}
@@ -1380,7 +1355,7 @@ yangguan_pass = {
 	cost_gold = 500
 
 	province_modifier = {
-		monthly_income = 1
+		monthly_generic_tax = 1 # roa 1.21: monthly_income is character-only
 	}
 
 	character_modifier = {
@@ -1392,7 +1367,7 @@ yangguan_pass = {
 	county_modifier = {
 		hostile_raid_time = 1
 		defender_holding_advantage = 5
-		monthly_county_control_growth_add = 0.5
+		monthly_control_change = 0.5
 		fort_level = good_building_fort_level_tier_1
 	}
 
@@ -1408,7 +1383,6 @@ yangguan_pass = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_martial
 }
@@ -1425,7 +1399,7 @@ yumen_pass = {
 
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_cilician_gates.dds"
+	type_icon = "special_buildings/cilician_gates.dds"
 
 	can_construct_potential = {
 	}
@@ -1436,7 +1410,7 @@ yumen_pass = {
 	cost_gold = 500
 
 	province_modifier = {
-		monthly_income = 1
+		monthly_generic_tax = 1 # roa 1.21: monthly_income is character-only
 	}
 
 	character_modifier = {
@@ -1448,7 +1422,7 @@ yumen_pass = {
 	county_modifier = {
 		hostile_raid_time = 1
 		defender_holding_advantage = 5
-		monthly_county_control_growth_add = 0.5
+		monthly_control_change = 0.5
 		fort_level = good_building_fort_level_tier_1
 	}
 
@@ -1464,7 +1438,6 @@ yumen_pass = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_economic
 }
@@ -1500,7 +1473,6 @@ si_dan_phon = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_natural_feature
 }
@@ -1549,7 +1521,6 @@ temple_of_literature = { # Temple of Literature/Confucius AKA Văn Miếu
 		base = 100
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_learning
 }
@@ -1566,7 +1537,7 @@ mount_elbrus_01 = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1577,7 +1548,7 @@ mount_elbrus_01 = {
 		stress_loss_mult = 0.1
 		mountains_travel_danger = -5
 		monthly_piety = 0.15
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_holder_character_modifier = {
@@ -1601,7 +1572,6 @@ mount_elbrus_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1613,7 +1583,7 @@ mount_tkhach = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1642,7 +1612,6 @@ mount_tkhach = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1654,7 +1623,7 @@ mount_bazarduzu = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1683,7 +1652,6 @@ mount_bazarduzu = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1695,7 +1663,7 @@ mount_fisht = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1724,7 +1692,6 @@ mount_fisht = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1736,7 +1703,7 @@ mount_ararat = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1747,7 +1714,7 @@ mount_ararat = {
 		stress_loss_mult = 0.1
 		mountains_travel_danger = -5
 		monthly_piety = 0.1
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_holder_character_modifier = {
@@ -1771,7 +1738,6 @@ mount_ararat = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1783,7 +1749,7 @@ mount_aragats = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_mount_damavand.dds"
+	type_icon = "special_buildings/mount_damavand.dds"
 
 	can_construct_potential = {
 	}
@@ -1812,7 +1778,6 @@ mount_aragats = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # sacred mountain
 	flag = travel_point_of_interest_natural_feature # mountain
@@ -1869,7 +1834,6 @@ tkhapsh_khajokh_01 = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious # tkhapsh
 }
@@ -1879,7 +1843,7 @@ senty_church = { #Senty Church
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_building_monastic_schools.dds"
+	type_icon = "regular_buildings/monastic_schools.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -1929,11 +1893,11 @@ senty_church = { #Senty Church
 	}
 
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 	}
 
 	province_modifier = {
-		monthly_income = 0.5
+		monthly_generic_tax = 0.5 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -1944,7 +1908,6 @@ senty_church = { #Senty Church
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -1954,7 +1917,7 @@ loo_church = { #Loo Church
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_building_monastic_schools.dds"
+	type_icon = "regular_buildings/monastic_schools.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -2004,11 +1967,11 @@ loo_church = { #Loo Church
 	}
 
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 	}
 
 	province_modifier = {
-		monthly_income = 0.5
+		monthly_generic_tax = 0.5 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -2019,7 +1982,6 @@ loo_church = { #Loo Church
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2029,7 +1991,7 @@ derbent_juma_mosque = { # Juma Mosque of Derbent
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_cathedral_muslim.dds"
+	type_icon = "special_buildings/cathedral_muslim.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -2076,7 +2038,7 @@ derbent_juma_mosque = { # Juma Mosque of Derbent
 	}
 
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 		prosperity_growth_factor = 0.05
 		prosperity_growth = 0.10
 	}
@@ -2089,7 +2051,6 @@ derbent_juma_mosque = { # Juma Mosque of Derbent
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2099,7 +2060,7 @@ aghtamar_island_palace = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_etchmiadzin_cathedral.dds" #temporary
+	type_icon = "special_buildings/etchmiadzin_cathedral.dds" #temporary
 
 	cost_gold = 1000
 
@@ -2125,7 +2086,7 @@ aghtamar_island_palace = {
 		courtly_opinion = 5
 		clergy_opinion = 5
 		same_culture_opinion = 5
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 		monthly_prestige_gain_mult = 0.05
 		monthly_dynasty_prestige_mult = 0.05
 	}
@@ -2133,8 +2094,8 @@ aghtamar_island_palace = {
 	county_modifier = {
 		prosperity_growth = 0.1
 		prosperity_growth_factor = 0.1
-		tax_mult = 0.1
-		county_opinion_add = 10
+		all_tax_mult = 0.1
+		popular_opinion_add = 10
 	}
 
 	next_building = aghtamar_island_cathedral
@@ -2147,7 +2108,6 @@ aghtamar_island_palace = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_diplomatic
 }
@@ -2157,7 +2117,7 @@ aghtamar_island_cathedral = {
 	#}
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_etchmiadzin_cathedral.dds" #temporary
+	type_icon = "special_buildings/etchmiadzin_cathedral.dds" #temporary
 
 	cost_gold = 750
 
@@ -2185,19 +2145,19 @@ aghtamar_island_cathedral = {
 		zealot_opinion = 10
 		same_faith_opinion = 5
 		same_culture_opinion = 5
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 		monthly_dynasty_prestige_mult = 0.05
 	}
 	
 	county_modifier = {
 		prosperity_growth = 0.15
 		prosperity_growth_factor = 0.15
-		tax_mult = 0.2
-		county_opinion_add = 10
+		all_tax_mult = 0.2
+		popular_opinion_add = 10
 	}
 
 	province_modifier = {
-		monthly_income = 0.4
+		monthly_generic_tax = 0.4 # roa 1.21: monthly_income is character-only
 	}
 	
 	ai_value = {
@@ -2208,7 +2168,6 @@ aghtamar_island_cathedral = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2269,12 +2228,12 @@ ani_temple = {
 	county_modifier = {
 		prosperity_growth = 0.1
 		prosperity_growth_factor = 0.1
-		tax_mult = 0.1
-		county_opinion_add = 10
+		all_tax_mult = 0.1
+		popular_opinion_add = 10
 	}
 
 	province_modifier = {
-		monthly_income = 0.5
+		monthly_generic_tax = 0.5 # roa 1.21: monthly_income is character-only
 	}
 
 	next_building = ani_cathedral
@@ -2287,7 +2246,6 @@ ani_temple = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2346,14 +2304,14 @@ ani_cathedral = {
 	}
 	
 	county_modifier = {
-		tax_mult = 0.3
+		all_tax_mult = 0.3
 		prosperity_growth = 0.2
 		prosperity_growth_factor = 0.15
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 
 	province_modifier = {
-		monthly_income = 1
+		monthly_generic_tax = 1 # roa 1.21: monthly_income is character-only
 	}
 
 	next_building = ani_mosque
@@ -2366,7 +2324,6 @@ ani_cathedral = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2423,18 +2380,18 @@ ani_mosque = {
 		religious_vassal_opinion = 10
 		zealot_opinion = 10
 		monthly_dynasty_prestige_mult = 0.05
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 		men_at_arms_maintenance = -0.1
 	}
 
 	county_modifier = {
-		tax_mult = 0.3
+		all_tax_mult = 0.3
 		prosperity_growth = 0.15
 		prosperity_growth_factor = 0.2
 	}
 
 	province_modifier = {
-		monthly_income = 1.2
+		monthly_generic_tax = 1.2 # roa 1.21: monthly_income is character-only
 	}
 
 	ai_value = {
@@ -2445,7 +2402,6 @@ ani_mosque = {
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 }
@@ -2489,7 +2445,6 @@ uplistsikhe_cave_city = {
 		}
 	}
 	
-	type = special
 
 	flag = travel_point_of_interest_economic
 }

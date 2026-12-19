@@ -1,4 +1,4 @@
-k_maluku = {
+﻿k_maluku = {
 	867.1.1 = { change_prosperity_level = 2 }
 	1066.1.1 = { change_prosperity_level = 3 }
 	1178.1.1 = { change_prosperity_level = 5 }
@@ -206,6 +206,8 @@ c_matbat = {
 		government = wanua_government
 		holder = sea_waigama_1
 	}
+	1066.1.1 = { holder = maluku_rajaampat_07_fic } # roa: Vanilla 1.21.2 c_SuMa_raja_ampat includes b_MAL_Misool.
+	1178.1.1 = { holder = maluku_rajaampat_10_fic } # roa: Vanilla 1.21.2 c_SuMa_raja_ampat includes b_MAL_Misool.
 }
 
 

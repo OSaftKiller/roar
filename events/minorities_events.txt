@@ -29,7 +29,7 @@ minorities.0101 = {
 			limit = {
 				faith = {
 					OR = {
-						has_doctrine = tenet_tax_nonbelievers
+						has_tenet = tenet_tax_nonbelievers
 						has_doctrine = special_doctrine_jizya
 					}
 				}
@@ -360,7 +360,7 @@ minorities.0300 = {
 					value = scope:selected_faith
 				}
 			}
-			custom_tooltip = task_promote_minority_effect_event_desc_rite
+			custom_tooltip = task_promote_minority_effect_event_desc_faith
 		}
 		else = {
 			custom_tooltip = minorities.0100.cancel
@@ -407,7 +407,7 @@ minorities.0301 = {
 			limit = { exists = var:selected_faith }
 			var:selected_faith = { save_scope_as = selected_faith }
 			scope:county ={
-				custom_tooltip = begin_expel_rite_tt
+				custom_tooltip = begin_expel_faith_tt
 				set_variable = {
 					name = rite_to_expel
 					value = scope:selected_faith

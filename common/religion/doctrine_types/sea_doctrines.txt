@@ -28,7 +28,7 @@ northwest_caucasian_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = northwest_caucasian_doctrine }
+			limit = { rite_has_doctrine = northwest_caucasian_doctrine }
 			multiply = 0
 		}
 	}
@@ -47,7 +47,7 @@ kartvelist_caucasian_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = kartvelist_caucasian_doctrine }
+			limit = { rite_has_doctrine = kartvelist_caucasian_doctrine }
 			multiply = 0
 		}
 	}
@@ -67,7 +67,7 @@ alan_caucasian_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = alan_caucasian_doctrine }
+			limit = { rite_has_doctrine = alan_caucasian_doctrine }
 			multiply = 0
 		}
 	}
@@ -88,7 +88,7 @@ northeast_caucasian_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = northeast_caucasian_doctrine }
+			limit = { rite_has_doctrine = northeast_caucasian_doctrine }
 			multiply = 0
 		}
 	}
@@ -107,7 +107,7 @@ khorasani_legacy_doctrine = {
 	piety_cost = {
 		value = faith_doctrine_cost_low
 		if = {
-			limit = { has_doctrine = khorasani_legacy_doctrine }
+			limit = { rite_has_doctrine = khorasani_legacy_doctrine }
 			multiply = 0
 		}
 	}

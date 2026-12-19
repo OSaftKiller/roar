@@ -1098,7 +1098,14 @@ d_gurgan = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	935.1.19 = {
+		holder = 261026 #Makan ibn Kaki, governor for the Samanids and allied with Vushmgir
 		liege = k_transoxiana
+	}
+	940.1.1 = {
+		liege = 0
+	}
+	940.12.1 = {
+		holder = 0
 	}
 	#
 	997.10.10 = { #Qabus returns to Gurgan
@@ -1169,13 +1176,17 @@ c_gurgan = {
 	890.1.1 = {
 		holder = extra_daylamites_5 # Karenid
 	}
-	#
+
 	931.1.1 = {
 		liege = d_tabaristan
 		holder = 166989
 	}
 	935.1.1 = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	935.1.19 = {
+		holder = 261026 #Makan ibn Kaki, governor for the Samanids and allied with Vushmgir
+		liege = k_transoxiana
 	}
 	940.1.1 = {
 		liege = 0
@@ -1301,6 +1312,7 @@ c_dihistan = {
 	#
 	935.1.1 = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
+		holder = 261026 #Makan b. Kaki, governor of Gurgan for the Samanids and allied with Vushmgir
 		liege = k_transoxiana
 	}
 	940.12.1 = {

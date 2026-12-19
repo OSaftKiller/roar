@@ -814,7 +814,10 @@ c_kalat = {
 		liege = k_sindh
 		holder = 178018
 	}
-
+	936.1.1 = {
+		holder = 261111
+		liege = d_multan
+	}
 	## To be filled
 
 	1059.1.1 = {
@@ -2302,6 +2305,10 @@ c_bannu = {
 		holder = 178026
 	}
 	#
+	936.1.1 = {
+		holder = 261102
+	}
+	#
 	1005.1.1 = {
 		holder = 191972 #Kai Gohar
 		liege = d_lahore
@@ -2389,6 +2396,10 @@ c_urgun = {
 	860.1.1 = {
 		liege = d_kabul
 		holder = 178026
+	}
+	#
+	936.1.1 = {
+		holder = 261102
 	}
 	#
 	961.1.1 = {

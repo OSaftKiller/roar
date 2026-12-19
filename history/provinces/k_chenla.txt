@@ -8,7 +8,7 @@
 
 	holding = temple_citadel_holding
 
-	special_building_slot = phrathat_phanom_01
+	special_district_slot = phrathat_phanom_01_district
 
 	# History
 	1030.1.1 = {
@@ -16,10 +16,20 @@
 		rite = mahayana
 	}
 	950.1.1 = { # Approx. for the construction of 1st Phrathat Phanom
-		special_building = phrathat_phanom_01
+		districts = { # roa: phrathat_phanom_01
+			district = {
+				type = phrathat_phanom_01_district
+				level = 1
+			}
+		}
 	}
 	1530.1.1 = { # Approx. for the construction of 2nd Phrathat Phanom
-		special_building = phrathat_phanom_02
+		districts = { # roa: phrathat_phanom_02
+			district = {
+				type = phrathat_phanom_01_district
+				level = 2
+			}
+		}
 	}
 }
 15636 = { # b_kusuman
@@ -347,7 +357,12 @@
 }
 16953 = { # b_don_khong
 	holding = city_holding
-	special_building = si_dan_phon
+	districts = { # roa: si_dan_phon
+		district = {
+			type = si_dan_phon_district
+			level = 1
+		}
+	}
 }
 16991 = { # b_mounlapamok
 	holding = none

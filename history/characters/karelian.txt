@@ -1,0 +1,161 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character 28004 removed - the mod defines a character with the same ID
+
+28035 = {
+	name = "Susi"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170120
+	1040.1.1 = {
+		birth = "1040.1.1"
+	}
+	1120.1.1 = {
+		death = "1120.1.1"
+	}
+}
+
+# roa 1.21: character 170111 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170112 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170113 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170114 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170115 removed - the mod defines a character with the same ID
+
+170116 = {
+	name = "Ahma"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170319
+	845.1.1 = {
+		birth = yes
+	}
+	899.1.1 = {
+		death = yes
+	}
+}
+
+170117 = {
+	name = "Satatieto"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170116
+	882.1.1 = {
+		birth = "882.1.1"
+	}
+	955.1.1 = {
+		death = "955.1.1"
+	}
+}
+
+170118 = {
+	name = "Susi"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170117
+	921.1.1 = {
+		birth = "921.1.1"
+	}
+	974.1.1 = {
+		death = "974.1.1"
+	}
+}
+
+170119 = {
+	name = "Ahma"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170118
+	952.1.1 = {
+		birth = "952.1.1"
+	}
+	1025.1.1 = {
+		death = "1025.1.1"
+	}
+}
+
+170120 = {
+	name = "Satatieto"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170119
+	1006.1.1 = {
+		birth = "1006.1.1"
+	}
+	1066.1.1 = {
+		death = "1066.1.1"
+	}
+}
+
+170316 = {
+	name = "Ahma"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	744.1.1 = {
+		birth = yes
+	}
+	787.1.1 = {
+		death = yes
+	}
+}
+
+170317 = {
+	name = "Ukko"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170316
+	768.1.1 = {
+		birth = yes
+	}
+	821.1.1 = {
+		death = yes
+	}
+}
+
+170318 = {
+	name = "Satatieto"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170317
+	797.1.1 = {
+		birth = yes
+	}
+	838.1.1 = {
+		death = yes
+	}
+}
+
+170319 = {
+	name = "Ukko"
+	dynasty = 100392
+	rite = "finnish_pagan"
+	culture = "karelian"
+	father = 170318
+	824.1.1 = {
+		birth = yes
+	}
+	867.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character 170324 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170325 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170326 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170327 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 170328 removed - the mod defines a character with the same ID

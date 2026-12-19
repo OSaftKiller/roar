@@ -282,33 +282,36 @@
 			random_character_war = {
 				save_scope_as = starting_chengdu_war
 			}
-			spawn_army = {
-				name = event_troop_default_name
-				levies = 1075
-				location = province:11141
-				origin = province:11141
-				war = scope:starting_chengdu_war
-			}
-			spawn_army = {
-				name = event_troop_default_name
-				levies = 1075
-				location = province:11141
-				origin = province:11141
-				war = scope:starting_chengdu_war
-			}
-			spawn_army = {
-				name = event_troop_default_name
-				levies = 1075
-				location = province:11141
-				origin = province:11141
-				war = scope:starting_chengdu_war
-			}
-			spawn_army = {
-				name = event_troop_default_name
-				levies = 1075
-				location = province:11141
-				origin = province:11141
-				war = scope:starting_chengdu_war
+			if = { # roa: these troops expire with the Chengdu war.
+				limit = { exists = scope:starting_chengdu_war }
+				spawn_army = {
+					name = event_troop_default_name
+					levies = 1075
+					location = province:11141
+					origin = province:11141
+					war = scope:starting_chengdu_war
+				}
+				spawn_army = {
+					name = event_troop_default_name
+					levies = 1075
+					location = province:11141
+					origin = province:11141
+					war = scope:starting_chengdu_war
+				}
+				spawn_army = {
+					name = event_troop_default_name
+					levies = 1075
+					location = province:11141
+					origin = province:11141
+					war = scope:starting_chengdu_war
+				}
+				spawn_army = {
+					name = event_troop_default_name
+					levies = 1075
+					location = province:11141
+					origin = province:11141
+					war = scope:starting_chengdu_war
+				}
 			}
 		}
 	}
@@ -445,9 +448,20 @@ zheng0005 = {
 	}
 	867.1.1 = {
 		effect = {
-			vassal_contract_set_obligation_level = {
-				type = council_rights
-				level = 1
+			if = { # roa: council rights exist only for these contract groups.
+				limit = {
+					is_landed = yes
+					OR = {
+						has_subject_contract_group = feudal_vassal
+						has_subject_contract_group = clan_vassal
+						has_subject_contract_group = nomad_vassal
+						has_subject_contract_group = japan_feudal_vassal
+					}
+				}
+				vassal_contract_set_obligation_level = {
+					type = council_rights
+					level = 1
+				}
 			}
 		}
 	}

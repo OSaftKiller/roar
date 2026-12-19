@@ -1,4 +1,4 @@
-# k_sarir_roa
+﻿# k_sarir_roa
 ## d_khundzeti ###################################
 ### c_khunzaq
 15117 = {	# Xunzaq AKA Khunzakh AKA Humraj
@@ -146,8 +146,9 @@
 	# History
 	#  first mosque in 8th century
 	867.1.1 = {
-		buildings = {
-			market_villages_01
+		# roa: Legacy market_villages_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 }
@@ -231,7 +232,12 @@
 	culture = lezgic
 	rite = lezgic_pagan
 	holding = tribal_holding
-    special_building = mount_bazarduzu	
+	districts = { # roa: mount_bazarduzu
+		district = {
+			type = mount_bazarduzu_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -323,7 +329,12 @@
 	culture = persian #tati
 	rite = mazdayasna
 	holding = castle_holding
-	special_building = derbent_juma_mosque
+	districts = { # roa: derbent_juma_mosque
+		district = {
+			type = derbent_juma_mosque_district
+			level = 1
+		}
+	}
 
 	# History
 	700.1.1 = {
@@ -431,8 +442,9 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 	960.1.1 = {

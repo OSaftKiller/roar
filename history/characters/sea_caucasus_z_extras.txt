@@ -203,7 +203,13 @@ sea_kabala_governor_01 = {
 		birth = yes
 	}
 	867.1.1 = {
-		effect = { set_designated_heir = character:sea_kabala_governor_02 }
+		effect = {
+			# roa: 1.21 allows only direct children as designated heirs.
+			if = {
+				limit = { exists = character:sea_kabala_governor_02 is_parent_of = character:sea_kabala_governor_02 }
+				set_designated_heir = character:sea_kabala_governor_02
+			}
+		}
 	}
 	888.1.1 = {
 		death = yes

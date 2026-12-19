@@ -173,17 +173,15 @@ rite_has_minority_counties = {
 
 # faith scope
 faith_has_minority_counties = {
+	save_temporary_scope_as = roa_minority_faith
 	any_county = {
-		county_has_type_minority_with_trigger = {
-			TYPE = FAITH
-			SIZE = small
-			TRIGGER = faith
-			CHECK = PREV
+		OR = {
+			county_has_specific_small_faith_minority = { FAITH = scope:roa_minority_faith }
+			county_has_specific_large_faith_minority = { FAITH = scope:roa_minority_faith }
 		}
 	}
 }
 
-# For minority expulsion (chaplain)
 task_expel_religious_minority_valid_county_trigger = {
 	is_landless_type_title = no
 	save_temporary_scope_as = county_check
@@ -233,14 +231,18 @@ task_expel_religious_minority_valid_county_trigger = {
 	}
 	trigger_if = { # AI won't expel from counties that aren't already their own faith
 		limit = {
-			is_ai = yes
+			scope:councillor_liege = { is_ai = yes }
 		}
 		OR = {
 			faith = scope:councillor_liege.faith
 			faith = scope:councillor.faith
 		}
 	}
-	county_has_rite_minority = yes
+	# roa: Match the selectable entries in minorities.0301.
+	OR = {
+		any_in_list = { variable = rite_minorities_large NOT = { this = scope:councillor_liege.rite } }
+		any_in_list = { variable = rite_minorities_small NOT = { this = scope:councillor_liege.rite } }
+	}
 }
 
 

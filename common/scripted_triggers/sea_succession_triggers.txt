@@ -1,4 +1,4 @@
-﻿### Overwrites
+﻿# roa: Extend Vanilla historical single-heir access with the Caucasian title and culture combination.
 historical_succession_access_single_heir_succession_law_trigger = {
 	trigger_if = {
 		limit = { government_has_mechanic = administrative }
@@ -18,7 +18,10 @@ historical_succession_access_single_heir_succession_law_trigger = {
 			has_title = title:k_austria
 			is_roman_emperor_trigger = yes
 			AND = {
-				has_title = title:e_france
+				OR = {
+					has_title = title:h_carolingian
+					has_title = title:e_france
+				}
 				is_target_in_global_variable_list = {
 					name = unavailable_unique_decisions
 					target = flag:flag_reformed_carolingian_empire
@@ -30,21 +33,18 @@ historical_succession_access_single_heir_succession_law_trigger = {
 				government_has_flag = government_is_japan_feudal
 				is_independent_ruler = yes
 			}
-			#Add any subsequent exceptions here.
-		}
-
-		### New RoA
-		# Caucasus
-		AND = {
-			OR = {
-				has_title = title:k_georgia
-				has_title = title:k_armenian_principality
-				has_title = title:k_ayrarat
-				has_title = title:k_armenia
-			}
-			OR = {
-				culture = culture:abkhaz
-				culture = { has_cultural_pillar = heritage_caucasian }
+			# roa: Caucasian rulers qualify independently of the Vanilla title exceptions.
+			AND = {
+				OR = {
+					has_title = title:k_georgia
+					has_title = title:k_armenian_principality
+					has_title = title:k_ayrarat
+					has_title = title:k_armenia
+				}
+				OR = {
+					culture = culture:abkhaz
+					culture = { has_cultural_pillar = heritage_caucasian }
+				}
 			}
 		}
 	}

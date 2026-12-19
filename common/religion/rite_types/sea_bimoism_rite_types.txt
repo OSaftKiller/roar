@@ -1,4 +1,4 @@
-benzhu = {
+﻿benzhu = {
 	# Indigenous faith of the Bai people
 	faith = benzhu
 	icon = benzhu

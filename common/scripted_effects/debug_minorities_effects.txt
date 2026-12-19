@@ -21,7 +21,7 @@ debug_spawn_culture_minority = {
         limit = { NOT = { this = PREV.culture } }
         save_scope_as = culture
     }
-    custom_tooltip = "[culture.GetName]"
+    debug_log = "[culture.GetName]" # roa 1.21
     promote_culture_minority_effect = { CULTURE = scope:culture }
 }
 
@@ -31,12 +31,12 @@ debug_rite_migration_test = {
         variable = rite_minorities_small
         save_scope_as = migrating_rite
     }
-    custom_tooltip = "[migrating_rite.GetName]"
+    debug_log = "[migrating_rite.GetName]" # roa 1.21
     random_neighboring_county = {
         limit = { NOT = { rite = scope:migrating_rite } }
         save_scope_as = target_county
     }
-    custom_tooltip = "[target_county.GetName]"
+    debug_log = "[target_county.GetName]" # roa 1.21
     rite_migration_effect = {
         RITE = scope:migrating_rite
         TARGET_COUNTY = scope:target_county

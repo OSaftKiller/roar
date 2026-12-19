@@ -67,7 +67,8 @@ caucasianroa.002 = {
 				SIZE = small
 			}
 		}
-		random_held_county = {
+		random_held_title = { # roa 1.21
+			title_tier = county
 			save_scope_as = county
 			change_prosperity_level = 1
 			add_culture_minority_effect = {
@@ -97,7 +98,7 @@ caucasianroa.003 = {
 			gender = male
 			name = "Abu_Ishaq"
 			culture = culture:levantine
-			faith = faith:ashari
+			faith = faith:sunni # roa: use the Sunni main rite in 1.21
 			trait = brave
 			trait = zealous
 			trait = diligent
@@ -133,7 +134,7 @@ caucasianroa.003 = {
 			gender = male
 			name = "Muhammad Kindi"
 			culture = culture:levantine
-			faith = faith:ashari
+			faith = faith:sunni # roa: use the Sunni main rite in 1.21
 			trait = honest
 			trait = zealous
 			trait = diligent
@@ -343,8 +344,8 @@ caucasianroa.0061 = {
 	# Notification of cultural name change - Alan
 	type = character_event
 	theme = culture_change
-	title = caucasianroa_alan_inform.006.t
-	desc = caucasianroa_alan_inform.006.desc
+	title = caucasianroa.0061.t
+	desc = caucasianroa.0061.desc
 	left_portrait = {
 		character = culture:alan.culture_head
 		animation = personality_content
@@ -595,7 +596,7 @@ caucasianroa.013 = {
 			add_dynasty_prestige = 800
 			add_dynasty_modifier = sassanid_claimant_avar
 		}
-		set_character_faith_with_conversion = faith:maturidi
+		set_character_rite_with_conversion = rite:hanafi # roa: same mapping as Caucasus history
 	}
 	option = {
 		name = caucasianroa.013.zoroastrianism
@@ -677,7 +678,7 @@ caucasianroa.014 = {
 		every_ruler = {
 			limit = {
 				capital_province = {
-					geographical_region = struggle_region_armenia
+					geographical_region = world_armenia # roa 1.21: struggle_region_armenia does not exist
 				}
 				NOT = {
 					THIS = scope:founder
@@ -769,7 +770,7 @@ caucasianroa.016 = {
 		every_ruler = {
 			limit = {
 				capital_province = {
-					geographical_region = struggle_region_armenia
+					geographical_region = world_armenia # roa 1.21: struggle_region_armenia does not exist
 				}
 				NOT = {
 					THIS = scope:founder
@@ -835,96 +836,98 @@ caucasianroa.018 = {
 	}
 }
 
-caucasianroa.019 = {
-	# Armenian Cilicia
-	type = character_event
-	title = caucasianroa.019.t
-	desc = caucasianroa.019.desc
-	theme = crown
-	left_portrait = {
-		character = scope:founder
-		animation = personality_bold
-	}
-	immediate = {
-		play_music_cue = "mx_cue_positive_effect"
-		decision_form_armenian_cilicia_effect = yes
-		legend_seed_new_title_effect = yes
-	}
-	after = {
-		every_ruler = {
-			limit = {
-				capital_province = {
-					geographical_region = struggle_region_armenia
-				}
-				NOT = {
-					THIS = scope:founder
-				}
-			}
-			add_to_list = characters_to_notify
-		}
-		every_in_list = {
-			list = characters_to_notify
-			trigger_event = caucasianroa.020
-		}
-	}
-	#I was motivated by nobility!
-	option = {
-		name = caucasianroa.019.a
-		#Your legacy will be remembered.
-		add_prestige_experience = major_prestige_gain
-	}
-}
+# roa: Inactive until the Armenian Cilicia title and founding decision are ported.
+# caucasianroa.019 = {
+# 	# Armenian Cilicia
+# 	type = character_event
+# 	title = caucasianroa.019.t
+# 	desc = caucasianroa.019.desc
+# 	theme = crown
+# 	left_portrait = {
+# 		character = scope:founder
+# 		animation = personality_bold
+# 	}
+# 	immediate = {
+# 		play_music_cue = "mx_cue_positive_effect"
+# 		decision_form_armenian_cilicia_effect = yes
+# 		legend_seed_new_title_effect = yes
+# 	}
+# 	after = {
+# 		every_ruler = {
+# 			limit = {
+# 				capital_province = {
+# 					geographical_region = world_armenia # roa 1.21: struggle_region_armenia does not exist
+# 				}
+# 				NOT = {
+# 					THIS = scope:founder
+# 				}
+# 			}
+# 			add_to_list = characters_to_notify
+# 		}
+# 		every_in_list = {
+# 			list = characters_to_notify
+# 			trigger_event = caucasianroa.020
+# 		}
+# 	}
+# 	#I was motivated by nobility!
+# 	option = {
+# 		name = caucasianroa.019.a
+# 		#Your legacy will be remembered.
+# 		add_prestige_experience = major_prestige_gain
+# 	}
+# }
 
-caucasianroa.020 = {
-	# Inform others - Armenian Cilicia
-	type = character_event
-	title = caucasianroa.020.t
-	desc = caucasianroa.020.desc
-	theme = crown
-	left_portrait = {
-		character = scope:founder
-		animation = personality_bold
-	}
-	immediate = {
-		play_music_cue = "mx_cue_positive_effect"
-	}
-	#Kings and Emperors consider them an upstart.
-	option = {
-		name = east_europe.0102.a
-		trigger = {
-			highest_held_title_tier >= tier_kingdom
-		}
-		#AI option is inconsequential.
-		ai_chance = {
-			base = 100
-		}
-	}
-	#Same-culture rulers are probably quite happy.
-	option = {
-		name = east_europe.0102.b
-		trigger = {
-			culture = scope:founder.culture
-		}
-		#AI option is inconsequential.
-		ai_chance = {
-			base = 100
-		}
-	}
-	#Everyone else is a bit wary.
-	option = {
-		name = east_europe.0102.c
-		trigger = {
-			NOR = {
-				highest_held_title_tier >= tier_kingdom
-				culture = scope:founder.culture
-			}
-		}
-		#AI option is inconsequential.
-		ai_chance = {
-			base = 100
-		}
-	}
-}
+# roa: Inactive until the Armenian Cilicia title and founding decision are ported.
+# caucasianroa.020 = {
+# 	# Inform others - Armenian Cilicia
+# 	type = character_event
+# 	title = caucasianroa.020.t
+# 	desc = caucasianroa.020.desc
+# 	theme = crown
+# 	left_portrait = {
+# 		character = scope:founder
+# 		animation = personality_bold
+# 	}
+# 	immediate = {
+# 		play_music_cue = "mx_cue_positive_effect"
+# 	}
+# 	#Kings and Emperors consider them an upstart.
+# 	option = {
+# 		name = east_europe.0102.a
+# 		trigger = {
+# 			highest_held_title_tier >= tier_kingdom
+# 		}
+# 		#AI option is inconsequential.
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+# 	#Same-culture rulers are probably quite happy.
+# 	option = {
+# 		name = east_europe.0102.b
+# 		trigger = {
+# 			culture = scope:founder.culture
+# 		}
+# 		#AI option is inconsequential.
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+# 	#Everyone else is a bit wary.
+# 	option = {
+# 		name = east_europe.0102.c
+# 		trigger = {
+# 			NOR = {
+# 				highest_held_title_tier >= tier_kingdom
+# 				culture = scope:founder.culture
+# 			}
+# 		}
+# 		#AI option is inconsequential.
+# 		ai_chance = {
+# 			base = 100
+# 		}
+# 	}
+# }
 
 caucasianroa.021 = {
 	# Call to war (Khabze/Adat) - Deprecated
@@ -952,13 +955,13 @@ caucasianroa.021 = {
 		scope:war = {
 			every_war_defender = {
 				send_interface_toast = {
-					type = sea_caucasus_join_war_ally
+					type = event_generic_good # roa 1.21: message type sea_caucasus_join_war_ally does not exist
 					left_icon = scope:invitee
 				}
 			}
 			every_war_attacker = {
 				send_interface_toast = {
-					type = sea_caucasus_join_war_enemy
+					type = event_generic_bad # roa 1.21: message type sea_caucasus_join_war_enemy does not exist
 					left_icon = scope:invitee
 				}
 			}
@@ -1462,14 +1465,14 @@ caucasianroa.022 = {
 	}
 	immediate = {
 		play_music_cue = "mx_cue_positive_effect"
-		form_aluank_decision_effect = yes
+		roa_form_aluank_effect = yes
 		legend_seed_new_title_effect = yes
 	}
 	after = {
 		every_ruler = {
 			limit = {
 				capital_province = {
-					geographical_region = struggle_region_armenia
+					geographical_region = world_armenia # roa 1.21: struggle_region_armenia does not exist
 				}
 				NOT = {
 					THIS = scope:founder
@@ -1608,10 +1611,10 @@ caucasianroa.024 = {
 			limit = {
 				is_landed_or_landless_administrative = yes
 				OR = {
-					capital_province = {
+					capital_province ?= { # roa 1.21
 						geographical_region = world_north_caucasus
 					}
-					domicile.domicile_location = {
+					domicile.domicile_location ?= { # roa 1.21: rulers without domicile
 						geographical_region = world_north_caucasus
 					}
 					faith = faith:circassian_christianity
@@ -1767,7 +1770,7 @@ caucasianroa.029 = {
 		hidden_effect = {
 			set_global_variable = caucasus_baghuashi_exiled_global_variable
 		}
-		scope:sea_baghuashi_1 = {
+		character:sea_baghuashi_1 ?= {
 			add_opinion = {
 				target = ROOT
 				modifier = revoked_title
@@ -1786,13 +1789,13 @@ caucasianroa.029 = {
 		hidden_effect = {
 			set_global_variable = caucasus_baghuashi_exiled_global_variable
 		}
-		scope:sea_baghuashi_1 = {
+		character:sea_baghuashi_1 ?= {
 			add_opinion = {
 				target = ROOT
 				modifier = grateful_opinion
 				opinion = 50
 			}
-			add_gold = -25
+			remove_short_term_gold = 25 # roa 1.21
 		}
 		add_gold = 25
 		add_piety = 100
@@ -1862,13 +1865,13 @@ caucasianroa.030 = {
 				set_employer = ROOT
 			}
 		}
-		160032 = {
+		character:160032 = { # roa 1.21: bare id is not a valid scope
 			add_opinion = {
 				target = ROOT
 				modifier = grateful_opinion
 				opinion = 50
 			}
-			add_gold = -25
+			remove_short_term_gold = 25 # roa 1.21
 		}
 		add_gold = 25
 		add_piety = 100
@@ -1928,8 +1931,10 @@ caucasianroa.032 = {
 		name = caucasianroa.032.a
 		add_piety = medium_piety_gain
 		title:b_ani.title_province = {
-			remove_building = ani_mosque
-			add_special_building = ani_cathedral
+			remove_district_type = ani_temple_district # roa: the mosque is the primary building at level 3
+			# roa 1.21: ani_cathedral is the upgrade of ani_temple, which owns the special district
+			add_special_district = ani_temple_district
+			special_district = { add_building = ani_cathedral }
 		}
 	}
 }
@@ -2039,27 +2044,21 @@ caucasianroa.034 = {
 	}
 	option = {
 		name = caucasianroa.034.a
-		caucasus_build_tower_effect = {
-			LOCATION = scope:location_a
-		}
+		caucasus_build_tower_effect = yes # roa 1.21: the effect takes no arguments
 		ai_chance = {
 			base = 100
 		}
 	}
 	option = {
 		name = caucasianroa.034.b
-		caucasus_build_tower_effect = {
-			LOCATION = scope:location_b
-		}
+		caucasus_build_tower_effect = yes # roa 1.21: the effect takes no arguments
 		ai_chance = {
 			base = 0
 		}
 	}
 	option = {
 		name = caucasianroa.034.c
-		caucasus_build_tower_effect = {
-			LOCATION = scope:location_c
-		}
+		caucasus_build_tower_effect = yes # roa 1.21: the effect takes no arguments
 		ai_chance = {
 			base = 0
 		}
@@ -2072,20 +2071,6 @@ caucasianroa.035 = {
 	title = caucasianroa.035.t
 	desc = caucasianroa.035.d
 	theme = feast_activity
-	immediate = {
-		any_neighboring_and_across_water_top_liege_realm_owner = {
-			#BROKEN, NEEDS TO BE FIXED !!!!
-			limit = {	
-				alive = yes
-				is_landed = yes
-				NOR = {
-					is_allied_to = scope:circassian_raider
-					is_vassal_of = scope:circassian_raider
-				}
-			}
-			save_scope_as = raid_victim_circassian
-		}
-	}
 	right_portrait = {
 		character = ROOT
 		animation = drink_goblet
@@ -2138,20 +2123,6 @@ caucasianroa.038 = {
 	title = caucasianroa.038.t
 	desc = caucasianroa.038.d
 	theme = feast_activity
-	immediate = {
-		any_neighboring_and_across_water_top_liege_realm_owner = {
-			#BROKEN, NEEDS TO BE FIXED !!!!
-			limit = {				
-				alive = yes
-				is_landed = yes
-				NOR = {
-					is_allied_to = scope:circassian_raider
-					is_vassal_of = scope:circassian_raider
-				}
-			}
-			save_scope_as = raid_victim_circassian
-		}
-	}
 	right_portrait = {
 		character = ROOT
 		animation = drink_goblet
@@ -2164,9 +2135,6 @@ caucasianroa.038 = {
 		name = caucasianroa.038.a
 		custom_tooltip = {
 			text = sponsor_commence_risks_customtooltip
-			root = {
-				save_scope_as = circassian_raider
-			}
 			random_list = {
 				15 = {
 					trigger_event = {
@@ -2314,10 +2282,13 @@ caucasianroa.039 = {
 	option = {
 		name = caucasianroa.039.a
 		# Rewards
-		scope:raid_victim_circassian = {
-			trigger_event = {
-				id = caucasianroa.042
-				days = 2
+		scope:raid_victim_circassian ?= { # roa: the victim may have died during the voyage.
+			if = {
+				limit = { is_alive = yes }
+				trigger_event = {
+					id = caucasianroa.042
+					days = 2
+				}
 			}
 		}
 		random_list = {
@@ -2378,7 +2349,10 @@ caucasianroa.041 = {
 	immediate = {
 		create_character = {
 			location = root.location
-			template = pirate_thamade_character
+			gender = male # roa 1.21: template pirate_thamade_character does not exist
+			age = { 25 45 }
+			culture = root.culture
+			faith = root.faith
 			random_traits = yes
 			save_scope_as = pirate_thamade
 		}
@@ -2417,10 +2391,11 @@ caucasianroa.042 = {
 	}
 	option = {
 		name = caucasianroa.042.a
-		random_held_county = {
+		random_held_title = { # roa 1.21
+			title_tier = county
 			limit = {
 				any_county_province = {
-					geographical_region = circassian_raid_region
+					is_coastal = yes # roa 1.21: circassian_raid_region does not exist
 				}
 			}
 			add_county_modifier = {
@@ -2487,10 +2462,10 @@ caucasianroa.044 = {
 			limit = {
 				is_landed_or_landless_administrative = yes
 				OR = {
-					capital_province = {
+					capital_province ?= { # roa 1.21
 						geographical_region = world_north_caucasus
 					}
-					domicile.domicile_location = {
+					domicile.domicile_location ?= { # roa 1.21: rulers without domicile
 						geographical_region = world_north_caucasus
 					}
 					faith = faith:circassian_christianity
@@ -2560,19 +2535,14 @@ caucasianroa.998 = {
 		}
 		religion:islam_religion = {
 			every_faith = {
-				limit = {
-					NOT = {
-						this = faith:alawite
-					}
-					NOT = {
-						this = faith:druze
-					}
-					NOT = {
-						this = faith:qarmatian
-					}
-				}
 				every_faith_character = {
 					limit = {
+						# roa 1.21: alawite, druze and qarmatian are rites now, not faiths
+						NOR = {
+							rite = rite:alawite
+							rite = rite:druze
+							rite = rite:qarmatian
+						}
 						NOT = {
 							has_any_disease_trigger = yes
 							has_trait = cynical

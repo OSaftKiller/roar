@@ -33,16 +33,18 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 	900.1.1 = {
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			common_tradeport_01
+		# roa: Legacy common_tradeport_01
+		districts = { # roa: 1.21 district history
+			district = { type = market_district level = 1 }
 		}
 	}
 }
@@ -127,9 +129,10 @@
 		culture = persian # tati
 	}
 	1066.1.1 = {
-		buildings = {
-			pastures_01
-			military_camps_01
+		# roa: Legacy pastures_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }

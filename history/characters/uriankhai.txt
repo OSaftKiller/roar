@@ -1,0 +1,81 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Shors
+# roa 1.21: character 303027 removed - the mod defines a character with the same ID
+# roa 1.21: character 303028 removed - the mod defines a character with the same ID
+# roa 1.21: character 303029 removed - the mod defines a character with the same ID
+# roa 1.21: character 303030 removed - the mod defines a character with the same ID
+# roa 1.21: character 303031 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 303032 removed - the mod defines a character with the same ID
+# roa 1.21: character 303033 removed - the mod defines a character with the same ID
+# roa 1.21: character 303034 removed - the mod defines a character with the same ID
+# roa 1.21: character 303035 removed - the mod defines a character with the same ID
+# roa 1.21: character 303036 removed - the mod defines a character with the same ID
+# roa 1.21: character 303037 removed - the mod defines a character with the same ID
+# roa 1.21: character 303038 removed - the mod defines a character with the same ID
+# roa 1.21: character 303039 removed - the mod defines a character with the same ID
+# roa 1.21: character 303040 removed - the mod defines a character with the same ID
+
+#Kargass/Tofas
+# roa 1.21: character 303041 removed - the mod defines a character with the same ID
+# roa 1.21: character 303042 removed - the mod defines a character with the same ID
+# roa 1.21: character 303043 removed - the mod defines a character with the same ID
+# roa 1.21: character 303044 removed - the mod defines a character with the same ID
+# roa 1.21: character 303045 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 303046 removed - the mod defines a character with the same ID
+# roa 1.21: character 303047 removed - the mod defines a character with the same ID
+# roa 1.21: character 303048 removed - the mod defines a character with the same ID
+# roa 1.21: character 303049 removed - the mod defines a character with the same ID
+# roa 1.21: character 303050 removed - the mod defines a character with the same ID
+# roa 1.21: character 303051 removed - the mod defines a character with the same ID
+# roa 1.21: character 303052 removed - the mod defines a character with the same ID
+# roa 1.21: character 303053 removed - the mod defines a character with the same ID
+# roa 1.21: character 303054 removed - the mod defines a character with the same ID
+# roa 1.21: character 303055 removed - the mod defines a character with the same ID
+# roa 1.21: character 303056 removed - the mod defines a character with the same ID
+
+#Tuvans
+# roa 1.21: character 303057 removed - the mod defines a character with the same ID
+# roa 1.21: character 303058 removed - the mod defines a character with the same ID
+# roa 1.21: character 303059 removed - the mod defines a character with the same ID
+# roa 1.21: character 303060 removed - the mod defines a character with the same ID
+# roa 1.21: character 303061 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 303062 removed - the mod defines a character with the same ID
+# roa 1.21: character 303063 removed - the mod defines a character with the same ID
+# roa 1.21: character 303064 removed - the mod defines a character with the same ID
+# roa 1.21: character 303065 removed - the mod defines a character with the same ID
+# roa 1.21: character 303066 removed - the mod defines a character with the same ID
+# roa 1.21: character 303067 removed - the mod defines a character with the same ID
+# roa 1.21: character 303068 removed - the mod defines a character with the same ID
+# roa 1.21: character 303069 removed - the mod defines a character with the same ID
+#
+#MPO Fictional Uriankhai
+# roa 1.21: character fictional_uriankhais_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_uriankhais_14 removed - the mod defines a character with the same ID

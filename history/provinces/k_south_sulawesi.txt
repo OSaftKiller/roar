@@ -1,4 +1,4 @@
-# k_south_sulawesi
+﻿# k_south_sulawesi
 ## d_SuMa_luwu ###################################
 ### c_SuMa_luwu
 11177 = { # b_SUL_Palopo
@@ -147,7 +147,7 @@
 16252 = { # Beteleme
 	holding = none
 
-	special_building_slot = matano_mines_01
+	special_district_slot = matano_mines_01_district
 }
 11182 = { # b_marsaoleh
 	holding = none

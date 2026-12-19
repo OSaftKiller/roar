@@ -1,0 +1,3512 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character han_1183 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1443 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2025 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2897 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3381 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3483 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9219 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11600 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12029 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1417 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7656 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7547 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6742 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8100 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9801 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10737 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11036 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11378 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11562 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12925 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1396 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1923 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2393 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3124 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4789 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5587 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6542 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7822 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8660 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8674 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8831 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10138 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10263 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10640 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10763 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9174 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10898 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4383 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4883 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5615 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7365 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2594 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1744 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2217 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2825 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3507 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3859 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10847 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6771 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7931 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10306 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1734 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1500 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1609 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1901 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2618 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3237 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6743 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7558 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8753 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9538 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7912 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9665 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10312 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2246 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6468 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8259 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9240 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11171 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2495 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2903 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1794 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5472 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2701 removed - the mod defines a character with the same ID
+
+han_fanyang_zhang_5 = {
+	name = "Shangrou_5C1A_67D4" # 张尚柔
+	dynasty = zhang_5F35_13
+	rite = jingxue
+	culture = han
+	female = yes
+	430.1.1 = { birth = yes } # hypothetical
+	471.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_1008 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1402 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1627 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1910 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2309 removed - the mod defines a character with the same ID
+
+han_fanyang_zhang_1 = {
+	name = "Jianhui_7C21_6703" # 张简会
+	dynasty = zhang_5F35_13
+	rite = jingxue
+	culture = han
+	father = han_2309
+	810.1.1 = { birth = yes } # hypothetical
+	860.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_zhang_2 = {
+	name = "Jianzhen_7C21_771F" # 张简真
+	dynasty = zhang_5F35_13
+	rite = jingxue
+	culture = han
+	father = han_2309
+	820.1.1 = { birth = yes } # hypothetical
+	870.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_zhang_3 = {
+	name = "Jianshou_7C21_58FD" # 张简寿
+	dynasty = zhang_5F35_13
+	rite = jingxue
+	culture = han
+	father = han_2309
+	830.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_zhang_4 = {
+	name = "Quanna_5168_7D0D" # 张全纳
+	dynasty = zhang_5F35_13
+	rite = jingxue
+	culture = han
+	father = han_1910
+	830.1.1 = { birth = yes } # hypothetical
+	870.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_90011 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10399 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6607 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6221 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13401 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1598 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2065 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2777 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4193 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4503 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4799 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6039 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7553 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12379 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6532 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11303 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12063 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6180 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8918 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9678 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10862 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11812 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12688 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6563 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7974 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10585 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11229 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11883 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12604 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5569 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6860 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8292 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9143 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3252 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4718 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5175 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6089 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8779 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6765 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2423 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10659 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4258 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2704 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3495 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3874 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3940 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4128 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4295 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4305 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11635 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5068 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13435 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1792 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3301 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2296 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5008 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6110 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7026 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6212 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9130 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2560 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7233 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7887 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8804 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9756 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1800 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2607 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3315 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2367 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12243 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3484 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5845 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9044 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10262 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11521 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12568 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3915 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2731 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12384 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12301 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3916 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6939 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9810 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11084 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8588 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10192 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11412 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12105 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7457 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4756 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13002 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13597 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6721 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9324 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7686 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9290 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1060 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10420 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11248 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7678 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11355 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7039 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10365 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_963 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1281 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1751 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2440 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2870 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3193 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3668 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11998 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12924 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12463 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2011 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2424 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1027 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3611 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7729 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9420 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3411 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2311 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2730 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3213 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3232 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1159 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1492 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2130 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2945 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3397 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3775 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9459 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4733 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5477 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4436 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4623 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5315 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5759 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6014 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6236 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6365 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6366 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6681 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7024 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8327 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9387 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7420 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9342 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10617 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11623 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11734 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12397 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12599 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13070 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13214 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13368 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13545 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13613 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13696 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13738 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13739 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13753 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13766 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3275 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4905 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5329 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6459 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7716 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6715 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7594 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9048 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9779 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9780 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_231 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11705 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12461 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4515 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4770 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5084 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5819 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6342 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6415 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6623 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7496 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4428 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4911 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5802 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7305 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8869 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9674 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10760 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10936 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12084 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12738 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12933 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13251 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13439 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5310 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6564 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7508 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9427 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9755 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10083 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10700 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7455 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2849 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6759 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8673 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10320 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11144 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4280 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4427 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9378 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12117 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_140 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_197 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_245 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_261 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_370 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_527 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_616 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_813 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_925 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_935 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_945 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1075 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1139 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1554 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2166 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3106 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8795 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4931 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5930 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7150 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5611 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6885 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8581 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9938 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10455 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10462 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10523 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10576 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10687 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11628 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13097 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4260 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4574 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5311 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6332 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1654 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2068 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2737 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3391 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6395 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6023 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4741 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5152 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6165 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7532 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7910 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3123 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3543 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1947 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2826 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3805 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8809 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9721 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10308 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7036 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2877 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4271 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4684 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5460 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6152 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6580 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8163 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9428 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5958 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6638 removed - the mod defines a character with the same ID
+
+han_zhang_anding_1 = { #张烈/瑍
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Lie_70C8"
+	rite = jingxue
+	culture = "han"
+	198.1.1 = { birth = yes }
+	254.1.1 = { death = yes }
+}
+
+han_zhang_anding_2 = { #张温
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Wen_6E29"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_1
+	227.1.1 = { birth = yes }
+	274.1.1 = { death = yes }
+}
+
+han_zhang_anding_3 = { #张轨 凉武王 太祖
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Gui_8ECC"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_2
+	trait = intellect_good_1
+	trait = confucian_education
+	trait = education_stewardship_4
+	trait = loyal
+	portrait_override = {
+		portrait_modifier_overrides = {
+			custom_beards=m_beard_tgp_chinese_01
+		}
+		colors = {
+			hair = { 0.65098 0.63529 0.63137 }
+		}
+	}
+	254.1.1 = { birth = yes }
+	314.1.1 = { death = yes}
+}
+
+han_zhang_anding_6 = { #张寔 凉昭王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_5BD4"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_3
+	271.1.1 = { birth = yes }
+	320.1.1 = { death = yes }
+}
+
+han_zhang_anding_7 = { #张茂 凉成王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mao_8302"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_3
+	277.1.1 = { birth = yes }
+	324.1.1 = { death = yes }
+}
+
+han_zhang_anding_8 = { #张素 临羌都尉、平西将军、西海晋昌金城武威四郡太守
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Su_7D20"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_3
+	283.1.1 = { birth = yes }
+	347.1.1 = { death = yes }
+}
+
+han_zhang_anding_12 = { #张某
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_8 #possible
+	303.1.1 = { birth = yes }
+	355.1.1 = { death = yes }
+}
+
+han_zhang_anding_11 = { #张骏 凉文王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Jun_99FF"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_6
+	307.1.1 = { birth = yes }
+	346.1.1 = { death = yes }
+}
+
+han_zhang_anding_29 = { #张邕 中护军
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Yong_9095"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_6
+	310.1.1 = { birth = yes }
+	370.1.1 = { death = yes }
+}
+
+han_zhang_anding_13 = { #张祚 威王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Zuo_795A"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_11
+	326.1.1 = { birth = yes }
+	355.1.1 = { death = { death_reason = death_execution } }
+}
+
+han_zhang_anding_14 = { #张重华 桓王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Chonghua_91CD_534E"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_11
+	327.1.1 = { birth = yes }
+	353.11.1 = { death = yes}
+}
+
+han_zhang_anding_16 = { #张某
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_12
+	327.1.1 = { birth = yes }
+	350.1.1 = { death = yes }
+}
+
+han_zhang_anding_30 = { #张某
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_29
+	330.1.1 = { birth = yes }
+	420.1.1 = { death = yes }
+}
+
+han_zhang_anding_17 = { #张泰和
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Taihe_6CF0_548C"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_13
+	343.1.1 = { birth = yes }
+	355.1.1 = { death = { death_reason = death_execution } }#宋混
+}
+
+han_zhang_anding_19 = { #张耀灵 哀公
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Yaoling_8000_7075"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_14
+	344.1.1 = { birth = yes }
+	353.12.1 = { death = { death_reason = death_execution killer = han_zhang_anding_13 } }
+}
+
+han_zhang_anding_15 = { #张天锡 悼公
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Tianxi_5929_932B"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_11
+	346.1.1 = { birth = yes }
+	406.1.1 = { death = yes }
+}
+
+han_zhang_anding_18 = { #张庭坚
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Tingjian_5EAD_5805"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_13
+	348.1.1 = { birth = yes }
+	355.1.1 = { death = { death_reason = death_execution } }#宋混
+}
+
+han_zhang_anding_20 = { #张玄靓 冲王
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Xuanjing_7384_9752"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_14
+	350.1.1 = { birth = yes }
+	363.12.1 = { death = { death_reason = death_execution killer = han_zhang_anding_15 } }
+}
+
+han_zhang_anding_24 = { #张钟 北凉建威将军、武威太守 （有录文作张钟信 但“凉州”前字泐损不全，依下文及残存字形，“信”当是“伪”字）
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Zhong_949F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_16
+	350.1.1 = { birth = yes }
+	401.1.1 = { death = yes }
+}
+
+han_zhang_anding_21 = { #张大怀
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Dahuai_5927_6000"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_15
+	365.1.1 = { birth = yes }
+	#376.1.1 = { dynasty = zhang_5F35_104 }
+	418.1.1 = { death = yes }
+}
+
+han_zhang_anding_31 = { #张某 魏敦煌镇将、酒泉公
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_30
+	365.1.1 = { birth = yes }
+	462.1.1 = { death = yes }
+}
+
+han_zhang_anding_22 = { #张大豫
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Dayu_5927_8C6B"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_15
+	370.1.1 = { birth = yes }
+	387.1.1 = { death = { death_reason = death_execution } }#吕光
+}
+
+han_zhang_anding_25 = { #张璋 北凉西海乐都二郡太守 尚书祠部郎、羽林监
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Zhang_748B"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_24
+	373.1.1 = { birth = yes }
+	418.1.1 = { death = yes }
+}
+
+#《大魏故张使君之铭》
+han_zhang_anding_32 = { #张斌，字伯友 魏故左将军银青光禄大夫太仆卿赠使持节都督青州诸军事抚军将军青州刺史
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Bin_658C"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_31
+	385.1.1 = { birth = yes }
+	527.1.1 = { death = yes } #春秋六十有七，大魏孝昌三年岁次鹑火四月十一日，遇疾而薨
+}
+
+han_zhang_anding_26 = { #张兴宗 北凉都营护军、建节将军、饶河黄河二郡太守
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Xingzong_8208_5B97"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_25
+	396.1.1 = { birth = yes }
+	438.1.1 = { death = yes }
+}
+
+han_zhang_anding_67 = { #张季宗 河西王通事舍人
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Jizong_5B63_5B97"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_25 #unknown
+	400.1.1 = { birth = yes }
+	456.1.1 = { death = yes }
+}
+
+han_zhang_anding_4 = {
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_21
+	410.1.1 = { birth = yes }
+	460.1.1 = { death = yes }
+}
+
+han_zhang_anding_27 = { #张生乐
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shengle_751F_4E50"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_26
+	420.1.1 = { birth = yes }
+	478.1.1 = { death = yes }
+}
+
+han_zhang_anding_5 = {
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_4
+	430.1.1 = { birth = yes }
+	460.1.1 = { death = yes }
+}
+
+han_zhang_anding_10 = {
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_5
+	450.1.1 = { birth = yes }
+	500.1.1 = { death = yes }
+}
+
+han_zhang_anding_28 = { #张猛龙，字神囧 鲁郡太守
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Menglong_731B_9F99"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_27
+	467.1.1 = { birth = yes }
+	525.1.1 = { death = yes }
+}
+
+han_zhang_anding_23 = {
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_10
+	480.1.1 = { birth = yes }
+	540.1.1 = { death = yes }
+}
+
+#唐代安定张氏家族 洛阳金谷原为其家族墓地
+han_zhang_anding_33 = { #张伏亶 魏威厲將軍、散騎常侍
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Fudan_4F0F_4EB6"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_23
+	514.1.1 = { birth = yes }
+	573.1.1 = { death = yes }
+}
+
+han_zhang_anding_34 = { #张敏 授冬官下士、勳州别駕、伏波將軍、奉車都尉建威將軍荆、鄧壽三州司馬、亳州長史"
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Min_654F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_33
+	557.1.1 = { birth = yes }
+	622.1.1 = { death = yes }
+}
+
+han_zhang_anding_35 = { #张（文）会 隋國子進士、武德初、佐五府兵曹、鄭縣令、通事舍人 歷幽原二州長史 同州别駕 洛州長史
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Wenhui_6587_6703"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_34
+	594.1.1 = { birth = yes }
+	659.1.1 = { death = yes }
+}
+
+han_zhang_anding_36 = { #张處節 益州參軍、潞州司户、常州録事参军
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Chujie_8655_7BC0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_35
+	630.1.1 = { birth = yes }
+	702.1.1 = { death = yes }
+}
+
+han_zhang_anding_37 = { #张齐丘 晋凉武昭王十三代孙 《唐齊州山茌縣丞張府君墓誌銘并序》
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Qiqiu_9F4A_4E18"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_36
+	654.1.1 = { birth = yes }
+	690.9.30 = { death = yes } #以长壽二年八月廿五日，終于官舍，春秋卅有六。以开元五年年三月廿日遷袝于洛城西北高原禮也
+}
+
+han_zhang_anding_39 = { #张克茂 唐滁州刺史
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Kemao_514B_8302"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_36
+	661.1.1 = { birth = yes }
+	710.1.1 = { death = yes }
+}
+
+han_zhang_anding_38 = { #张時譽
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shiyu_65F6_8A89"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_37
+	680.1.1 = { birth = yes }
+	730.1.1 = { death = yes }
+}
+
+han_zhang_anding_40 = { #张具瞻 《唐故兵部郎中张公墓志铭并序》
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Juzhan_5177_77BB"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_39
+	#spouse 张具瞻妻韦氏，是考功郎中韦琼之女。她在代宗宝应二年六月六日卒于扬州六合县混成观。其终年墓志记载为“四百廿四甲子” ，根据60日一甲子，一年 360日来推算，韦氏的享年大约71岁。
+	685.1.1 = { birth = yes }
+	748.3.7 = { death = yes } #维天宝七载岁次戊子二月四日，朝议大夫尚书兵部郎中张公殁于西京长兴里之私第，春秋六十四。嗣子翃等泣血茹哀，奉先人灵榇以其载五月庚午朔三日壬申祔于东京邙山先茔之次，成旧志也
+}
+
+han_zhang_anding_41 = { #张翃 《唐故郴州刺史赠持节都督洪州诸军事洪州刺史张府君墓志铭并序》 《汇编》p1820
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Hong_7FC3"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_40
+	#spouse 夫人滎陽鄭綜靈之中女
+	709.1.1 = { birth = yes }
+	778.10.24 = { death = yes } #上天降災，大曆十三年九月廿九日，薨于公館，享年七十。
+}
+
+han_zhang_anding_47 = { #张翔 《大唐故朝議郎行殿中侍御史賜緋魚袋安定張府君墓誌銘并序》 《汇编》p1821
+	#朝請郎守尚書水部員外郎賜緋魚袋獨孤良弼撰
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Xiang_7FD4"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_40
+	725.1.1 = { birth = yes }
+	780.2.14 = { death = yes } #前後十任，歷十一官，终時年五十六，有文集十卷，□一當時宗範。
+}
+
+han_zhang_anding_42 = { #张士源 給事郎前行汝州葉縣尉
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shiyuan_58EB_6E90"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_41
+	730.1.1 = { birth = yes }
+	791.1.1 = { death = yes }
+}
+
+han_zhang_anding_43 = { #张士嘩 長社尉
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shiye_58EB_66C4"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_41
+	731.1.1 = { birth = yes }
+	798.1.1 = { death = yes }
+}
+
+#有女二人"長適蘭陵蕭氏，少歸京兆韋氏，即公甥也。
+han_zhang_anding_45 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_41
+	female = yes
+	732.1.1 = { birth = yes }
+	780.1.1 = { death = yes }
+}
+
+han_zhang_anding_44 = { #张士倫 滎陽尉
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shilun_58EB_502B"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_41
+	733.1.1 = { birth = yes }
+	800.5.5 = { death = yes }
+}
+
+han_zhang_anding_46 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_41
+	female = yes
+	740.1.1 = { birth = yes }
+	779.1.1 = { death = yes }
+}
+
+han_zhang_anding_63 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_47 #张翔
+	female = yes
+	742.1.1 = { birth = yes }
+	776.1.1 = { death = yes } #有女一人，先公即世
+}
+
+#有子四人"長日士防，次曰士陵，次日士階，小曰沙門
+#有女一人，先公即世。
+han_zhang_anding_48 = { #张士防
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shifang_58EB_9632"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_47
+	755.1.1 = { birth = yes }
+	818.1.1 = { death = yes }
+}
+
+han_zhang_anding_49 = { #张士陵 《唐故邕州刺史兼御史中丞張公墓誌銘》 《汇编》p2022
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shiling_58EB_9675"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_47
+	763.1.1 = { birth = yes }
+	816.9.28 = { death = yes } #惟唐元和十一年秋九月四日，邕管經略使兼御史中丞張公終于理所 而天不愁遺，被疾薨殁，享年五十四
+}
+
+han_zhang_anding_58 = { #张士階 殿中侍御史 湖州刺史
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shijie_58EB_968E"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_47 #张翔
+	764.1.1 = { birth = yes }
+	822.1.1 = { death = yes }
+}
+
+han_zhang_anding_62 = { #张沙門
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shamen_6C99_9580"
+	culture = han
+	rite = "dhyana"
+	father = han_zhang_anding_47 #张翔
+	767.1.1 = { birth = yes }
+	844.1.1 = { death = yes }
+}
+
+#子四人"長曰助，次曰勉，次日宗廉，小曰金龜。
+han_zhang_anding_50 = { #张助
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Zhu_52A9"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	780.1.1 = { birth = yes }
+	830.1.1 = { death = yes }
+}
+
+han_zhang_anding_51 = { #张勉
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mian_52C9"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	781.1.1 = { birth = yes }
+	839.1.1 = { death = yes }
+}
+
+han_zhang_anding_52 = { #张宗廉
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Zonglian_5B97_5EC9"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	783.1.1 = { birth = yes }
+	828.1.1 = { death = yes }
+}
+
+#有女四人"長適試秘書省正字唐、隨節度掌書記昌黎韓復，次女前年天於荒裔。
+han_zhang_anding_54 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	female = yes
+	784.1.1 = { birth = yes }
+	822.1.1 = { death = yes }
+}
+
+han_zhang_anding_53 = { #张金龜
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Jingui_91D1_9F9F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	785.1.1 = { birth = yes }
+	860.1.1 = { death = yes }
+}
+
+han_zhang_anding_55 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	female = yes
+	786.1.1 = { birth = yes }
+	814.1.1 = { death = yes }
+}
+
+han_zhang_anding_56 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	female = yes
+	788.1.1 = { birth = yes }
+	848.1.1 = { death = yes }
+}
+
+han_zhang_anding_57 = { #张氏
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shi_6C0F"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_49
+	female = yes
+	790.1.1 = { birth = yes }
+	832.1.1 = { death = yes }
+}
+
+han_zhang_anding_60 = { #张塗，鄉貢進士
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Tu_5857"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_58
+	800.1.1 = { birth = yes }
+	854.1.1 = { death = yes }
+}
+
+han_zhang_anding_59 = { #张嬋，小字印奴 《有唐張氏之女墓誌銘》 《汇编》p2199
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Chan_5B0B"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_58
+	female = yes
+	815.1.1 = { birth = yes }
+	840.3.18 = { death = yes } #唐開成五年二月十一日'終于長安靜恭里“甲子廿五寒暑。
+}
+
+#
+han_zhang_anding_64 = { #张某
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Mou_67D0"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_60
+	816.1.1 = { birth = yes }
+	850.1.1 = { death = yes }
+}
+
+han_zhang_anding_61 = { #张勳
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Xun_52DB"
+	culture = han
+	rite = jingxue
+	father = han_zhang_anding_58
+	817.1.1 = { birth = yes }
+	870.1.1 = { death = yes }
+}
+
+han_zhang_anding_66 = { #张藹然
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Airan_85F9_7136"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_60
+	820.1.1 = { birth = yes }
+	880.1.1 = { death = yes }
+}
+
+han_zhang_anding_65 = { #张紹仁 鄉貢進士
+	dynasty = zhang_5F35_58 # previously zhang_5F35_104 #安定张氏
+	name = "Shaoren_7D39_4EC1"
+	rite = jingxue
+	culture = "han"
+	father = han_zhang_anding_64
+	832.1.1 = { birth = yes }
+	900.1.1 = { death = yes }
+}
+
+#長曰由儀，次曰由庚，次曰由訓
+# roa 1.21: character han_3885 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3886 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3903 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4539 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5206 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6348 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7214 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1849 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2504 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3322 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3913 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5063 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5474 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9695 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_10722 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2755 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2909 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3784 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4920 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1133 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1466 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2077 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9012 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_13228 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3144 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3582 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4102 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4218 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4439 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4766 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5278 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5840 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6425 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6462 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7149 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7616 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4315 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4709 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5069 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6816 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8053 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4266 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2325 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3081 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3503 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3837 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3838 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1442 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2007 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2774 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4816 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5515 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6727 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7990 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5643 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7002 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7831 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7930 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9662 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4231 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4489 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5130 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6283 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5793 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4810 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7802 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8669 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9677 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7975 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6953 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7835 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8633 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4456 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5049 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6127 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7131 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7032 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7820 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8731 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_9256 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11062 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11811 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11924 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12472 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12473 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2343 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2751 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3228 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3229 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3256 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3445 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4491 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5042 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5916 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7331 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11200 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_11356 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12252 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5408 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6184 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7333 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_293 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_345 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_346 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_368 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_441 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_647 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_747 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_870 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_931 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_978 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1071 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1117 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1130 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1131 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1132 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1169 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1302 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1597 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1731 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2158 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2933 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3440 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3573 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3574 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4957 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5893 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6562 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7994 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2106 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2859 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8316 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1108 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1411 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1890 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2033 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2286 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2394 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2732 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2946 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2995 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3422 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3439 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3489 removed - the mod defines a character with the same ID
+
+han_qinghe_zhang_1 = {
+	name = "Shi_6C0F"
+	female = yes
+	dynasty = zhang_5F35_95 # previously zhang_5F35_103
+	rite = jingxue
+	culture = "han"
+	840.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_3788 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4373 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4805 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5300 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5892 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6112 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6486 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6757 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7370 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7590 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_7888 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6213 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6906 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6065 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12869 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2369 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3173 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3601 removed - the mod defines a character with the same ID
+
+han_fuli_zhang_1 = {
+	name = "Bi_78A7"
+	dynasty = dyn_fuli_zhang
+	rite = dhyana
+	culture = han
+	trait = education_diplomacy_3
+	trait = lifestyle_poet
+	trait = intellect_good_2
+	810.1.1 = { birth = yes } # hypothetical
+	867.1.1 = {
+		add_trait_xp = {
+			trait = lifestyle_poet
+			value = 50
+		}
+	}
+	870.1.1 = { death = yes } # hypothetical
+}
+
+han_fuli_zhang_2 = {
+	name = "Ying_701B"
+	dynasty = dyn_fuli_zhang
+	rite = dhyana
+	culture = han
+	trait = education_learning_3
+	trait = lifestyle_poet
+	trait = intellect_good_1
+	840.1.1 = { birth = yes } # hypothetical
+	867.1.1 = {
+		add_trait_xp = {
+			trait = lifestyle_poet
+			value = 50
+		}
+	}
+	900.1.1 = { death = yes } # hypothetical
+}
+
+gaochang_zhang_1 = {
+	name = "Mengming_5B5F_660E" #张孟明
+	dynasty = dyn_gaochang_zhang
+	rite = mahayana
+	culture = han
+	441.1.1 = { birth = yes }
+	496.1.1 = {
+		death = { death_reason = death_beaten_by_mob }
+	}
+}
+
+henei_zhang_1 = { # 张汪
+	name = "Wang_6C6A"
+	dynasty = dyn_henei_zhang
+	rite = jingxue
+	culture = "han"
+	170.1.1 = { birth = yes } # hypothetical
+	230.1.1 = { death = yes } # hypothetical
+}
+
+henei_zhang_2 = {  # 张春华
+	name = "Chunhua_6625_83EF"
+	dynasty = dyn_henei_zhang
+	rite = jingxue
+	culture = "han"
+	father = henei_zhang_1
+	#mother = aunt of father of Shan Tao (山涛)
+	female = yes
+	trait = intellect_good_1
+	189.1.1 = { birth = yes }
+	247.1.1 = { death = yes }
+}
+
+han_zhang_wuwei_1 = { # 张济
+	name = "Ji_6FDF"
+	dynasty = dyn_wuwei_zhang
+	rite = jingxue
+	culture = "han"
+	trait = education_martial_3
+	portrait_override = {
+		portrait_modifier_overrides = {
+			custom_clothes = m_clothes_sec_tgp_chinese_war_nob_01
+			custom_headgear = m_headgear_sec_tgp_chinese_war_nob_01_hi
+		}
+	}
+	146.1.1 = { birth = yes } # hypothetical
+	180.1.1 = { add_spouse = han_zou_wuwei_1 }
+	196.1.1 = {
+		death = {
+			death_reason = death_battle
+			#killer = Liu Biao 刘表
+		}
+	}
+}
+
+han_zhang_wuwei_2 = { # 张绣
+	name = "Xiu_7EE3"
+	dynasty = dyn_wuwei_zhang
+	rite = jingxue
+	culture = "han"
+	trait = education_martial_3
+	father = han_zhang_wuwei_1 # In fact his uncle. Tired of faking hypothetical characters
+	portrait_override = {
+		portrait_modifier_overrides = {
+			custom_clothes = m_clothes_sec_tgp_chinese_war_nob_01
+		}
+	}
+	164.1.1 = { birth = yes } # hypothetical
+	207.1.1 = {
+		death = {
+			death_reason = death_avoid_dishonor
+		}
+	}
+}
+
+han_zhang_wuwei_3 = { # 张泉
+	name = "Quan_6CC9"
+	dynasty = dyn_wuwei_zhang
+	rite = jingxue
+	culture = "han"
+	trait = education_intrigue_3
+	father = han_zhang_wuwei_2
+	180.1.1 = { birth = yes } # hypothetical
+	219.1.1 = {
+		death = {
+			death_reason = death_execution
+			killer = han_cao_qiaojun_4
+		}
+	}
+}
+
+han_zhang_wuwei_4 = { # 张氏
+	name = "Shi_6C0F"
+	dynasty = dyn_wuwei_zhang
+	rite = jingxue
+	culture = "han"
+	female = yes
+	father = han_zhang_wuwei_2
+	190.1.1 = { birth = yes } # hypothetical
+	220.1.1 = {	death = yes	} # hypothetical
+}
+
+han_zhuojun_zhang_1 = { # 张飞
+	name = "Fei_98DB"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	trait = arbitrary
+	trait = impatient
+	trait = wrathful
+	trait = education_martial_3
+	trait = drunkard
+	trait = adventurer_follower
+	165.1.1 = { birth = yes } # hypothetical
+	200.1.1 = { add_spouse = han_qiaojun_xiahou_12 }
+	221.1.1 = { death = { death_reason = death_murdered_by_rebels } }
+}
+
+han_zhuojun_zhang_2 = { # 张苞
+	name = "Bao_82DE"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	father = han_zhuojun_zhang_1
+	mother = han_qiaojun_xiahou_12
+	200.1.1 = { birth = yes } # hypothetical
+	230.1.1 = { death = yes } # hypothetical
+}
+
+han_zhuojun_zhang_4 = { # Empress Jing'ai
+	name = "Jingai_656C_54C0"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	father = han_zhuojun_zhang_1
+	female = yes
+	mother = han_qiaojun_xiahou_12
+	200.1.1 = { birth = yes } # hypothetical
+	237.1.1 = { death = yes }
+}
+
+han_zhuojun_zhang_3 = { # 张绍
+	name = "Shao_7D39"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	father = han_zhuojun_zhang_1
+	mother = han_qiaojun_xiahou_12
+	210.1.1 = { birth = yes } # hypothetical
+	260.1.1 = { death = yes } # hypothetical
+}
+
+han_zhuojun_zhang_5 = { # Another Empress
+	name = "Shi_6C0F"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	father = han_zhuojun_zhang_1
+	female = yes
+	mother = han_qiaojun_xiahou_12
+	210.1.1 = { birth = yes } # hypothetical
+	270.1.1 = { death = yes } # hypothetical
+}
+
+han_zhuojun_zhang_6 = { # 张遵
+	name = "Zun_9075"
+	dynasty = dyn_zhuojun_zhang
+	rite = jingxue
+	culture = "han"
+	father = han_zhuojun_zhang_2
+	220.1.1 = { birth = yes } # hypothetical
+	263.1.1 = {
+		death = {
+			death_reason = death_battle
+			#killer = Deng Ai
+		}
+	}
+}
+han_gushi_zhang_1 = { # 张岩
+	name = "Yan_5CA9"
+	dynasty = dyn_gushi_zhang
+	rite = jingxue
+	culture = han
+	824.1.1 = { birth = yes } # hypothetical
+	870.1.1 = { death = yes } # hypothetical
+}
+
+han_gushi_zhang_2 = { # 张谨 1st/9nd
+	name = "Jin_8B39"
+	father = han_gushi_zhang_1
+	dynasty = dyn_gushi_zhang
+	rite = jingxue
+	culture = han
+	trait = education_martial_3
+	trait = education_martial_prowess_2
+	trait = brave
+	trait = loyal
+	845.9.21 = { birth = yes } # 唐武宗甲子年八月初六日
+	867.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 2000
+		}
+	}
+	877.8.1 = { # hypothetical
+		# employer = d_chenxu
+	}
+	878.1.1 = { # hypothetical
+		# employer = k_fujian
+		# give_council_position = councillor_marshal # 招讨使
+	}
+	879.8.1 = {
+		death = { death_reason = death_battle }
+	}
+	# son 张世豪 张世杰 张世表 could have NFs but I don't have their detail info for now
+	# candidate for EP5 since they are important for local tea industrial.
+}
+
+han_gushi_zhang_3 = { # 张攻 2nd/9th
+	name = "Gong_653B"
+	father = han_gushi_zhang_1
+	dynasty = dyn_gushi_zhang
+	rite = jingxue
+	culture = han
+	847.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_gushi_zhang_4 = { # called "十军将公", probably 张将. 3rd/10th
+	name = "Jiang_5C07"
+	father = han_gushi_zhang_1
+	dynasty = dyn_gushi_zhang
+	rite = jingxue
+	culture = han
+	trait = education_martial_2
+	848.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_gushi_zhang_5 = { # 张灏 5th
+	name = "Hao_705D"
+	father = han_gushi_zhang_1
+	dynasty = dyn_gushi_zhang
+	rite = jingxue
+	culture = han
+	852.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_fengchi_zhang_1 = { # 张睦 4th/19th
+	name = "Mu_7766"
+	father = han_gushi_zhang_1
+	dynasty_house = house_fengchi_zhang
+	rite = jingxue
+	culture = han
+	# spouse: dynn_Yao_59DA 1st son, dead
+	trait = education_stewardship_4
+	trait = just
+	trait = generous
+	trait = compassionate
+	trait = shrewd
+	850.2.1 = { birth = yes } # record as 会昌元年正月十六 844.2.1 but consider his brothers likely be 九年 or 六年
+	880.1.1 = { add_spouse = han_fengchi_zhang_1_spouse } # hypothetical
+	885.1.1 = {
+		# employer = han_4050
+		effect = {
+			domicile ?= { move_domicile = title:c_fuzhou_1.title_province }
+		}
+	}
+	897.1.1 = {
+		give_council_position = councillor_steward
+	}
+	926.1.1 = { death = yes }
+	# another record says 6 sons in total: 4,5th 张厢，迁德化杨梅开基。张庸，迁长乐福州里开基
+}
+
+han_fengchi_zhang_2 = { # 张廊 1st
+	name = "Lang_5ECA"
+	father = han_fengchi_zhang_1
+	dynasty_house = house_fengchi_zhang
+	rite = jingxue
+	culture = han
+	# mother: dynn_Yao_59DA
+	870.1.1 = { birth = yes } # hypothetical
+	901.1.1 = { death = yes } # hypothetical, should <927. said as dead early, 31.
+}
+
+han_fengchi_zhang_3 = { # 张庑 2nd
+	name = "Wu_5EE1"
+	father = han_fengchi_zhang_1
+	mother = han_fengchi_zhang_1_spouse
+	dynasty_house = house_fengchi_zhang
+	rite = jingxue
+	culture = han
+	trait = education_intrigue_3 # 殿中侍御史 in fujian
+	trait = humble
+	trait = gregarious
+	875.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+	# 张廡生四子 宗昭迁磕源东渎今马尾区快安、宗屑迁水西城西闽侯县南屿街、宗询迁闽侯县上街、宗景迁古田梅洋
+}
+
+han_fengchi_zhang_4 = { # 张濬
+	name = "Jun_6FEC" # not sure jun or xun
+	father = han_fengchi_zhang_2
+	dynasty_house = house_fengchi_zhang
+	rite = jingxue
+	culture = han
+	# recorded as 庚子年经济科进士 招讨平章都置史, totally nosense
+	890.1.1 = { birth = yes } # hypothetical
+	#880.6.1 = { # both 880 and 940 make no sense. commented out.
+	#	effect = {
+	#		tgp_pass_all_exams_effect = yes
+	#	}
+	#}
+	# retired in 927
+	# -> b_yongtai -> b_xianyou
+	950.1.1 = { death = yes } # hypothetical
+	# descendant not sure
+}
+
+han_yuezhou_qian_zhang_1 = { # 张膺 3rd/30th
+	name = "Ying_81BA"
+	father = han_fengchi_zhang_1
+	mother = han_fengchi_zhang_1_spouse
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	trait = education_martial_3 # 殿前都指挥史 in fujian, 897
+	# spouses dynn_Chen_9648 (1-3 son) dynn_Zhan_8A79 (4th son) dynn_Fang_65B9 not verified
+	877.1.1 = { birth = yes } # hypothetical
+	# retired in 927
+	# -> b_yongtai
+	950.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_2 = { # 张鲁苗
+	name = "Lumiao_9C81_82D7"
+	father = han_yuezhou_qian_zhang_1
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	# spouses dynn_Qiu_90B1
+	895.1.1 = { birth = yes } # hypothetical
+	# -> b_yongtai
+	965.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_3 = { # 张鲁薰
+	name = "Luxun_9C81_85B0"
+	father = han_yuezhou_qian_zhang_1
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	897.1.1 = { birth = yes } # hypothetical
+	# -> guangzhou
+	965.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_4 = { # 张鲁芸
+	name = "Luyun_9C81_82B8"
+	father = han_yuezhou_qian_zhang_1
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	900.1.1 = { birth = yes } # hypothetical
+	# -> hangzhou
+	965.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_6 = { # 张文邺
+	name = "WenYe_6587_90BA"
+	father = han_yuezhou_qian_zhang_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	# spouses dynn_Qiu_90B1
+	912.1.1 = { birth = yes } # hypothetical
+	# -> c_suzhou_2
+	980.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_7 = { # 张文郁
+	name = "Wenyu_6587_90C1"
+	father = han_yuezhou_qian_zhang_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	# spouse dynn_Zheng_90D1
+	trait = education_martial_3 # 指挥使
+	914.1.1 = { birth = yes } # hypothetical
+	980.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01 = { # 张仁遇
+	name = "Renyu_4EC1_9047"
+	father = han_yuezhou_qian_zhang_7
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	935.1.1 = { birth = yes } # hypothetical
+	994.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011 = { # 张助
+	name = "Zhu_52A9"
+	father = han_yuezhou_qian_zhang_01
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	950.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0111 = { # 张谷
+	name = "Gu_8C37"
+	father = han_yuezhou_qian_zhang_011
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	trait = education_learning_2 # 承事郎
+	965.1.1 = { birth = yes } # hypothetical
+	990.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+			change_merit = 1000
+		}
+	}
+	1010.1.1 = { death = yes } # hypothetical
+	# 承事郎
+}
+
+han_yuezhou_qian_zhang_01111 = { # 张始孙
+	name = "Shisun_59CB_5B59"
+	father = han_yuezhou_qian_zhang_0111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	985.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011111 = { # 用孚
+	name = "Yongfu_7528_5B5A"
+	father = han_yuezhou_qian_zhang_01111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1005.1.1 = { birth = yes } # hypothetical
+	1065.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011112 = { # 用华
+	name = "Yongfu_7528_534E"
+	father = han_yuezhou_qian_zhang_01111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1007.1.1 = { birth = yes } # hypothetical
+	1066.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011113 = { # 用中
+	name = "Yongzhong_7528_4E2D"
+	father = han_yuezhou_qian_zhang_01111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1009.1.1 = { birth = yes } # hypothetical
+	1067.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011114 = { # 用和
+	name = "Yonghe_7528_548C"
+	father = han_yuezhou_qian_zhang_01111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01112 = { # 张延
+	name = "Yan_5EF6"
+	father = han_yuezhou_qian_zhang_0111
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	988.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011121 = { # 崧
+	name = "Song_5D27"
+	father = han_yuezhou_qian_zhang_01112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1010.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011122 = { # 豫宗
+	name = "Yuzong_8C6B_5B97"
+	father = han_yuezhou_qian_zhang_01112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1065.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0112 = { # 张玹
+	name = "Xuan_73B9"
+	father = han_yuezhou_qian_zhang_011
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	967.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01121 = { # 张将
+	name = "Jiang_5C07"
+	father = han_yuezhou_qian_zhang_0112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	987.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011211 = { # 张善
+	name = "Shan_5584"
+	father = han_yuezhou_qian_zhang_01121
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1010.1.1 = { birth = yes } # hypothetical
+	1067.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01122 = { # 张君
+	name = "Jun_541B"
+	father = han_yuezhou_qian_zhang_0112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	990.1.1 = { birth = yes } # hypothetical
+	1050.1.1 = { death = yes } # hypothetical
+}
+
+
+han_yuezhou_qian_zhang_011221 = { # 圣许
+	name = "Shengxu_5723_8BB8"
+	father = han_yuezhou_qian_zhang_01122
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1010.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01123 = { # 张舜
+	name = "Shun_821C"
+	father = han_yuezhou_qian_zhang_0112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	995.1.1 = { birth = yes } # hypothetical
+	1050.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011231 = { # 祐
+	name = "You_7950"
+	father = han_yuezhou_qian_zhang_01123
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011232 = { # 会
+	name = "Hui_6703"
+	father = han_yuezhou_qian_zhang_01123
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1017.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011233 = { # 嘉
+	name = "Jia_5609"
+	father = han_yuezhou_qian_zhang_01123
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1020.1.1 = { birth = yes } # hypothetical
+	1075.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01124 = { # 张尧
+	name = "Yao_582F"
+	father = han_yuezhou_qian_zhang_0112
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1000.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011241 = { # 权
+	name = "Quan_6B0A"
+	father = han_yuezhou_qian_zhang_01124
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1020.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011242 = { # 尤
+	name = "You_5C24"
+	father = han_yuezhou_qian_zhang_01124
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1022.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_011243 = { # 立贤
+	name = "Lixian_7ACB_8D24"
+	father = han_yuezhou_qian_zhang_01124
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1025.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_012 = { # 张玢
+	name = "Fen_73A2"
+	father = han_yuezhou_qian_zhang_01
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	951.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0121 = { # 张翰
+	name = "Han_7FF0"
+	father = han_yuezhou_qian_zhang_012
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = dhyana # since he named his name about buddhism
+	culture = han
+	965.1.1 = { birth = yes } # hypothetical
+	1030.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01211 = { # 僧延
+	name = "Sengyan_50E7_5EF6"
+	father = han_yuezhou_qian_zhang_0121
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = dhyana
+	culture = han
+	980.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01212 = { # 宴朋
+	name = "YanPeng_5BB4_670B"
+	father = han_yuezhou_qian_zhang_0121
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	985.1.1 = { birth = yes } # hypothetical
+	1050.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013 = { # 张荀
+	name = "Xun_8340"
+	father = han_yuezhou_qian_zhang_01
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	952.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0131 = { # 张体
+	name = "Ti_4F53"
+	father = han_yuezhou_qian_zhang_013
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	970.1.1 = { birth = yes } # hypothetical
+	1020.1.1 = { death = yes } # hypothetical
+	# said that 1 more son 渊, with han_yuezhou_qian_zhang_01314 both passed the exam but no more evidence
+}
+
+han_yuezhou_qian_zhang_01311 = { # 张潾
+	name = "Lin_6F7E"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	990.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013111 = { # 叔欢(颜)
+	name = "Shuhuan_53D4_6B22"
+	father = han_yuezhou_qian_zhang_01311
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1010.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013112 = { # 叔璋
+	name = "Shuzhang_53D4_748B"
+	father = han_yuezhou_qian_zhang_01311
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1075.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013113 = { # 叔南
+	name = "Shunan_53D4_5357"
+	father = han_yuezhou_qian_zhang_01311
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1020.1.1 = { birth = yes } # hypothetical
+	1075.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013114 = { # 叔朝
+	name = "Shuchao_53D4_671D"
+	father = han_yuezhou_qian_zhang_01311
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1025.1.1 = { birth = yes } # hypothetical
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01312 = { # 张沃 饶州都曹
+	name = "Wo_6C83"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	trait = education_intrigue_3
+	trait = lifestyle_poet
+	995.1.1 = { birth = yes } # hypothetical
+	1024.1.1 = {
+		effect = { tgp_pass_all_exams_effect = yes }
+	}
+	1040.1.1 = { # hypothetical
+		effect = {
+			change_merit = 1000
+		}
+		# employer = c_raozhou 
+		# give_council_position = councillor_spymaster
+	}
+	1068.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013121 = { # 张裴
+	name = "Pei_88F4"
+	father = han_yuezhou_qian_zhang_01312
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1030.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01313 = { # 张温
+	name = "Wen_6E29"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	trait = education_learning_3 # 国学上舍生
+	997.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013131 = { # 蟾
+	name = "Chan_87FE"
+	father = han_yuezhou_qian_zhang_01313
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1012.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013132 = { # 豹子
+	name = "Baozi_8C79_5B50"
+	father = han_yuezhou_qian_zhang_01313
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013133 = { # 涯生
+	name = "Yasheng_6DAF_751F"
+	father = han_yuezhou_qian_zhang_01313
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1017.1.1 = { birth = yes } # hypothetical
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01314 = { # 张淮
+	name = "Huai_6DEE"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	999.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013141 = { # 伯善
+	name = "Boshan_6F2F_5584"
+	father = han_yuezhou_qian_zhang_01314
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1020.1.1 = { birth = yes } # hypothetical
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013142 = { # 三才
+	name = "Sancai_4E09_624D"
+	father = han_yuezhou_qian_zhang_01314
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1022.1.1 = { birth = yes } # hypothetical
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013143 = { # 闳休
+	name = "Hongxiu_95F3_4F11"
+	father = han_yuezhou_qian_zhang_01314
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1025.1.1 = { birth = yes } # hypothetical
+	1085.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013144 = { # 三复
+	name = "Sanfu_4E09_5FA9"
+	father = han_yuezhou_qian_zhang_01314
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1030.1.1 = { birth = yes } # hypothetical
+	1055.1.1 = { # 1st. hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+		}
+	}
+	1066.9.15 = { rite = daoxue }
+	1090.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01315 = { # 张浦
+	name = "Pu_6D66"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1005.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013151 = { # 德高
+	name = "Degao_5FB7_9AD8"
+	father = han_yuezhou_qian_zhang_01315
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1025.1.1 = { birth = yes } # hypothetical
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013152 = { # 照高
+	name = "Zhaogao_7167_9AD8"
+	father = han_yuezhou_qian_zhang_01315
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1030.1.1 = { birth = yes } # hypothetical
+	1090.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_01316 = { # 张泽 朝奉郎 b_changtai
+	name = "Ze_6CFD"
+	father = han_yuezhou_qian_zhang_0131
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1013.1.1 = { birth = yes } # hypothetical
+	1046.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 3500
+		}
+	}
+	1066.9.15 = { rite = daoxue }
+	1070.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_013161 = { # 张谌
+	name = "Chen_8AF6"
+	father = han_yuezhou_qian_zhang_01316
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1040.1.1 = { birth = yes } # hypothetical
+	1060.1.1 = { # 1st. hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+		}
+	}
+	1066.9.15 = { rite = daoxue }
+	1090.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_014 = { # 张昉
+	name = "Fang_6609"
+	father = han_yuezhou_qian_zhang_01
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	953.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_015 = { # 张珍
+	name = "Zhen_73CD"
+	father = han_yuezhou_qian_zhang_01
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	954.1.1 = { birth = yes } # hypothetical
+	1010.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_02 = { # 张仁纵
+	name = "Renzong_4EC1_7EB5"
+	father = han_yuezhou_qian_zhang_7
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	938.1.1 = { birth = yes } # hypothetical
+	996.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_03 = { # 张仁瞻
+	name = "Renzhan_4EC1_77BB"
+	father = han_yuezhou_qian_zhang_7
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	940.1.1 = { birth = yes } # hypothetical
+	998.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04 = { # 张仁建
+	name = "Renjian_4EC1_5EFA"
+	father = han_yuezhou_qian_zhang_7
+	# spouse dynn 黄
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	trait = education_intrigue_3 # 殿前侍御史 朝议大夫
+	945.1.1 = { birth = yes } # hypothetical
+	980.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+			change_merit = 3500
+		}
+	}
+	1000.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_041 = { # 昌泰
+	name = "Changtai_660C_6CF0"
+	father = han_yuezhou_qian_zhang_04
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	975.1.1 = { birth = yes } # hypothetical
+	1030.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042 = { # 昌龄
+	name = "Changling_660C_9F61"
+	father = han_yuezhou_qian_zhang_04
+	# spouse dyn 林
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	980.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04_34 = { # 张三十四娘, order of female in this generation, not actual name
+	name = "Sanshisiniang_4E09_5341_56DB_5A18"
+	father = han_yuezhou_qian_zhang_04
+	female = yes
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	985.1.1 = { birth = yes } # hypothetical
+	1040.1.1 = { death = yes } # hypothetical, <1075
+}
+
+han_yuezhou_qian_zhang_0421 = { # 肩立
+	name = "Jianli_80A9_7ACB"
+	father = han_yuezhou_qian_zhang_042
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1015.1.1 = { birth = yes } # hypothetical
+	1066.9.15 = { rite = daoxue }
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04211 = { # 虔哥
+	name = "Qian_ge_8654_54E5"
+	father = han_yuezhou_qian_zhang_0421
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1040.1.1 = { birth = yes } # hypothetical
+	# 朝请大夫 浙东参政
+	1066.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+			change_merit = 5500
+		}
+		# employer = d_zhedong
+		# give_council_position = councillor_chancellor
+	}
+	1066.9.15 = { rite = daoxue }
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04212 = { # 效
+	name = "Xiao_6548"
+	father = han_yuezhou_qian_zhang_0421
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1045.1.1 = { birth = yes } # hypothetical
+	1066.9.15 = { rite = daoxue }
+	1100.1.1 = { death = yes } # hypothetical
+	# -> b_youxi
+}
+
+han_yuezhou_qian_zhang_0422 = { # 肩孟
+	name = "Jianmeng_80A9_5B5F"
+	father = han_yuezhou_qian_zhang_042
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	trait = compassionate
+	trait = diligent
+	trait = just
+	trait = education_intrigue_3
+	trait = administrator
+	1017.1.1 = { birth = yes }
+	1035.1.1 = { # hypothetical
+		add_spouse = han_liu_5289_zz_4_29 # 及长，姑以女妻之，为刘氏夫人，只出一女 张九娘
+	}
+	1045.1.1 = { # hypothetical < 1048
+		add_spouse = han_yuezhou_qian_zhang_0422_spouse_2 # 刘氏卒后再娶林氏
+	}
+	1053.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+		}
+	}
+	# b_hailing -> 南康军星子县 -> b_changtai + 著作佐郎 -> 南乐县(in c_puzhou_2 b_puyang)令 in the end of 1068
+	1066.1.1 = {
+		effect = {
+			change_merit = 1000
+			# set_personal_tenet = tenet_benevolent_governance
+		}
+	}
+	1066.9.15 = { rite = daoxue }
+	# 1074 -> 武进 in c_changzhou
+	# -> c_muzhou 通判 -> c_shezhou 通判
+	# retired in 1086
+	1089.11.26 = { death = yes } # 元祐四年十月二十二
+}
+
+han_yuezhou_qian_zhang_0422_1 = {
+	name = "Jiuniang_4E5D_5A18"
+	female = yes
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_liu_5289_zz_4_29
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = jingxue
+	culture = han
+	1040.1.1 = { birth = yes } # hypothetical, <1048
+	1066.9.15 = { rite = daoxue }
+	1099.1.1 = { death = yes } # hypothetical, >1075
+}
+
+han_yuezhou_qian_zhang_04221 = { # 劢
+	name = "Mai_52F1"
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_yuezhou_qian_zhang_0422_spouse_2
+	dynasty_house = house_yuezhou_qian_zhang
+	trait = just
+	trait = compassionate
+	trait = loyal
+	trait = lifestyle_poet
+	trait = education_stewardship_4
+	rite = jingxue
+	culture = han
+	# spouse: 陈 建炎元年十月十二日卒 1127.11.17 age 75
+	# daughter of 奉议大夫 陈章 who also pass exam in 1073
+	1048.1.1 = { birth = yes }
+	1066.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+			change_merit = 1000
+		}
+	}
+	1066.9.15 = { rite = daoxue }
+	1069.1.1 = {
+		effect = {
+			set_relation_elder = character:han_6821
+		}
+	}
+	1073.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 1000
+		}
+	}
+	# -> c_yuezhou_1 司理参军 -> c_jizhou_3 州学教授 -> henan 密县 -> b_jiangling
+	# 1085 parent dead -> b_xingyang -> 1089 parent dead for 3 years
+	# -> 王府大小学教授 -> 奉议郎 大宗正丞 -> 干步军差拨剩员 -> 承议郎 云骑尉
+	1101.1.1 = {
+		effect = {
+			change_merit = 1500
+			# d_huainan/k_huainan 提举常平
+			set_employer = title:k_huainan.holder
+			liege = {
+				appoint_court_position = {
+					recipient = prev
+					court_position = high_almoner_court_position
+				}
+			}
+		}
+	}
+	# -> c_lizhou_2 转运判官 -> k_hunan
+	1103.1.1 = {
+		# 提举商虢兵马
+		# employer = d_shanguo marshal
+	}
+	# 1107.1.1 = { 两浙路转运副使# employer k_liangzhe dip?
+	# 1109 back to capital
+	# 1112.1.1 title = c_fuzhou_1
+	# 1113.3.1 title = c_guangzhou_1
+	# 1116.1.1 title = d_yuncao 济南府
+	# 1119.1.1 title = c_yingzhou 顺昌府
+	# 1121.5.1 actual retired
+	# 1126.1.1 title = c_hongzhou -> c_jian_an
+	# 1127.8.1 actual retired
+	1131.4.22 = { death = yes }
+}
+
+han_yuezhou_qian_zhang_042211 = { # 元礼
+	name = "Yuanli_5143_79AE"
+	father = han_yuezhou_qian_zhang_04221
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1075.1.1 = { birth = yes } # hypothetical, but very likely after his father pass exam since mother is daughter of another examer
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042212 = { # 元凯
+	name = "Yuankai_5143_51EF"
+	father = han_yuezhou_qian_zhang_04221
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1077.1.1 = { birth = yes } # hypothetical, but very likely after his father pass exam since mother is daughter of another examer
+	1105.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042213 = { # 元方
+	name = "Yuanfang_5143_65B9"
+	father = han_yuezhou_qian_zhang_04221
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1080.1.1 = { birth = yes } # hypothetical, but very likely after his father pass exam since mother is daughter of another examer
+	# 左朝奉郎通判宣州
+	1100.1.1 = { # hypothetical
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+			change_merit = 3500
+		}
+	}
+	1140.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04222 = { # 勔
+	name = "Mian_52D4"
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_yuezhou_qian_zhang_0422_spouse_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	trait = just
+	trait = brave
+	trait = lifestyle_poet
+	trait = education_learning_3
+	# spouse: 李
+	# daughter of 李隍城 石井山亭通奉大夫
+	1050.1.1 = { birth = yes } # hypothetical
+	1076.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 1000
+		}
+		# title = b_jianyang
+	}
+	1131.4.22 = { death = yes }
+}
+
+han_yuezhou_qian_zhang_042221 = { # 元冲
+	name = "Yuanchong_5143_51B2"
+	father = han_yuezhou_qian_zhang_04222
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1080.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 右朝奉郎
+}
+
+han_yuezhou_qian_zhang_042222 = { # 元之
+	name = "Yuanzhi_5143_4E4B"
+	father = han_yuezhou_qian_zhang_04222
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1082.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042223 = { # 元振
+	name = "Yuanzhen_5143_632F"
+	father = han_yuezhou_qian_zhang_04222
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1084.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 右通直郎
+}
+
+han_yuezhou_qian_zhang_042224 = { # 元琳
+	name = "Yuanlin_5143_7433"
+	father = han_yuezhou_qian_zhang_04222
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1086.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 右迪功郎
+}
+
+han_yuezhou_qian_zhang_042225 = { # 元辅
+	name = "Yuanfu_5143_8F14"
+	father = han_yuezhou_qian_zhang_04222
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1088.1.1 = { birth = yes } # hypothetical
+	1150.1.1 = { death = yes } # hypothetical
+	# 右从政郎
+}
+
+han_yuezhou_qian_zhang_04223 = { # 勣
+	name = "Ji_52E3"
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_yuezhou_qian_zhang_0422_spouse_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	# spouse: 黄
+	1063.1.1 = { birth = yes }
+	# said that he participated both martial and article but no record he passed the palace exam.
+	1079.1.1 = {
+		trait = education_learning_3
+		trait = education_martial_prowess_3
+	}
+	1089.4.1 = { death = yes }
+}
+
+han_yuezhou_qian_zhang_042231 = { # 元凤
+	name = "Yuanfeng_5143_51E4"
+	father = han_yuezhou_qian_zhang_04223
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1080.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 右从政郎
+}
+
+han_yuezhou_qian_zhang_042233 = { # 元夏
+	name = "Yuanxia_5143_590F"
+	father = han_yuezhou_qian_zhang_04223
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1082.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 从政郎
+}
+
+han_yuezhou_qian_zhang_04224 = { # 劝
+	name = "Quan_52F8"
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_yuezhou_qian_zhang_0422_spouse_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	# spouse: 黄
+	1066.1.1 = { birth = yes } # hypothetical
+	1076.1.1 = {
+		trait = lifestyle_poet
+	}
+	1082.1.1 = {
+		trait = education_learning_4
+	}
+	1100.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+		}
+	}
+	# 1111 c_yuezhou 监税
+	# 1121 -> title = c_chizhou -> c_fuzhou_1
+	# 1125 e_minister_of_works + 大中大夫
+	1135.4.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042241 = { # 元瑜
+	name = "Yuanyu_5143_745C"
+	father = han_yuezhou_qian_zhang_04224
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1085.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+	# 左宣议郎
+}
+
+han_yuezhou_qian_zhang_042242 = { # 元亮
+	name = "Yuanliang_5143_4EAE"
+	father = han_yuezhou_qian_zhang_04224
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1087.1.1 = { birth = yes } # hypothetical
+	1140.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225 = { # 动
+	name = "Dong_52D5"
+	father = han_yuezhou_qian_zhang_0422
+	mother = han_yuezhou_qian_zhang_0422_spouse_2
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	# spouse: 向 dead before 1104. 夫人弟向子湮1085，开封人，以忠义名当世，善诗词
+	1070.1.1 = { birth = yes } # hypothetical
+	1100.1.1 = { # hypothetical, 特进
+		effect = {
+			tgp_pass_all_exams_effect = yes
+		}
+	}
+	1113.1.1 = {
+		effect = { # 荆湖北路提举常平
+			set_employer = title:k_shannan.holder
+			liege = {
+				appoint_court_position = {
+					recipient = prev
+					court_position = high_almoner_court_position
+				}
+			}
+		}
+	}
+	# 1122
+	# 1127~1128.1 -> title = c_jian_an
+	1130.4.1 = { death = yes } # hypothetical, 1130+
+}
+
+han_yuezhou_qian_zhang_042251 = { # 元幹
+	name = "Yuangan_5143_5E79"
+	father = han_yuezhou_qian_zhang_04225
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	# spouse 方
+	trait = education_martial_3
+	trait = loyal
+	trait = brave
+	trait = lifestyle_poet
+	trait = just
+	trait = generous
+	1091.1.23 = { birth = yes }
+	1116.1.1 = {
+		effect = { 
+			tgp_pass_all_exams_effect = yes
+		}
+	}
+	1161.1.1 = { death = yes }
+}
+
+# han_yuezhou_qian_zhang_042252 dead at 3 years old and name unknown
+han_yuezhou_qian_zhang_0422511 = { # 竦
+	name = "Song_7AE6"
+	father = han_yuezhou_qian_zhang_042251
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1110.1.1 = { birth = yes } # hypothetical
+	1180.1.1 = { death = yes } # hypothetical
+	# 廣東市舶提舉
+}
+
+han_yuezhou_qian_zhang_0422512 = { # 靖
+	name = "Jing_9756"
+	father = han_yuezhou_qian_zhang_042251
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1115.1.1 = { birth = yes } # hypothetical
+	1180.1.1 = { death = yes } # hypothetical
+	# 通直郎，泉州南安縣宰
+}
+
+han_yuezhou_qian_zhang_0422513 = { # 竑
+	name = "Hong_7AD1"
+	father = han_yuezhou_qian_zhang_042251
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	# 配李氏，文定公孙女，赠安人，年49岁而卒，生四子：泰巨、巽臣、涣臣、清臣。
+	# likely han_5482's granddaughter
+	# 继室任氏，封安人，生三子：师臣、益臣、震臣。
+	1120.1.1 = { birth = yes } # hypothetical
+	1150.1.1 = {
+		effect = { # recorded as from 怀安
+			tgp_pass_all_exams_effect = yes
+			change_merit = 5500
+		}
+	}
+	1190.1.1 = { death = yes } # hypothetical
+	# 一说 承务郎，朝奉大夫
+	# 一说 朝議大夫，潼州路轉運使，終朝奉大夫 likely wrong
+}
+
+han_yuezhou_qian_zhang_04225131 = { # 清臣
+	name = "Qingchen_6E05_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1150.1.1 = { birth = yes } # hypothetical
+	1200.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225132 = { # 泰臣
+	name = "Taichen_6CF0_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1155.1.1 = { birth = yes } # hypothetical
+	1200.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225133 = { # 巽臣
+	name = "Xunchen_5DFD_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1157.1.1 = { birth = yes } # hypothetical
+	1210.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225134 = { # 涣臣
+	name = "Huanchen_6DA3_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1159.1.1 = { birth = yes } # hypothetical
+	1210.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225135 = { # 师臣
+	name = "Shichen_5E08_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1160.1.1 = { birth = yes } # hypothetical
+	1220.1.1 = { death = yes } # hypothetical
+	# 承節郎 -> c_xiuzhou
+}
+
+han_yuezhou_qian_zhang_04225136 = { # 益臣
+	name = "Yichen_67CA_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1170.1.1 = { birth = yes } # hypothetical
+	1223.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+		}
+	}
+	1240.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042251361 = { # 贡
+	name = "Gong_8D21"
+	father = han_yuezhou_qian_zhang_04225136
+	# spouse 陈
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1190.1.1 = { birth = yes } # hypothetical
+	1217.1.1 = {
+		effect = {
+			tgp_pass_all_exams_effect = yes
+			change_merit = 3500
+		}
+	}
+	# 官朝奉宣教郎兼泌州通判
+	# ~1233 retire -> another villiage 辅弼岚口
+	1260.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04225137 = { # 震臣
+	name = "Zhengchen_9707_81E3"
+	father = han_yuezhou_qian_zhang_0422513
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1175.1.1 = { birth = yes } # hypothetical
+	1230.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0423 = { # 肩仲
+	name = "Jianzhong_80A9_4EF2"
+	father = han_yuezhou_qian_zhang_042
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1020.1.1 = { birth = yes } # hypothetical
+	1080.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_0424 = { # 肩鲁
+	name = "Jianlu_80A9_9C81"
+	father = han_yuezhou_qian_zhang_042
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1024.1.1 = { birth = yes } # hypothetical
+	1085.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04241 = { # 劼
+	name = "Jie_52BC"
+	father = han_yuezhou_qian_zhang_0424
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1045.1.1 = { birth = yes } # hypothetical
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042411 = { # 元起
+	name = "Yuanqi_5143_8D77"
+	father = han_yuezhou_qian_zhang_04241
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1066.1.1 = { birth = yes } # hypothetical
+	1090.1.1 = { # hypothetical, 1st
+		effect = {
+			tgp_pass_provincial_exam_effect = yes
+		}
+	}
+	1120.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042412 = { # 元越
+	name = "Yuanyue_5143_8D8A"
+	father = han_yuezhou_qian_zhang_04241
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1070.1.1 = { birth = yes } # hypothetical
+	1120.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042413 = { # 元赳
+	name = "Yuanjiu_5143_8D73"
+	father = han_yuezhou_qian_zhang_04241
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1080.1.1 = { birth = yes } # hypothetical
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_04242 = { # 勍
+	name = "Qing_52CD"
+	father = han_yuezhou_qian_zhang_0424
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1055.1.1 = { birth = yes } # hypothetical
+	1100.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_qian_zhang_042421 = { # 元凝
+	name = "Yuanning_5143_51DD"
+	father = han_yuezhou_qian_zhang_04242
+	dynasty_house = house_yuezhou_qian_zhang
+	rite = daoxue
+	culture = han
+	1080.1.1 = { birth = yes } # hypothetical
+	1130.1.1 = { death = yes } # hypothetical
+}
+
+han_yuezhou_hou_zhang_1 = { # 张赓 4th/32nd
+	name = "Geng_8CE1"
+	father = han_fengchi_zhang_1
+	mother = han_fengchi_zhang_1_spouse
+	dynasty_house = house_fengchi_zhang
+	rite = jingxue
+	culture = han
+	trait = education_learning_3 # 御史中丞
+	880.1.1 = { birth = yes } # hypothetical
+	# retired in 927
+	# -> b_yongtai
+	950.1.1 = { death = yes } # hypothetical
+}

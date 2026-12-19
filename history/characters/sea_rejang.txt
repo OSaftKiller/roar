@@ -1,4 +1,4 @@
-### Fictional Placeholders
+﻿### Fictional Placeholders
 sea_rejang_selebar_01_fic = {
 	name = "Prayanta"
 	rite = malayic

@@ -1,0 +1,186 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Shagari Dynasty (Skardu) - historical dynasty/fictional characters
+# roa 1.21: character 304662 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304663 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304664 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304665 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304666 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304667 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304668 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304669 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304670 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304671 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304672 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304673 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304674 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304675 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304676 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304677 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304678 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304679 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304680 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304681 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304682 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304683 removed - the mod defines a character with the same ID
+
+#Ibrahim Shah - founder of Maqpon Dynasty
+# roa 1.21: character 304684 removed - the mod defines a character with the same ID
+
+#Maqpon Dynasty (Skardu) - historical dynasty/fictional characters
+# roa 1.21: character 304685 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304686 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304687 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304688 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304689 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304690 removed - the mod defines a character with the same ID
+
+#Astore Dynasty - fictional placeholders
+# roa 1.21: character 304691 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304692 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304693 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304694 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304695 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304696 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304697 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304698 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304699 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304700 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304701 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304702 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304703 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304704 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304705 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304706 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304707 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304708 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304709 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304710 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304711 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304712 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304713 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304714 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304715 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304716 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304717 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304718 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304719 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304720 removed - the mod defines a character with the same ID
+
+#Khapula Dynasty - fictional placeholders
+# roa 1.21: character 304721 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304722 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304723 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304724 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304725 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304726 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304727 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304728 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304729 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304730 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304731 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304732 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304733 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304734 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304735 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304736 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304737 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304738 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304739 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304740 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304741 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304742 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304743 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304744 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304745 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304746 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304747 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304748 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304749 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 304750 removed - the mod defines a character with the same ID
+# roa 1.21: character darada_king_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character darada_king_2 removed - the mod defines a character with the same ID

@@ -5,6 +5,10 @@ heritage_mon_khmer = {
 	parameters = {
 		heritage_group_austroasiatic = yes
 		heritage_family_southeast_asian = yes
+		gilded_temples = yes # roa 1.21
+		housing_fruit_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_gold_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -263,6 +267,10 @@ heritage_tai = {
 		heritage_group_baiyue = yes
 		heritage_family_east_asian = yes
 		heritage_family_southeast_asian = yes
+		gilded_temples = yes # roa 1.21
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_lacquerware_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -278,6 +286,9 @@ heritage_viet = {
 		heritage_group_baiyue = yes
 		heritage_family_east_asian = yes
 		heritage_family_southeast_asian = yes
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_incense_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -341,6 +352,10 @@ heritage_burman = {
 		heritage_group_lolo_burmese = yes
 		heritage_family_south_asian = yes
 		heritage_family_southeast_asian = yes
+		gilded_temples = yes # roa 1.21
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_gems_demand = yes # roa 1.21
 	}
 	audio_parameter = indian
 }
@@ -369,6 +384,9 @@ heritage_korean = {
 	parameters = {
 		heritage_group_koreanic = yes
 		heritage_family_east_asian = yes
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_ceramics_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -386,6 +404,9 @@ heritage_ainuic = {
 	parameters = {
 		heritage_group_ezo = yes
 		heritage_family_east_asian = yes
+		housing_fruit_demand = yes # roa 1.21
+		court_finery_furs_demand = yes # roa 1.21
+		votive_lacquerware_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -415,6 +436,9 @@ heritage_japonic = {
 	parameters = {
 		heritage_group_japonic = yes
 		heritage_family_east_asian = yes
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_incense_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -447,6 +471,9 @@ heritage_hmongic = {
 	parameters = {
 		heritage_group_san_miao = yes
 		heritage_family_east_asian = yes
+		housing_tea_demand = yes # roa 1.21
+		court_finery_silk_demand = yes # roa 1.21
+		votive_silver_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -538,6 +565,9 @@ heritage_nivkh = {
 	parameters = {
 		heritage_group_far_eastern = yes
 		heritage_family_north_asian = yes
+		housing_fruit_demand = yes # roa 1.21
+		court_finery_furs_demand = yes # roa 1.21
+		votive_ivory_demand = yes # roa 1.21
 	}
 	is_shown = {
 		heritage_is_shown_trigger = {
@@ -645,6 +675,9 @@ heritage_tungusic = {
 		heritage_group_altaic = yes
 		heritage_group_far_eastern = yes
 		heritage_family_north_asian = yes
+		housing_honey_demand = yes # roa 1.21
+		court_finery_furs_demand = yes # roa 1.21
+		votive_copper_demand = yes # roa 1.21
 	}
 	audio_parameter = european
 }
@@ -664,6 +697,9 @@ heritage_caucasian = {
 		heritage_family_caucasian = yes
 		heritage_family_west_asian = yes
 		heritage_family_eurasian = yes
+		housing_fruit_demand = yes # roa 1.21
+		court_finery_textiles_demand = yes # roa 1.21
+		votive_silver_demand = yes # roa 1.21
 	}
 	audio_parameter = european
 }

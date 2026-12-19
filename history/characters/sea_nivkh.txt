@@ -1,4 +1,4 @@
-
+﻿
 nivkh001 = {
 	name = "Shirgugetu"
 	culture = nivkh

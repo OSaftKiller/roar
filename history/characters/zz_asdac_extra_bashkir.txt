@@ -1,0 +1,218 @@
+﻿oralai_1204 = {
+	history_override_priority = 1000
+	name = "Kurt"
+	dynasty = 2001056	#Oralai
+	rite = magyar_pagan
+	culture = mogyer
+	father = 302299
+	1155.1.2 = {
+		birth = yes
+	}
+	1220.1.2 = {
+		death = yes
+	}
+}
+
+# From MB_bashkir_bulgars.txt
+1233360 = {
+	history_override_priority = 1000
+	name="Khudbard"
+	dynasty=1029159
+	rite = tengri_pagan
+	culture=bashkir
+	father=160155
+	891.1.1={
+		birth = yes
+	}
+	950.1.1={
+		death = yes
+	}
+}
+1233361 = {
+	history_override_priority = 1000
+	name="Telec"
+	dynasty=1029159
+	rite = tengri_pagan
+	culture=bashkir
+	father=1233360
+	927.1.1={
+		birth = yes
+	}
+	960.1.1={ #Bashkir conversion at some point to Islam under Volga Bulgar influence
+		rite = hanafi
+	}
+	983.1.1={
+		death = yes
+	}
+}
+1233362 = {
+	history_override_priority = 1000
+	name="Aydar"
+	dynasty=1029159
+	rite = tengri_pagan
+	culture=bashkir
+	father=1233361
+	951.1.1={
+		birth = yes
+	}
+	960.1.1={ #Bashkir conversion at some point to Islam under Volga Bulgar influence
+		rite = hanafi
+	}
+	1003.1.1={
+		death = yes
+	}
+}
+1233363 = {
+	history_override_priority = 1000
+	name="Omurtag"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233362
+	979.1.1={
+		birth = yes
+	}
+	1037.1.1={
+		death = yes
+	}
+}
+1233364 = {
+	history_override_priority = 1000
+	name="Isperikh"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233363
+	1009.1.1={
+		birth = yes
+	}
+	1073.1.1={
+		death = yes
+	}
+}
+1233365 = {
+	history_override_priority = 1000
+	name="Ellak"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233364
+	1034.1.1={
+		birth = yes
+	}
+	1089.1.1={
+		death = yes
+	}
+}
+1233366 = {
+	history_override_priority = 1000
+	name="Oshi"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233365
+	1065.1.1={
+		birth = yes
+	}
+	1121.1.1={
+		death = yes
+	}
+}
+1233367 = {
+	history_override_priority = 1000
+	name="Mugel"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233366
+	1092.1.1={
+		birth = yes
+	}
+	1150.1.1={
+		death = yes
+	}
+}
+1233368 = {
+	history_override_priority = 1000
+	name="Khudbard"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233367
+	1120.1.1={
+		birth = yes
+	}
+	1177.1.1={
+		death = yes
+	}
+}
+1233369 = {
+	history_override_priority = 1000
+	name="Yectirek"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233368
+	1146.1.1={
+		birth = yes
+	}
+	1204.1.1={
+		death = yes
+	}
+}
+1233370 = {
+	history_override_priority = 1000
+	name="Toktu"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233369
+	1175.1.1={
+		birth = yes
+	}
+	1237.1.1={
+		death = yes
+	}
+}
+1233371 = {
+	history_override_priority = 1000
+	name="Yavantey"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233370
+	1198.1.1={
+		birth = yes
+	}
+	1248.1.1={
+		death = yes
+	}
+}
+1233371M = {
+	history_override_priority = 1000
+	name="Timëreç"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233371
+	1230.1.1={
+		birth = yes
+	}
+	1315.1.1={
+		death = yes
+	}
+}
+1233371M2 = {
+	history_override_priority = 1000
+	name="Aydar"
+	dynasty=1029159
+	rite = hanafi
+	culture=bashkir
+	father=1233371M
+	1265.1.1={
+		birth = yes
+	}
+	1350.1.1={
+		death = yes
+	}
+}

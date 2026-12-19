@@ -1,0 +1,68 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character 6849 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 6850 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 6851 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 6852 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 6853 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 6854 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20628 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20629 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20630 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20631 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20632 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 20633 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 143146 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 159709 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 159710 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 228070 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 160127 removed - the mod defines a character with the same ID
+# roa 1.21: character 160128 removed - the mod defines a character with the same ID
+# roa 1.21: character 160120 removed - the mod defines a character with the same ID
+# roa 1.21: character 160121 removed - the mod defines a character with the same ID
+# roa 1.21: character 160122 removed - the mod defines a character with the same ID
+# roa 1.21: character 160123 removed - the mod defines a character with the same ID
+# roa 1.21: character 194152 removed - the mod defines a character with the same ID
+# roa 1.21: character 194153 removed - the mod defines a character with the same ID
+# roa 1.21: character 194154 removed - the mod defines a character with the same ID
+# roa 1.21: character 194155 removed - the mod defines a character with the same ID
+# roa 1.21: character 194156 removed - the mod defines a character with the same ID
+# roa 1.21: character 194157 removed - the mod defines a character with the same ID
+# roa 1.21: character 194158 removed - the mod defines a character with the same ID
+# roa 1.21: character 194162 removed - the mod defines a character with the same ID
+# roa 1.21: character 194163 removed - the mod defines a character with the same ID
+# roa 1.21: character 194164 removed - the mod defines a character with the same ID
+# roa 1.21: character 194165 removed - the mod defines a character with the same ID
+# roa 1.21: character 194166 removed - the mod defines a character with the same ID
+# roa 1.21: character 194167 removed - the mod defines a character with the same ID
+
+#Mordvins in northern Mordvinia
+# roa 1.21: character 302274 removed - the mod defines a character with the same ID
+#Mordvins in southern Mordvinia
+# roa 1.21: character 302284 removed - the mod defines a character with the same ID
+
+#MPO fictional Mordvins
+# roa 1.21: character fictional_mordvins_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_mordvins_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_mordvins_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_mordvins_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_mordvins_5 removed - the mod defines a character with the same ID

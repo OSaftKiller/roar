@@ -1,0 +1,196 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF CINA SEMI-FIC DYNASTY
+# Mostly fictional characters, with some "semi-fics" based on folklore and oral traditions
+# Even the characters without the "fic" tag should be taken with a lot of salt, as they can't be dated, and often could possibly not even be that real
+# {
+
+#Luwu kingdom
+# roa 1.21: character bugis_cina_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_03 removed - the mod defines a character with the same ID
+
+#Cina kingdom
+# roa 1.21: character bugis_cina_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_15_fic removed - the mod defines a character with the same ID
+
+#Bombana & Kabaena kingdoms
+# roa 1.21: character bugis_cina_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_13a removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_13b removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_cina_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF CINA SEMI-FIC DYNASTY
+################################################
+
+################################################
+# START OF BATARA SEMI-FIC DYNASTY
+# Based on semi-legendary Luwu rulers
+# {
+
+bugis_batara_05 = {	#based on scarce data on possible historical figure
+	name = "Guru"
+	dynasty = bugis_batara
+	#data below fictional
+	rite = tolotang
+	culture = bugis
+	861.1.1 = {
+		birth = yes
+	}
+	909.1.1 = {	#possible end of reign
+		death = yes
+	}
+}
+
+bugis_batara_06 = {	#based on scarce data on possible historical figure
+	name = "Lattu"
+	dynasty = bugis_batara
+	#data below fictional
+	rite = tolotang
+	culture = bugis
+	father = bugis_batara_05	#maybe
+	884.1.1 = {
+		birth = yes
+	}
+	928.1.1 = {	#possible end of reign
+		death = yes
+	}
+}
+
+bugis_batara_10 = {	#based on scarce data on possible historical figure
+	name = "Tampabalasu"
+	#data below fictional
+	dynasty = bugis_batara
+	rite = tolotang
+	culture = bugis
+	1039.1.1 = {
+		birth = yes
+	}
+	1089.1.1 = {
+		death = yes
+	}
+}
+
+bugis_batara_11 = {	#based on scarce data on possible historical figure
+	name = "Tanrabalasu"
+	#data below fictional
+	dynasty = bugis_batara
+	rite = tolotang
+	culture = bugis
+	father = bugis_batara_10	#maybe
+	1062.1.1 = {
+		birth = yes
+	}
+	1115.1.1 = {
+		death = yes
+	}
+}
+
+bugis_batara_20_fic = {	#fully fictional
+	name = "Bauk"
+	dynasty = bugis_batara
+	rite = tolotang
+	culture = bugis
+	1156.1.1 = {
+		birth = yes
+	}
+	1219.1.1 = {
+		death = yes
+	}
+}
+
+# }
+# START OF BATARA SEMI-FIC DYNASTY
+################################################
+
+################################################
+# START OF KONAWE RULERS
+# Mosty fictional characters, due to lack of proper data
+# {
+
+# roa 1.21: character bugis_konawe_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_konawe_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_konawe_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_konawe_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_konawe_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_konawe_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF KONAWE
+################################################
+
+################################################
+# START OF BUTUN RULERS
+# Mostly fictional characters in this section
+# {
+
+# roa 1.21: character bugis_butun_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_butun_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_butun_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_butun_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_butun_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF BUTUN RULERS
+################################################
+
+################################################
+# START OF TRIBAL PLACEHOLDERS IN SULAWESI
+# No data in these areas, fictional characters
+# {
+
+#Sampaga
+# roa 1.21: character bugis_sampaga_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_sampaga_02_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_sampaga_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_sampaga_11_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_sampaga_20_fic removed - the mod defines a character with the same ID
+
+#Ajatappareng
+# roa 1.21: character bugis_ajatappareng_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_ajatappareng_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character bugis_ajatappareng_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF TRIBAL PLACEHOLDERS IN SULAWESI
+################################################

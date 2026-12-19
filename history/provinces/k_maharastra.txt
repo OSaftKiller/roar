@@ -1,4 +1,4 @@
-# 920 - Gawilgarh
+﻿# 920 - Gawilgarh
 920 = {	# 920 - Gawilgarh
 
 	# Misc
@@ -53,8 +53,13 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = elephanta_caves_01
-		special_building = elephanta_caves_01
+		special_district_slot = elephanta_caves_01_district
+		districts = { # roa: elephanta_caves_01
+			district = {
+				type = elephanta_caves_01_district
+				level = 1
+			}
+		}
 	}
 
 }
@@ -216,8 +221,13 @@
 	# Misc
 	culture = marathi
 	rite = ganaptism
-	special_building_slot = mayureshwar_temple_01
-	special_building = mayureshwar_temple_01
+	special_district_slot = mayureshwar_temple_01_district
+	districts = { # roa: mayureshwar_temple_01
+		district = {
+			type = mayureshwar_temple_01_district
+			level = 1
+		}
+	}
 	# History
 }
 
@@ -436,8 +446,13 @@
 	# Misc
 	culture = marathi
 	rite = digambara
-	special_building_slot = mahalakshmi_temple_01
-	special_building = mahalakshmi_temple_01
+	special_district_slot = mahalakshmi_temple_01_district
+	districts = { # roa: mahalakshmi_temple_01
+		district = {
+			type = mahalakshmi_temple_01_district
+			level = 1
+		}
+	}
 	# History
 }
 
@@ -733,10 +748,12 @@
 	# Misc
 	culture = kannada
 	rite = digambara
-	special_building_slot = vithoba_temple_01
+	special_district_slot = vithoba_temple_01_district
 	# History
 	1152.1.1 = {
-		special_building = vithoba_temple_01
+		districts = { # roa: 1.21 district history
+			district = { type = vithoba_temple_01_district level = 1 }
+		}
 	}
 }
 
@@ -1080,8 +1097,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = ellora_caves_01
-		special_building = ellora_caves_01
+		special_district_slot = ellora_caves_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = ellora_caves_01_district level = 1 }
+		}
 	}
 }
 

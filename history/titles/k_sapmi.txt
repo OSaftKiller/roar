@@ -1,14 +1,18 @@
-
+﻿
 k_sapmi = {
 	21.1.1 = {
 		change_prosperity_level = 0
 	}
+
 	1001.1.1 = {
 		change_prosperity_level = 0
 	}
+
 	1101.1.1 = {
 		change_prosperity_level = 0
 	}
+	1187.1.1 = { change_prosperity_level = 4 }
+	1337.1.1 = { change_prosperity_level = 8 }
 }
 
 d_aarjetje = {
@@ -232,6 +236,19 @@ c_julevadno = {
 	1066.1.1 = {
 		holder = sami_000014
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1099.10.3 = {
+		holder = vuovi_1
+	}
+	1115.1.1 = {
+		holder = vuovi_2
+	}
+	1145.1.1 = {
+		holder = vuovi_3
+	}
+	1172.1.1 = {
+		holder = vuovi_4
+	}
 	1337.1.1 = {
 		holder = 486000
 	}
@@ -245,6 +262,10 @@ c_torne = {
 	}
 	1066.1.1 = {
 		holder = sami_000014
+	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1178.1.1 = {
+		holder = kittali_5
 	}
 	1337.1.1 = {
 		holder = 486000
@@ -260,6 +281,10 @@ c_kittila = {
 	1066.1.1 = {
 		holder = sami_000016
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1178.1.1 = {
+		holder = kittali_5
+	}
 	1337.1.1 = {
 		holder = 486000
 	}
@@ -274,6 +299,19 @@ c_siggevara = {
 	1066.1.1 = {
 		holder = sami_000005
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1080.1.1 = {
+		holder = suadigil_1
+	}
+	1115.1.1 = {
+		holder = suadigil_2
+	}
+	1143.1.1 = {
+		holder = suadigil_3
+	}
+	1167.1.1 = {
+		holder = suadigil_4
+	}
 	1337.1.1 = {
 		holder = 486000
 		de_jure_liege = d_vuovdisamieana
@@ -287,6 +325,19 @@ c_suondavara = {
 	}
 	1066.1.1 = {
 		holder = sami_000005
+	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1080.1.1 = {
+		holder = suadigil_1
+	}
+	1115.1.1 = {
+		holder = suadigil_2
+	}
+	1143.1.1 = {
+		holder = suadigil_3
+	}
+	1167.1.1 = {
+		holder = suadigil_4
 	}
 	1337.1.1 = {
 		holder = 486000
@@ -560,6 +611,19 @@ c_kitka = {
 	1066.1.1 = {
 		holder = sami_000006
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1085.1.1 = {
+		holder = mohkku_1
+	}
+	1115.1.1 = {
+		holder = mohkku_2
+	}
+	1144.1.1 = {
+		holder = mohkku_3
+	}
+	1169.1.1 = {
+		holder = mohkku_4
+	}
 }
 
 c_peaccam = {	#= Kemi
@@ -571,6 +635,19 @@ c_peaccam = {	#= Kemi
 		holder = sami_000006
 	}
 
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1085.1.1 = {
+		holder = mohkku_1
+	}
+	1115.1.1 = {
+		holder = mohkku_2
+	}
+	1144.1.1 = {
+		holder = mohkku_3
+	}
+	1169.1.1 = {
+		holder = mohkku_4
+	}
 }
 
 c_inari = {
@@ -581,6 +658,19 @@ c_inari = {
 	}
 	1066.1.1 = {
 		holder = sami_000010
+	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1103.11.4 = {
+		holder = skolti_1
+	}
+	1124.1.1 = {
+		holder = skolti_2
+	}
+	1152.1.1 = {
+		holder = skolti_3
+	}
+	1174.1.1 = {
+		holder = skolti_4
 	}
 }
 
@@ -594,6 +684,19 @@ c_skolt = {
 	1066.1.1 = {
 		holder = sami_000010
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1103.11.4 = {
+		holder = skolti_1
+	}
+	1124.1.1 = {
+		holder = skolti_2
+	}
+	1152.1.1 = {
+		holder = skolti_3
+	}
+	1174.1.1 = {
+		holder = skolti_4
+	}
 }
 
 
@@ -606,6 +709,10 @@ c_sombio = {
 	1066.1.1 = {
 		holder = sami_000012
 	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1167.1.1 = {
+		holder = suontile_12
+	}
 }
 
 
@@ -617,6 +724,10 @@ c_akkel = {
 	}
 	1066.1.1 = {
 		holder = sami_000012
+	}
+	# roa: restore the missing 1.21 succession before the 1178 start.
+	1167.1.1 = {
+		holder = suontile_12
 	}
 	1337.1.1 = {
 		holder = 472301

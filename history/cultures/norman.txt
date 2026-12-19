@@ -27,7 +27,7 @@
 950.1.1  = {
 	discover_innovation = innovation_motte
 	#
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_city_planning
 	#
 	join_era = culture_era_early_medieval
@@ -50,7 +50,7 @@
 	discover_innovation = innovation_burhs
 	discover_innovation = innovation_house_soldiers
 	#
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_chronicle_writing
 	discover_innovation = innovation_hereditary_rule
 	discover_innovation = innovation_baliffs

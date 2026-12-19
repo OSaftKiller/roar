@@ -86,8 +86,13 @@
 
 	# History
 	605.1.1 = {
-		special_building_slot = jvari_monastery
-		special_building = jvari_monastery
+		special_district_slot = jvari_monastery_district
+		districts = { # roa: jvari_monastery
+			district = {
+				type = jvari_monastery_district
+				level = 1
+			}
+		}
 	}
 }
 18249 = {	# Dusheti

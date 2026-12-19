@@ -61,10 +61,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			pastures_01
-			#hill_farms_01
-			military_camps_01
+		# roa: Legacy pastures_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1100.1.1  = {
@@ -84,8 +84,13 @@
 
 	# History
 	1.1.1 = {
-		special_building_slot = cilician_gates
-		special_building = cilician_gates
+		special_district_slot = cilician_gates_district
+		districts = { # roa: cilician_gates
+			district = {
+				type = cilician_gates_district
+				level = 1
+			}
+		}
 	}
 	1100.1.1 = {
 		culture = turkmen
@@ -104,10 +109,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			curtain_walls_02
-			#common_tradeport_01
-			barracks_01
+		# roa: Legacy curtain_walls_02, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 2 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	1178.1.1 = {
@@ -1153,8 +1158,13 @@
 
 	# History
 	200.1.1 = {
-		special_building_slot = fairy_chimneys
-		special_building = fairy_chimneys
+		special_district_slot = fairy_chimneys_district
+		districts = { # roa: fairy_chimneys
+			district = {
+				type = fairy_chimneys_district
+				level = 1
+			}
+		}
 	}
 	1100.1.1 = {
 		culture = turkmen

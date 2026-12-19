@@ -14,7 +14,6 @@
 	}
 }
 
-
 d_samarra = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
@@ -99,7 +98,9 @@ c_samarra = {
 	991.1.1 = {
 		holder = 3082
 	}
-	#
+	936.1.1 = {
+		holder = 261009
+	}
 	1031.1.1 = {
 		holder = 3084
 	}
@@ -139,19 +140,23 @@ c_samarra = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_hulwan = {
 	765.1.1 = {
 		liege = d_azerbaijan
 		holder = 188659
 	}
-	#
 	866.1.1 = {
 		holder = 34016
 		liege = e_arabia
 	}
-	#
+	936.1.1 = {
+		holder = 261009
+		liege = d_baghdad
+	}
 	1066.1.1 = {
 		liege = k_persia
 		holder = 3040 # Alp Arslan
@@ -159,7 +164,6 @@ c_hulwan = {
 	1072.11.1 = {
 		liege = "d_diyarbakr"
 	}
-	#
 	1167.1.1 = {
 		holder = begteginid_2 # Ali
 	}
@@ -230,12 +234,15 @@ c_kirkuk = {
 		liege = d_azerbaijan
 		holder = 188659
 	}
-	#
+
 	866.1.1 = {
 		liege = e_arabia
 		holder = levantine000009
 	}
-	#
+	936.1.1 = {
+		holder = 261009
+		liege = d_baghdad
+	}
 	1066.1.1 = {
 		liege = k_persia
 		holder = 3040 # Alp Arslan
@@ -243,7 +250,6 @@ c_kirkuk = {
 	1072.11.1 = {
 		liege = "d_diyarbakr"
 	}
-	#
 	1167.1.1 = {
 		holder = begteginid_2 # Ali
 	}
@@ -314,7 +320,6 @@ c_takrit = {
 		liege = d_diyarrabia
 		holder = 188643 # Khalid Barmakid
 	}
-	#
 	862.1.1 = {
 		liege = e_arabia
 		holder = turkish000007
@@ -322,7 +327,10 @@ c_takrit = {
 	867.10.29 = {
 		holder = turkish000008
 	}
-	#
+	936.1.1 = {
+		holder = 261009
+		liege = d_baghdad
+	}
 	1066.1.1 = {
 		liege = k_persia
 		holder = 3040 # Alp Arslan
@@ -392,7 +400,6 @@ c_takrit = {
 	}
 }
 
-
 d_wasit = {
 	867.1.1 = {	change_prosperity_level = 8 }
 	1066.1.1 = { change_prosperity_level = 12 }
@@ -401,11 +408,11 @@ d_wasit = {
 	661.2.28 = {
 		liege = e_arabia
 	}
-	#
+
 	769.1.1 = {
 		holder = 188649
 	}
-	#
+
 	866.1.1 = {
 		holder = 34015
 	}
@@ -413,24 +420,29 @@ d_wasit = {
 		liege = 0
 		holder = 0
 	}
+	936.1.1 = {
+		holder = 261006
+		liege = e_arabia
+	}
+	1066.1.1 = {
+		holder = 0
+	}
 }
+
 
 c_wasit = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
 	}
-	#
 	866.1.1 = {
 		liege = d_wasit
 		holder = 34015
 	}
-	#
 	1066.1.1 = {
 		liege = d_baghdad
 		holder = 20712
 	}
-	#
 	1178.1.1 = {
 		holder = al_sahib_1 # ibn al-Sahib
 	}
@@ -469,15 +481,16 @@ c_wasit = {
 	}
 }
 
+
 c_tib = {
 	661.2.28 = {
 		liege = e_arabia
 	}
-	#
+
 	768.1.1 = {
 		holder = 188631 # Khuzaymah b Khazmi (fictitious assignment)
 	}
-	#
+
 	866.1.1 = {
 		liege = "d_wasit"
 		holder = 34015
@@ -485,7 +498,10 @@ c_tib = {
 	869.1.1 = {
 		liege = 0
 	}
-	#
+	936.1.1 = {
+		holder = 261010 # Abu Abdallah Baridi
+	}
+
 	1066.1.1 = {
 		liege = "d_kermanshah"
 	}
@@ -531,8 +547,8 @@ c_tib = {
 	1330.1.1 = {
 		holder = 478040
 	}
-}
 
+}
 
 d_kufa = {
 	1012.1.1 = {
@@ -568,12 +584,14 @@ c_kufa = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
 	}
-	#
+
 	866.1.1 = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+	936.1.1 = {
+		holder = 261006
+	}
 	1012.1.1 = {
 		liege = d_kufa
 		holder = 159482 # Ali Mayzadid
@@ -625,6 +643,7 @@ c_kufa = {
 		holder = 478040
 	}
 }
+
 
 c_safata = {
 	765.1.1 = {
@@ -635,7 +654,9 @@ c_safata = {
 		liege = e_arabia
 		holder = 34017
 	}
-	#
+	936.1.1 = {
+		holder = 261006
+	}
 	1012.1.1 = {
 		liege = d_kufa
 		holder = 159482 # Ali Mayzadid
@@ -688,21 +709,26 @@ c_safata = {
 	}
 }
 
+
 c_qadisiya = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
 	}
-	#
+
 	866.1.1 = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+
+	936.1.1 = {
+		liege = d_basra
+		holder = 261006 #?
+	}
+
 	1066.1.1 = {
 		holder = 93319
 	}
-	#
 	1175.1.1 = {
 		holder = 227000 # al-Nasir
 		liege = k_mesopotamia
@@ -741,6 +767,7 @@ c_qadisiya = {
 		holder = 478040
 	}
 }
+
 
 c_batiha = {
 	768.1.1 = {
@@ -756,7 +783,10 @@ c_batiha = {
 	869.1.1 = {
 		liege = 0
 	}
-	#
+	936.1.1 = {
+		holder = 261006
+	}
+
 	1066.1.1 = {
 		liege = d_basra
 		holder = 20698
@@ -803,17 +833,23 @@ c_batiha = {
 	}
 }
 
+
 c_akhadid = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
 	}
-	#
+
 	866.1.1 = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+
+	936.1.1 = {
+		liege = d_basra
+		holder = 261006 #?
+	}
+
 	1066.1.1 = {
 		holder = 93319
 	}
@@ -856,17 +892,23 @@ c_akhadid = {
 	}
 }
 
+
 c_waqisa = {
 	765.1.1 = {
 		liege = e_arabia
 		holder = 188609 # Muhammad b Sulayman b Ali
 	}
-	#
+
 	866.1.1 = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+
+	936.1.1 = {
+		liege = d_basra
+		holder = 261006 #?
+	}
+
 	1066.1.1 = {
 		holder = 93319
 	}
@@ -921,11 +963,13 @@ d_basra = {
 	866.1.1 = {
 		holder = 34017
 	}
-	#
+	936.1.1 = {
+		holder = 261010
+		liege = e_arabia
+	}
 	978.1.1 = {
 		liege = "k_persia"
 	}
-	#
 	1066.1.1 = {
 		holder = 93319
 	}
@@ -1003,6 +1047,7 @@ d_basra = {
 	}
 }
 
+
 c_basra = {
 	867.1.1 = {	change_prosperity_level = 12 }
 	1066.1.1 = { change_prosperity_level = 18 }
@@ -1012,17 +1057,21 @@ c_basra = {
 		liege = e_arabia
 		holder = 188608 # Jabir b Tubah al-Kibani
 	}
-	#
+
 	866.1.1 = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+
 	912.1.1 = {
 		liege = e_arabia
 		holder = sea_khundajiq_002
 	}
-	#
+
+	936.1.1 = {
+		liege = d_basra
+		holder = 261006 # Muhammad b. Ra'iq
+	}
 	1066.1.1 = {
 		holder = 93319
 	}
@@ -1096,6 +1145,7 @@ c_basra = {
 		holder = 478040
 	}
 }
+
 
 c_ubulla = {
 	765.1.1 = {
@@ -1107,12 +1157,17 @@ c_ubulla = {
 		liege = d_basra
 		holder = 34017
 	}
-	#
+
 	912.1.1 = {
 		liege = e_arabia
 		holder = sea_khundajiq_002
 	}
-	#
+
+	936.1.1 = {
+		liege = d_basra
+		holder = 261006 # Muhammad b. Ra'iq
+	}
+
 	1066.1.1 = {
 		holder = 93319
 	}
@@ -1186,6 +1241,7 @@ c_ubulla = {
 		holder = 478040
 	}
 }
+
 
 c_rusafa = {
 	661.2.28 = {
@@ -1205,7 +1261,6 @@ c_rusafa = {
 	869.1.1 = {
 		liege = 0
 	}
-	#
 	1066.1.1 = {
 		liege = "d_basra"
 	}
@@ -1429,7 +1484,9 @@ d_baghdad = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_baghdad = {
 	#Bagdad
@@ -1578,7 +1635,9 @@ c_baghdad = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_iskaf = {
 	#Bagdad
@@ -1691,7 +1750,9 @@ c_iskaf = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_anbar = {
 	#Bagdad
@@ -1756,6 +1817,9 @@ c_anbar = {
 	934.1.1 = {
 		holder = 34022
 	}
+	936.1.1 = {
+		holder = 261007
+	}
 	940.1.1 = {
 		holder = 34023
 	}
@@ -1807,7 +1871,9 @@ c_anbar = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_karbala = {
 	#Bagdad
@@ -1872,6 +1938,9 @@ c_karbala = {
 	934.1.1 = {
 		holder = 34022
 	}
+	936.1.1 = {
+		holder = 261007
+	}
 	940.1.1 = {
 		holder = 34023
 	}
@@ -1933,7 +2002,9 @@ c_karbala = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+
 
 c_badaraya = {
 	#Bagdad
@@ -2046,4 +2117,6 @@ c_badaraya = {
 	1330.1.1 = {
 		holder = 478040
 	}
+
 }
+

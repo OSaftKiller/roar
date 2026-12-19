@@ -1,0 +1,1050 @@
+﻿# roa 1.21: provinceless vanilla 1.21 titles missing from ROAR's older 00_landed_titles.txt:
+# administrative noble families (c_nf_*, mostly Byzantine) and two landless adventurer titles (d_laamp_*).
+# Without them vanilla history/titles/01_admin_titles.txt and 01_laamp_titles.txt cannot load, and
+# administrative realms lack the noble families that governorships are granted to. Copied unchanged.
+
+@never_primary_score = -1000 # roa 1.21: scripted variables are file-local; value as in vanilla 00_landed_titles.txt
+
+c_nf_ampelas = { # Ampelas (Khaldia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_aplakes = { # Aplakes (Thessalonika)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_agelastos = { # Agelastos (Achaia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_doukas = { # Doukas (Paphlagonia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_gerontas = { # Gerontas (Dyrrachion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_hexavoulis = { # Hexavoulis (Epirus)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kardias = { # Kardias (Sebasteia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_katakalitzes = { # Katakalitzes (Boukellarion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kourkouas = { # Kourkouas (Armeniac)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_krateros = { # Krateros (Ephesos)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_lachanodrakon = { # Lachanodrakon (Thrakesion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_makedon = { # Makedon (Kappadokia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_maleios = { # Maleios (Kappadokia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_maleinos = { # Maleinos (Charsianon)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_maurikios = { # Maurikios (Opsikion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_melissenos = { # Melissenos (Anatolikon)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_pastillas = { # Pastillas (Kibyrrhaiotai)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_ooryphas = { # Ooryphas (Aegean)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_sellokalas = { # Sellokalas (Optimatoi)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_skleros = { # Skleros (Athens)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_arcruni = { # Arcruni (Sebasteia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_argyros = { # Argyros (Ephesos)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_basiliakos = { # Basiliakos (Thessalonika)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_botaneiates = { # Botaneiates (Antioch)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bryennios = { # Bryennios (Kibyrrhaiotai)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_diogenes = { # Diogenes (Anatolikon)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_dragosevic = { # Dragosevic (Rashka)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kamateros = { # Kamateros (Paphlagonia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_karandenos = { # Karandenos (Bulgaria)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kaukadenos = { # Kaukadenos (Opsikion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_komnenos = { # Komnenos (Armeniac)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_makrembolites = { # Makrembolites (Aegean)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_murzuphlos = { # Murzuphlos (Achaia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_ouranos = { # Ouranos (Krete)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_pahlavuni = { # Pahlavuni (Vaspurakan)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_palaiologos = { # Palaiologos (Epirus)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_pegonites = { # Pegonites (Cyprus)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_phokas = { # Phokas (Charsianon)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_pleustes = { # Pleustes (Strymon)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_synadenos = { # Synadenos (Dyrrachion)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_tarchaneiotes = { # Tarchaneiotes (Kilikia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_taronites = { # Taronites (Khaldia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_varajnuni = { # Varajnuni (Mesopotamia)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_saronites = { # Saronites (Constantinople)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_garidas = { # Garidas (Constantinople)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_areobindenos = { # Areobindenos (Constantinople)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_alopos = { # Alopos (Constantinople)
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_durres = {  # Durres (Dyrrachion)
+	color = { 100 100 100 }
+	capital = c_dyrrachion
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_angelos = { # Angelos
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_batatzes = { # Batatzes
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_branas = { # Branas
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_gabras = { # Gabras (Trebizond)
+	color = { 100 100 100 }
+	capital = c_trebizond
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kamytzes = { # Kamytzes
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kantakouzenos = { # Kantakouzenos
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_komnenos_doukas = { # Komnenos Doukas
+	color = { 100 100 100 }
+	capital = c_epeiros
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kontostephanos = { # Kontostephanos
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_lampardas = { # Lampardas
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_macrodoukas = { # Macrodoukas
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_petraliphas = { # Petraliphas
+	color = { 100 100 100 }
+	capital = c_adrianopolis # Didymoteichon
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_raoul = { # Raoul (Smyrna)
+	color = { 100 100 100 }
+	capital = c_ionia
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_rogerios = { # Rogerios
+	color = { 100 100 100 }
+	capital = c_byzantion
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_tornikes = { # Tornikes
+	color = { 100 100 100 }
+	capital = c_adrianopolis
+
+	dlc_feature = roads_to_power
+
+	dlc_feature = roads_to_power
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+d_laamp_rtr_adventurer = { # Custom Rags to Riches adventurer
+	color = { 100 100 100 }
+	capital = c_ile_de_france
+
+	dlc_feature = landless_adventurer
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+d_laamp_margareites = { # Margareites/Margaritone
+	color = { 100 100 100 }
+	capital = c_bari
+
+	dlc_feature = landless_adventurer
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+# roa 1.21: Chinese noble families from vanilla 04_china_noble_families.txt (ROAR overrides that file with an older state);
+# needed by vanilla history/titles/01_admin_titles_tgp.txt.
+
+c_nf_ai_827E_2 = { # Yingchuan Ai
+	color = { 100 100 100 }
+	capital = c_runzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_an_5b89_3 = { # Guangan An
+	color = { 100 100 100 }
+	capital = c_taiyuan # in Taiyuan in 867, move to c_cuining in 1066 and 1178
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_an_5b89_4 = { # Jinyang An
+	color = { 100 100 100 }
+	capital = c_suining
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_ao_6556_1 = { # Fuqing Ao
+	color = { 100 100 100 }
+	capital = c_fuzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bai_767d_2 = { # Hequ Bai
+	color = { 100 100 100 }
+	capital = c_lanzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bao_5305_2 = { # Luzhou Bao
+	color = { 100 100 100 }
+	capital = c_lujiang
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bao_9b91_5 = { # Yongjia Bao
+	color = { 100 100 100 }
+	capital = c_mingzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bie_5225_1 = {
+	color = { 100 100 100 }
+	capital = c_yingzhou_2
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_bu_535C_1 = { # Xihe Bu
+	color = { 100 100 100 }
+	capital = c_huzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_hu_80e1_lingwu = {
+	color = { 100 100 100 }
+	capital = c_lingzhou_xia # roa 1.21: ROAR name of Lingzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_huangfu_7687_3 = { # Caozhou Huangfu
+	color = { 100 100 100 }
+	capital = c_caozhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_lujiang_li = {
+	color = { 100 100 100 }
+	capital = c_zhengzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_liu_5289_55 = {
+	color = { 100 100 100 }
+	capital = c_youzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_ma_99ac_ninghai = {
+	color = { 100 100 100 }
+	capital = c_dengzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_Su_82CF_4 = {
+	color = { 100 100 100 }
+	capital = c_caozhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_su_82cf_2 = {
+	color = { 100 100 100 }
+	capital = c_fuzhou_2
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_Su_82CF_3 = {
+	color = { 100 100 100 }
+	capital = c_taizhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_wen_6e29_1 = {
+	color = { 100 100 100 }
+	capital = c_jingzhao
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_xiahou_590F_4FAF_1 = { # Qiaojun Xiahou
+	color = { 100 100 100 }
+	capital = c_bozhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_wang_738B_267 = { # Gushi Wang
+	color = { 100 100 100 }
+	capital = c_fuzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yang_694A_76 = { # Hefei Yang
+	color = { 100 100 100 }
+	capital = c_yangzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yan_56B4_2 = {
+	color = { 100 100 100 }
+	capital = c_yangzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_qushan_xu_5F90 = { # Qushan Xu
+	color = { 100 100 100 }
+	capital = c_yangzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_li_674E_76 = { # Nantang Li
+	color = { 100 100 100 }
+	capital = c_jiangning
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_beizu_sifang_lu = {
+	color = { 100 100 100 }
+	capital = c_zhuozhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_puzhou_wang = {
+	color = { 100 100 100 }
+	capital = c_puzhou_2
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_fuli_zhang = {
+	color = { 100 100 100 }
+	capital = c_suzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_xinan_cao = {
+	color = { 100 100 100 }
+	capital = c_suzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_jingzhao_wei = {
+	color = { 100 100 100 }
+	capital = c_jingzhao
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_dizhou_yan = {
+	color = { 100 100 100 }
+	capital = c_dizhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yangshuo_cao = {
+	color = { 100 100 100 }
+	capital = c_zhaozhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_gai_84CB_1 = {
+	color = { 100 100 100 }
+	capital = c_zhaozhou_1 # placeholder
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yanmen_tian = {
+	color = { 100 100 100 }
+	capital = c_daizhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_fuzhou_hou = {
+	color = { 100 100 100 }
+	capital = c_fuzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_kang_5EB7_4 = {
+	color = { 100 100 100 }
+	capital = c_zhengzhou # placeholder
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_fengchi_zhang = {
+	color = { 100 100 100 }
+	capital = c_guangzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yuezhou_qian_zhang = {
+	color = { 100 100 100 }
+	capital = c_fuzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_yongzhou_shi = {
+	color = { 100 100 100 }
+	capital = c_yongzhou_1
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_jiumu_lin = {
+	color = { 100 100 100 }
+	capital = c_suzhou_2 # placeholder
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_li_674E_8 = {
+	color = { 100 100 100 }
+	capital = c_suzhou_2 # placeholder
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_jianzhou_lu = {
+	color = { 100 100 100 }
+	capital = c_jian_an
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_li_674E_jitian = {
+	color = { 100 100 100 }
+	capital = c_lingzhou_xia # roa 1.21: ROAR name of Lingzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_chong_79CD_henan = {
+	color = { 100 100 100 }
+	capital = c_jingzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}
+
+c_nf_Yang_694A_linzhou = {
+	color = { 100 100 100 }
+	capital = c_linzhou_shaan # roa 1.21: ROAR name of Linzhou
+	dlc_feature = all_under_heaven
+
+	ai_primary_priority = { add = @never_primary_score }
+}

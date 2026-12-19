@@ -1,4 +1,4 @@
-# k_bjarmaland
+﻿# k_bjarmaland
 ## d_biarmia ###################################
 ### c_kholmogory
 5798 = {	#Kholmogory
@@ -6,8 +6,9 @@
 	rite = finnish_pagan
 	holding = tribal_holding
 	1066.1.1 = {
-		buildings = {
-			market_villages_01
+		# roa: Legacy market_villages_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 }

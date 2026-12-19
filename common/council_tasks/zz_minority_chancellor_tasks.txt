@@ -1,4 +1,4 @@
-task_invite_settlers = {
+﻿task_invite_settlers = {
 	position = councillor_chancellor
 
 	task_type = task_type_county
@@ -36,7 +36,7 @@ task_invite_settlers = {
 					exists = scope:county
 					scope:councillor_liege = { any_sub_realm_county = { NOT = { rite = scope:county.rite } } }
 				}
-				desc = task_invite_settlers_effect_rite_desc
+				desc = task_invite_settlers_effect_faith_desc
 			}
 		}
 	}
@@ -63,8 +63,8 @@ task_invite_settlers = {
 				}
 			}
 			multiply = {
-				value = ep3_state_rite_conversion_mult_value
-				desc = ep3_convert_county_to_state_rite
+				value = ep3_state_faith_conversion_mult_value
+				desc = ep3_convert_county_to_state_faith
 			}
 		}
 		
@@ -185,6 +185,9 @@ task_invite_settlers = {
 			NOT = {
 				holder.top_liege = scope:councillor_liege
 			}
+			# roa 1.21: landless lieges (merchants, adventurers) have no capital province
+			exists = title_province
+			exists = scope:councillor_liege.capital_province
 			"scope:county.title_province.squared_distance(scope:councillor_liege.capital_province)" <= chancellor_invite_settlers_range
 			OR = {
 				NOT = { has_variable = inviter }
@@ -201,7 +204,7 @@ task_invite_settlers = {
 		}
 		scope:councillor_liege = {
 			custom_tooltip = {
-				text = invite_settlers_different_rite_culture_tt
+				text = invite_settlers_different_faith_culture_tt
 				any_held_title = {
 					tier = tier_county
 					OR = {
@@ -239,6 +242,7 @@ task_invite_settlers = {
 				}
 			}
 			# or from counties with a lower dev than their capital
+			exists = scope:councillor_liege.capital_county # roa 1.21
 			scope:county.prosperity_level > scope:councillor_liege.capital_county.prosperity_level
 		}
 	}
@@ -294,10 +298,13 @@ task_invite_settlers = {
 			}
 		}
 		scope:county = {
-			change_prosperity_progress_with_overflow = {
-				value = scope:target_county_dev
-				subtract = prosperity_level
-				multiply = 10
+			if = { # roa 1.21: no receiving county was found, so the value is unset
+				limit = { exists = scope:target_county_dev }
+				change_prosperity_progress_with_overflow = {
+					value = scope:target_county_dev
+					subtract = prosperity_level
+					multiply = 10
+				}
 			}
 			remove_variable = inviter
 		}
@@ -307,7 +314,13 @@ task_invite_settlers = {
 		scope:county = { remove_variable = inviter }
 	}
 
+	# roa 1.21: ai_will_do has no target scope in 1.21; the county scoring moved to ai_target_score
 	ai_will_do = {
+		value = 5
+		if = { limit = { scope:councillor = { is_performing_council_task = task_invite_settlers } } add = 1000 }
+	}
+
+	ai_target_score = {
 		value = 0
 		if = { limit = { scope:councillor = { is_performing_council_task = task_invite_settlers } } add = 1000 }
 		# don't do this with counties that have neither your faith nor your culture unless you REALLY wanna
@@ -341,7 +354,7 @@ task_invite_settlers = {
 				# in which case we accept same heritage culture, and astray or better religions
 				scope:county = {
 					culture = { has_same_culture_heritage = scope:councillor_liege.culture }
-					"faith_hostility_level(scope:councillor_liege.faith)" <= faith_astray_level
+					"faith.faith_hostility_level(scope:councillor_liege.faith)" <= faith_astray_level # roa 1.21: compare in faith scope
 				}
 			}
 			add = 100
@@ -362,7 +375,7 @@ task_invite_settlers = {
 		# Or you're in maritime southeast asia and we want to simulate the Islamization of SEA
 		if = {
 			limit = {
-				scope:councillor_liege.capital_county = {
+				scope:councillor_liege.capital_county ?= { # roa 1.21
 					title_province = { geographical_region = world_asia_southeast_islands }
 				}
 				scope:county.faith.religion = religion:islam_religion
@@ -400,11 +413,11 @@ task_invite_settlers = {
 				OR = {
 					AND = {
 						culture:english = { culture_number_of_counties = 0 }
-						scope:councillor_liege.capital_county = { title_province = {geographical_region = world_europe_west_britannia } }
+						scope:councillor_liege.capital_county ?= { title_province = {geographical_region = world_europe_west_britannia } }
 					}
 					AND = {
 						culture:sicilian = { culture_number_of_counties = 0 }
-						scope:councillor_liege.capital_county={ title_province = { geographical_region = world_europe_south_italy } }
+						scope:councillor_liege.capital_county ?= { title_province = { geographical_region = world_europe_south_italy } }
 					}
 				}
 				scope:councillor.culture = culture:norman

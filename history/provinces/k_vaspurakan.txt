@@ -1,4 +1,4 @@
-# k_vaspurakan
+﻿# k_vaspurakan
 ## d_vaspurakan ###################################
 ### c_tosp
 682 = { 	# Van
@@ -54,14 +54,24 @@
 	rite = armenian_rite
 	culture = armenian
 	holding = castle_holding
-	special_building_slot = aghtamar_island_palace
+	special_district_slot = aghtamar_island_palace_district
 
 	# History
 	921.1.1 = {
-		special_building = aghtamar_island_palace
+		districts = { # roa: aghtamar_island_palace
+			district = {
+				type = aghtamar_island_palace_district
+				level = 1
+			}
+		}
 	}
 	1116.1.1 = {
-		special_building = aghtamar_island_cathedral
+		districts = { # roa: aghtamar_island_cathedral
+			district = {
+				type = aghtamar_island_palace_district
+				level = 2
+			}
+		}
 	}
 }
 17537 = {	# Aghgi

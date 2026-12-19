@@ -154,7 +154,8 @@ tradition_RICE_beyond_the_reach_of_eagles = {
 		desert_mountains_supply_limit_mult = 0.25
 	}
 	character_modifier = {
-		monthly_county_control_decline_factor = -0.2
+		# roa: CK3 1.21 removed the decline-only modifier. See RICE_COMPATIBILITY.md.
+		# monthly_county_control_decline_factor = -0.2
 		vassal_opinion = -5
 		defender_advantage = 2	
 		mountains_travel_danger = mountains_low_danger_reduction
@@ -221,7 +222,8 @@ tradition_RICE_white_huns = {
 
 	character_modifier = {
 		tribal_government_vassal_opinion = 5
-		monthly_county_control_decline_factor = -0.25
+		# roa: CK3 1.21 removed the decline-only modifier. See RICE_COMPATIBILITY.md.
+		# monthly_county_control_decline_factor = -0.25
 	}	
 
 	cost = {
@@ -602,7 +604,8 @@ tradition_RICE_sea_nomads = {
 	}
 	county_modifier = {
 		prosperity_growth_factor = -0.25
-		monthly_county_control_decline_factor = 0.25
+		# roa: CK3 1.21 removed the decline-only modifier. See RICE_COMPATIBILITY.md.
+		# monthly_county_control_decline_factor = 0.25
 	}
 	character_modifier = {	
 		coastal_advantage = 2

@@ -1,0 +1,226 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#
+#867 Vepsians
+302223 = {
+	name = KyyrO_
+	dynasty = 2001042	#Valdii
+	rite = finnish_pagan
+	culture = vepsian
+	847.3.6 = {
+		birth = yes
+	}
+	879.1.2 = {
+		death = yes
+	}
+}
+#
+194125 = {
+	name = "Oiva"
+	dynasty = 1029144 #Vepsä
+	rite = finnish_pagan
+	culture = vepsian
+	733.1.1 = {
+		birth = yes
+	}
+	799.1.1 = {
+		death = yes
+	}
+}
+194126 = {
+	name = "Reko"
+	dynasty = 1029144 #Vepsä
+	rite = finnish_pagan
+	culture = vepsian
+	father = 194125
+	770.1.1 = {
+		birth = yes
+	}
+	822.1.1 = {
+		death = yes
+	}
+}
+194127 = {
+	name = "Susi"
+	dynasty = 1029144	#Vepsä
+	rite = finnish_pagan
+	culture = vepsian
+	father = 194126
+	810.1.1 = {
+		birth = yes
+	}
+	866.1.1 = {
+		death = yes
+	}
+}
+159715 = {
+	name = "Karhu"
+	rite = "finnish_pagan"
+	culture = vepsian
+	dynasty = 1029144 #Vepsä
+	trait = education_martial_2
+	father = 194127
+	834.1.1 = {
+		birth = yes
+	}
+	925.1.1 = {
+		death = yes
+	}
+}
+160130 = {
+	name = "Toivo"
+	rite = "finnish_pagan"
+	culture = vepsian
+	dynasty = 1029144 #Vepsä
+	father = 159715
+	856.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+160132 = {
+	name = "PA_iviO_"
+	rite = "finnish_pagan"
+	culture = vepsian
+	dynasty = 1029144 #Vepsä
+	father = 159715
+	855.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+#
+302395 = {
+	name = "Everkki"
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	826.4.15 = {
+		birth = yes
+	}
+	884.1.30 = {
+		death = yes
+	}
+}
+302396 = {
+	name = "Faina"
+	female = yes
+	father = 302395
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	850.9.22 = {
+		birth = yes
+	}
+	919.2.17 = {
+		death = yes
+	}
+}
+302397 = {
+	name = "Niikko"
+	father = 302395
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	852.8.14 = {
+		birth = yes
+	}
+	913.10.13 = {
+		death = yes
+	}
+}
+302398 = {
+	name = "Ignoi"
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1038.5.29 = {
+		birth = yes
+	}
+	1093.6.4 = {
+		death = yes
+	}
+}
+302399 = {
+	name = "Heroi"
+	father = 302398
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1065.3.17 = {
+		birth = yes
+	}
+	1135.9.25 = {
+		death = yes
+	}
+}
+302400 = {
+	name = "Djemi"
+	father = 302399
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1097.7.22 = {
+		birth = yes
+	}
+	1161.10.23 = {
+		death = yes
+	}
+}
+302401 = {
+	name = "Ontto"
+	father = 302400
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1124.8.5 = {
+		birth = yes
+	}
+	1172.12.3 = {
+		death = yes
+	}
+}
+302402 = {
+	name = "Pirdoi"
+	father = 302401
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1149.7.20 = {
+		birth = yes
+	}
+	1210.1.24 = {
+		death = yes
+	}
+}
+302403 = {
+	name = "Tiihpo"
+	father = 302402
+	rite = finnish_pagan
+	culture = vepsian
+	dynasty = 2001073	#fictional Chudi
+	1176.1.23 = {
+		birth = yes
+	}
+	1238.2.19 = {
+		death = yes
+	}
+}
+#
+# roa 1.21: character 302404 removed - the mod defines a character with the same ID
+# roa 1.21: character 302405 removed - the mod defines a character with the same ID
+# roa 1.21: character 302406 removed - the mod defines a character with the same ID
+# roa 1.21: character 302407 removed - the mod defines a character with the same ID
+# roa 1.21: character 302408 removed - the mod defines a character with the same ID
+# roa 1.21: character 302409 removed - the mod defines a character with the same ID
+# roa 1.21: character 302410 removed - the mod defines a character with the same ID
+#
+# roa 1.21: character 302411 removed - the mod defines a character with the same ID
+# roa 1.21: character 302412 removed - the mod defines a character with the same ID
+# roa 1.21: character 302413 removed - the mod defines a character with the same ID
+# roa 1.21: character 302414 removed - the mod defines a character with the same ID
+# roa 1.21: character 302415 removed - the mod defines a character with the same ID
+# roa 1.21: character 302416 removed - the mod defines a character with the same ID

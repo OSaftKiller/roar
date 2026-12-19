@@ -6,7 +6,7 @@
 sea_multan_sun_temple_01 = { # Multan Temple in ruins
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_cathedral_indian.dds"
+	type_icon = "special_buildings/cathedral_indian.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -32,7 +32,7 @@ sea_multan_sun_temple_01 = { # Multan Temple in ruins
 		monthly_piety_gain_mult = 0.05
 	}
 	county_modifier = {
-		tax_mult = 0.05
+		all_tax_mult = 0.05
 		prosperity_growth = 0.1
 		prosperity_growth_factor = 0.1
 	}
@@ -53,7 +53,6 @@ sea_multan_sun_temple_01 = { # Multan Temple in ruins
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 	flag = holy_building
@@ -62,7 +61,7 @@ sea_multan_sun_temple_01 = { # Multan Temple in ruins
 sea_multan_sun_temple_02 = { # Multan rebuilt Temple
 	construction_time = very_slow_construction_time
 
-	type_icon = "icon_structure_cathedral_indian.dds"
+	type_icon = "special_buildings/cathedral_indian.dds"
 
 	can_construct_potential = {
 		building_requirement_tribal = no
@@ -105,7 +104,7 @@ sea_multan_sun_temple_02 = { # Multan rebuilt Temple
 		diplomacy_per_piety_level = 1
 	}
 	county_modifier = {
-		tax_mult = 0.2
+		all_tax_mult = 0.2
 		prosperity_growth = 0.3
 		prosperity_growth_factor = 0.25
 	}
@@ -124,7 +123,6 @@ sea_multan_sun_temple_02 = { # Multan rebuilt Temple
 		}
 	}
 
-	type = special
 
 	flag = travel_point_of_interest_religious
 	flag = holy_building

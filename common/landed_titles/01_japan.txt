@@ -708,6 +708,7 @@ e_japan = {
 		}
 		
 		d_east_bando = {
+			market_capital = b_chiba # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 164 35 90 }
 			
 			capital = c_shimosa
@@ -823,6 +824,7 @@ e_japan = {
 		}
 
 		d_west_bando = {
+			market_capital = b_kamakura # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 84 39 55 }
 			
 			capital = c_musashi
@@ -1309,6 +1311,7 @@ e_japan = {
 		}
 
 		d_north_saikaido = {
+			market_capital = b_hakata # roa: Anchor this duchy and its routes at a single occupied barony.
 			color = { 138 103 45 }
 
 			capital = c_chikuzen

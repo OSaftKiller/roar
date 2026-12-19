@@ -19,7 +19,7 @@
 	}
 	1178.1.1 = {
 		give_nickname = nick_jahan_pahlavan
-		effect = { set_designated_heir = character:225015 }
+		# effect = { set_designated_heir = character:225015 } # roa 1.21: only direct descendants can be designated
 	}
 	1186.1.1 = {
 		death = "1186.1.1"

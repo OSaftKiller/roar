@@ -5,14 +5,24 @@
 			rite = acharya
 
 			holding = castle_holding
-			special_building_slot = chongsheng_temple_01
+			special_district_slot = chongsheng_temple_01_district
 
 			### History
 			840.1.1 = {
-				special_building = chongsheng_temple_01
+				districts = { # roa: chongsheng_temple_01
+					district = {
+						type = chongsheng_temple_01_district
+						level = 1
+					}
+				}
 			}
 			940.1.1 = { # Approximate date, "about a century later"
-				special_building = chongsheng_temple_02
+				districts = { # roa: chongsheng_temple_02
+					district = {
+						type = chongsheng_temple_01_district
+						level = 2
+					}
+				}
 			}			
 			950.1.1 = {
 				culture = bai
@@ -31,10 +41,15 @@
 		16588 = { # b_mengqin
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 
 			860.1.1 = {
-				special_building = sea_salt_mines_01
+				districts = { # roa: sea_salt_mines_01
+					district = {
+						type = sea_salt_mines_01_district
+						level = 1
+					}
+				}
 			}
 		}
 	### c_yunnan
@@ -50,10 +65,15 @@
 		16976 = { # b_jizushan
 			holding = church_holding
 
-			special_building_slot = jizu_shan_temples_01
+			special_district_slot = jizu_shan_temples_01_district
 			# History
 			860.1.1 = {
-				special_building = jizu_shan_temples_01
+				districts = { # roa: jizu_shan_temples_01
+					district = {
+						type = jizu_shan_temples_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		16844 = { # b_yuexi
@@ -81,7 +101,7 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 		}
 		16680 = { # b_huazhu
 			holding = city_holding
@@ -101,7 +121,7 @@
 		}
 		16290 = { # b_ludan
 			holding = city_holding
-			special_building_slot = sea_salt_mines_01			
+			special_district_slot = sea_salt_mines_01_district
 		}
 		16302 = { # b_shaciguan
 			holding = church_holding
@@ -151,10 +171,15 @@
 			rite = burmic
 
 			holding = castle_holding
-			special_building_slot = sea_tea_plantation_01
+			special_district_slot = sea_tea_plantation_01_district
 
 			1.1.1 = {
-				special_building = sea_tea_plantation_01
+				districts = { # roa: sea_tea_plantation_01
+					district = {
+						type = sea_tea_plantation_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		15966 = { # b_mengyou
@@ -225,7 +250,7 @@
 		18302 = { # b_musuo
 			holding = none
 
-			special_building_slot = sea_tea_plantation_01
+			special_district_slot = sea_tea_plantation_01_district
 		}
 		18284 = { # b_menglei
 			holding = none
@@ -258,7 +283,7 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 		}
 		17419 = { # b_songwai
 			holding = city_holding
@@ -312,7 +337,7 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 		}
 		17148 = { # b_moutong
 			holding = city_holding
@@ -337,10 +362,15 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 
 			860.1.1 = {
-				special_building = sea_salt_mines_01
+				districts = { # roa: sea_salt_mines_01
+					district = {
+						type = sea_salt_mines_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		16888 = { # b_anung
@@ -376,10 +406,15 @@
 		18311 = { # b_si_mao
 			holding = city_holding
 
-			special_building_slot = sea_tea_plantation_01
+			special_district_slot = sea_tea_plantation_01_district
 
 			1.1.1 = {
-				special_building = sea_tea_plantation_01
+				districts = { # roa: sea_tea_plantation_01
+					district = {
+						type = sea_tea_plantation_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		18291 = { # b_tai_dam
@@ -414,7 +449,7 @@
 		15061 = { # b_weiyuan
 			holding = none
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 		}
 		15059 = { # b_mengjia
 			holding = none
@@ -540,10 +575,15 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 
 			860.1.1 = {
-				special_building = sea_salt_mines_01
+				districts = { # roa: sea_salt_mines_01
+					district = {
+						type = sea_salt_mines_01_district
+						level = 1
+					}
+				}
 			}
 			1050.1.1 = {
 				rite = acharya

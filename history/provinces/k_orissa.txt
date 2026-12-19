@@ -42,7 +42,12 @@
 932 = {	# Ratnagiri
 	holding = church_holding
 
-	special_building = generic_university # Pushpagiri Vihara
+	districts = { # roa: generic_university
+		district = {
+			type = generic_university_district
+			level = 1
+		}
+	} # Pushpagiri Vihara
 
 	# History
 }

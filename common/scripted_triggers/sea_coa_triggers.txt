@@ -5,7 +5,10 @@
 		coa_papuan_trigger = yes
 		coa_ifugao_trigger = yes
 		coa_nuosu_bai_trigger = yes
-		coa_chinese_trigger = yes
+		AND = { # roa: match the Chinese CoA group only when a culture is available
+			exists = scope:culture
+			scope:culture ?= { has_coa_gfx = chinese_group_coa_gfx }
+		}
 		coa_tai_trigger = yes
 		coa_zhuang_trigger = yes
 		coa_java_trigger = yes

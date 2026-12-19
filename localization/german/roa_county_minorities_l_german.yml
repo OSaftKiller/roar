@@ -1,0 +1,7 @@
+﻿l_german:
+ # roa: Supply the labels for minority counts in the county window.
+ roa_culture_minorities_large: "Große kulturelle Minderheiten"
+ roa_culture_minorities_small: "Kleine kulturelle Minderheiten"
+ roa_rite_minorities_large: "Große religiöse Minderheiten"
+ roa_rite_minorities_small: "Kleine religiöse Minderheiten"
+ roa_promote_culture_stages: "Jeder Abschluss fördert Eure Kultur um eine Stufe. Sie wird zunächst zur kleinen, dann zur großen Minderheit und schließlich zur Mehrheit. Die bisherige Mehrheit bleibt als große Minderheit bestehen."

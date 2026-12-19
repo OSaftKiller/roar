@@ -8,7 +8,7 @@
             holding = temple_citadel_holding
 
             867.1.1 = {
-                special_building_slot = ananda_temple_01
+                special_district_slot = ananda_temple_01_district
             }
             1056.1.1 = {
                 rite = theravada

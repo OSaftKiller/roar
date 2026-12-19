@@ -1544,7 +1544,12 @@ lavo009 = {
 	835.1.1 = { birth = yes }
 	867.1.1 = {
 		capital = c_singhapura
-		set_primary_title_to = title:c_singhapura
+		effect = { # roa: the title can belong to another ruler at this start.
+			if = {
+				limit = { has_title = title:c_singhapura }
+				set_primary_title_to = title:c_singhapura
+			}
+		}
 	}
 	900.1.1 = { death = yes }
 }
@@ -1556,7 +1561,12 @@ lavo010 = {
 	830.1.1 = { birth = yes }
 	867.1.1 = {
 		capital = c_si_thep
-		set_primary_title_to = title:c_si_thep
+		effect = { # roa: the title can belong to another ruler at this start.
+			if = {
+				limit = { has_title = title:c_si_thep }
+				set_primary_title_to = title:c_si_thep
+			}
+		}
 	}
 	900.1.1 = { death = yes }
 }

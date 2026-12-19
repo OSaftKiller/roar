@@ -142,6 +142,7 @@ d_soghd = {
 		holder = karakhanid_5 # Muhammad
 		liege = k_syr_darya
 	}
+	1178.1.1 = { holder = 144122 liege = k_transoxiana } # roa: Vanilla 1.21.2 d_soghd succession.
 }
 
 c_bukhara = {
@@ -229,7 +230,7 @@ c_bukhara = {
 		holder = 3014
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_bukhara succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -266,7 +267,7 @@ c_kishsh = {
 		holder = 3016
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_kishsh succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -303,7 +304,7 @@ c_kalif = {
 		holder = 3016
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_kalif succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -381,7 +382,7 @@ c_nakhshab = {
 		holder = 230000
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_nakhshab succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -456,7 +457,7 @@ c_firabr = {
 		holder = 230000
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_firabr succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -526,7 +527,7 @@ c_dabusiya = {
 		holder = 230000
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_dabusiya succession.
 	}
 	1200.1.1 = {
 		holder = 93052
@@ -628,7 +629,7 @@ c_samarkand = {
 		holder = 144121
 	}
 	1178.1.1 = {
-		holder = karakhanid_5 # Muhammad
+		holder = 144122 # roa: Vanilla 1.21.2 c_samarkand succession.
 	}
 	1204.1.1 = {
 		holder = 93051
@@ -1013,6 +1014,10 @@ c_karran = {
 		holder = RICE_pamir_004
 	}
 	#
+	928.1.1 = {
+		holder = 1230649
+	}
+	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -1166,6 +1171,10 @@ c_khuttal = {
 		government = clan_government
 	}
 	#
+	928.1.1 = {
+		holder = 1230649
+	}
+	#
 	1064.1.1 = {
 		holder = 93123
 	}
@@ -1214,6 +1223,11 @@ c_wakhsh = {
 	865.1.1 = {
 		holder = sogdian0028
 		liege = d_khuttal
+	}
+	#
+	935.1.1 = {
+		liege = d_balkh
+		holder = 1230603
 	}
 	#
 	1030.1.1 = {
@@ -1272,6 +1286,11 @@ c_chaghaniyan = {
 		holder = sogdian0017
 	}
 	#
+	935.1.1 = {
+		liege = d_balkh
+		holder = 1230603
+	}
+	#
 	1066.1.1 = {
 		holder = 93123
 	}
@@ -1314,6 +1333,10 @@ c_rasht = {
 	864.1.1 = {
 		holder = kumiji0004 #fictional character, but his clan/tribe were indeed prominent in the area
 		liege = d_khuttal
+	}
+	#
+	928.1.1 = {
+		holder = 1230649
 	}
 	#
 	1030.1.1 = {
@@ -1555,6 +1578,16 @@ d_ferghana = {
 		liege = k_transoxiana
 		holder = 0
 	}
+	907.1.1 = {
+		liege = 0
+	}
+	924.1.1 = {
+		liege = k_transoxiana
+		holder = 1231633 # Malik b. S.k.r.tegin
+	}
+	954.1.1 = {
+		holder = 0
+	}
 	#
 	1178.1.1 = {
 		holder = karakhanid_4 # Nasr b. Husayn
@@ -1604,7 +1637,14 @@ c_ferghana = {
 	892.1.1 = {
 		holder = 163157
 	}
-	#
+	914.1.1 = {
+		holder = 1230611
+	}
+	924.1.1 = {
+		liege = d_ferghana
+		holder = 1231633 # Malik b. S.k.r.tegin
+	}
+
 	900.1.1 = {
 		holder = extra_samanids_15
 		liege = d_ferghana
@@ -1697,6 +1737,13 @@ c_khojand = {
 	892.1.1 = {
 		holder = 163157
 	}
+	914.1.1 = {
+		holder = 1230611
+	}
+	924.1.1 = {
+		liege = d_ferghana
+		holder = 1231633 # Malik b. S.k.r.tegin
+	}
 	#
 	1052.1.1 = {
 		holder = 3014
@@ -1777,7 +1824,14 @@ c_isfara = {
 	892.1.1 = {
 		holder = 163157
 	}
-	#
+	914.1.1 = {
+		holder = 1230611
+	}
+	924.1.1 = {
+		liege = d_ferghana
+		holder = 1231633 # Malik b. S.k.r.tegin
+	}
+
 	1052.1.1 = {
 		holder = 3014
 	}
@@ -1849,6 +1903,13 @@ c_nasaiya = {
 	}
 	892.1.1 = {
 		holder = 163157
+	}
+	914.1.1 = {
+		holder = 1230611
+	}
+	924.1.1 = {
+		liege = d_ferghana
+		holder = 1231633 # Malik b. S.k.r.tegin
 	}
 	#
 	1052.1.1 = {

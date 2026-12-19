@@ -1,7 +1,4 @@
-﻿RICE_norman_adventurers_spawn_effect = {
-	add_gold = 1
-}
-
+﻿# roa: Keep RICE emergence timers while assigning characters and states their CK3 1.21 rites.
 RICE_setup_new_granted_ruler_bonuses_effect = {
 
 	random_list = {
@@ -221,9 +218,9 @@ RICE_setup_misc_after_effect = {
 			holder = {
 				every_courtier_or_guest = {
 					limit = {
-						faith = faith:yazidi
+						rite = rite:yazidi
 					}
-					set_character_faith = faith:kitebacilweism
+					set_character_rite = rite:kitebacilweism
 				}
 			}
 		}

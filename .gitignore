@@ -1,3 +1,2 @@
-﻿*.points
-*.tif
-*.xcf
+tools/roa_port/data/
+__pycache__/

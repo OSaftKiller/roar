@@ -1,4 +1,4 @@
-# k_syunik
+﻿# k_syunik
 ## d_syunik-baghk ###################################
 ### c_baghk
 671 = { 	# Kapan
@@ -172,7 +172,7 @@
 }
 5781 = {	# Shamkur AKA Shamkir
 	# important crafts and trade settlment
-	holding = city_holding
+	holding = church_holding # roa: Vanilla monastic estate leased to Hayk or Vardapet.
 }
 17924 = {	# Koght AKA Qazax
 	# once a region belonging to Artsakh

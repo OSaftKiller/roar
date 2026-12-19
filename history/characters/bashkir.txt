@@ -1,0 +1,50 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Bashkirs in Ufa
+# roa 1.21: character 302285 removed - the mod defines a character with the same ID
+# roa 1.21: character 302286 removed - the mod defines a character with the same ID
+# roa 1.21: character 302287 removed - the mod defines a character with the same ID
+# roa 1.21: character 302288 removed - the mod defines a character with the same ID
+# roa 1.21: character 302289 removed - the mod defines a character with the same ID
+# roa 1.21: character 302290 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 302291 removed - the mod defines a character with the same ID
+# roa 1.21: character 302292 removed - the mod defines a character with the same ID
+# roa 1.21: character 302293 removed - the mod defines a character with the same ID
+
+#Bashkirs in Uraltau
+# roa 1.21: character 302294 removed - the mod defines a character with the same ID
+# roa 1.21: character 302295 removed - the mod defines a character with the same ID
+# roa 1.21: character 302296 removed - the mod defines a character with the same ID
+# roa 1.21: character 302297 removed - the mod defines a character with the same ID
+# roa 1.21: character 302298 removed - the mod defines a character with the same ID
+# roa 1.21: character 302299 removed - the mod defines a character with the same ID
+
+#Bashkirs in Karabash
+# roa 1.21: character 302300 removed - the mod defines a character with the same ID
+# roa 1.21: character 302301 removed - the mod defines a character with the same ID
+# roa 1.21: character 302302 removed - the mod defines a character with the same ID
+# roa 1.21: character 302303 removed - the mod defines a character with the same ID
+# roa 1.21: character 302304 removed - the mod defines a character with the same ID
+
+#Kurgan
+# roa 1.21: character 302572 removed - the mod defines a character with the same ID
+# roa 1.21: character 302573 removed - the mod defines a character with the same ID
+# roa 1.21: character 302574 removed - the mod defines a character with the same ID
+# roa 1.21: character 302575 removed - the mod defines a character with the same ID
+# roa 1.21: character 302576 removed - the mod defines a character with the same ID
+# roa 1.21: character 302577 removed - the mod defines a character with the same ID
+# roa 1.21: character 302578 removed - the mod defines a character with the same ID
+# roa 1.21: character 302579 removed - the mod defines a character with the same ID
+# roa 1.21: character 302580 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_1 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_2 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_3 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_4 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_5 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_6 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_7 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_8 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_9 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_10 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_11 removed - the mod defines a character with the same ID
+# roa 1.21: character fictional_bashkirs_12 removed - the mod defines a character with the same ID

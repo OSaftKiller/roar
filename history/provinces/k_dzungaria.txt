@@ -235,8 +235,13 @@
 7986 = { # b_lemjin
 	holding = church_holding
 
-	special_building_slot = RICE_tarim_basin_bezeklik_caves
-	special_building = RICE_tarim_basin_bezeklik_caves
+	special_district_slot = RICE_tarim_basin_bezeklik_caves_district
+	districts = { # roa: RICE_tarim_basin_bezeklik_caves
+		district = {
+			type = RICE_tarim_basin_bezeklik_caves_district
+			level = 1
+		}
+	}
 }
 15174 = { # b_chonghassar
 }

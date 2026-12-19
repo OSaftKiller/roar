@@ -138,6 +138,8 @@ c_luwuk = {
 		government = wanua_government
 		holder = sea_saluan_luwuk_01
 	}
+	1066.1.1 = { holder = toraja_banggai_10_fic } # roa: Vanilla 1.21.2 c_SuMa_banggai includes b_SUL_Luwuk.
+	1178.1.1 = { holder = toraja_banggai_20_fic } # roa: Vanilla 1.21.2 c_SuMa_banggai includes b_SUL_Luwuk.
 }
 
 c_SuMa_banggai = {
@@ -170,6 +172,8 @@ c_poso = {
 		government = wanua_government
 		holder = sea_pamona_01
 	}
+	1064.1.1 = { holder = bugis_batara_10 } # roa: Vanilla 1.21.2 c_SuMa_mori includes b_SUL_Poso.
+	1169.1.1 = { holder = bugis_batara_20_fic } # roa: Vanilla 1.21.2 c_SuMa_mori includes b_SUL_Poso.
 }
 
 c_palu = {
@@ -203,6 +207,8 @@ c_SuMa_mori = {
 		government = wanua_government
 		holder = toraja_mori_01_fic	#fictional
 	}
+	1064.1.1 = { holder = bugis_batara_10 } # roa: Vanilla 1.21.2 c_SuMa_mori succession.
+	1169.1.1 = { holder = bugis_batara_20_fic } # roa: Vanilla 1.21.2 c_SuMa_mori succession.
 }
 
 c_SuMa_banggai_utara = {

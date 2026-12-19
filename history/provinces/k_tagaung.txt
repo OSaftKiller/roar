@@ -251,7 +251,7 @@
 
 			holding = castle_holding
 
-			special_building_slot = sea_salt_mines_01
+			special_district_slot = sea_salt_mines_01_district
 		}
 		16786 = { # b_myitsone
 			holding = church_holding
@@ -272,7 +272,7 @@
 			holding = castle_holding
 
 			# Gold mines
-			special_building_slot = generic_gold_mines_01
+			special_district_slot = generic_gold_mines_01_district
 		}
 		16197 = { # b_myitkyina
 			holding = church_holding
@@ -328,11 +328,16 @@
 		16479 = {	# Hpakant
 			holding = city_holding
 
-			special_building_slot = hpakant_mines_01
+			special_district_slot = hpakant_mines_01_district
 
 			# History
 			867.1.1 = {
-				special_building = hpakant_mines_01
+				districts = { # roa: hpakant_mines_01
+					district = {
+						type = hpakant_mines_01_district
+						level = 1
+					}
+				}
 			}
 		}
 		16559 = {	# Kamaing

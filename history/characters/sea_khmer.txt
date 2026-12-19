@@ -215,7 +215,13 @@ sea_khmer_sambhupura_03 = {
 	# 803 AD - ruler of Sambhupura
 	# should still be alive during the rule of her step-brother, Jayavarman III
 	867.1.1 = {
-		effect = { set_designated_heir = character:khmer_varman_8 }
+		effect = {
+			# roa: 1.21 allows only direct children as designated heirs.
+			if = {
+				limit = { exists = character:khmer_varman_8 is_parent_of = character:khmer_varman_8 }
+				set_designated_heir = character:khmer_varman_8
+			}
+		}
 	}
 	872.1.1 = { death = yes } # exact date of death unkown
 	# 895 AD - last mention of her

@@ -1,4 +1,4 @@
-task_conversion = {
+﻿task_conversion = {
 	position = councillor_court_chaplain
 
 	task_type = task_type_county
@@ -95,7 +95,7 @@ task_conversion = {
 			}
 			desc = task_conversion_rite_only_effect_desc
 		}
-		# Prosperity loss only applies on a real Faith change (people refuse to convert and migrate)
+		# Development loss only applies on a real Faith change (people refuse to convert and migrate)
 		triggered_desc = {
 			trigger = {
 				trigger_if = {
@@ -234,7 +234,7 @@ task_conversion = {
 		}
 		add = court_chaplain_conversion_contextual_bonuses
 
-		# Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		# Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 		if = {
 			limit = {
 				exists = scope:county
@@ -243,8 +243,8 @@ task_conversion = {
 				}
 			}
 			add = {
-				value = scope:county.convert_faith_prosperity_penalty
-				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
+				value = roa_convert_faith_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
 			}
 		}
         # Minorities: Three stages, triple speed, evens out to the same amount
@@ -331,13 +331,13 @@ task_conversion = {
 					}
                     OR = {
                         AND = {
-                            scope:county = { county_has_specific_large_rite_minority = { FAITH = scope:councillor_liege.rite } }
+                            scope:county = { county_has_specific_large_rite_minority = { RITE = scope:councillor_liege.rite } }
                             scope:councillor_liege = {
                                 highest_held_title_tier >= tier_hegemony
                                 government_has_flag = government_has_merit
                             }
                         }
-                        scope:county = { county_has_specific_large_rite_minority = { FAITH = scope:councillor.rite } }
+                        scope:county = { county_has_specific_large_rite_minority = { RITE = scope:councillor.rite } }
                     } 
 				}
 				custom_tooltip = minority_disapproves_conversion
@@ -424,12 +424,12 @@ task_conversion = {
 						faith = scope:councillor_liege.faith
 						scope:councillor.faith = scope:councillor_liege.faith
 					}
-					scope:county = { county_has_specific_large_rite_minority = { FAITH = scope:councillor_liege.rite } }
+					scope:county = { county_has_specific_large_rite_minority = { RITE = scope:councillor_liege.rite } }
 				}
 				# set_county_rite = scope:councillor_liege.rite
-				promote_rite_minority_effect = {FAITH = scope:councillor_liege.rite}
+				promote_rite_minority_effect = {RITE = scope:councillor_liege.rite}
 			}
-			else = { promote_rite_minority_effect = {FAITH = scope:councillor.rite} }
+			else = { promote_rite_minority_effect = {RITE = scope:councillor.rite} }
 
 			if = {
 				limit = { scope:councillor_liege.faith != scope:old_faith }
@@ -608,7 +608,7 @@ task_expel_religious_minority = {
 		}
 		add = court_chaplain_conversion_contextual_bonuses
 
-		# Prosperity reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
+		# Development reduces the speed. Should be the last non-multiply modifier applied to avoid negative values
 		if = {
 			limit = {
 				exists = scope:county
@@ -617,8 +617,8 @@ task_expel_religious_minority = {
 				}
 			}
 			add = {
-				value = scope:county.convert_faith_prosperity_penalty
-				desc = STEWARD_PROMOTE_CULTURE_PROSPERITY_PENALTY
+				value = roa_convert_faith_prosperity_penalty
+				desc = STEWARD_PROMOTE_CULTURE_DEVELOPMENT_PENALTY
 			}
 		}
 		
@@ -658,13 +658,18 @@ task_expel_religious_minority = {
 		}
 	}
 	on_finish_task_county = {
-		expel_county_rite_minority_effect = {
-			COUNTY = scope:county
-			RITE = scope:county.var:rite_to_expel
-			CHARACTER = scope:councillor_liege
+		if = {
+			limit = { exists = scope:county.var:rite_to_expel }
+			expel_county_rite_minority_effect = {
+				COUNTY = scope:county
+				RITE = scope:county.var:rite_to_expel
+				CHARACTER = scope:councillor_liege
+			}
 		}
-		scope:county = {
-			remove_variable = rite
-		}
+		scope:county = { remove_variable = rite_to_expel }
+	}
+
+	on_cancel_task_county = {
+		scope:county = { remove_variable = rite_to_expel }
 	}
 }

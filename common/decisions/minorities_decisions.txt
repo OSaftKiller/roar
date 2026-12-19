@@ -20,6 +20,7 @@
 			# that are either majority-Muslim or have a large Muslim minority
 			any_county = {
 				save_temporary_scope_as = county
+				exists = title_province # roa 1.21: landless-type titles have no province
 				"scope:county.title_province.squared_distance(root.capital_province)" <= squared_distance_monstrous
 				any_county_province = {
 					is_coastal = yes
@@ -28,13 +29,24 @@
 				OR = {
 					faith.religion ?= religion:islam_religion
 					county_has_type_minority_with_trigger = {
-						TYPE = faith
+						TYPE = rite
 						SIZE = large
 						TRIGGER = religion
 						CHECK = religion:islam_religion
 					}
 				}
 			}
+		}
+		# roa: both requirements belong to the same validity check.
+		OR = {
+			religion = religion:islam_religion
+			NOT = { has_trait = zealous }
+			faith = {
+				has_tenet = tenet_islamic_syncretism
+			}
+		}
+		NOT = {
+			has_realm_law_flag = increased_faith_migrations
 		}
 	}
 
@@ -49,19 +61,6 @@
 			else = {
 				add = major_gold_value
 			}
-		}
-	}
-
-	is_valid = {
-		OR = {
-			religion = religion:islam_religion
-			NOT = { has_trait = zealous }
-			faith = {
-				has_doctrine = tenet_islamic_syncretism
-			}
-		}
-		NOT = {
-			has_realm_law_flag = increased_faith_migrations
 		}
 	}
 
@@ -80,13 +79,14 @@
 			trigger_event = minorities.0401
 		}
 		else = {
-			# simplified version
+			# simplified version - roa 1.21: rebuilt on the rite minority API ($FAITH$ placeholders, faith_migration_effect and faith lists no longer exist)
 			every_held_title = {
 				title_tier = county
 				save_scope_as = target
 				random_county = {
 					limit = {
 						save_temporary_scope_as = county
+						exists = title_province # roa 1.21: landless-type titles have no province
 						"scope:county.title_province.squared_distance(root.capital_province)" <= squared_distance_monstrous # This will let the western Maritime SEA reach the Horn of Africa
 						is_coastal_county = yes
 						title_province = {
@@ -105,29 +105,29 @@
 					save_scope_as = source
 					if = {
 						limit = { religion = religion:islam_religion }
-						faith = { save_scope_as = islamic_faith }
+						rite = { save_scope_as = islamic_rite }
 					}
 					else = {
 						random_in_list = {
-							variable = faith_minorities_large
-							limit = { religion = religion:islam_religion }
-							save_scope_as = islamic_faith
+							variable = rite_minorities_large
+							limit = { faith.religion = religion:islam_religion }
+							save_scope_as = islamic_rite
 						}
 					}
 					# just in case i fucked up
 					if = {
-						NOT = { exists = scope:islamic_faith }
-						faith:ashari.main_rite = { save_scope_as = islamic_faith }
+						limit = { NOT = { exists = scope:islamic_rite } }
+						rite:hanafi = { save_scope_as = islamic_rite }
 					}
 				}
-				faith_migration_effect = {
-					FAITH = scope:islamic_faith
+				rite_migration_effect = {
+					RITE = scope:islamic_rite
 					TARGET_COUNTY = scope:target
 					SOURCE_COUNTY = scope:source
 				}
 				if = {
 					limit = {
-						county_has_specific_small_faith_minority = { FAITH = $FAITH$ }
+						county_has_specific_small_rite_minority = { RITE = scope:islamic_rite }
 					}
 					add_county_modifier = {
 						modifier = muslim_settlers_modifier_small
@@ -136,7 +136,7 @@
 				}
 				else_if = {
 					limit = {
-						county_has_specific_large_faith_minority = { FAITH = $FAITH$ }
+						county_has_specific_large_rite_minority = { RITE = scope:islamic_rite }
 					}
 					add_county_modifier = {
 						modifier = muslim_settlers_modifier_large
@@ -145,7 +145,7 @@
 				}
 				if = {
 					limit = {
-						faith = $FAITH$
+						rite = scope:islamic_rite
 					}
 					add_county_modifier = {
 						modifier = muslim_settlers_modifier_majority

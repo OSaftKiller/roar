@@ -149,7 +149,7 @@ ballista_elephant = {
 	can_recruit = {
 		AND = {
 			culture ?= { has_innovation = innovation_elephantry }
-			culture ?= { has_innovation = ballista_elephant }
+			culture = { has_innovation = innovation_ballista_elephant } # roa: Matches the unit unlock in sea_maa_innovations.
 			NOT = { has_government = landless_adventurer_government }
 		}
 	}

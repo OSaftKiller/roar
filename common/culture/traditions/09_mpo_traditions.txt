@@ -1,10 +1,5 @@
-﻿#######################
-# CULTURAL TRADITIONS #
-#######################
-
-######################
-# MPO Traditions 	 #
-######################
+﻿# roa 1.21: vanilla 1.21 traditions; the mod only adds exclusions against its own traditions (marked # roa).
+# The previous versions were 1.17/1.18 copies with parameters of the removed building system.
 
 tradition_mpo_iron_cavalry = {
 	category = regional
@@ -20,12 +15,6 @@ tradition_mpo_iron_cavalry = {
 		OR = {
 			has_cultural_pillar = heritage_mongolic
 			has_cultural_pillar = heritage_turkic
-			has_cultural_pillar = heritage_tungusic
-			has_cultural_pillar = heritage_on_oq
-			has_cultural_pillar = heritage_oghur
-			has_cultural_pillar = heritage_kipchak
-			has_cultural_pillar = heritage_sayan_altaic
-			has_cultural_pillar = heritage_toquz_oghuz
 			has_cultural_pillar = heritage_magyar
 			scope:character = {
 				mpo_can_recruit_nomad_maa_trigger = yes
@@ -33,8 +22,10 @@ tradition_mpo_iron_cavalry = {
 		}
 	}
 
+	
 	can_pick = {
-		NOT = {
+		# roa: exclusions with mod traditions (from 09_mpo_traditions.txt)
+		NOR = {
 			has_cultural_tradition = tradition_soot_faced_councils
 		}
 		culture_not_pacifistic_trigger = yes
@@ -66,12 +57,14 @@ tradition_mpo_iron_cavalry = {
 		unlock_maa_cataphract_archers = yes
 		martial_traits_give_out_hcav_bonus = yes
 		metalworkers_internal_yurt_unlock = yes
+		training_grounds_cavalry_horse_need = yes
 	}
 	character_modifier = {
 		heavy_cavalry_toughness_mult = 0.2
 		archer_cavalry_toughness_mult = 0.2
 		light_cavalry_toughness_mult = 0.1
 		herd_conversion = -0.01
+		trade_good_iron_buy_price_mult = -0.01
 	}
 	
 	cost = {
@@ -133,11 +126,6 @@ tradition_mpo_wolves_of_the_deep_steppe = {
 		OR = {
 			has_cultural_pillar = heritage_mongolic
 			has_cultural_pillar = heritage_turkic
-			has_cultural_pillar = heritage_on_oq
-			has_cultural_pillar = heritage_oghur
-			has_cultural_pillar = heritage_kipchak
-			has_cultural_pillar = heritage_sayan_altaic
-			has_cultural_pillar = heritage_toquz_oghuz
 			has_cultural_pillar = heritage_magyar
 			scope:character = {
 				mpo_can_recruit_nomad_maa_trigger = yes
@@ -154,6 +142,7 @@ tradition_mpo_wolves_of_the_deep_steppe = {
 	
 	parameters = {
 		unlock_maa_mangudai = yes
+		training_grounds_cavalry_horse_need = yes
 	}
 	character_modifier = {
 		prowess = 4
@@ -235,12 +224,6 @@ tradition_devoted_horsemanship = {
 		OR = {
 			has_cultural_pillar = heritage_mongolic
 			has_cultural_pillar = heritage_turkic
-			has_cultural_pillar = heritage_tungusic
-			has_cultural_pillar = heritage_on_oq
-			has_cultural_pillar = heritage_oghur
-			has_cultural_pillar = heritage_kipchak
-			has_cultural_pillar = heritage_sayan_altaic
-			has_cultural_pillar = heritage_toquz_oghuz
 			has_cultural_pillar = heritage_magyar
 			scope:character = {
 				mpo_can_recruit_nomad_maa_trigger = yes
@@ -252,12 +235,6 @@ tradition_devoted_horsemanship = {
 		OR = {
 			has_cultural_pillar = heritage_mongolic
 			has_cultural_pillar = heritage_turkic
-			has_cultural_pillar = heritage_tungusic
-			has_cultural_pillar = heritage_on_oq
-			has_cultural_pillar = heritage_oghur
-			has_cultural_pillar = heritage_kipchak
-			has_cultural_pillar = heritage_sayan_altaic
-			has_cultural_pillar = heritage_toquz_oghuz
 			has_cultural_pillar = heritage_magyar
 			scope:character = {
 				mpo_can_recruit_nomad_maa_trigger = yes
@@ -271,10 +248,11 @@ tradition_devoted_horsemanship = {
 	parameters = {
 		unlock_maa_horse_archers = yes
 		can_recruit_open_specialist = yes
-		unlock_horse_pastures_building = yes
+		unlock_horse_archer_paddocks_building = yes
 		unlock_voluntary_laampdom = yes
 		stewardship_traits_give_out_cav_bonus = yes
 		unlock_maa_tarkhan = yes
+		training_grounds_cavalry_horse_need = yes
 	}
 
 	character_modifier = {
@@ -335,7 +313,7 @@ tradition_mpo_northern_tribes = {
 	can_pick_for_hybridization = {
 		custom_tooltip = {
 			text = cannot_hybridize_northern_tribes
-			always = no
+			has_cultural_tradition = tradition_mpo_northern_tribes
 		}	
 	}
 
@@ -369,6 +347,8 @@ tradition_mpo_northern_tribes = {
 		hills_travel_danger = hills_medium_danger_reduction
 		taiga_construction_gold_cost = -0.2
 		forest_construction_gold_cost = -0.2
+		trade_good_furs_sell_price_mult = 0.01
+		trade_good_iron_sell_price_mult = 0.01
 	}
 	
 	cost = {

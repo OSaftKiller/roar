@@ -1,0 +1,6 @@
+﻿# roa 1.21: decision group used by ROAR's minorities_decisions.txt but defined nowhere.
+# Modelled on vanilla realm/religious.
+
+minorities = {
+	sort_order = 90
+}

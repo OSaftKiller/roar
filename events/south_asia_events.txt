@@ -22,6 +22,7 @@ namespace = south_asia
 
 #I united India
 south_asia.0001 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0001.t
 	desc = {
@@ -72,6 +73,7 @@ south_asia.0001 = {
 
 #My ruler became Chakravarti
 south_asia.0002 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0002.t
 	desc = {
@@ -143,6 +145,7 @@ south_asia.0002 = {
 
 #My ruler became Chakravarti - non-Indian religion
 south_asia.0003 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0002.t
 	desc = {
@@ -214,6 +217,7 @@ south_asia.0003 = {
 
 #Someone became Chakravarti
 south_asia.0004 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0002.t
 	desc = {
@@ -386,6 +390,7 @@ south_asia.0006 = {
 
 #I have become the Lady/Lord of the Ganges
 south_asia.0011 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0011.t
 	desc = south_asia.0011.desc
@@ -410,6 +415,7 @@ south_asia.0011 = {
 
 #Someone has claimed stewardship of the Ganges
 south_asia.0012 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0011.t
 	desc = south_asia.0012.desc
@@ -447,6 +453,7 @@ south_asia.0012 = {
 
 #Someone has claimed my title as steward of the Ganges
 south_asia.0013 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0013.t
 	desc = south_asia.0013.desc
@@ -491,6 +498,7 @@ south_asia.0013 = {
 
 #I have become King of Bene Israel
 south_asia.0021 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0021.t
 	desc = south_asia.0021.desc
@@ -514,6 +522,7 @@ south_asia.0021 = {
 
 #Someone else became King of Bene Israel
 south_asia.0022 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0021.t
 	desc = south_asia.0021.desc
@@ -563,6 +572,7 @@ south_asia.0022 = {
 
 #Holding event for preliminary path choices
 south_asia.0030 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0030.t
 	desc = south_asia.0030.desc
@@ -727,7 +737,7 @@ south_asia.0030 = {
 
 			random = {
 				chance = 30
-				set_character_faith = rite:ari
+				set_character_rite = rite:ari # roa 1.21
 			}
 		}
 
@@ -772,6 +782,7 @@ south_asia.0030 = {
 
 #Situation Escalates
 south_asia.0031 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0031.t
 	desc = south_asia.0031.desc
@@ -1013,6 +1024,7 @@ south_asia.0031 = {
 
 #Tensions Ease
 south_asia.0032 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0032.t
 	desc = south_asia.0032.desc
@@ -1160,6 +1172,7 @@ south_asia.0032 = {
 
 #Religious Will Imposed
 south_asia.0033 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0033.t
 	desc = south_asia.0033.desc
@@ -1290,6 +1303,7 @@ south_asia.0033 = {
 
 #Religious Conflict Averted
 south_asia.0034 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0034.t
 	desc = south_asia.0034.desc
@@ -1371,6 +1385,7 @@ south_asia.0034 = {
 
 #Preserving Theravadan Homelands
 south_asia.0035 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0035.t
 	desc = south_asia.0035.desc
@@ -1507,6 +1522,7 @@ south_asia.0035 = {
 
 #Deal with the Ari
 south_asia.0036 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0036.t
 	desc = south_asia.0036.desc
@@ -1599,7 +1615,7 @@ south_asia.0036 = {
 				limit = {
 					target_is_de_facto_liege_or_above = root.primary_title
 				}
-			set_county_faith = rite:ari
+			set_county_rite = rite:ari # roa 1.21
 		}
 
 		ai_chance = {
@@ -1635,6 +1651,7 @@ south_asia.0036 = {
 
 #The Faith Secured
 south_asia.0037 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0037.t
 	desc = south_asia.0037.desc
@@ -1685,6 +1702,7 @@ south_asia.0037 = {
 
 #Inform any vassal players of the chain beginning
 south_asia.0038 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0038.t
 	desc = south_asia.0038.desc
@@ -1759,6 +1777,7 @@ south_asia.0038 = {
 
 #Inform any vassal players of the chain ending violently
 south_asia.0039 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0039.t
 	desc = south_asia.0039.desc
@@ -1823,6 +1842,7 @@ south_asia.0039 = {
 
 #Inform any vassal players of the chain ending peacefully
 south_asia.0040 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0040.t
 	desc = south_asia.0040.desc
@@ -1885,6 +1905,7 @@ south_asia.0040 = {
 
 #Inform Lankan players of the monks arriving
 south_asia.0041 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0041.t
 	desc = south_asia.0041.desc
@@ -2192,6 +2213,7 @@ south_asia.0045 = {
 
 #	I founded the Empire of Hindustan
 south_asia.0050 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0050.t
 	desc = south_asia.0050.desc
@@ -2289,6 +2311,7 @@ south_asia.0050 = {
 
 #Someone else founded the Empire of Hindustan
 south_asia.0051 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces vanilla events/decisions_events/south_asia_events.txt
 	type = character_event
 	title = south_asia.0051.t
 	desc = south_asia.0051.desc

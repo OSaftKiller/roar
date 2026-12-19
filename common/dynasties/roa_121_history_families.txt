@@ -1,0 +1,61 @@
+﻿# roa: restore existing history IDs using the names and cultures of their families.
+
+husaynid = {
+	name = "dynn_Husaynid"
+	culture = bedouin
+}
+
+hasanid = {
+	name = "dynn_Hasanid"
+	culture = bedouin
+}
+
+1029300 = {
+	name = "dynn_Tuoba"
+	culture = tangut
+}
+
+1062506 = {
+	name = "dynn_Kumidji"
+	culture = pamiri
+}
+
+105850 = {
+	name = "dynn_Darel"
+	culture = kashmiri
+}
+
+song_d01 = {
+	name = "dynn_Zhao"
+	culture = han
+}
+
+zhang_5F35_89 = {
+	name = "dynn_Zhang_5F35"
+	culture = han
+}
+
+sea_zheng = {
+	name = "dynn_Zheng"
+	culture = han
+}
+
+dyn_qiaoguo_zhu = {
+	name = "dynn_Zhu_6731_Qiaoguo"
+	culture = han
+}
+
+baloch_dynasty = {
+	name = "dynn_Baloch"
+	culture = baloch
+}
+
+malay_d012 = {
+	name = "dynn_Brunei"
+	culture = malay
+}
+
+ramachandrid = {
+	name = "dynn_Ramachandran"
+	culture = kashmiri
+}

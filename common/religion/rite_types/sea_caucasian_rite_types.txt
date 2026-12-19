@@ -1,4 +1,4 @@
-apsuara = {
+﻿apsuara = {
 	faith = apsuara
 	icon = red_hand
 	color = { 31 83 15 }

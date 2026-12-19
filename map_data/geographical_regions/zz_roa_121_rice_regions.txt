@@ -1,0 +1,64 @@
+﻿# roa 1.21: RICE regions used by RICE travel options/triggers that are missing in ROAR.
+# Taken from Rajas of Asia (zz_RICE_geographical_region_override.txt); old workshop region names mapped to the ROAR/vanilla regions.
+
+RICE_red_sea_region = {
+	duchies = {
+		#Blemmyia
+		d_naqis d_bazin d_baqlin
+		#Adal
+		d_danakil d_zaila d_sanaag
+
+		#Ajuraan
+		d_hafun d_mogadishu
+
+		#Abyssinia
+		d_dahlaks
+
+		#Arabia
+		d_medina d_mecca d_shammar # d_asir
+		#Yemen
+		d_sanaa d_jawf-al-yamani d_taizz d_hadramawt d_mahra d_socotra
+		#Sinai
+		#d_sinai
+
+		#Egypt
+		d_eastern_desert
+	}
+}
+
+RICE_maritime_silk_road_region = {
+	regions = {
+		RICE_red_sea_region world_india world_burma
+		world_asia_southeast_mainland
+		world_asia_indonesia world_asia_malaysia
+	}
+	duchies = {
+		#Arabia
+		d_al-hasa d_bahrain d_oman
+		#Mesopotamia
+		d_basra
+		#Persia
+		d_isfahan d_kirman d_yazd d_rayy d_hamadan d_fars d_hormuz d_khuzestan
+		#k_makran
+		d_jabal_kufs d_makran d_sistan
+	}
+}
+
+world_southeast_asia = { # roa 1.21: alias for the ROAR/vanilla region
+	regions = { world_asia_southeast }
+}
+
+world_annam = { # roa 1.21: alias for the ROAR/vanilla region
+	regions = { world_asia_vietnam }
+}
+
+# roa 1.21: world_china (old Rajas of Asia region) replaced by world_asia_china
+RICE_land_silk_road_region = {
+	regions = {
+		world_steppe_east world_steppe_tarim world_middle_east_persia world_tibet world_burma world_india world_mesopotamia world_jazira world_asia_china
+	}
+	duchies = {
+		#Turkestan
+		d_transcaspiana d_barsuki d_saryesik d_qoksu d_jemba d_aral_il d_chah d_syr_darya d_betpaqdala d_talas d_ordukent d_alakol d_illiq
+	}
+}

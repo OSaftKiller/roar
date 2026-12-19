@@ -18,6 +18,10 @@
 		holder = 175060 # Kallar Shahi
 	}
 	#
+	936.1.1= {
+		holder = 261033
+	}
+	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 		government = clan_government
@@ -113,7 +117,7 @@
 
 d_kabul = {
 	687.1.1 = {
-		liege = d_kabul
+		liege = 0 # roa: independent, as in 1.21
 		holder = 188717 # Khorasan Tegin Shah
 	}
 	740.1.1 = {
@@ -125,6 +129,10 @@ d_kabul = {
 	#
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
+	}
+	#
+	936.1.1= {
+		holder = 261033
 	}
 	#
 	961.1.1 = {
@@ -230,6 +238,10 @@ c_kabul = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	#
+	936.1.1= {
+		holder = 261033
+	}
+	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 	}
@@ -330,7 +342,12 @@ c_bamian = {
 		# According to Tarikh-e-Sistan, Bamiyan was captured and its idol-temple was plundered by Saffarids
 		liege = k_makran
 	}
-	#
+
+	936.1.1 = {
+		holder = 261322
+		liege = d_kabul
+	}
+
 	977.1.1 = {
 		liege = "d_sistan"
 	}
@@ -501,6 +518,10 @@ c_nagarahara = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	#
+	936.1.1= {
+		holder = 261033
+	}
+	#
 	990.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -583,6 +604,10 @@ c_pashai = {
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#
+	936.1.1= {
+		holder = 261033
 	}
 	#
 	961.1.1 = {
@@ -840,7 +865,13 @@ c_ghazna = {
 		holder = extra_afghanis_1 #Abu Mansur Aflah, actually held the town of Gardiz, but since he's a rare historically attested vassal in this region, I upgraded him to a count
 		government = feudal_government
 	}
-	#
+
+	936.1.1 = { #A bit early, but for lack of a better candidate
+		liege = 0
+		holder = 1231301
+		government = clan_government
+	}
+
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 	}
@@ -950,6 +981,10 @@ c_zamindawar = {
 		liege = k_makran #taken by Ya'qub Saffarid
 		holder = extra_afghanis_6
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#
+	936.1.1 = { #?
+		holder = 1235960 # Tahir Tamimi, governor of Bust under Ahmad
 	}
 	#
 	961.1.1 = {
@@ -1067,6 +1102,10 @@ c_rukhaj = {
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
 	}
 	#
+	936.1.1 = { #?
+		holder = 1235960 # Tahir Tamimi, governor of Bust under Ahmad
+	}
+	#
 	961.1.1 = {
 		holder = 170303 #Took Ghazna from Lawiks
 	}
@@ -1178,6 +1217,11 @@ c_zabulistan = {
 	870.1.1 = {
 		liege = d_kabul
 		holder = extra_afghanis_1 #Abu Mansur Aflah, actually held the town of Gardiz, but since he's a rare historically attested vassal in this region, I upgraded him to a count
+	}
+	#
+	936.1.1 = { #A bit early, but for lack of a better candidate
+		liege = 0
+		holder = 1231301
 	}
 	#
 	977.1.1 = {
@@ -1303,7 +1347,8 @@ c_chitral = {
 
 	867.1.1 = {
 		liege = d_kabul
-		holder = RICE_pamir_chitral_867_001
+		# roa: Bangota died in 864. Shalak already holds Chitral from that date.
+		# holder = RICE_pamir_chitral_867_001
 	}
 	864.4.6 = { 
 		holder = RICE_pamir_chitral_867_002
@@ -1335,6 +1380,11 @@ c_kunar = {
 	866.1.1 = {
 		holder = 175060 # Kallar Shahi
 		government = clan_government	#Ahistorical, just for ease of bookmarks.
+	}
+	#
+	936.1.1= {
+		holder = 261033
+		liege = 0
 	}
 	#
 	990.1.1 = {

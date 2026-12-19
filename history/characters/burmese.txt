@@ -1,0 +1,861 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# PAGAN RULERS
+earlyburman001 = {
+	dna = bookmark_dna_pyinbya
+	name = "Pyinbya"
+	dynasty = 2000000 #Pagan
+	rite = ari
+	culture = burmese
+	diplomacy = 6
+	martial = 4
+	stewardship = 3
+	intrigue = 2
+	learning = 2
+	trait = education_diplomacy_3
+	trait = patient
+	trait = calm
+	trait = ambitious
+	sexuality = heterosexual
+	817.1.1 = {
+		birth = yes
+	}
+	876.1.1 = {
+		death = yes
+	}
+}
+earlyburman002 = {
+	name = "Tannet"
+	dynasty = 2000000 #Pagan
+	rite = ari
+	culture = burmese
+	father = earlyburman001
+	
+	859.1.1 = {
+		birth = yes
+	}
+	904.1.1 = {
+		death = {
+			death_reason = death_murder
+			killer = earlyburman003
+		}
+	}
+}
+# roa 1.21: character earlyburman003 removed - the mod defines a character with the same ID
+# roa 1.21: character earlyburman004 removed - the mod defines a character with the same ID
+earlyburman005 = {
+	name = "Nyaung_u_Sawrahan" #AKA The Cucumber King, usurped the throne from Theinhko
+	dynasty = 2000002 #Nyaung-U
+	rite = ari
+	culture = burmese
+	
+	924.1.1 = {
+		birth = yes
+	}
+	956.1.1 = {
+		give_nickname = nick_the_cucumber_king
+	}
+	1001.1.1 = {
+		death = yes
+	}
+}
+earlyburman006 = {
+	name = "Kyiso" #Son of Nyaung-u Sawrahan, adopted by Kunhsaw
+	dynasty = 2000002 #Nyaung-U
+	rite = ari
+	culture = burmese
+	father = earlyburman005
+	trait = lifestyle_hunter
+	
+	1000.12.1 = {
+		birth = yes
+	}
+	1038.4.1 = {
+		death = {
+			death_reason = death_hunting_mistakenly_shot
+		}
+	}
+}
+earlyburman007 = {
+	name = "Sokkate" #Son of Nyaung-u Sawrahan, adopted by Kunhsaw
+	dynasty = 2000002 #Nyaung-U
+	rite = ari
+	culture = burmese
+	father = earlyburman005
+	
+	1000.3.29 = {
+		birth = yes
+	}
+	1044.8.11 = {
+		death = {
+			death_reason = death_duel
+			killer = burman001
+		}
+	}
+}
+earlyburman008 = {
+	name = "Thurein" #Fictional father of Kunhsaw Kyaunghpyu, to bridge the dynasty to Tannet (father of Kunhsaw according to chronicles)
+	dynasty = 2000000 #Pagan
+	rite = ari
+	culture = burmese
+	father = earlyburman002
+	
+	890.1.1 = {
+		birth = yes
+	}
+	970.1.1 = {
+		death = yes
+	}
+}
+burman000 = {
+	name = "Kunhsaw_Kyaunghpyu"
+	dynasty = 2000000 #Pagan
+	rite = ari
+	culture = burmese
+	father = earlyburman008
+	
+	955.1.1 = {
+		birth = yes
+	}
+	1048.1.1 = {
+		death = yes
+	}
+}
+burman001 = {
+	name = "Anawrahta" #Founder of Pagan Kingdom/Empire
+	dna = "burman001_anawrahta_pagan"
+	dynasty = 2000000 #Pagan
+	rite = ari
+	culture = burmese
+	father = burman000
+	mother = burman018
+	trait = education_martial_4
+	trait = ambitious
+	trait = diligent
+	trait = just
+	trait = flexible_leader
+	
+	1014.5.11 = {
+		birth = yes
+	}
+	1030.1.1 = {
+		add_spouse = burman005
+	}
+	1044.1.1 = {
+		add_spouse = burman004
+		effect = {
+			add_trait = lifestyle_blademaster
+			add_trait_xp = {
+				trait = lifestyle_blademaster
+				value = {
+					integer_range = {
+						min = medium_lifestyle_random_xp_low
+						max = medium_lifestyle_random_xp_high
+					}
+				}
+			}
+		}
+	}
+	1056.1.2 = {
+		rite = theravada
+	}
+	1058.1.1 = {
+		add_spouse = burman016
+	}
+	1057.1.1 = { #Imprisoned king Manuha after conquering Thaton
+		effect = {
+			imprison = {
+				target = character:mon030
+				type = house_arrest
+			}
+		}
+	}
+	1077.4.11 = {
+		death = yes
+	}
+}
+# roa 1.21: character burman002 removed - the mod defines a character with the same ID
+# roa 1.21: character burman003 removed - the mod defines a character with the same ID
+burman004 = {
+	name = "Agga_Mahethi" #Chief queen consort of King Anawrahta
+	female = yes
+	rite = theravada
+	culture = burmese
+	
+	1020.1.1 = {
+		birth = yes
+	}
+	1080.1.1 = {
+		death = yes
+	}
+}
+burman005 = {
+	name = "Pyinsa_Kalayani" #Queen consort of King Anawrahta
+	female = yes
+	rite = theravada
+	culture = burmese
+	
+	1015.1.1 = {
+		birth = yes
+	}
+	1041.1.1 = { #Could not find death date, but she was exiled during her pregnancy, so...
+		death = yes
+	}
+}
+burman016 = {
+	name = "Mon_Hla" #Queen consort of King Anawrahta
+	female = yes
+	rite = theravada
+	culture = burmese
+
+	trait = beauty_good_2 # noted beauty
+	
+	1040.1.1 = {
+		birth = yes
+	}
+	1060.1.1 = {
+		effect = {
+			add_secret = { type = secret_witch } # accused of being a witch by her jealous rivals
+		}
+	}
+	1115.1.1 = {
+		death = yes
+	}
+}
+burman006 = {
+	name = "Nyaung_U_Hpi" #Warrior loyal to Anawrahta - One of the "Four Great Paladins"
+	rite = theravada
+	culture = burmese
+	trait = education_martial_3
+	trait = forder
+	
+	1020.1.1 = {
+		birth = yes
+	}
+	1044.8.11 = {
+		employer = burman001
+	}
+	1070.1.1 = {
+		death = yes
+	}
+}
+burman007 = {
+	name = "Nga_Htwe_Yu" #Warrior loyal to Anawrahta - One of the "Four Great Paladins"
+	rite = theravada
+	culture = burmese
+	trait = education_martial_3
+	trait = jungle_stalker
+	
+	1024.1.1 = {
+		birth = yes
+	}
+	1044.8.11 = {
+		employer = burman001
+	}
+	1080.1.1 = {
+		death = yes
+	}
+}
+
+burman008 = {
+	name = "Nga_Lon_Letpe" #Warrior loyal to Anawrahta - One of the "Four Great Paladins"
+	rite = theravada
+	culture = burmese
+	trait = education_martial_3
+	trait = open_terrain_expert
+	
+	1027.1.1 = {
+		birth = yes
+	}
+	1044.8.11 = {
+		employer = burman001
+	}
+	1074.1.1 = {
+		death = yes
+	}
+}
+
+burman010 = {
+	name = "Maha_Thanbawa" #Fictional ruler
+	dynasty = 2000013 #Thanbawa
+	rite = ari
+	culture = burmese
+	
+	840.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character burman011 removed - the mod defines a character with the same ID
+
+burman012 = {
+	name = "Thihanu" #Fictional ruler
+	dynasty = 2000015 #Thihanu
+	rite = ari
+	culture = burmese
+	
+	830.1.1 = {
+		birth = yes
+	}
+	900.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character burman013 removed - the mod defines a character with the same ID
+
+# roa 1.21: character burman014 removed - the mod defines a character with the same ID
+burman015 = {
+	name = "Thupyinnya" #Fictional ruler
+	dynasty = 2000018 #Thupyinnya
+	rite = ari
+	culture = burmese
+	1025.1.1 = {
+		birth = yes
+	}
+	1085.1.1 = {
+		death = yes
+	}
+}
+
+burman017 = {
+	name = "Me_Wunna" #'Ogress' and wife of Byatta
+	female = yes
+	rite = theravada
+	culture = burmese
+	trait = giant
+	
+	1040.1.1 = {
+		birth = yes
+	}
+	1050.1.1 = {
+		add_spouse = mon053
+	}
+	1100.1.1 = {
+		death = yes
+	}
+}
+
+burman018 = {
+	name = "Myauk_Pyinthe" #Anawrahta's mother
+	female = yes
+	rite = theravada
+	culture = burmese
+	990.1.1 = {
+		birth = yes
+	}
+	1075.1.1 = {
+		death = yes
+	}
+}
+
+
+# ARAKANESE RULERS
+# roa 1.21: character arakan_minor_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character arakan_minor_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character arakan_minor_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character arakan_minor_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character arakan001 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan002 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan003 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan004 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan005 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan006 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan007 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan008 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan009 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan010 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan011 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan012 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan013 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan014 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan015 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan016 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan017 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan018 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan019 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan020 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan021 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan022 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan023 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan024 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan025 removed - the mod defines a character with the same ID
+# roa 1.21: character arakan026 removed - the mod defines a character with the same ID
+
+# LEGENDARY KINGS OF MANIPUR
+# roa 1.21: character manipur001 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur002 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur003 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur004 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur005 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur006 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur007 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur008 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur009 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur010 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur011 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur012 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur013 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur014 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur015 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur016 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur017 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur018 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur019 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur020 removed - the mod defines a character with the same ID
+# roa 1.21: character manipur021 removed - the mod defines a character with the same ID
+
+# roa 1.21: character pagan_1 removed - the mod defines a character with the same ID
+
+pagan_2 = {
+	name = "Narathu"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1118.1.1 = {
+		birth = yes
+	}
+	1170.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character pagan_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character pagan_4 removed - the mod defines a character with the same ID
+
+pagan_5 = {
+	name = "Zeya_Thura"
+	dynasty = 2000000
+	rite = theravada
+	culture = burmese
+	father = pagan_1
+	1166.1.1 = {
+		birth = yes
+	}
+	1217.1.1 = {
+		death = yes
+	}
+}
+
+pagan_6 = {
+	name = "Yaza_Thura"
+	dynasty = 2000000
+	rite = theravada
+	culture = burmese
+	father = pagan_1
+	1169.1.1 = {
+		birth = yes
+	}
+	1221.1.1 = {
+		death = yes
+	}
+}
+
+pagan_7 = {
+	name = "Ginga_Thura"
+	dynasty = 2000000
+	rite = theravada
+	culture = burmese
+	father = pagan_1
+	1172.1.1 = {
+		birth = yes
+	}
+	1224.1.1 = {
+		death = yes
+	}
+}
+
+pagan_8 = {
+	name = "Pyanchi"
+	dynasty = 2000000
+	rite = theravada
+	culture = burmese
+	father = pagan_1
+	1174.1.1 = {
+		birth = yes
+	}
+	1227.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character pagan_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character pagan_10 removed - the mod defines a character with the same ID
+
+pagan_11 = {
+	name = "Min_Shin_Saw"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1120.1.1 = {
+		birth = yes
+	}
+	1171.1.1 = {
+		death = yes
+	}
+}
+
+pagan_12 = {
+	name = "Htauk_Hlayga"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1122.1.1 = {
+		birth = yes
+	}
+	1180.1.1 = {
+		death = yes
+	}
+}
+
+pagan_13 = {
+	name = "Taung_Phya"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1124.1.1 = {
+		birth = yes
+	}
+	1187.1.1 = {
+		death = yes
+	}
+}
+
+pagan_14 = {
+	name = "Shwe_Kyu"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1126.1.1 = {
+		birth = yes
+	}
+	1182.1.1 = {
+		death = yes
+	}
+}
+
+pagan_15 = {
+	name = "Chit_Oo"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1128.1.1 = {
+		birth = yes
+	}
+	1188.1.1 = {
+		death = yes
+	}
+}
+
+pagan_16 = {
+	name = "Kyaungdaw"
+	dynasty = 2000000 #Pagan
+	rite = theravada
+	culture = burmese
+	father = pagan_3
+	1130.1.1 = {
+		birth = yes
+	}
+	1192.1.1 = {
+		death = yes
+	}
+}
+
+thupyinnya_1 = {
+	name = "Kyansittha" # Fictional placeholder
+	dynasty = 2000018 # Thupyinnya
+	rite = ari
+	culture = burmese
+	father = burman015
+	1067.1.1 = {
+		birth = yes
+	}
+	1115.1.1 = {
+		death = yes
+	}
+}
+
+thupyinnya_2 = {
+	name = "Saw_Lu" # Fictional placeholder
+	dynasty = 2000018 # Thupyinnya
+	rite = ari
+	culture = burmese
+	father = thupyinnya_1
+	1090.1.1 = {
+		birth = yes
+	}
+	1142.1.1 = {
+		death = yes
+	}
+}
+
+thupyinnya_3 = {
+	name = "Sokkate" # Fictional placeholder
+	dynasty = 2000018 # Thupyinnya
+	rite = ari
+	culture = burmese
+	father = thupyinnya_2
+	1113.1.1 = {
+		birth = yes
+	}
+	1165.1.1 = {
+		death = yes
+	}
+}
+
+thupyinnya_4 = {
+	name = "Tannet" # Fictional placeholder
+	dynasty = 2000018 # Thupyinnya
+	rite = ari
+	culture = burmese
+	father = thupyinnya_3
+	1136.1.1 = {
+		birth = yes
+	}
+	1194.1.1 = {
+		death = yes
+	}
+}
+
+thupyinnya_5 = {
+	name = "Theinhko" # Fictional placeholder
+	dynasty = 2000018 # Thupyinnya
+	rite = ari
+	culture = burmese
+	father = thupyinnya_4
+	1159.1.1 = {
+		birth = yes
+	}
+	1217.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_1 = {
+	name = "Kyansittha" # Fictional placeholder
+	dynasty = 2000014 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = burman011
+	1067.1.1 = {
+		birth = yes
+	}
+	1118.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_2 = {
+	name = "Saw_Lu" # Fictional placeholder
+	dynasty = 2000014 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_1
+	1090.1.1 = {
+		birth = yes
+	}
+	1145.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_3 = {
+	name = "Sokkate" # Fictional placeholder
+	dynasty = 2000014 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_2
+	1113.1.1 = {
+		birth = yes
+	}
+	1166.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_4 = {
+	name = "Tannet" # Fictional placeholder
+	dynasty = 2000014 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_3
+	1136.1.1 = {
+		birth = yes
+	}
+	1197.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_5 = {
+	name = "Theinhko" # Fictional placeholder
+	dynasty = 2000014 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_4
+	1159.1.1 = {
+		birth = yes
+	}
+	1220.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_6 = {
+	name = "Kyiso" # Fictional placeholder
+	dynasty = 2000016 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = burman013
+	1067.1.1 = {
+		birth = yes
+	}
+	1115.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_7 = {
+	name = "Sokkate" # Fictional placeholder
+	dynasty = 2000016 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_6
+	1090.1.1 = {
+		birth = yes
+	}
+	1142.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_8 = {
+	name = "Tannet" # Fictional placeholder
+	dynasty = 2000016 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_7
+	1113.1.1 = {
+		birth = yes
+	}
+	1161.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_9 = {
+	name = "Theinhko" # Fictional placeholder
+	dynasty = 2000016 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_8
+	1135.1.1 = {
+		birth = yes
+	}
+	1187.1.1 = {
+		death = yes
+	}
+}
+
+kaleinga_10 = {
+	name = "Thurein" # Fictional placeholder
+	dynasty = 2000016 # Kaleinga
+	rite = ari
+	culture = burmese
+	father = kaleinga_9
+	1158.1.1 = {
+		birth = yes
+	}
+	1206.1.1 = {
+		death = yes
+	}
+}
+
+pagan_tributary_01 = { 
+	name = "Thihathu" # Fictional placeholder
+	dynasty = burmese_magwe # Magwe
+	rite = "ari"
+	culture = "burmese"
+	820.1.1 = {
+		birth = yes
+	}
+	892.1.1 = {
+		death = yes
+	}
+}
+
+pagan_vassal_01 = { 
+	name = "Kyawswa" # Fictional placeholder
+	dynasty = burmese_swa # Swa
+	rite = "ari"
+	culture = "burmese"
+	815.1.1 = {
+		birth = yes
+	}
+	872.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character pagan_tributary_02 removed - the mod defines a character with the same ID
+
+pagan_tributary_03 = { 
+	name = "Kyawswa"
+	rite = "ari"
+	culture = "burmese"
+	1043.1.1 = {
+		birth = yes
+	}
+	1080.1.1 = {
+		death = yes
+	}
+}
+
+pagan_vassal_02 = { 
+	name = "Theinhko" # Fictional placeholder
+	rite = "ari"
+	culture = "burmese"
+	1000.1.1 = {
+		birth = yes
+	}
+	1090.1.1 = {
+		death = yes
+	}
+}
+
+upali_1 = { # Landless Scholar/Monk adventurer
+	name = "Upali"
+	dynasty = hchar_upali
+	rite = theravada
+	culture = mon
+	trait = education_learning_2
+	trait = physique_good_1
+	trait = brave
+	trait = patient
+	trait = humble
+	trait = devoted
+	835.1.1 = {
+		birth = yes
+		effect = {
+			set_culture = culture:burmese
+			add_character_flag = do_not_generate_starting_family
+		}
+	}
+	903.1.1 = {
+		death = yes
+	}
+}

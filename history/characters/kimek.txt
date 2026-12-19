@@ -1,0 +1,860 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Alakolyuk, fictional kimek tribe around Zhetysu
+302657 = {
+	name = "TO_rtogul"
+	dynasty = 2001100	#Alakolyuk
+	rite = tengri_pagan
+	culture = kimek
+	825.1.16 = {
+		birth = yes
+	}
+	882.6.23 = {
+		death = yes
+	}
+}
+302658 = {
+	name = "Sibel"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	824.4.12 = {
+		birth = yes
+	}
+	865.9.20 = {
+		death = yes
+	}
+}
+302659 = {
+	name = "Sibel"
+	female = yes
+	dynasty = 2001100	#Alakolyuk
+	rite = tengri_pagan
+	culture = kimek
+	father = 302657
+	mother = 302658
+	845.2.21 = {
+		birth = yes
+	}
+	899.7.18 = {
+		death = yes
+	}
+}
+302660 = {
+	name = "Togli"
+	dynasty = 2001100	#Alakolyuk
+	rite = tengri_pagan
+	culture = kimek
+	father = 302657
+	mother = 302658
+	848.11.2 = {
+		birth = yes
+	}
+	884.5.13 = {
+		death = yes
+	}
+}
+#
+302702 = {
+	name = "Tugor"
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	819.2.20 = {
+		birth = yes
+	}
+	841.11.1 = {
+		add_spouse = 302703
+	}
+	876.6.14 = {
+		death = yes
+	}
+}
+302703 = {
+	name = "Esin"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	825.8.17 = {
+		birth = yes
+	}
+	869.2.3 = {
+		death = yes
+	}
+}
+302704 = {
+	name = "Tugor"
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	father = 302702
+	mother = 302703
+	843.1.9 = {
+		birth = yes
+	}
+	863.6.23 = {
+		add_spouse = 302708
+	}
+	880.10.2 = {
+		death = yes
+	}
+}
+302705 = {
+	name = "Sotan"
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	father = 302702
+	844.1.13 = {
+		birth = yes
+	}
+	915.5.11 = {
+		death = yes
+	}
+}
+302706 = {
+	name = "Togli"
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	father = 302702
+	mother = 302703
+	846.7.5 = {
+		birth = yes
+	}
+	905.9.19 = {
+		death = yes
+	}
+}
+302707 = {
+	name = "Umay"
+	female = yes
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	father = 302702
+	mother = 302703
+	847.3.25 = {
+		birth = yes
+	}
+	921.4.9 = {
+		death = yes
+	}
+}
+302708 = {
+	name = "Gunes"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	844.2.16 = {
+		birth = yes
+	}
+	909.8.17 = {
+		death = yes
+	}
+}
+302709 = {
+	name = "SevenC_"
+	dynasty = 2001108	#Imak
+	rite = tengri_pagan
+	culture = kimek
+	father = 302704
+	mother = 302708
+	865.1.30 = {
+		birth = yes
+	}
+	942.11.19 = {
+		death = yes
+	}
+}
+#
+302710 = {
+	name = "Kobyak"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	803.2.16 = {
+		birth = yes
+	}
+	844.8.11 = {
+		add_spouse = 302711
+	}
+	869.12.4 = {
+		death = yes
+	}
+}
+302711 = {
+	name = "Ayasun"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	830.3.21 = {
+		birth = yes
+	}
+	942.1.9 = {
+		death = yes
+	}
+}
+302712 = {
+	name = "TO_rtogul"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302710
+	mother = 302711
+	851.7.23 = {
+		birth = yes
+	}
+	913.6.6 = {
+		death = yes
+	}
+}
+302713 = {
+	name = "Uzur"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302710
+	mother = 302711
+	853.4.12 = {
+		birth = yes
+	}
+	912.10.1 = {
+		death = yes
+	}
+}
+302714 = {
+	name = "Peksen"
+	female = yes
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302710
+	823.4.16 = {
+		birth = yes
+	}
+	913.9.30 = {
+		death = yes
+	}
+}
+302715 = {
+	name = "Koza"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302710
+	829.8.19 = {
+		birth = yes
+	}
+	913.10.23 = {
+		death = yes
+	}
+}
+302716 = {
+	name = "Saru"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302710
+	834.5.10 = {
+		birth = yes
+	}
+	913.2.14 = {
+		death = yes
+	}
+}
+
+#Petropavl
+# roa 1.21: character 302591 removed - the mod defines a character with the same ID
+# roa 1.21: character 302592 removed - the mod defines a character with the same ID
+# roa 1.21: character 302593 removed - the mod defines a character with the same ID
+# roa 1.21: character 302594 removed - the mod defines a character with the same ID
+# roa 1.21: character 302595 removed - the mod defines a character with the same ID
+# roa 1.21: character 302596 removed - the mod defines a character with the same ID
+# roa 1.21: character 302597 removed - the mod defines a character with the same ID
+# roa 1.21: character 302598 removed - the mod defines a character with the same ID
+# roa 1.21: character 302599 removed - the mod defines a character with the same ID
+# roa 1.21: character 302600 removed - the mod defines a character with the same ID
+# roa 1.21: character 302601 removed - the mod defines a character with the same ID
+# roa 1.21: character 302602 removed - the mod defines a character with the same ID
+# roa 1.21: character 302603 removed - the mod defines a character with the same ID
+# roa 1.21: character 302604 removed - the mod defines a character with the same ID
+# roa 1.21: character 302605 removed - the mod defines a character with the same ID
+# roa 1.21: character 302606 removed - the mod defines a character with the same ID
+# roa 1.21: character 302607 removed - the mod defines a character with the same ID
+#
+302762 = {
+	name = "Sokal"
+	dynasty = 2001108	#Imek
+	rite = tengri_pagan
+	culture = kimek
+	1012.7.30 = {
+		birth = yes
+	}
+	1036.2.18 = {
+		add_spouse = 302763
+	}
+	1071.3.4 = {
+		death = yes
+	}
+}
+302763 = {
+	name = "Sarica"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	1018.12.7 = {
+		birth = yes
+	}
+	1086.11.25 = {
+		death = yes
+	}
+}
+302764 = {
+	name = "Sibel"
+	female = yes
+	dynasty = 2001108	#Imek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302762
+	mother = 302763
+	1039.11.15 = {
+		birth = yes
+	}
+	1108.3.21 = {
+		death = yes
+	}
+}
+302765 = {
+	name = "Kozel"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	1035.6.3 = {
+		birth = yes
+	}
+	1055.7.10 = {
+		add_spouse = 302764
+	}
+	1102.10.8 = {
+		death = yes
+	}
+}
+302766 = {
+	name = "Atrak"
+	dynasty = 2001108	#Imek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302762
+	mother = 302763
+	1040.11.16 = {
+		birth = yes
+	}
+	1062.4.26 = {
+		add_spouse = 302767
+	}
+	1089.1.3 = {
+		death = yes
+	}
+}
+302767 = {
+	name = "C_iltanesi"
+	female = yes
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	1046.6.9 = {
+		birth = yes
+	}
+	1083.2.12 = {
+		death = yes
+	}
+}
+302768 = {
+	name = "Aepak"
+	dynasty = 2001108	#Imek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302762
+	mother = 302763
+	1042.12.14 = {
+		birth = yes
+	}
+	1062.12.13 = {
+		add_spouse = 302769
+	}
+	1134.1.21 = {
+		death = yes
+	}
+}
+302769 = {
+	name = "C_ilen"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	1040.6.12 = {
+		birth = yes
+	}
+	1095.8.18 = {
+		death = yes
+	}
+}
+302770 = {
+	name = "Sevilay"
+	female = yes
+	dynasty = 2001108	#Imek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302762
+	mother = 302763
+	1045.12.4 = {
+		birth = yes
+	}
+	1118.4.27 = {
+		death = yes
+	}
+}
+302771 = {
+	name = "Koza"
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302765
+	mother = 302764
+	1059.10.20 = {
+		birth = yes
+	}
+	1121.8.13 = {
+		death = yes
+	}
+}
+302772 = {
+	name = "Sarica"
+	female = yes
+	dynasty = 2001109	#Yimaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302765
+	mother = 302764
+	1062.1.3 = {
+		birth = yes
+	}
+	1127.5.14 = {
+		death = yes
+	}
+}
+302773 = {
+	name = "Sokal"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302766
+	mother = 302767
+	1065.10.21 = {
+		birth = yes
+	}
+	1122.5.28 = {
+		death = yes
+	}
+}
+302774 = {
+	name = "Sirin"
+	female = yes
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302766
+	mother = 302767
+	1066.1.24 = {
+		birth = yes
+	}
+	1114.11.15 = {
+		death = yes
+	}
+}
+302775 = {
+	name = "Kubasar"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302766
+	mother = 302767
+	1068.10.8 = {
+		birth = yes
+	}
+	1120.3.5 = {
+		death = yes
+	}
+}
+302776 = {
+	name = "Sirma"
+	female = yes
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302768
+	mother = 302769
+	1060.12.16 = {
+		birth = yes
+	}
+	1063.2.27 = {
+		death = yes
+	}
+}
+302777 = {
+	name = "Uzur"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302768
+	mother = 302769
+	1065.8.3 = {
+		birth = yes
+	}
+	1139.10.14 = {
+		death = yes
+	}
+}
+302778 = {
+	name = "Tugor"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302768
+	mother = 302769
+	1067.7.25 = {
+		birth = yes
+	}
+	1122.5.8 = {
+		death = yes
+	}
+}
+302779 = {
+	name = "Peksen"
+	female = yes
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302773
+	mother = 302772
+	1089.7.30 = {
+		birth = yes
+	}
+	1170.9.17 = {
+		death = yes
+	}
+}
+302780 = {
+	name = "C_ilbu"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302773
+	mother = 302772
+	1089.7.22 = {
+		birth = yes
+	}
+	1145.8.16 = {
+		death = yes
+	}
+}
+302782 = {
+	name = "Sotan"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = kimek0001
+	1139.6.11 = {
+		birth = yes
+	}
+	1159.6.19 = {
+		add_spouse = kimek0002
+	}
+	1199.6.23 = {
+		death = yes
+	}
+}
+302784 = {
+	name = "Tolun"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302782
+	mother = kimek0002
+	1160.2.17 = {
+		birth = yes
+	}
+	1222.4.29 = {
+		death = yes
+	}
+}
+kimek0001 = {
+	name = "KO_nC_ek"
+	dynasty = 2001108	#Imaek
+	rite = tengri_pagan
+	culture = kimek
+	father = 302780
+	1115.3.22 = {
+		birth = yes
+	}
+	1174.8.8 = {
+		death = yes
+	}
+}
+
+kimek0002 = {
+	name = "Dilek"
+	female = yes
+	rite = tengri_pagan
+	culture = kimek
+	1141.4.24 = {
+		birth = yes
+	}
+	1196.1.2 = {
+		death = yes
+	}
+}
+
+#MPO Fictional Kimeks
+fictional_kimeks_1 = {	#Independent Kimeks 867
+	name = "Kemenche"
+	rite = tengri_pagan
+	culture = kimek
+	821.5.6 = {
+		birth = yes
+	}
+	890.6.8 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_2 = {	#Independent Kimeks 867
+	name = "Begluk"
+	rite = tengri_pagan
+	culture = kimek
+	838.2.26 = {
+		birth = yes
+	}
+	888.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_3 = {	#Independent Kimeks 867
+	name = "Togli"
+	rite = tengri_pagan
+	culture = kimek
+	841.11.14 = {
+		birth = yes
+	}
+	889.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_4 = {	#Independent Kimeks 867
+	name = "Pulad"
+	rite = tengri_pagan
+	culture = kimek
+	834.8.7 = {
+		birth = yes
+	}
+	884.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character fictional_kimeks_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_11 removed - the mod defines a character with the same ID
+
+fictional_kimeks_12 = {	#Kimeks in Cumania 1066
+	name = "Eltut"
+	rite = tengri_pagan
+	culture = kimek
+	1018.1.18 = {
+		birth = yes
+	}
+	1074.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_13 = {	#Kimeks in Cumania 1066
+	name = "Togortok"
+	rite = tengri_pagan
+	culture = kimek
+	1030.8.27 = {
+		birth = yes
+	}
+	1072.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_14 = {	#Kimeks in Cumania 1066
+	name = "Alpra"
+	rite = tengri_pagan
+	culture = kimek
+	1043.6.22 = {
+		birth = yes
+	}
+	1102.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character fictional_kimeks_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_19 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_20 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_21 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_22 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_23 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_24 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_25 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_26 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_27 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_28 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_29 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_30 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_31 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_32 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_33 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_34 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_35 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_36 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_37 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_38 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_39 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_40 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_41 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_42 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_43 removed - the mod defines a character with the same ID
+
+fictional_kimeks_44 = {	#Indep Kimeks 1178
+	name = "BorC_"
+	rite = tengri_pagan
+	culture = kimek
+	1129.6.11 = {
+		birth = yes
+	}
+	1192.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_45 = {	#Indep Kimeks 1178
+	name = "Zeyhan"
+	rite = tengri_pagan
+	culture = kimek
+	1143.1.29 = {
+		birth = yes
+	}
+	1197.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_46 = {	#Indep Kimeks 1178
+	name = "Etrek"
+	rite = tengri_pagan
+	culture = kimek
+	1118.11.16 = {
+		birth = yes
+	}
+	1180.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character fictional_kimeks_47 removed - the mod defines a character with the same ID
+
+fictional_kimeks_48 = {	#Herder Kimeks 1178
+	name = "Aepak"
+	rite = tengri_pagan
+	culture = kimek
+	1111.6.18 = {
+		birth = yes
+	}
+	1184.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_49 = {	#Herder Kimeks 1178
+	name = "Kemenche"
+	rite = tengri_pagan
+	culture = kimek
+	1121.7.19 = {
+		birth = yes
+	}
+	1184.1.1 = {
+		death = yes
+	}
+}
+
+fictional_kimeks_50 = {	#Herder Kimeks 1178
+	name = "Chilbuk"
+	rite = tengri_pagan
+	culture = kimek
+	1114.8.6 = {
+		birth = yes
+	}
+	1186.1.1 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character fictional_kimeks_51 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_52 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_53 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_54 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_55 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_56 removed - the mod defines a character with the same ID
+
+# roa 1.21: character fictional_kimeks_57 removed - the mod defines a character with the same ID

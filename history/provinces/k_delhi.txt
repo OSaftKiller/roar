@@ -1,4 +1,4 @@
-# k_delhi
+﻿# k_delhi
 ## d_kuru ###################################
 ### c_delhi
 1365 = {	# Indraprastha
@@ -7,12 +7,20 @@
 
 	holding = castle_holding
 
-	special_building_slot = iron_pillar_of_delhi_01
+	special_district_slot = iron_pillar_of_delhi_01_district
 
 	# History
 	769.1.1 = {
-		buildings = { castle_04 }
-		special_building = iron_pillar_of_delhi_01
+		districts = { # roa: castle level
+			district = {
+				type = castle_holding_district
+				level = 4
+			}
+			district = {
+				type = iron_pillar_of_delhi_01_district
+				level = 1
+			}
+		}
 	}
 }
 3447 = {	# Dhilika
@@ -64,8 +72,13 @@
 	culture = hindustani
 	rite = vaishnavism
 
-	special_building_slot = har_ki_pauri_temple_01
-	special_building = har_ki_pauri_temple_01
+	special_district_slot = har_ki_pauri_temple_01_district
+	districts = { # roa: har_ki_pauri_temple_01
+		district = {
+			type = har_ki_pauri_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -213,8 +226,13 @@
 	culture = brajji
 	rite = vaishnavism
 
-	special_building_slot = krishna_janmasthan_temple_01
-	special_building = krishna_janmasthan_temple_01
+	special_district_slot = krishna_janmasthan_temple_01_district
+	districts = { # roa: krishna_janmasthan_temple_01
+		district = {
+			type = krishna_janmasthan_temple_01_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -360,8 +378,10 @@
 	culture = hindustani
 	rite = vaishnavism
 
-	special_building_slot = sankassa_01
-	special_building = sankassa_01
+	special_district_slot = sankassa_01_district
+	districts = { # roa: 1.21 district history
+		district = { type = sankassa_01_district level = 1 }
+	}
 
 	# History
 }

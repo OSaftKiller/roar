@@ -1,4 +1,5 @@
-﻿banjar = {
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+banjar = {
 	# Malay + Dayak in the 12th-14th century ; first contact would be around 520 AD though
 	color = banjar
 
@@ -19,10 +20,10 @@
 	#name_list = name_list_malayic - old RoA
 	name_list = name_list_malay
 
-	coa_gfx = { malay_coa_gfx austronesian_group_coa_gfx }
+	coa_gfx = { malay_coa_gfx austronesian_group_coa_gfx burman_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { malay_clothing_gfx southeast_asian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	ethnicities = {
 		85 = asian_malay

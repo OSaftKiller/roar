@@ -1,4 +1,4 @@
-# k_ayrarat
+﻿# k_ayrarat
 ## d_hayk-shirak ###################################
 ### c_hayk
 681 = { 	# Ani
@@ -7,31 +7,51 @@
 	culture = armenian
 	holding = castle_holding
 
-	special_building_slot = ani_temple
+	special_district_slot = ani_temple_district
 
 	# History
 	1.1.1 = {
-		special_building = ani_temple
+		districts = { # roa: ani_temple
+			district = {
+				type = ani_temple_district
+				level = 1
+			}
+		}
 	}
 	1001.1.1 = {
-		special_building = ani_cathedral
+		districts = { # roa: ani_cathedral
+			district = {
+				type = ani_temple_district
+				level = 2
+			}
+		}
 	}
 	# conquest of Ani by Seljuks
 	1064.1.1 = {
 		# 1064-1124(?) as mosque
-		special_building = ani_mosque
+		districts = { # roa: ani_mosque
+			district = {
+				type = ani_temple_district
+				level = 3
+			}
+		}
 	}
 	1066.1.1 = {
-		buildings = {
-			hill_forts_02
-			#hill_farms_01
-			barracks_01
+		# roa: Legacy hill_forts_02, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 2 }
+			district = { type = military_district level = 1 }
 		}
 	}
 	# 1124-1199 - various wars between Muslims and Georgians have resulted in Ani Cathedral shifting back and forth between mosque and church
 	1200.1.1 = {
 		# eventual full restoration of Cathedral by Zakarids
-		special_building = ani_cathedral
+		districts = { # roa: ani_cathedral
+			district = {
+				type = ani_temple_district
+				level = 2
+			}
+		}
 	}
 }
 17908 = {	# Mren
@@ -67,7 +87,12 @@
 	rite = armenian_rite
 	culture = armenian
 	holding = castle_holding
-	special_building = mount_aragats
+	districts = { # roa: mount_aragats
+		district = {
+			type = mount_aragats_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -93,8 +118,8 @@
 			limit = {
 				has_tgp_dlc_trigger = yes
 			}
-			add_special_building_slot = dvin_shuka_01
-			add_special_building = dvin_shuka_02
+			# roa 1.21: removed - special building does not exist in 1.21: add_special_district_slot = dvin_shuka_01_district
+			# roa 1.21: removed - special building does not exist in 1.21: add_special_district = dvin_shuka_02_district
 		}
 	}
 
@@ -105,8 +130,8 @@
 				limit = {
 					has_tgp_dlc_trigger = yes
 				}
-				remove_building = dvin_shuka_02
-				add_special_building = dvin_shuka_01
+				# roa 1.21: removed - special building does not exist in 1.21: remove_building = dvin_shuka_02
+				# roa 1.21: removed - special building does not exist in 1.21: add_special_district = dvin_shuka_01_district
 			}
 		}
 	}
@@ -142,7 +167,7 @@
 
 	# History
 	304.1.1 = {
-		special_building_slot = etchmiadzin_cathedral
+		special_district_slot = etchmiadzin_cathedral_district
 	}
 }
 
@@ -238,7 +263,12 @@
 	rite = armenian_rite
 	culture = armenian
 	holding = castle_holding
-	special_building = mount_ararat
+	districts = { # roa: mount_ararat
+		district = {
+			type = mount_ararat_district
+			level = 1
+		}
+	}
 
 	# History
 }

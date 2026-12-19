@@ -163,11 +163,16 @@
 
 	holding = temple_citadel_holding
 
-	special_building_slot = po_klong_garai_01
+	special_district_slot = po_klong_garai_01_district
 
 	# History
 	1210.1.1 = {
-		special_building = po_klong_garai_01 # Exact date is uncertain
+		districts = { # roa: po_klong_garai_01
+			district = {
+				type = po_klong_garai_01_district
+				level = 1
+			}
+		} # Exact date is uncertain
 	}
 }
 16056 = { # b_virapura
@@ -199,8 +204,13 @@
 16451 = { # b_po_nagar
 	holding = church_holding
 
-	special_building_slot = po_nagar_01
-	special_building = po_nagar_01
+	special_district_slot = po_nagar_01_district
+	districts = { # roa: po_nagar_01
+		district = {
+			type = po_nagar_01_district
+			level = 1
+		}
+	}
 }
 16360 = { # b_irahani
 	holding = none

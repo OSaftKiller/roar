@@ -1,0 +1,1381 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character han_189 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_286 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_2 = {
+	name = "Daoliang_9053_4EAE" # 卢道亮
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_189
+	mother = han_zhaojun_li_1
+	trait = shy
+	475.1.1 = { birth = yes } # hypothetical
+	535.1.1 = { add_spouse = han_taiyuan_wang_41 }
+	550.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_27 = {
+	name = "Daoyu_9053_88D5" # 卢道裕
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_189
+	mother = han_zhaojun_li_1
+	476.1.1 = { birth = yes }
+	519.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_228 removed - the mod defines a character with the same ID
+
+
+han_fanyang_lu_32 = {
+	name = "Changheng_660C_8861" # 卢昌衡
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_228
+	mother = serbi_tuoba_78
+	534.1.1 = { birth = yes }
+	605.1.1 = { death = yes }
+}
+
+han_fanyang_lu_3 = {
+	name = "Sidao_601D_9053" # 卢思道
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	trait = lifestyle_poet
+	father = han_fanyang_lu_2
+	mother = han_taiyuan_wang_41
+	535.1.1 = { birth = yes }
+	586.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_402 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_33 = {
+	name = "Baosu_5B9D_7D20" # 卢宝素
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_32
+	560.1.1 = { birth = yes } # hypothetical
+	605.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_1 = {
+	name = "Chisong_8D64_677E" # 卢赤松
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_3
+	569.1.1 = { birth = yes }
+	625.7.10 = { death = yes }
+}
+
+# roa 1.21: character han_563 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_34 = {
+	name = "Zhian_5FD7_5B89" # 卢志安
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_33
+	590.1.1 = { birth = yes } # hypothetical
+	660.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_369 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_662 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_390 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_447 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_491 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_492 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_502 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_549 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_51 = {
+	name = "Youdan_53CB_61BA" # 盧友憺
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_662
+	633.1.1 = { birth = yes }
+	700.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_609 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_809 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_661 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_726 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1033 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_781 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_830 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_840 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_881 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_893 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1238 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_926 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_953 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_973 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_974 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_36 = {
+	name = "Huan_74B0" # 卢寰
+	dynasty_house = house_beizu_dafang_lu
+	rite = jingxue
+	culture = han
+	father = han_955
+	694.1.1 = { birth = yes } # hypothetical
+	750.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_992 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1001 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1444 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1049 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1064 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1096 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1105 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1106 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1107 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1120 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1128 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1129 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1144 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1154 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1166 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1179 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1222 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1258 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1279 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1291 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1293 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1313 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1316 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1347 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1350 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1370 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1385 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1602 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1456 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1465 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1482 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1495 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1501 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1515 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1517 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1527 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1551 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1564 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1570 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1571 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1572 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1619 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1966 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2099 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1673 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1708 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1711 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1756 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1787 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1788 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1828 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1854 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1855 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1874 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1882 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1918 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1951 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1952 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1957 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1960 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1995 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2010 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2092 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2094 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2148 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2140 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2173 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2175 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2176 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2194 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2199 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2202 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2242 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2248 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2274 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2315 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2320 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2332 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2335 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2356 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2359 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2360 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2416 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2422 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2430 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2488 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2794 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2574 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2585 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2589 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2593 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2647 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2677 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2679 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2686 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2386 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2765 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2767 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2785 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2793 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2823 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2833 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2852 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2854 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2904 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2964 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2966 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3005 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3018 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3153 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3221 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3242 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3253 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3308 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3312 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3326 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3350 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3353 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3370 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3437 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3510 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3605 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3675 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3747 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3787 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3800 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3165 removed - the mod defines a character with the same ID
+
+# han_3869 = {
+# 	name = "Jingsi_666F_601D"
+# 	dynasty_house = house_beizu_dafang_lu
+# 	rite = jingxue
+# 	culture = han
+# 	father = han_2677
+# 	mother = han_3564
+# 	849.1.1 = { birth = yes } # hypothetical
+# 	919.1.1 = { death = yes } # hypothetical
+# }
+
+# roa 1.21: character han_3870 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3917 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3918 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3932 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3972 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4019 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4032 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4332 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4787 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5724 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_28 = {
+	name = "Min_654F" # 卢敏
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_26
+	mother = qinghe_cui_6
+	455.1.1 = { birth = yes }
+	480.1.1 = { death = yes }
+}
+
+han_fanyang_lu_37 = {
+	name = "Yixi_7FA9_50D6" # 卢义僖
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_28
+	478.1.1 = { birth = yes }
+	541.1.1 = { death = yes }
+}
+
+han_fanyang_lu_38 = {
+	name = "Xunzhi_613B_4E4B" # 卢愻之
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_28
+	500.1.1 = { birth = yes } # hypothetical
+	550.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_52 = {
+	name = "Xunzhi_905C_4E4B" # 盧逊之
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_37
+	500.1.1 = { birth = yes } # hypothetical
+	570.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_39 = {
+	name = "Wengou_6587_69CB" # 卢文构
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_52
+	536.1.1 = { birth = yes } #dead at 64
+	599.1.16 = { death = yes } # Kaihuang 18th, Oct 15th
+}
+
+han_fanyang_lu_58 = {
+	name = "Shang_5546" # 卢商
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_57
+	750.1.1 = { birth = yes } # hypothetical
+	800.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_53 = {
+	name = "Wenji_6587_673A" # 盧文机
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_52
+	559.1.1 = { birth = yes }
+	578.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_635 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_54 = {
+	name = "Qiong_74CA" # 盧琼
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_53
+	577.1.1 = { birth = yes } # hypothetical
+	660.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_394 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_411 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_486 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_811 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_497 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_498 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_592 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_55 = {
+	name = "Xuan_9249" # 盧铉
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_54
+	640.1.1 = { birth = yes }
+	700.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_942 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_955 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1076 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_56 = {
+	name = "Ang_6602" # 盧昂
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_54
+	695.1.1 = { birth = yes }
+	765.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_1111 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1232 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_85 = {
+	name = "Yi_7FCA" # 卢翊
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_942
+	700.1.1 = { birth = yes } # hypothetical
+	766.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_57 = {
+	name = "Guang_5EE3" # 卢广
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_85
+	730.1.1 = { birth = yes } # hypothetical
+	790.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_1423 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1740 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2486 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_59 = {
+	name = "Mou_67D0"
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_54
+	800.1.1 = { birth = yes } # hypothetical
+	867.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_2229 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2980 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3048 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3169 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3290 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_83 = {
+	name = "Dan_803D" # 卢耽
+	dynasty_house = house_beizu_erfang_lu
+	rite = jingxue
+	culture = han
+	825.1.1 = { birth = yes } # hypothetical
+	880.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_84 = {
+    name = "Pan_6F58" # 卢潘
+    dynasty_house = house_beizu_erfang_lu
+    rite = jingxue
+    culture = han
+    800.1.1 = { birth = yes } # hypothetical
+    871.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_3765 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3868 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3920 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3921 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_29 = {
+	name = "Chang_6636" # 卢昶
+	dynasty_house = house_beizu_sanfang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_26
+	mother = qinghe_cui_6
+	456.1.1 = { birth = yes } # hypothetical
+	516.1.1 = { death = yes }
+}
+
+# roa 1.21: character han_994 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1147 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1173 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1366 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1637 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1941 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_2501 removed - the mod defines a character with the same ID
+
+han_fanyang_lu_30 = {
+	name = "Shangzhi_5C1A_4E4B" # 卢尚之
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_26
+	mother = qinghe_cui_6
+	463.1.1 = { birth = yes }
+	524.1.1 = { death = yes }
+}
+
+han_fanyang_lu_63 = {
+	name = "Mou_67D0"
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_30
+	479.1.1 = { birth = yes } # hypothetical
+	540.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_64 = {
+	name = "Mou_67D0"
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_63
+	495.1.1 = { birth = yes } # hypothetical
+	560.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_65 = {
+	name = "Mou_67D0"
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_64
+	511.1.1 = { birth = yes } # hypothetical
+	580.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_66 = {
+	name = "Yuke_7FBD_5BA2" # 卢羽客
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_65
+	550.1.1 = { birth = yes } # hypothetical
+	630.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_67 = {
+	name = "Maoli_8302_79AE" # 卢茂礼
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_66
+	600.1.1 = { birth = yes } # hypothetical
+	660.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_68 = {
+	name = "Zhao_91D7" # 卢钊
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_67
+	630.1.1 = { birth = yes } # hypothetical
+	690.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_69 = {
+	name = "Xiangyu_7965_7389" # 卢祥玉
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_68
+	660.1.1 = { birth = yes } # hypothetical
+	720.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_70 = {
+	name = "Zhihan_4E4B_7FF0" # 卢之翰
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_69
+	690.1.1 = { birth = yes } # hypothetical
+	760.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_71 = {
+	name = "Lun_7DB8" # 卢纶
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_70
+	trait = lifestyle_poet
+	737.1.1 = { birth = yes }
+	799.1.1 = { death = yes }
+}
+
+han_fanyang_lu_72 = {
+	name = "Shou_7DAC" # 卢绶
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_70
+	751.1.1 = { birth = yes }
+	810.1.1 = { death = yes }
+}
+
+han_fanyang_lu_74 = {
+	name = "Jianqiu_7C21_6C42" # 卢简求
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_71
+	789.1.1 = { birth = yes }
+	864.11.1 = { death = { death_reason = death_old_age } }
+}
+
+han_fanyang_lu_78 = {
+	name = "Jianneng_7C21_80FD" # 卢简能
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_71
+	790.1.1 = { birth = yes } # hypothetical
+	835.1.1 = { death = { death_reason = death_coup_failed } }
+}
+
+han_fanyang_lu_79 = {
+	name = "Jianci_7C21_8FAD" # 卢简辞
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_71
+	791.1.1 = { birth = yes } # hypothetical
+	849.1.1 = { death = yes }
+}
+
+han_fanyang_lu_82 = {
+	name = "Hongzheng_5F18_6B63" # 卢弘正
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_71
+	792.1.1 = { birth = yes } # hypothetical
+	851.1.1 = { death = yes }
+}
+
+han_fanyang_lu_73 = {
+	name = "Jianfang_7B80_65B9" # 卢简方
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_72
+	800.1.1 = { birth = yes } # hypothetical
+	880.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_75 = {
+	name = "Siye_55E3_696D" # 卢嗣业
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_74
+	850.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_76 = {
+	name = "Rubi_6C9D_5F17" # 卢汝弼
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_74
+	860.1.1 = { birth = yes } # hypothetical
+	880.1.1 = {
+		trait = lifestyle_poet
+	}
+	921.1.1 = { death = yes }
+}
+
+han_fanyang_lu_80 = {
+	name = "Yifyin_8CBD_6BB7" # 卢贻殷
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_74
+	861.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_81 = {
+	name = "Xuanxi_7384_79A7" # 卢玄禧
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_74
+	862.1.1 = { birth = yes } # hypothetical
+	900.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_77 = {
+	name = "Wenji_6587_7D00" # 卢文纪
+	dynasty_house = house_beizu_sifang_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_75
+	876.1.1 = { birth = yes }
+	951.1.1 = { death = yes }
+}
+
+han_fanyang_lu_43 = {
+	name = "Jing_9756" # 卢靖
+	dynasty_house = house_dishi_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_42
+	450.1.1 = { birth = yes } # hypothetical
+	510.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_47 = {
+	name = "Jingzuo_666F_795A" # 卢景祚
+	dynasty_house = house_dishi_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	502.1.1 = { birth = yes } # hypothetical
+	560.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_44 = {
+	name = "Jingyu_666F_88D5" # 卢景裕
+	dynasty_house = house_dishi_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	504.1.1 = { birth = yes } # hypothetical
+	544.1.1 = { death = yes }
+}
+
+han_fanyang_lu_45 = {
+	name = "Bian_8FA9" # 卢辩
+	dynasty_house = house_dishi_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	505.1.1 = { birth = yes } # hypothetical
+	557.1.1 = { death = yes }
+}
+
+han_fanyang_lu_46 = {
+	name = "Guang_5149" # 卢光
+	dynasty_house = house_dishi_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	506.1.1 = { birth = yes }
+	567.1.1 = { death = yes }
+}
+
+han_jianzhou_lu_1 = {
+	name = "Zhi_7949" # 吕祉
+	dynasty = dyn_jianzhou_lu
+	rite = daoxue
+	culture = han
+	1092.1.1 = { birth = yes }
+	1137.1.1 = {
+		death = {
+			death_reason = death_battle
+			#killer = 郦琼
+		}
+		portrait_override = {
+			portrait_modifier_overrides = {
+				custom_clothes = m_clothes_sec_tgp_chinese_roy_01_m5
+				custom_headgear = m_headgear_sec_tgp_chinese_nob_02
+			}
+		}
+	}
+}
+
+han_jianzhou_lu_2 = {
+	name = "Zhengji_6B63_5DF1" # 吕正己
+	dynasty = dyn_jianzhou_lu
+	rite = daoxue
+	culture = han
+	father = han_jianzhou_lu_1
+	trait = lustful
+	trait = craven
+	trait = deceitful
+	1125.1.1 = { birth = yes } # hypothetical
+	1145.1.1 = { add_spouse = han_lushan_su_1 }
+	1180.1.1 = { death = yes } # hypothetical
+}
+
+han_jianzhou_lu_3 = {
+	name = "Shi_6C0F" # 吕氏
+	female = yes
+	dynasty = dyn_jianzhou_lu
+	rite = daoxue
+	culture = han
+	father = han_jianzhou_lu_2
+	mother = han_lushan_su_1
+	1150.1.1 = { birth = yes } # hypothetical
+	1200.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_19 = {
+	name = "Xu_52D6" # 卢勖
+	dynasty_house = house_nanzu_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_13
+	307.1.1 = { birth = yes } # hypothetical
+	360.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_22 = {
+	name = "Gu_560F" # 卢嘏
+	dynasty_house = house_nanzu_lu
+	rite = zhengyi
+	culture = han
+	father = han_fanyang_lu_19
+	334.1.1 = { birth = yes } # hypothetical
+	411.7.1 = {
+		death = {
+			death_reason = death_execution
+			#killer = 刘渊
+		}
+	}
+}
+
+han_fanyang_lu_23 = {
+	name = "Xun_5FAA" # 卢循
+	dynasty_house = house_nanzu_lu
+	rite = zhengyi
+	culture = han
+	father = han_fanyang_lu_22
+	trait = peasant_leader
+	370.1.1 = { birth = yes } # hypothetical
+	#add_spouse = sister of Sun En
+	411.7.1 = {
+		death = {
+			death_reason = death_battle
+			#killer = 杜慧度 of Jingzhao Du
+		}
+	}
+}
+
+han_fanyang_lu_24 = {
+	name = "Shi_6C0F" # 卢氏
+	dynasty_house = house_nanzu_lu
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_23
+	female = yes
+	395.1.1 = { birth = yes } # hypothetical
+	#add_spouse = Feng Kai of Bohai Feng
+	450.1.1 = { death = yes } # hypothetical
+}
+
+
+han_fanyang_lu_4 = {
+	name = "Zhi_690D" # 卢植
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	trait = education_learning_4
+	trait = confucian_education
+	trait = theologian
+	#融外戚豪家，多列女倡歌舞於前。植侍講積年，未嘗轉眄，融以是敬之。
+	trait = chaste
+	#連戰破賊帥張角，斬獲萬餘人。角等走保廣宗，植築圍鑿塹，造作雲梯，垂當拔之。
+	trait = strategist
+	trait = military_engineer
+	#群僚無敢言，植獨抗議不同。
+	trait = brave
+	trait = zealous
+	140.1.1 = { birth = yes } # hypothetical
+	192.1.1 = { death = yes }
+	#唐太宗贞观二十一年 从祀
+	647.1.1 = {
+		effect_even_if_dead = {
+			pam_canonize_saint_effect = {	
+				CANONIZER = root #character:han_377 Canonizer need to be Confucian so using root instead
+				CANDIDATE = root
+				CONSECRATION_PROVINCE = province:9703 # Fanyang, Zhuozhou
+				PRESET = yes
+			}
+		}
+	}
+}
+
+han_fanyang_lu_9 = {
+	name = "Jie_7BC0" # 卢节
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_4
+	165.1.1 = { birth = yes } # hypothetical
+	193.1.1 = { death = { death_reason = death_battle} }
+}
+
+han_fanyang_lu_10 = {
+	name = "Jian_5109" # 卢俭
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_4
+	170.1.1 = { birth = yes } # hypothetical
+	193.1.1 = { death = { death_reason = death_battle} }
+}
+
+han_fanyang_lu_5 = {
+	name = "Yu_6BD3" # 卢毓
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_4
+	183.1.1 = { birth = yes }
+	257.1.1 = { death = yes }
+}
+
+han_fanyang_lu_6 = {
+	name = "Qin_6B3D" # 卢钦
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	trait = education_learning_3
+	father = han_fanyang_lu_5
+	portrait_override = {
+		portrait_modifier_overrides = {
+			custom_headgear = m_headgear_sec_tgp_chinese_roy_01
+		}
+	}
+	205.1.1 = { birth = yes } # hypothetical
+	278.4.24 = { death = yes }
+}
+
+han_fanyang_lu_7 = {
+	name = "Ting_73FD" # 卢珽
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_5
+	210.1.1 = { birth = yes } # hypothetical
+	270.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_8 = {
+	name = "Shi_6C0F" # 卢氏
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_5
+	female = yes
+	211.1.1 = { birth = yes } # hypothetical
+	#add_spouse = 华廙
+	270.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_11 = {
+	name = "Jian_7C21" # 卢简
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_5
+	215.1.1 = { birth = yes } # hypothetical
+	270.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_12 = {
+	name = "Zhi_5FD7" # 卢志
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_7
+	250.1.1 = { birth = yes } # hypothetical
+	266.1.1 = { add_spouse = qinghe_cui_4 }
+	312.1.1 = {
+		death = {
+			death_reason = death_execution
+			#killer = 刘渊
+		}
+	}
+}
+
+han_fanyang_lu_13 = {
+	name = "Chen_8C0C" # 卢谌
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_12
+	mother = qinghe_cui_4
+	trait = calm
+	284.1.1 = { birth = yes }
+	351.3.1 = {
+		death = {
+			death_reason = death_murdered_by_rebels
+		}
+	}
+}
+
+han_fanyang_lu_14 = {
+	name = "Mi_8B10" # 卢谧
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_12
+	mother = qinghe_cui_4
+	285.1.1 = { birth = yes } # hypothetical
+	312.1.1 = {
+		death = {
+			death_reason = death_execution
+			#killer = 刘渊
+		}
+	}
+}
+
+han_fanyang_lu_15 = {
+	name = "Shen_8A75" # 卢诜
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_12
+	mother = qinghe_cui_4
+	286.1.1 = { birth = yes } # hypothetical
+	312.1.1 = {
+		death = {
+			death_reason = death_execution
+			#killer = 刘渊
+		}
+	}
+}
+
+han_fanyang_lu_20 = {
+	name = "Ning_51DD" # 卢凝
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_13
+	308.1.1 = { birth = yes } # hypothetical
+	360.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_18 = {
+	name = "Zheng_5FB5" # 卢徵
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_13
+	309.1.1 = { birth = yes } # hypothetical
+	360.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_16 = {
+	name = "Yan_5043" # 卢偃
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_13
+	310.1.1 = { birth = yes } # hypothetical
+	360.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_17 = {
+	name = "Rong_878D" # 卢融
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_13
+	311.1.1 = { birth = yes } # hypothetical
+	360.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_21 = {
+	name = "Miao_9088" # 卢邈
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_16
+	340.1.1 = { birth = yes } # hypothetical
+	400.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_40 = {
+	name = "Zhao_662D" # 卢昭
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_16
+	341.1.1 = { birth = yes } # hypothetical
+	400.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_41 = {
+	name = "Min_73C9" # 卢珉
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_40
+	370.1.1 = { birth = yes } # hypothetical
+	420.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_25 = {
+	name = "Xuan_7384" # 卢玄
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_21
+	390.1.1 = { birth = yes } # hypothetical
+	450.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_42 = {
+	name = "Fu_8F14" # 卢辅
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_41
+	400.1.1 = { birth = yes } # hypothetical
+	460.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_26 = {
+	name = "Dushi_5EA6_4E16" # 卢度世
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_25
+	419.1.1 = { birth = yes }
+	436.1.1 = { add_spouse = qinghe_cui_6 }
+	471.1.1 = { death = yes }
+}
+
+han_fanyang_lu_31 = {
+	name = "Shi_6C0F" # 卢氏
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_26
+	mother = qinghe_cui_6
+	female = yes
+	450.1.1 = { birth = yes } # hypothetical
+	500.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_48 = {
+	name = "Jingrong_666F_878D" # 卢景融
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	503.1.1 = { birth = yes } # hypothetical
+	560.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_62 = {
+	name = "Jingming_666F_660E" # 卢景明
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_43
+	509.1.1 = { birth = yes } # hypothetical
+	600.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_61 = {
+	name = "Ze_6FA4" # 卢泽
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_62
+	590.1.1 = { birth = yes } # hypothetical
+	680.1.1 = { death = yes } # hypothetical
+}
+
+han_fanyang_lu_60 = {
+	name = "Dan_5013" # 卢倓
+	dynasty = lu_76E7_1
+	rite = jingxue
+	culture = han
+	father = han_fanyang_lu_61
+	670.1.1 = { birth = yes } # hypothetical
+	750.1.1 = { death = yes } # hypothetical
+}
+
+# roa 1.21: character han_1228 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1486 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5129 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5622 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_3257 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_4133 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_5630 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_6632 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_8952 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_12082 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1171 removed - the mod defines a character with the same ID
+
+# roa 1.21: character han_1244 removed - the mod defines a character with the same ID

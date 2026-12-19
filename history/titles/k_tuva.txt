@@ -371,6 +371,8 @@
 			930.1.1 = {
 				holder = naiman002
 			}
+			1060.5.17 = { holder = 303289 } # roa: Vanilla 1.21.2 c_telmen succession.
+			1168.2.22 = { holder = fictional_mongols_6 } # roa: Vanilla 1.21.2 c_telmen succession.
 		}
 		c_darkhadin_hotgor = {
 			#867
@@ -383,6 +385,8 @@
 			930.1.1 = {
 				holder = dukha001
 			}
+			1060.2.25 = { holder = 303013 } # roa: Vanilla 1.21.2 c_darkhad_valley includes b_darkhad.
+			1168.1.18 = { holder = 303019 } # roa: Vanilla 1.21.2 c_darkhad_valley includes b_darkhad.
 		}
 		c_por-bayzyn = {
 			843.3.22 = {
@@ -391,6 +395,8 @@
 			930.1.1 = {
 				holder = dukha001
 			}
+			1057.6.28 = { holder = 303083 } # roa: Vanilla 1.21.2 c_arzhan includes b_por_bajin.
+			1153.7.15 = { holder = 303022 } # roa: Vanilla 1.21.2 c_arzhan includes b_por_bajin.
 		}
 		c_samagaltay = {
 			843.3.22 = {

@@ -105,6 +105,7 @@ hindustani = {
 	heritage = heritage_indo_aryan
 	language = language_sauraseni
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain # roa: settled culture head rule
 	traditions = {
 		tradition_city_keepers
 		tradition_hereditary_hierarchy
@@ -429,6 +430,7 @@ brahui = {
 	heritage = heritage_indo_aryan
 	language = language_north_dravidian
 	martial_custom = martial_custom_male_only
+	head_determination = head_determination_domain # roa: settled culture head rule
 	traditions = {
 		tradition_astute_diplomats 
 		tradition_culture_blending

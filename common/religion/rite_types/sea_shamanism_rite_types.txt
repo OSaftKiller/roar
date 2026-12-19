@@ -1,4 +1,4 @@
-bugaism = {
+﻿bugaism = {
 	faith = bugaism
 	icon = bugaism_02
 	color = { 41 177 86 }

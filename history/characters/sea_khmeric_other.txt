@@ -1,4 +1,4 @@
-#### Bnam ####
+﻿#### Bnam ####
 sea_bnam_ca_mau_01_fic = {
 	name = "Nouth"
 	rite = shaivism

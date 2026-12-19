@@ -1,0 +1,107 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF NIVKH PLACEHOLDER RULERS ON THE CONTINENT
+# No solid data to set historical rulers, all fics
+# {
+
+### Amgun
+# roa 1.21: character nivkh_amgun_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_amgun_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_amgun_20_fic removed - the mod defines a character with the same ID
+
+### Nurgan
+# roa 1.21: character nivkh_nurgan_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_nurgan_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_nurgan_20_fic removed - the mod defines a character with the same ID
+
+### Tugur
+# roa 1.21: character nivkh_tugur_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tugur_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tugur_20_fic removed - the mod defines a character with the same ID
+
+### Khadul
+# roa 1.21: character nivkh_khadul_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_khadul_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_khadul_20_fic removed - the mod defines a character with the same ID
+
+### Yam Alin
+# roa 1.21: character nivkh_yamalin_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_yamalin_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_yamalin_20_fic removed - the mod defines a character with the same ID
+
+### Tudali
+# roa 1.21: character nivkh_tudali_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tudali_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tudali_20_fic removed - the mod defines a character with the same ID
+
+### Kerin
+# roa 1.21: character nivkh_kerin_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_kerin_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_kerin_20_fic removed - the mod defines a character with the same ID
+
+# }
+# END OF NIVKH PLACEHOLDER RULERS ON THE CONTINENT
+################################################
+
+################################################
+# START OF NIVKH PLACEHOLDER RULERS SAKHALIN
+# No solid data to set historical rulers, all fics
+# {
+
+### Pogibi
+# roa 1.21: character nivkh_pogibi_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_pogibi_12 removed - the mod defines a character with the same ID
+
+### Tarayka
+# roa 1.21: character nivkh_tarayka_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character nivkh_tarayka_12 removed - the mod defines a character with the same ID
+
+# }
+# END OF NIVKH PLACEHOLDER RULERS SAKHALIN
+################################################

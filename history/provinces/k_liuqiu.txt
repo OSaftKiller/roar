@@ -10,7 +10,7 @@
 10463 = { # Kilai
 	holding = none
 
-	special_building_slot = fengtian_mines_01
+	special_district_slot = fengtian_mines_01_district
 }
 
 ### c_siraya

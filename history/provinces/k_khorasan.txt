@@ -1,19 +1,23 @@
-# k_khorasan
+﻿# k_khorasan
 ## d_nishapur ###################################
 ### c_nishapur
 4017 = {	#Nishapur
 	culture = tajik
 	rite = hanafi #change from Gayomarthianism, as it was a big garrison town.
 	holding = castle_holding
-	special_building = nishapur_mines_01
+	districts = { # roa: nishapur_mines_01
+		district = {
+			type = nishapur_mines_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			plantations_02
-			#cereal_fields_01
-			barracks_01
-			#hunting_grounds_01
+		# roa: Legacy plantations_02, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 2 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }
@@ -38,8 +42,13 @@
 
 	# History
 	818.1.1 = {
-		special_building_slot = imam_reza_shrine_01
-		special_building = imam_reza_shrine_01
+		special_district_slot = imam_reza_shrine_01_district
+		districts = { # roa: imam_reza_shrine_01
+			district = {
+				type = imam_reza_shrine_01_district
+				level = 1
+			}
+		}
 	}
 	1060.1.1 = {
 		rite = hanafi
@@ -141,19 +150,18 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			cereal_fields_01
+		# roa: Legacy cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	960.1.1 = {
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			cereal_fields_01
-			plantations_01
-			#pastures_01
-			#military_camps_01
+		# roa: Legacy cereal_fields_01, plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1160.1.1 = {
@@ -310,7 +318,7 @@
 	culture = tajik
 	rite = mahayana
 	holding = castle_holding
-	special_building_slot = minarets_and_remains_of_jam_01
+	special_district_slot = minarets_and_remains_of_jam_01_district
 }
 4224 = {	#Khasht
 	holding = city_holding	#placeholder
@@ -366,25 +374,25 @@
 			limit = {
 				has_tgp_dlc_trigger = yes
 			}
-			add_special_building_slot = herat_bazaar_01
-			add_special_building = herat_bazaar_01
+			add_special_district_slot = herat_bazaar_01_district
+			add_special_district = herat_bazaar_01_district
 		}
 	}
 
 	# History
 	867.1.1 = {
-		buildings = {
-			cereal_fields_01
+		# roa: Legacy cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 	987.1.1 = {
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			cereal_fields_01
-			plantations_01
-			#hunting_grounds_01
+		# roa: Legacy cereal_fields_01, plantations_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -489,8 +497,9 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			watchtowers_01
+		# roa: Legacy watchtowers_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
 		}
 	}
 	900.1.1 = {
@@ -501,10 +510,10 @@
 		rite = hanafi
 	}
 	1066.1.1 = {
-		buildings = {
-			watchtowers_01
-			pastures_01
-			#hunting_grounds_01
+		# roa: Legacy watchtowers_01, pastures_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 	1230.1.1 = { culture = mongol }

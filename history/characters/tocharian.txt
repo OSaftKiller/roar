@@ -1,0 +1,81 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Aksu
+# roa 1.21: character 166702 removed - the mod defines a character with the same ID
+# roa 1.21: character 166703 removed - the mod defines a character with the same ID
+# roa 1.21: character 166704 removed - the mod defines a character with the same ID
+# roa 1.21: character 166705 removed - the mod defines a character with the same ID
+# roa 1.21: character 166706 removed - the mod defines a character with the same ID
+# roa 1.21: character 166707 removed - the mod defines a character with the same ID
+#Kuca
+# roa 1.21: character 166708 removed - the mod defines a character with the same ID
+# roa 1.21: character 166709 removed - the mod defines a character with the same ID
+# roa 1.21: character 166710 removed - the mod defines a character with the same ID
+# roa 1.21: character 166711 removed - the mod defines a character with the same ID
+# roa 1.21: character 166712 removed - the mod defines a character with the same ID
+# roa 1.21: character 166713 removed - the mod defines a character with the same ID
+# roa 1.21: character 166714 removed - the mod defines a character with the same ID
+# roa 1.21: character 166715 removed - the mod defines a character with the same ID
+# roa 1.21: character 166716 removed - the mod defines a character with the same ID
+# roa 1.21: character 166717 removed - the mod defines a character with the same ID
+#Karashar
+# roa 1.21: character 166718 removed - the mod defines a character with the same ID
+# roa 1.21: character 166719 removed - the mod defines a character with the same ID
+# roa 1.21: character 166720 removed - the mod defines a character with the same ID
+# roa 1.21: character 166721 removed - the mod defines a character with the same ID
+# roa 1.21: character 166722 removed - the mod defines a character with the same ID
+# roa 1.21: character 166723 removed - the mod defines a character with the same ID
+#Luntai
+# roa 1.21: character 166724 removed - the mod defines a character with the same ID
+# roa 1.21: character 166725 removed - the mod defines a character with the same ID
+# roa 1.21: character 166726 removed - the mod defines a character with the same ID
+# roa 1.21: character 166727 removed - the mod defines a character with the same ID
+# roa 1.21: character 166728 removed - the mod defines a character with the same ID
+# roa 1.21: character 166729 removed - the mod defines a character with the same ID
+#Turpan
+# roa 1.21: character 166730 removed - the mod defines a character with the same ID
+# roa 1.21: character 166731 removed - the mod defines a character with the same ID
+# roa 1.21: character 166732 removed - the mod defines a character with the same ID
+# roa 1.21: character 166733 removed - the mod defines a character with the same ID
+# roa 1.21: character 166734 removed - the mod defines a character with the same ID
+# roa 1.21: character 166735 removed - the mod defines a character with the same ID
+#Cherchen
+# roa 1.21: character 166736 removed - the mod defines a character with the same ID
+# roa 1.21: character 166737 removed - the mod defines a character with the same ID
+# roa 1.21: character 166738 removed - the mod defines a character with the same ID
+# roa 1.21: character 166739 removed - the mod defines a character with the same ID
+# roa 1.21: character 166740 removed - the mod defines a character with the same ID
+# roa 1.21: character 166741 removed - the mod defines a character with the same ID
+#Charklik
+# roa 1.21: character 166742 removed - the mod defines a character with the same ID
+# roa 1.21: character 166743 removed - the mod defines a character with the same ID
+# roa 1.21: character 166744 removed - the mod defines a character with the same ID
+# roa 1.21: character 166745 removed - the mod defines a character with the same ID
+# roa 1.21: character 166746 removed - the mod defines a character with the same ID
+# roa 1.21: character 166747 removed - the mod defines a character with the same ID
+#Loulan/Kumul
+# roa 1.21: character 166748 removed - the mod defines a character with the same ID
+# roa 1.21: character 166749 removed - the mod defines a character with the same ID
+# roa 1.21: character 166750 removed - the mod defines a character with the same ID
+# roa 1.21: character 166751 removed - the mod defines a character with the same ID
+# roa 1.21: character 166752 removed - the mod defines a character with the same ID
+# roa 1.21: character 166753 removed - the mod defines a character with the same ID
+# roa 1.21: character 166754 removed - the mod defines a character with the same ID
+# roa 1.21: character 166755 removed - the mod defines a character with the same ID
+# roa 1.21: character 166756 removed - the mod defines a character with the same ID
+
+#Aksu vassals - fictional placeholders
+# roa 1.21: character tocharian0001 removed - the mod defines a character with the same ID
+# roa 1.21: character tocharian0002 removed - the mod defines a character with the same ID
+
+tocharian_long_1 = {
+	name = "Fendui_7C89_5806"
+	dynasty = tocharian_long
+	religion = "vajrayana_faith"
+	culture = "tocharian"
+	824.1.1 = {
+		birth = yes
+	}
+	880.1.1 = {
+		death = yes
+	}
+}

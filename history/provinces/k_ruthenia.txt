@@ -1,14 +1,15 @@
-# k_ruthenia
+﻿# k_ruthenia
 ## d_kiev ###################################
 ### c_kiev
 547 = {		#Kiev
 	culture = volhynian
 	rite = slavic_pagan
 	holding = tribal_holding
-	special_building_slot = golden_gate_of_kiev_01
+	special_district_slot = golden_gate_of_kiev_01_district
 	867.1.1 = {
-		buildings = {
-			palisades_01
+		# roa: Legacy palisades_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_military_district level = 1 }
 		}
 	}
 	950.1.1 = {
@@ -19,14 +20,19 @@
 		rite = byzantine_rite
 	}
 	1024.1.1 = {
-		special_building = golden_gate_of_kiev_01
+		districts = { # roa: golden_gate_of_kiev_01
+			district = {
+				type = golden_gate_of_kiev_01_district
+				level = 1
+			}
+		}
 	}
 	1066.1.1 = {
-		buildings = {
-			castle_02
-			farm_estates_02
-			curtain_walls_01
-			#regimental_grounds_01
+		# roa: Legacy castle_02, farm_estates_02, curtain_walls_01
+		districts = { # roa: 1.21 district history
+			district = { type = castle_holding_district level = 2 }
+			district = { type = villages_district level = 2 }
+			district = { type = walls_district level = 1 }
 		}
 	}
 }
@@ -188,10 +194,9 @@
 		rite = byzantine_rite
 	}
 	1066.1.1 = {
-		buildings = {
-			hunting_grounds_01
-			peat_quarries_01
-			#outposts_01
+		# roa: Legacy hunting_grounds_01, peat_quarries_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -269,10 +274,10 @@
 		rite = byzantine_rite
 	}
 	1066.1.1 = {
-		buildings = {
-			curtain_walls_01
-			barracks_01
-			#military_camps_01
+		# roa: Legacy curtain_walls_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }
@@ -385,10 +390,10 @@
 		rite = byzantine_rite
 	}
 	1066.1.1 = {
-		buildings = {
-			curtain_walls_01
-			#peat_quarries_01
-			barracks_01
+		# roa: Legacy curtain_walls_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }

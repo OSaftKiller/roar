@@ -12,6 +12,8 @@
  game_concept_minority_culture_large: "Large Cultural Minority"
  game_concept_minority_culture_desc: "A Cultural Minority is a [minority|E] that represents a portion of the county whose [culture|E] is different from that of the county."
 
+ game_concept_minority_rite: "Rite Minority"
+ game_concept_minority_rite_desc: "A Rite Minority is a [minority|E] whose members follow a different [rite|E] from the majority in their [county|E]."
  game_concept_minority_faith: "Religious Minority"
  game_concept_minority_faith_small: "Small Religious Minority"
  game_concept_minority_faith_large: "Large Religious Minority"
@@ -20,7 +22,7 @@
 
  game_concept_migrate_minority: "$game_concept_migrate$"
  game_concept_minority_migration: "$game_concept_migration$"
- game_concept_migrate_minority_desc: "When expelled via the $task_expel_cultural_minority$ or $task_expel_religious_minority$ [councillor_tasks|E], [minorities|E] will seek out a new random county to take up residence in, with the attractiveness of the county based on its [prosperity|E], the [dread|E] of its [top_liege|E], as well as how cosmopolitan and accommodating the county is to that minority."
+ game_concept_migrate_minority_desc: "When expelled via the $task_expel_cultural_minority$ or $task_expel_religious_minority$ [councillor_tasks|E], [minorities|E] will seek out a new random county to take up residence in, with the attractiveness of the county based on its [county_prosperity|E], the [dread|E] of its [top_liege|E], as well as how cosmopolitan and accommodating the county is to that minority."
 
  # Council Tasks
 
@@ -28,19 +30,14 @@
  task_conversion_promotion_effect_desc: "#S At #V 100%#!#!:\n$TAB$The [county|E] will promote a minority [councillor.GetFaith.GetTextIcon][councillor.GetFaith.GetAdjective] population."
  MINORITIES_SYSTEM_REASON: "Minorities System"
 
- task_promote_minority: "Promote Minority in County"
- task_promote_minority_effect_desc: "A [minority|E] in the [county|E] will be promoted."
- task_promote_minority_effect_desc_faith: "A [county.MakeScope.Var('faith_to_convert').Faith.GetTextIcon][county.MakeScope.Var('faith_to_convert').Faith.GetAdjective] [minority_faith|E] will be promoted in the [county|E]."
- task_promote_minority_effect_desc_culture: "A [county.MakeScope.Var('culture_to_convert').Culture.GetName] [minority_culture|E] will be promoted in the [county|E]."
- must_have_different_faith_or_culture_to_promote_tt: "[county.GetNameNoTier] has no minorities you can promote!"
 
  task_expel_religious_minority: "Expel Religious Minorities"
- task_expel_religious_minority_desc: "Expel a [minority_faith|E] from the [county|E]"
- task_expel_religious_minority_active_desc: "Expel the [county.MakeScope.Var('faith_to_expel').Faith.GetTextIcon][county.MakeScope.Var('faith_to_expel').Faith.GetAdjective] [minority_faith|E] in [county.GetNameNoTier]"
+ task_expel_religious_minority_desc: "Expel a [minority_faith|E] from the [county|E]. Each successful migration reduces a large minority to a small one or removes a small minority."
+ task_expel_religious_minority_active_desc: "Expel the [county.MakeScope.Var('rite_to_expel').Rite.GetTextIcon][county.MakeScope.Var('rite_to_expel').Rite.GetAdjective] [minority_faith|E] in [county.GetNameNoTier]. Each successful migration reduces a large minority to a small one or removes a small minority."
 
  task_expel_cultural_minority: "Expel Cultural Minorities"
- task_expel_cultural_minority_desc: "Expel a [minority_culture|E] from the [county|E]"
- task_expel_cultural_minority_active_desc:  "Expel the [county.MakeScope.Var('culture_to_expel').Culture.GetName] [minority_culture|E] in [county.GetNameNoTier]"
+ task_expel_cultural_minority_desc: "Expel a [minority_culture|E] from the [county|E]. Each successful migration reduces a large minority to a small one or removes a small minority."
+ task_expel_cultural_minority_active_desc:  "Expel the [county.MakeScope.Var('culture_to_expel').Culture.GetName] [minority_culture|E] in [county.GetNameNoTier]. Each successful migration reduces a large minority to a small one or removes a small minority."
 
  task_invite_settlers: "Invite Settlers"
  task_kurultai_invite_settlers_1: "$task_invite_settlers$"
@@ -80,7 +77,7 @@
 
  # script values
  base_attraction_tt: "Base attraction: $VALUE|0$"
- prosperity_level_attraction_tt: "[prosperity|E]: $VALUE|0$"
+ development_level_attraction_tt: "[county_prosperity|E]: $VALUE|0$"
  liege_dread_factor_tt: "[top_liege|E] [dread|E]: $VALUE|0$"
  welcoming_policy_tt: "Cosmopolitan Policies: $VALUE|0$"
  harsh_policy_tt: "Harsh Policies: $VALUE|0$"
@@ -100,7 +97,7 @@
  minorities.0301.t: "Religious Expulsion"
  minorities.0301.desc: "All manner of heretic, infidel, and schismatic hides within the hidden underbelly of my realm, but I will tolerate it no longer! I have summoned [councillor.GetName] to direct [councillor.GetHerHim] in finally ridding [county.GetNameNoTier] of the vile..."
  minorities.0301.confirm: "CAST THEM OUT!"
- begin_expel_faith_tt: "[councillor.GetFirstNameNoTooltip] will begin expelling the [GetPlayer.MakeScope.Var('selected_faith').Faith.GetTextIcon][GetPlayer.MakeScope.Var('selected_faith').Faith.GetAdjective] [minority_faith|E] in [county.GetNameNoTier]"
+ begin_expel_faith_tt: "[councillor.GetFirstNameNoTooltip] will begin expelling the [GetPlayer.MakeScope.Var('selected_faith').Rite.GetTextIcon][GetPlayer.MakeScope.Var('selected_faith').Rite.GetAdjective] [minority_faith|E] in [county.GetNameNoTier]"
  
  minorities.0302.t: "Ethnic Expulsion"
  minorities.0302.desc: "Foreign reprobates have taken up residence in my lands, with their strange and wicked customs, complaints of their horrid stench reaching my ears daily. Today, I summon [councillor.GetName] to have [councillor.GetHerHim] finally cleanse [county.GetNameNoTier] of the plague of..."

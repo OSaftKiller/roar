@@ -1,4 +1,4 @@
-indo_hellenism = {
+﻿indo_hellenism = {
 	faith = indo_hellenism
 	icon = indo_hellenic
 	color = { 0.8 0.36 0.14 }

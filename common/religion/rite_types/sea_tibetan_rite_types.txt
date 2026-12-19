@@ -1,4 +1,4 @@
-dongba = {
+﻿dongba = {
 	faith = bon_faith
 	icon = dongba
 	color = { 0.39 0.15 0.65 }

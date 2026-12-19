@@ -1,0 +1,420 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character 190110 removed - the mod defines a character with the same ID
+# roa 1.21: character 190111 removed - the mod defines a character with the same ID
+# roa 1.21: character 190112 removed - the mod defines a character with the same ID
+# roa 1.21: character 190113 removed - the mod defines a character with the same ID
+# roa 1.21: character 190200 removed - the mod defines a character with the same ID
+# roa 1.21: character 190201 removed - the mod defines a character with the same ID
+# roa 1.21: character 190202 removed - the mod defines a character with the same ID
+# roa 1.21: character 190203 removed - the mod defines a character with the same ID
+# roa 1.21: character 190204 removed - the mod defines a character with the same ID
+# roa 1.21: character 190205 removed - the mod defines a character with the same ID
+# roa 1.21: character 190206 removed - the mod defines a character with the same ID
+# roa 1.21: character 190207 removed - the mod defines a character with the same ID
+# roa 1.21: character 190208 removed - the mod defines a character with the same ID
+# roa 1.21: character 190209 removed - the mod defines a character with the same ID
+# roa 1.21: character cedi_daughter_1 removed - the mod defines a character with the same ID
+# roa 1.21: character 190210 removed - the mod defines a character with the same ID
+# roa 1.21: character 190211 removed - the mod defines a character with the same ID
+# roa 1.21: character 190212 removed - the mod defines a character with the same ID
+# roa 1.21: character 190213 removed - the mod defines a character with the same ID
+# roa 1.21: character 190214 removed - the mod defines a character with the same ID
+# roa 1.21: character 190215 removed - the mod defines a character with the same ID
+# roa 1.21: character 190216 removed - the mod defines a character with the same ID
+# roa 1.21: character 190217 removed - the mod defines a character with the same ID
+# roa 1.21: character 190218 removed - the mod defines a character with the same ID
+# roa 1.21: character 190219 removed - the mod defines a character with the same ID
+# roa 1.21: character 190220 removed - the mod defines a character with the same ID
+# roa 1.21: character 190221 removed - the mod defines a character with the same ID
+# roa 1.21: character 190222 removed - the mod defines a character with the same ID
+# roa 1.21: character 190116 removed - the mod defines a character with the same ID
+# roa 1.21: character 190117 removed - the mod defines a character with the same ID
+# roa 1.21: character 190118 removed - the mod defines a character with the same ID
+# roa 1.21: character 178001 removed - the mod defines a character with the same ID
+# roa 1.21: character 178002 removed - the mod defines a character with the same ID
+# roa 1.21: character 178003 removed - the mod defines a character with the same ID
+# roa 1.21: character 178004 removed - the mod defines a character with the same ID
+# roa 1.21: character 178005 removed - the mod defines a character with the same ID
+# roa 1.21: character 178006 removed - the mod defines a character with the same ID
+# roa 1.21: character 191000 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191001 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191002 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191003 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191004 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191005 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191006 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191007 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191008 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191015 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191016 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191018 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191019 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191020 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191021 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191043 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191022 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191023 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191024 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191025 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191026 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191040 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191027 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191028 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191041 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191029 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191030 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191031 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191032 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191033 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191042 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191034 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191035 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191036 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191037 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191038 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191039 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191044 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191045 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191046 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character 191047 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191048 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191049 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191050 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191051 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191052 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191053 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191054 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191055 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character 191056 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191057 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191058 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191059 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191060 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191061 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191079 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191298 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191299 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191300 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191262 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191317 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191318 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191319 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191320 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191388 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191321 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191345 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191346 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191347 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191348 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191349 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191350 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191351 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191352 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191353 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191354 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191355 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191356 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191357 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191358 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191359 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191360 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191361 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191381 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191382 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191383 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191384 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191385 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191386 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191387 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191393 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191394 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191395 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191396 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191430 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191469 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191475 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191482 removed - the mod defines a character with the same ID
+	
+# roa 1.21: character 191483 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191484 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191485 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191486 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191487 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191504 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191505 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191506 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191507 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191508 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191509 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191518 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191519 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191520 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191521 removed - the mod defines a character with the same ID
+# roa 1.21: character 191685 removed - the mod defines a character with the same ID
+# roa 1.21: character 191686 removed - the mod defines a character with the same ID
+# roa 1.21: character 191687 removed - the mod defines a character with the same ID
+# roa 1.21: character 191688 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191933 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191934 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191935 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191936 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191937 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191946 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191938 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191939 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191940 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191941 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191942 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191689 removed - the mod defines a character with the same ID
+# roa 1.21: character 191690 removed - the mod defines a character with the same ID
+# roa 1.21: character 191691 removed - the mod defines a character with the same ID
+# roa 1.21: character 191943 removed - the mod defines a character with the same ID
+# roa 1.21: character 191692 removed - the mod defines a character with the same ID
+# roa 1.21: character 191693 removed - the mod defines a character with the same ID
+# roa 1.21: character 191694 removed - the mod defines a character with the same ID
+# roa 1.21: character 191695 removed - the mod defines a character with the same ID
+# roa 1.21: character 191696 removed - the mod defines a character with the same ID
+# roa 1.21: character 191697 removed - the mod defines a character with the same ID
+# roa 1.21: character 191944 removed - the mod defines a character with the same ID
+# roa 1.21: character 191945 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191698 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191823 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191824 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191825 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191826 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191827 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191874 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191875 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191876 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191877 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191911 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191926 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191960 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 191988 removed - the mod defines a character with the same ID
+
+# roa 1.21: character hardat_dor removed - the mod defines a character with the same ID
+
+# roa 1.21: character cedi_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_1 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_2 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_3 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_4 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_5 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_6 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_7 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_8 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_9 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character gupta_15 removed - the mod defines a character with the same ID
+
+# MERCHANT CHARACTERS (GDP)
+
+hindustani_sahu_joja = {
+	name = "Joja"
+	dynasty = hindustani_sahu
+	rite = svetambara
+	religion = jain_faith
+	culture = hindustani
+	990.1.1 = {
+		birth = yes
+	}
+	1055.1.1 = {
+		death = yes
+	}
+}
+
+bookmark_nattal_sahu = {
+	dna = bookmark_dna_nattal_sahu
+	name = "Nattal" # Nattal Sahu of Yoginipur (Delhi); chief of the Delhi Jains, minister to Tomara king Anangapal II, pan-Indian merchant-prince
+	dynasty = hindustani_sahu
+	rite = svetambara
+	religion = jain_faith
+	culture = hindustani
+	father = hindustani_sahu_joja
+	diplomacy = 8
+	martial = 3
+	stewardship = 12
+	intrigue = 6
+	learning = 6
+	trait = education_stewardship_4
+	trait = gregarious
+	trait = diligent
+	trait = temperate
+	disallow_random_traits = yes
+	1025.1.1 = {
+		birth = yes
+	}
+	1066.1.1 = {
+		effect = {
+			if = {
+				limit = { NOT = { has_realm_law = company_purpose_caravaneer } }
+				add_realm_law_skip_effects = company_purpose_caravaneer
+			}
+			if = {
+				limit = { NOT = { has_realm_law = company_size_small } }
+				add_realm_law_skip_effects = company_size_small
+			}
+		}
+	}
+	1100.1.1 = {
+		death = yes
+	}
+}

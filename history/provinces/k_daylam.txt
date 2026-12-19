@@ -19,7 +19,7 @@
 	culture = daylamite
 	rite = zayidi
 	holding = castle_holding
-	special_building_slot = soltaniyeh_01
+	special_district_slot = soltaniyeh_01_district
 
 	# History
 	1130.1.1 = { rite = nizari }
@@ -47,7 +47,12 @@
 
 	# History
 	865.1.1 = {
-		special_building = alamut_castle_01
+		districts = { # roa: alamut_castle_01
+			district = {
+				type = alamut_castle_01_district
+				level = 1
+			}
+		}
 	}
 }
 4324 = {	#Abhar
@@ -94,7 +99,12 @@
 	culture = daylamite
 	rite = afridunism
 	holding = castle_holding
-	special_building = mount_damavand_01
+	districts = { # roa: mount_damavand_01
+		district = {
+			type = mount_damavand_01_district
+			level = 1
+		}
+	}
 
 	# History
 	1000.1.1 = { rite = imami }
@@ -123,12 +133,22 @@
 }
 4030 = {	#Bakrabad
 	holding = city_holding
-	special_building = great_wall_of_gorgan_01
+	districts = { # roa: great_wall_of_gorgan_01
+		district = {
+			type = great_wall_of_gorgan_01_district
+			level = 1
+		}
+	}
 	#Allows Great Wall of Gurgan building to span it's full length, and was a silk manufacturing centre of nearby Old Gurgan
 }
 4031 = {	#Abaskun
 	holding = city_holding
-	special_building = great_wall_of_gorgan_01
+	districts = { # roa: great_wall_of_gorgan_01
+		district = {
+			type = great_wall_of_gorgan_01_district
+			level = 1
+		}
+	}
 	#Prosperous coastal city in the middle ages
 }
 

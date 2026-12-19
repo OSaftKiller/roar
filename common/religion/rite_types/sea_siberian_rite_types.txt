@@ -1,4 +1,4 @@
-siberian_pagan = { # Folk Beliefs of Ob-Ugric people, such as Khanty and Mansi
+﻿siberian_pagan = { # Folk Beliefs of Ob-Ugric people, such as Khanty and Mansi
 	faith = siberian_pagan
     color = { 230 230 230 }
     icon = siberian

@@ -613,11 +613,11 @@ tenet_cranial_trophies = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				trigger = { religion_tag = kaharingan_religion }
+				trigger = { rite_religion_tag = kaharingan_religion } # roa: name uses rite scope
 				desc = tenet_headhunting_dayak_name
 			}
 			triggered_desc = {
-				trigger = { religion_tag = dayawism_religion }
+				trigger = { rite_religion_tag = dayawism_religion } # roa: name uses rite scope
 				desc = tenet_headhunting_filipino_name
 			}
 			triggered_desc = {
@@ -656,7 +656,7 @@ tenet_cranial_trophies = {
 		}
 		if = {
 			limit = {
-				has_doctrine = pagan_hostility_doctrine
+				rite_has_doctrine = pagan_hostility_doctrine
 			}
 			value = faith_tenet_cost_mid
 		}
@@ -877,7 +877,7 @@ tenet_preservation = {
 	}
 	
 	parameters = {
-		building_temples_gives_prosperity
+		building_temples_gives_prosperity # roa: 1.21 Preservation parameter
 		monastic_schools_allowed_in_every_holding_type
 		take_vows_active
 	}

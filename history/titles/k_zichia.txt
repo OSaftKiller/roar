@@ -771,7 +771,6 @@ c_nicopsia_new = {
 					NOT = { has_dlc_feature = roads_to_power }
 				}
 				holder = {
-					empty_treasury_when_abandoning_landed_life_effect = yes
 					change_government = feudal_government
 				}
 			}
@@ -902,6 +901,7 @@ c_zichia = {
 	1143.1.1 = {
 		holder = siward_3
 	}	
+	1168.1.1 = { holder = 216524 } # roa: Vanilla 1.21.2 c_zichia succession.
 }
 
 c_tuapse = {

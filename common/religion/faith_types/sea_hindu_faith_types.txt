@@ -201,21 +201,8 @@ shakta_faith = {
 	}
 }
 
-smartism = {
-	faith = smartism
-
-	color = { 1.0 0.3 0.3 }
-
-	tenets = {
-		tenet_reincarnation
-		tenet_asceticism
-		tenet_bhakti
-	}
-
-	doctrines = {
-		doctrine_monasticism_accepted
-	}
-}
+# roa 1.21: removed a rite-format "smartism" block here (faith = / tenets = are not valid in faith_types);
+# the vanilla rite smartism (02_mainline_rite_types.txt) is used. ROAR intended tenets: reincarnation, asceticism, bhakti.
 
 smartism = {
 	main_rite = smartism

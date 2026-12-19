@@ -1,4 +1,4 @@
-# k_novgorod
+﻿# k_novgorod
 ## d_novgorod ###################################
 ### c_novgorod
 5137 = {	#Novgorod
@@ -6,8 +6,9 @@
 	rite = slavic_pagan
 	holding = tribal_holding
 	867.1.1 = {
-		buildings = {
-			war_camps_01
+		# roa: Legacy war_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_military_district level = 1 }
 		}
 	}
 	950.1.1 = {
@@ -18,11 +19,10 @@
 		rite = byzantine_rite
 	}
 	1066.1.1 = {
-		buildings = {
-			ramparts_01
-			barracks_01
-			#hunting_grounds_01
-			#outposts_01
+		# roa: Legacy ramparts_01, barracks_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }

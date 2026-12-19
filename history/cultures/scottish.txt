@@ -20,7 +20,7 @@
 	discover_innovation = innovation_bannus
 	discover_innovation = innovation_catapult
 	#
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_crop_rotation
 	#
 	join_era = culture_era_early_medieval
@@ -34,7 +34,7 @@
 	#
 	discover_innovation = innovation_royal_prerogative
 	discover_innovation = innovation_armilary_sphere
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_currency_02
 	discover_innovation = innovation_burhs
 	discover_innovation = innovation_chronicle_writing
@@ -57,7 +57,7 @@
 	discover_innovation = innovation_land_grants
 	discover_innovation = innovation_scutage
 	discover_innovation = innovation_guilds
-	discover_innovation = innovation_development_03
+	discover_innovation = innovation_prosperity_03
 	discover_innovation = innovation_currency_03
 	discover_innovation = innovation_men_at_arms
 	discover_innovation = innovation_trebuchet

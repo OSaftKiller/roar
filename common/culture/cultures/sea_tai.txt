@@ -1,4 +1,5 @@
-﻿shan = {
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+shan = {
 	color = shan
 
 	created = 1150.1.1
@@ -19,10 +20,10 @@
 
 	name_list = name_list_shan
 
-	coa_gfx = { tai_group_coa_gfx }
+	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { tai_clothing_gfx indian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { tai_clothing_gfx southeast_asian_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -54,10 +55,10 @@ siamese = {
 
 	name_list = name_list_siamese
 
-	coa_gfx = { tai_group_coa_gfx }
+	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
 	clothing_gfx = { siamese_clothing_gfx tai_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -89,10 +90,10 @@ lanna = {
 
 	name_list = name_list_lanna
 
-	coa_gfx = { tai_group_coa_gfx }
+	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { tai_clothing_gfx indian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { tai_clothing_gfx southeast_asian_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -124,10 +125,10 @@ lao = {
 
 	name_list = name_list_lao
 
-	coa_gfx = { tai_group_coa_gfx }
+	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { tai_clothing_gfx indian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { tai_clothing_gfx southeast_asian_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -159,10 +160,10 @@ ahom = {
 
 	name_list = name_list_tai
 
-	coa_gfx = { tai_group_coa_gfx }
+	coa_gfx = { tai_group_coa_gfx chinese_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { tai_clothing_gfx indian_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { tai_clothing_gfx southeast_asian_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }

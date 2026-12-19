@@ -1,4 +1,5 @@
-﻿
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+
 dagestani = {
 	color = { 0.4 0.3 0.1 }
 
@@ -590,8 +591,8 @@ udi = {
 	name_list = name_list_avaric
 
 	coa_gfx = { dagestani_coa_gfx steppe_coa_gfx iranian_group_coa_gfx byzantine_group_coa_gfx }
-	building_gfx = { mediterranean_building_gfx iranian_building_gfx byzantine_building_gfx }
-	clothing_gfx = { iranian_clothing_gfx mena_clothing_gfx byzantine_clothing_gfx }
+	building_gfx = { mediterranean_building_gfx }
+	clothing_gfx = { iranian_clothing_gfx mena_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 
 	house_coa_frame = house_frame_02

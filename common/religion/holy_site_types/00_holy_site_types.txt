@@ -45,7 +45,7 @@ rome = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -65,13 +65,13 @@ cologne = {
 
 	county_holder_character_modifier = {
 		learning = 1
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -81,7 +81,7 @@ cologne = {
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		cultural_head_fascination_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -121,8 +121,8 @@ kent = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -147,8 +147,8 @@ constantinople = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -221,7 +221,7 @@ aksum = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -243,8 +243,8 @@ napata = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -393,7 +393,7 @@ farz = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -419,7 +419,7 @@ kerala = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		travel_danger = -1
 	}
 
@@ -501,13 +501,13 @@ visoki = {
 	}
 
 	county_holder_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -532,7 +532,7 @@ ragusa = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -551,22 +551,22 @@ esztergom = {
 	county = c_esztergom
 
 	county_holder_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_prestige_gain_mult = 0.01
 	}
 }
@@ -638,7 +638,7 @@ carthage_adoptionist = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -749,7 +749,7 @@ cordoba = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -759,7 +759,7 @@ cordoba = {
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -850,7 +850,7 @@ nadjaf = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -868,7 +868,7 @@ damascus = {
 	county = c_damascus
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
@@ -879,12 +879,12 @@ damascus = {
 
 	faith_character_modifier = {
 		levy_size = 0.05
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		levy_size = 0.005
 	}
 }
@@ -925,8 +925,8 @@ kufa = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -951,7 +951,7 @@ basra = { # Location where the Ibadi school of thought originated.
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -973,7 +973,7 @@ nizwa = { # Where the Ibadi took refuge after being exiled.
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -998,7 +998,7 @@ sijilmasa = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -1024,7 +1024,7 @@ bahrein = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -1075,8 +1075,8 @@ qom = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1125,7 +1125,7 @@ baalbek = { # Birthplace of Sheikh Adi, who was renowned his great asceticism as
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1173,7 +1173,7 @@ nishapur = { #See also Behafaridism, since it was Behafar's birthplace.
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -1197,7 +1197,7 @@ dashtestan = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1222,7 +1222,7 @@ zozan = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -1276,7 +1276,7 @@ sufed = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -1323,7 +1323,7 @@ panticapaeum = { #Major Radhanite settlement on the Steppe
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		defender_holding_advantage = 0.5
 	}
 
@@ -1374,7 +1374,7 @@ kochi = { #Place from which the Kochin Jews get their name
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1450,7 +1450,7 @@ babylon = { # Babylon was very important in early Judaism, where the Babylonian 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1478,8 +1478,8 @@ ahvaz = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -1502,7 +1502,7 @@ samarkand = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -1527,7 +1527,7 @@ udabhanda = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1552,7 +1552,7 @@ toledo = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1576,8 +1576,8 @@ memphis = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 }
 
 	faith_character_modifier = {
@@ -1679,7 +1679,7 @@ sanchi = { # Important temple complex
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1702,7 +1702,7 @@ ajanta = { # Caves & stone-cut temples, proto-Indian cave art.
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1726,7 +1726,7 @@ sagya = { # Sa'gya - Holy Site for Lamaism/Nangchos
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1768,7 +1768,7 @@ pagan = { # Shwedagon Pagoda - A sacred stupa built around year 500
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -1844,7 +1844,7 @@ atamasthana = { # Atamasthana, or the Eight sacred places, are locations visited
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -1863,22 +1863,22 @@ amaravati = { # Amaravati - An important place for the early spread and developm
 	county = c_nallamala
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_piety_gain_mult = 0.01
 	}
 }
@@ -1944,7 +1944,7 @@ mathura = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2015,7 +2015,7 @@ ujjayini = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -2090,8 +2090,8 @@ badrinath = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2116,8 +2116,8 @@ shringeri = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2137,7 +2137,7 @@ konarak = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_gold_cost = -0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2182,17 +2182,17 @@ bantey_srei = { #Vaishnavism
 	barony = b_tribhuvanamaheshvara
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_speed = -0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		great_project_build_speed = -0.05
 	}
 
@@ -2239,7 +2239,7 @@ muara_takus = { #Vajrayana
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_gold_cost = -0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2310,7 +2310,7 @@ preah_vihear = { #Shaivism
 	barony = b_prea_vihear
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -2320,14 +2320,14 @@ preah_vihear = { #Shaivism
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		jungle_advantage = 3
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -2341,7 +2341,7 @@ my_son = { #Shaivism
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -2361,7 +2361,7 @@ bayon = { #Mahayana
 	county = c_angkor
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -2371,13 +2371,13 @@ bayon = { #Mahayana
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		wetlands_prosperity_growth_factor = 0.2
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_piety_gain_mult = 0.01
 	}
 }
@@ -2393,7 +2393,7 @@ bumiayu = { #Shaivism
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2418,7 +2418,7 @@ khao_khlang_nai = { #Vaishnavism
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_gold_cost = -0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2444,7 +2444,7 @@ bupaya = { #Theravada
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2470,7 +2470,7 @@ palitana = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -2518,8 +2518,8 @@ ranakpur = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -2548,7 +2548,7 @@ ellora = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_culture_opinion = 5
 	}
 
@@ -2569,7 +2569,7 @@ sittannavasal = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -2594,7 +2594,7 @@ itanagar = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -2642,7 +2642,7 @@ rima = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -2685,7 +2685,7 @@ kathmandu = {
 	county = c_kathmandu
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -2695,7 +2695,7 @@ kathmandu = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_faith_opinion = 5
 	}
 
@@ -2762,8 +2762,8 @@ jumla = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -2933,7 +2933,7 @@ yijinai = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_gold_cost = -0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3012,7 +3012,7 @@ nok_kundi = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		build_gold_cost = -0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3037,7 +3037,7 @@ adur_farnbag = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3056,7 +3056,7 @@ adur_burzen_mihr = {
 	barony = b_rivand
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -3066,7 +3066,7 @@ adur_burzen_mihr = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		drylands_prosperity_growth_factor = 0.2
 	}
 
@@ -3235,7 +3235,7 @@ ani = { # Great temple site in Zoroastrian Armenia
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3504,7 +3504,7 @@ raivola = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3528,8 +3528,8 @@ hiiumaa = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3628,8 +3628,8 @@ novgorod = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3677,7 +3677,7 @@ plock = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -3828,7 +3828,7 @@ kerch = { # Crimea
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		build_herd_cost = -0.01
 	}
 
@@ -4001,7 +4001,7 @@ preslav = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		county_fertility_growth_mult = 0.01
 	}
 
@@ -4027,7 +4027,7 @@ athens = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -4051,8 +4051,8 @@ carthage = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -4126,8 +4126,8 @@ kabul = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4226,7 +4226,7 @@ balkh = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4274,8 +4274,8 @@ purang = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4348,7 +4348,7 @@ ob = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4453,22 +4453,22 @@ bordeaux = {
 	county = c_bordeaux
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
-		monthly_county_control_growth_factor = 0.5
+		monthly_control_change_mult = 0.5
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.02
+		monthly_control_change_mult = 0.02
 		monthly_income_mult = 0.005
 	}
 }
@@ -4520,7 +4520,7 @@ jenne = { # An important centre of Siguic influence, albeit not an intrinsically
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -4544,8 +4544,8 @@ niani = { # Another important centre of influence, at least later in the timefra
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4570,7 +4570,7 @@ kukiya = { # Capital of the historic Kawkaw Empire.
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4644,22 +4644,22 @@ garumele = { # Garumele, a capital of the Kanem Empire.
 	county = c_garumele
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_income_mult = 0.005
 	}
 }
@@ -4696,7 +4696,7 @@ el_fasher = { # One of the easternmost important sites of historic Bori paganism
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -4750,7 +4750,7 @@ kisi = { # Cult activity attested here around the turn of the millennium, potent
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -4776,7 +4776,7 @@ sherbro = { # Specifically Sherbro Island, another place with some evidence of c
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -4799,8 +4799,8 @@ kayor = { # An important regional centre.
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -4878,8 +4878,8 @@ kumasi = { # A centre for the Ashanti people, albeit later in the period.
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -4961,7 +4961,7 @@ aswan = { # For Philae, site of some of the last great Kemetic building projects
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -4983,13 +4983,13 @@ wadi_el_milk = { # Historic traces of Kushitic cults have actually been found he
 }
 
 	county_holder_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		desert_prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -5037,7 +5037,7 @@ sennar = { # Potentially historically important region for these cults.
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -5157,8 +5157,8 @@ danakil = { # Potentially historically important region for this faith.
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -5231,7 +5231,7 @@ makhir = { # A place of pilgrimage for two rather important Somali clans.
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5253,7 +5253,7 @@ mogadishu = { # An extremely important local city, and thus probable religious h
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -5283,7 +5283,7 @@ kirinyaga = { # Mount Kenya. Central to Kikuyu worship of Ngai
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5309,7 +5309,7 @@ mangea = { # Significant mythical origin of the Mijikenda
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -5437,8 +5437,8 @@ suzhou = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5488,8 +5488,8 @@ mount_longhu = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5729,7 +5729,7 @@ fuji = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5937,7 +5937,7 @@ hangzhou = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -5962,7 +5962,7 @@ wutai = { # Mount Wutai
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -5993,8 +5993,8 @@ emei = { # Mount Emei
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6025,8 +6025,8 @@ jiuhua = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -6045,7 +6045,7 @@ putuo = {
 	county = c_yuezhou_1
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -6055,7 +6055,7 @@ putuo = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5 #Center of Worship for Guanyin - Boddhisatva of Compassion
+		popular_opinion_add = 5 #Center of Worship for Guanyin - Boddhisatva of Compassion
 		different_faith_opinion = 5
 	}
 
@@ -6083,7 +6083,7 @@ wenang = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -6130,8 +6130,8 @@ tengchong = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6179,7 +6179,7 @@ shicheng = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -6284,7 +6284,7 @@ xuhen = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -6310,7 +6310,7 @@ chang_an = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6328,7 +6328,7 @@ bulguksa = {
 	county = c_gyeongju
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
@@ -6344,7 +6344,7 @@ bulguksa = {
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		controlled_province_advantage = 0.5
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -6385,8 +6385,8 @@ cotabato = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6483,7 +6483,7 @@ mantalingajan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -6516,8 +6516,8 @@ danai = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6539,8 +6539,8 @@ magadha = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6569,8 +6569,8 @@ vien_chan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -6592,8 +6592,8 @@ hsenwi = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -6615,8 +6615,8 @@ sukhothai = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -6638,8 +6638,8 @@ cao_bang = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -6843,7 +6843,7 @@ awa = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
@@ -6942,7 +6942,7 @@ sukadana = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -7025,7 +7025,7 @@ turpan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -7054,8 +7054,8 @@ qufu = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7103,7 +7103,7 @@ linzi = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7128,7 +7128,7 @@ bianliang = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -7147,22 +7147,22 @@ zhuolu = {
 	county = c_datong
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_prestige_gain_mult = 0.01
 	}
 }
@@ -7218,7 +7218,7 @@ qiongzhou = {
 	county = c_qiongzhou
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
@@ -7234,7 +7234,7 @@ qiongzhou = {
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		controlled_province_advantage = 0.5
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -7278,7 +7278,7 @@ buru-sula = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -7302,8 +7302,8 @@ papua_selatan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -7327,8 +7327,8 @@ kepala_burung = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7358,7 +7358,7 @@ hoanya = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		supply_limit_mult = 0.02
 	}
 
@@ -7384,7 +7384,7 @@ sonba_i = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7407,7 +7407,7 @@ riak_nan_berbedur = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -7430,19 +7430,19 @@ gangganegara = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 10
+		popular_opinion_add = 10
 		same_faith_opinion = 10
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		same_faith_opinion = 0.5
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 }
 
@@ -7536,7 +7536,7 @@ kamuykotan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -7588,7 +7588,7 @@ nanning = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
@@ -7613,7 +7613,7 @@ muze = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7637,7 +7637,7 @@ sizhou = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7660,7 +7660,7 @@ daozhou = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -7818,7 +7818,7 @@ cheongju = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -7870,7 +7870,7 @@ baekdu = { # Mount Paektu/Baekdu
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		mountains_prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7895,7 +7895,7 @@ taebaek = { # Mount Taebaek
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -7943,13 +7943,13 @@ mani = { # Mount Mani
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
 	faith_character_modifier = {
 		legitimacy_gain_mult = 0.1
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	faith_character_modifier_scaled = {
@@ -7991,22 +7991,22 @@ sikong = {
 	county = c_qizhou_1
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_piety_gain_mult = 0.01
 	}
 }
@@ -8046,7 +8046,7 @@ sarasvati = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -8095,7 +8095,7 @@ nara = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -8165,17 +8165,17 @@ luoyang = {
 	barony = b_luoyang
 
 	county_holder_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		monthly_county_control_growth_factor = 0.01
+		religious_tax_mult = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 10
+		popular_opinion_add = 10
 		diplomacy = 1
 	}
 
@@ -8190,22 +8190,22 @@ gaeseong = {
 	barony = b_Goryeo_Gaeseong_Gaeseong
 
 	county_holder_character_modifier = {
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		garrison_size = 0.02
 	}
 
 	faith_character_modifier = {
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 
 	faith_character_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		monthly_income_mult = 0.005
 	}
 }
@@ -8221,7 +8221,7 @@ tiantai = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -8313,7 +8313,7 @@ kashima = {
 	barony = b_kashima_hitachi
 
 	county_holder_character_modifier = {
-		tax_mult = 0.025
+		religious_tax_mult = 0.025
 	}
 
 	county_modifier_scaled = {
@@ -8323,7 +8323,7 @@ kashima = {
 	}
 
 	faith_character_modifier = {
-		tax_mult = 0.05
+		religious_tax_mult = 0.05
 		martial = 1
 	}
 

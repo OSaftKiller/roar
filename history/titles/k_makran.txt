@@ -7,10 +7,14 @@
 	861.1.1 = {
 		holder = 163101
 	}
-	879.6.5 = {
+	#
+	936.1.1 = {
+		holder = 261023
+	}
+	#
+	977.1.1 = {
 		holder = 0
 	}
-	# needs proper history but better for vanilla to craft its own first
 }
 
 
@@ -43,8 +47,11 @@ c_panjgur = {
 		holder = 163164 # Amr Saffarid of Makran
 		liege = k_makran
 	}
-	# Independence for most of the 900s under b Ahmad family and Azariqas
 	#
+	936.1.1 = {
+		holder = 261023
+	}
+	# Independence for most of the 900s under b Ahmad family and Azariqas
 	1010.1.1 = {
 		liege = k_kabulistan
 		holder = 188544 # Ma'dan Ma'danid
@@ -123,6 +130,11 @@ c_kiz = {
 		liege = k_makran
 	}
 	#
+	936.1.1 = {
+		holder = 261101
+		government = clan_government
+	}
+	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -194,6 +206,10 @@ c_sanij = {
 		government = clan_government
 		holder = 163164	# Amr Saffarid of Makran
 		liege = k_makran
+	}
+	#
+	936.1.1 = {
+		holder = 261023
 	}
 	#
 	977.1.1 = {
@@ -477,6 +493,11 @@ c_bampur = {
 		liege = k_makran
 	}
 	#
+	936.1.1 = {
+		holder = 261101
+		government = clan_government
+	}
+	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -561,6 +582,11 @@ c_jabal_kufs = {
 		liege = k_makran
 	}
 	#
+	936.1.1 = {
+		holder = 261101
+		government = clan_government
+	}
+	#
 	977.1.1 = {
 		holder = 144123 # Sabuktigin
 	}
@@ -637,6 +663,11 @@ c_riqan = {
 		holder = 163164 # Amr Saffarid of Makran
 		liege = k_makran
 	}
+	# roa: stray closing brace removed (it closed c_riqan early)
+	#
+	936.1.1 = {
+		holder = 261101
+		government = clan_government
 	}
 	#
 	977.1.1 = {
@@ -743,6 +774,10 @@ d_sistan = {
 	865.5.4 = {
 		liege = k_makran
 		holder = 163101 #Saffarid
+	}
+	#
+	936.1.1 = {
+		holder = 261023
 	}
 	#
 	977.1.1 = {
@@ -877,6 +912,10 @@ c_zaranj = {
 		holder = 163101
 	}
 	#
+	936.1.1 = {
+		holder = 261099
+	}
+	#
 	977.1.1 = {
 		holder = 144123
 	}
@@ -980,6 +1019,10 @@ c_nih = {
 	865.1.1 = {
 		holder = 163165 # Ali ibn al-Layth - so that he is landed
 		liege = k_makran
+	}
+	#
+	936.1.1 = {
+		holder = 261023
 	}
 	#
 	1057.1.1 = {
@@ -1164,6 +1207,10 @@ c_rudbar = {
 		holder = 163101
 	}
 	#
+	936.1.1 = {
+		holder = 261023
+	}
+	#
 	977.1.1 = {
 		holder = 144123
 	}
@@ -1281,6 +1328,10 @@ c_bost = {
 	}
 	865.5.4 = {
 		holder = 188710 # Zunbil cousin
+	}
+	#
+	936.1.1 = {
+		holder = 261099
 	}
 	#
 	1020.1.1 = {

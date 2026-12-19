@@ -1,10 +1,11 @@
-﻿yearly_global_pulse = {
-	on_actions = {
-		on_yearly_sea_culture_north_luzon
-		on_yearly_sea_culture_central_luzon
-		on_yearly_sea_culture_bisaya
+﻿# roa: the global pulse handlers below are disabled in this port.
+# yearly_global_pulse = {
+# 	on_actions = {
+# 		on_yearly_sea_culture_north_luzon
+# 		on_yearly_sea_culture_central_luzon
+# 		on_yearly_sea_culture_bisaya
 		###
-		on_yearly_alevi_check
+# 		on_yearly_alevi_check
 		#on_yearly_bolghar_check - not applied in eralier RoA
 		###
 		#on_yearly_assign_culture_faith - needs full framework to work
@@ -15,8 +16,8 @@
 		#on_yearly_check_gunpowder_spread - rework needed
 		###
 		#on_yearly_spawn_roa_historical_characters - needs full framework to work
-	}
-}
+# 	}
+# }
 
 yearly_playable_pulse = {
 	on_actions = {
@@ -295,7 +296,7 @@ spawn_lesbian_culture = {
 		}
 		trigger_else_if = {
 			limit = { has_domicile = yes }
-			domicile.domicile_location.county = title:c_lesbos
+			domicile.domicile_location ?= { county ?= title:c_lesbos } # roa 1.21: domiciles can lack a location
 		}
 		trigger_else = {
 			always = no
@@ -440,16 +441,17 @@ spawn_lesbian_culture = {
 # 	}
 # }
 
-on_yearly_spawn_roa_historical_characters = {
-	effect = {
-		# Historical character spawner
-		if = {
-			limit = {
-				NOT = {
-					has_game_rule = no_historical_characters
-				}
-			}
-			roa_spawn_historical_characters_effect = yes
-		}
-	}
-}
+# roa: this unregistered handler also requires the disabled spawner framework.
+# on_yearly_spawn_roa_historical_characters = {
+# 	effect = {
+# 		# Historical character spawner
+# 		if = {
+# 			limit = {
+# 				NOT = {
+# 					has_game_rule = no_historical_characters
+# 				}
+# 			}
+# 			roa_spawn_historical_characters_effect = yes
+# 		}
+# 	}
+# }

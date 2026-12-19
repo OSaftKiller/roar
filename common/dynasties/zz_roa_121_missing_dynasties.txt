@@ -1,0 +1,604 @@
+﻿# roa 1.21: vanilla 1.21 dynasties used by characters/houses but missing after the mod replaced vanilla dynasty files.
+
+Su_82CF_3 = {
+	name = "dynn_Su_8607"
+	culture = han
+}
+
+dyn_baode_murong = {#保德慕容
+	name = "dynn_Murong_6155_5BB9"
+	culture = han
+}
+
+dyn_beihai_sima = { # 北海司马氏
+	name = "dynn_Sima_53F8_99AC"
+	culture = "han"
+}
+
+dyn_beihai_zheng = {#北海郑
+	name = "dynn_Zheng_912D"
+	culture = han
+}
+
+dyn_boling_cui = { # 博陵崔氏
+	name = dynn_Cui_5D14
+	culture = han
+}
+
+dyn_changli_han = {#昌黎韩
+	name = "dynn_Han_97D3"
+	culture = han
+}
+
+dyn_changshan_zhao = { # 常山赵氏
+	name = "dynn_Zhao_8D75"
+	culture = han
+}
+
+dyn_dizhou_yan = { # Yanke Prefect at Dizhou
+	name = "dynn_Yan_56B4"
+	culture = han
+}
+
+dyn_donghai_liu = { # 东莱刘氏
+	name = "dynn_Liu_5289"
+	culture = han
+}
+
+dyn_donghai_wang = { # 东海王氏
+	name = dynn_Wang_738B
+	culture = han
+}
+
+dyn_fufeng_jia = {#扶风贾
+	name = "dynn_Jia_8CC8"
+	culture = han
+}
+
+dyn_fufeng_ma = { # 扶风马氏
+	name = "dynn_Ma_99AC"
+	culture = han
+	motto = "dynn_fufeng_ma_motto"
+}
+
+dyn_fuli_zhang = { # 苻离张氏
+	name = dynn_Zhang_5F20
+	culture = han
+}
+
+dyn_fuzhou_hou = { # 福州侯
+	name = "dynn_Hou_4FAF"
+	culture = han
+}
+
+dyn_fuzhou_yan = { # 福州严
+	name = "dynn_Yan_56B4"
+	culture = han
+}
+
+dyn_gaochang_kan = {
+	name = "dynn_Kan_961A"
+	culture = "han"
+}
+
+dyn_gaochang_ma = {
+	name = "dynn_Ma_99AC"
+	culture = "han"
+}
+
+dyn_gaochang_zhang = {
+	name = "dynn_Zhang_5F20"
+	culture = "han"
+}
+
+dyn_gaoping_xi = { # 高平郗氏
+	name = "dynn_Xi_90D7"
+	culture = "han"
+}
+
+dyn_guangling_li_674E = { # 广陵李氏/李德诚
+	name = dynn_Li_674E
+	culture = han
+}
+
+dyn_guangling_zhou_5468 = { # 广陵周氏/周宗
+	name = dynn_Zhou_5468
+	culture = han
+}
+
+dyn_gushi_zhang = {
+	name = "dynn_Zhang_5F35"
+	culture = "han"
+}
+
+dyn_han_fengchi_zhang_1_spouse_chen = {
+	name = "dynn_Chen_9648"
+	culture = "han"
+}
+
+dyn_hedong_guan = { # 河东关氏
+	name = "dynn_Guan_95DC"
+	culture = han
+}
+
+dyn_hefei_li_674E = { # 合肥李氏/李遇
+	name = dynn_Li_674E
+	culture = han
+}
+
+dyn_hefei_zhu_6731 = { # 合肥朱氏/朱匡业
+	name = dynn_Zhu_6731
+	culture = han
+}
+
+dyn_henan_du = {#河南杜
+	name = "dynn_Du_675C"
+	culture = han
+}
+
+dyn_henan_fu = {#河南服
+	name = "dynn_Fu_670D"
+	culture = han
+}
+
+dyn_henei_zhang = { # 河内张氏
+	name = dynn_Zhang_5F20
+	culture = han
+}
+
+dyn_jianan_chen_9673 = { # 建安陈氏/陈诲
+	name = dynn_Chen_9673
+	culture = han
+}
+
+dyn_jianzhou_lu = { # 建州吕氏
+	name = "dynn_Lu_5442"
+	culture = han
+}
+
+dyn_jie_hougu = { # 羯侯骨
+	name = "dynn_Hou_4FAF"
+	culture = qiang
+}
+
+dyn_jincheng_qu = {
+	name = "dynn_Qu_9EB9"
+	culture = "han"
+}
+
+dyn_jingzhao_zhao_8D99 = { # 京兆趙氏
+	name = dynn_Zhao_8D99
+	culture = han
+}
+
+dyn_jiumu_lin = { # 九牧林氏
+	name = "dynn_Lin_6797"
+	culture = han
+}
+
+dyn_kaifeng_liang = {
+	name = "dynn_Liang_6881"
+	culture = han
+}
+
+dyn_khitan_chuomi = { # 啜米
+	name = "dynn_Chuomi_Qay"
+	culture = khitan
+}
+
+dyn_khitan_heiqizhi = { # 黑讫支
+	name = "dynn_Heiqizhi_Qay"
+	culture = khitan
+}
+
+dyn_khitan_nujie = { # 奴皆
+	name = "dynn_Nujie_Qay"
+	culture = khitan
+}
+
+dyn_khitan_pin = { # 契丹品
+	name = "dynn_Pin_Khitan"
+	culture = khitan
+}
+
+dyn_khitan_qay = { # 阿会
+	name = "dynn_Ahui_Qay"
+	culture = khitan
+}
+
+dyn_khitan_qay_aozhi = { # 奥质
+	name = "dynn_Aozhi_Qay"
+	culture = khitan
+}
+
+dyn_khitan_wuhuai = { # 契丹乌槐
+	name = "dynn_Wuhuai_Khitan"
+	culture = khitan
+}
+
+dyn_khitan_wuruomei = { # 契丹无若没
+	name = "dynn_Wuruomei_Khitan"
+	culture = khitan
+}
+
+dyn_khitan_xar_moron = { # 契丹黄水
+	name = "dynn_xar_moron_Khitan"
+	culture = khitan
+}
+
+dyn_khitan_yaonian = { # 契丹遥辇
+	name = "dynn_Yaonian_Khitan"
+	culture = khitan
+}
+
+dyn_khitan_yishi = { # 契丹乙室
+	name = "dynn_Yishi_Khitan"
+	culture = khitan
+}
+
+dyn_langya_zhuge = { # 琅琊诸葛氏
+	name = dynn_Zhuge_8AF8_845B
+	culture = han
+	# motto = "dynn_langya_zhuge_motto"
+}
+
+dyn_liaoxi_li = { # 辽西李氏
+	name = "dynn_Li_674E"
+	culture = han
+}
+
+dyn_lingwu_he = {
+	name = "dynn_He_4F55"
+	culture = "sogdian"
+}
+
+dyn_linhuai_chen = { # 临淮陈氏
+	name = "dynn_Chen_9648"
+	culture = han
+}
+
+dyn_linzhou_yang = {#麟州杨
+	name = "dynn_Yang_694A"
+	culture = han
+}
+
+dyn_longgang_meng = {
+	name = "dynn_Meng_5B5F"
+	culture = "han"
+}
+
+dyn_lujiang_wang_738B = { # 庐江王氏/王崇文
+	name = dynn_Wang_738B
+	culture = han
+}
+
+dyn_minguo_zhu_6731 = { # 长乐朱氏/朱文进
+	name = dynn_Zhu_6731
+	culture = han
+}
+
+dyn_nanan_pang = { # 南安庞氏
+	name = "dynn_Pang_9F90"
+	culture = han
+}
+
+dyn_nanyang_fan = {#南阳范
+	name = "dynn_Fan_8303"
+	culture = han
+}
+
+dyn_ninghai_hao = {
+	name = "dynn_Hao_90DD"
+	culture = han
+}
+
+dyn_ninghai_sun = {
+	name = "dynn_Sun_5B6B"
+	culture = han
+}
+
+dyn_ninghai_tan = {
+	name = "dynn_Tan_8B5A"
+	culture = han
+}
+
+dyn_ninghai_zhou = {
+	name = "dynn_Zhou_5468"
+	culture = han
+}
+
+dyn_pengcheng_xu_5F90 = { # 彭城徐氏/徐玠
+	name = dynn_Xu_5F90
+	culture = han
+}
+
+dyn_pingyang_jia = { # 平阳贾氏
+	name = dynn_Jia_8CC8
+	culture = han
+}
+
+dyn_puzhou_wang = { # Wang Qianli Prefect at Puzhou
+	name = "dynn_Wang_738B"
+	culture = han
+}
+
+dyn_qiang_hao = {
+	name = "dynn_Hao_90DD"
+	culture = "qiang"
+}
+
+dyn_qiang_liu = {
+	name = "dynn_Liu_5289"
+	culture = "qiang"
+}
+
+dyn_qiang_yang = {
+	name = "dynn_Yang_694A"
+	culture = "qiang"
+}
+
+dyn_qiaoguo_huan = { # 谯国桓氏
+	name = dynn_Huan_6853
+	culture = han
+}
+
+dyn_qiaojun_cao = { # 谯郡曹氏
+	name = dynn_Cao_66F9
+	culture = han
+	motto = "dynn_qiaojun_cao_motto"
+}
+
+dyn_qifu_serbi = {
+	name = "dynn_qifu"
+	culture = "serbi"
+}
+
+dyn_qinghe_cui = { # 清河崔氏
+	name = dynn_Cui_5D14
+	culture = han
+}
+
+dyn_qingyuan_liu_7559 = { # 清源留氏/留从效
+	name = dynn_Liu_7559
+	culture = han
+}
+
+dyn_qushan_xu_5F90 = { # 朐山徐氏
+	name = dynn_Xu_5F90
+	culture = han
+}
+
+dyn_rencheng_he = {#任城何
+	name = "dynn_He_4F55"
+	culture = han
+}
+
+dyn_runan_chai_67F4 = { # 汝南柴氏/柴再用
+	name = dynn_Chai_67F4
+	culture = han
+}
+
+dyn_runan_li_674E = { # 汝南李氏/李简
+	name = dynn_Li_674E
+	culture = han
+}
+
+dyn_runan_yuan = { # 汝南袁氏
+	name = "dynn_Yuan_8881"
+	culture = "han"
+}
+
+dyn_serbi_bulugu = { # 鲜卑步六孤
+	name = "dynn_Lu_9678"
+	culture = serbi
+}
+
+dyn_shangcai_liu = {
+	name = "dynn_Liu_258"
+	culture = "han"
+}
+
+dyn_shanyang_wang = {#山阳王
+	name = "dynn_Wang_738B"
+	culture = han
+}
+
+dyn_shi_siming = {
+	name = "Shi_53F2"
+	culture = sogdian
+}
+
+dyn_shuofang_han = {
+	name = "dynn_Han_97D3"
+	culture = "han"
+}
+
+dyn_taishan_yang = { # 泰山羊氏
+	name = dynn_Yang_7F8A
+	culture = han
+}
+
+dyn_tangut_gao = {
+	name = "dynn_Gao_9AD8"
+	culture = "han"
+}
+
+dyn_tangut_liu = {
+	name = "dynn_Liu_258"
+	culture = "han"
+}
+
+dyn_tangut_su = {
+	name = "dynn_Su_82CF"
+	culture = "han"
+}
+
+dyn_tangut_yang = {
+	name = "dynn_Yang_6768"
+	culture = "han"
+}
+
+dyn_tangut_zhao = {
+	name = "dynn_Zhao_8D75"
+	culture = "han"
+}
+
+dyn_tongan_zhou_5468 = { # 同安周氏/周本
+	name = dynn_Zhou_5468
+	culture = han
+}
+
+dyn_tufa_serbi = { # 禿髮鮮卑
+	name = "dynn_Tufa_serbi"
+	culture = "serbi"
+}
+
+dyn_wenjia_chen = {
+	name = "dynn_Chen_9673"
+	culture = han
+}
+
+dyn_wujun_tan = { # 吴郡谈氏
+	name = "dynn_Tan_8AC7"
+	culture = han
+}
+
+dyn_wuwei_zhang = { # 武威张氏
+	name = dynn_Zhang_5F20
+	culture = han
+}
+
+dyn_wuwei_zou = { # 武威邹氏
+	name = dynn_Zou_9112
+	culture = han
+}
+
+dyn_xiangyang_pang = { # 襄阳庞氏
+	name = "dynn_Pang_9F90"
+	culture = han
+}
+
+dyn_xianyou_chen_9673 = { # 仙游陈氏/陈洪进
+	name = dynn_Chen_9673
+	culture = han
+}
+
+dyn_xinan_cao = { # 新安曹氏
+	name = "dynn_Cao_66F9"
+	culture = han
+}
+
+dyn_xusi_pang = {
+	name = "dynn_Pang_9F90"
+	culture = han
+}
+
+dyn_yangshuo_cao = { # 阳朔曹氏
+	name = "dynn_Cao_66F9"
+	culture = han
+}
+
+dyn_yangzhai_chu = { # 阳翟褚氏
+	name = dynn_Chu_891A
+	culture = han
+}
+
+dyn_yanmen_tian = {
+	name = "dynn_Tian_7530"
+	culture = "han"
+}
+
+dyn_yaoshan_chai = {
+	name = "dynn_Chai_67F4"
+	culture = "han"
+}
+
+dyn_yaoshan_guo = {
+	name = "dynn_Guo_90ED"
+	culture = "han"
+}
+
+dyn_yingchuan_sima = { # 颍川司马氏
+	name = "dynn_Sima_53F8_99AC"
+	culture = han
+}
+
+dyn_yiyang_li_674E = { # 弋阳李氏/李仁达
+	name = dynn_Li_674E
+	culture = han
+}
+
+dyn_yongzhou_shi = { # 邕州石
+	name = "Shi_77F3"
+	culture = bouxcuengh
+}
+
+dyn_yuancheng_wang = { # 元城王氏
+	name = "dynn_Wang_738B"
+	culture = han
+}
+
+dyn_zhuojun_liu_cui = { # Wife of Liu Zhan 刘谌
+	name = "dynn_Cui_5D14"
+	culture = han
+}
+
+dyn_zhuojun_zhang = { # 涿郡张氏
+	name = "dynn_Zhang_5F20"
+	culture = han
+}
+
+gao_9AD8_50 = {
+	name = "dynn_Gao_9AD8"
+	culture = han
+}
+
+han_yuezhou_qian_zhang_0422_spouse_lin_6797 = {
+	name = "dynn_Lin_6797"
+	culture = "han"
+}
+
+hu_80E1_lingwu = {
+	name = "dynn_Hu_80E1"
+	culture = han
+}
+
+huang_9EC3_yidu = {
+	name = "dynn_Huang_9EC3"
+	culture = han
+}
+
+japanese_tanba = {
+	name = "dynn_Tanba" # 丹波
+	culture = japanese
+}
+
+jurchen_wusazha = { # 乌萨扎女真
+	name = "dynn_Wusazha"
+	culture = jurchen
+}
+
+liu_5289_zz = {
+	name = "dynn_Liu_5289"
+	culture = "han"
+}
+
+shatuo_liu_later_han = {
+	name = "dynn_Liu_258"
+	culture = "shatuo"
+}
+
+tai_samnuea = {
+	name = "dynn_samnuea"
+	culture = tai
+}
+
+tribal_qiongbu_sizi = {
+	name = "dynn_Ling"
+	culture = yi
+}
+
+xiahou_590F_4FAF_1 = { # 谯郡夏侯氏
+	name = "dynn_Xiahou_590F_4FAF"
+	culture = han
+}

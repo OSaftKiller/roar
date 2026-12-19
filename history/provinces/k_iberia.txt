@@ -1,4 +1,4 @@
-# k_iberia
+﻿# k_iberia
 ## d_tiflis ###################################
 ### c_tbilisi
 5759 = {	# Tbilisi
@@ -9,9 +9,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			curtain_walls_01
-			cereal_fields_01
+		# roa: Legacy curtain_walls_01, cereal_fields_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = villages_district level = 1 }
 		}
 	}
 }
@@ -46,7 +47,12 @@
 	culture = georgian
 	rite = georgian_rite
 	holding = castle_holding
-	special_building = uplistsikhe_cave_city
+	districts = { # roa: uplistsikhe_cave_city
+		district = {
+			type = uplistsikhe_cave_city_district
+			level = 1
+		}
+	}
 
 	# History
 }
@@ -299,7 +305,12 @@
 	culture = armenian
 	rite = armenian_rite
 	holding = castle_holding
-	special_building = generic_gold_mines_01
+	districts = { # roa: generic_gold_mines_01
+		district = {
+			type = generic_gold_mines_01_district
+			level = 1
+		}
+	}
 
 	# History
 }

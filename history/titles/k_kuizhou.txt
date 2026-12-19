@@ -1,7 +1,7 @@
 ﻿k_kuizhou = {
 	867.1.1 = { change_prosperity_level = 6 }
 	1066.1.1 = { change_prosperity_level = 8 }
-	1178.1.1 = {  = 10 }
+	1178.1.1 = { change_prosperity_level = 10 }
 
 	867.1.1 = {
 		holder = han_3206

@@ -20,7 +20,7 @@
 			NOT = {
 				any_vassal = {
 					is_powerful_vassal = yes
-					opposes_succession_law_change_trigger = yes
+					opposes_law_change_trigger = yes # roa 1.21
 				}
 			}
 		}

@@ -1,4 +1,4 @@
-### Borrowed RICE Holy Sites
+﻿### Borrowed RICE Holy Sites
 
 harran = {
 	county = c_harran
@@ -50,7 +50,7 @@ petra = {
 	barony = b_baidha-petra
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -60,7 +60,7 @@ petra = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		drylands_prosperity_growth_factor = 0.2
 	}
 
@@ -106,8 +106,8 @@ damot = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -126,7 +126,7 @@ kataragama = {
 	barony = b_katargama
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -136,7 +136,7 @@ kataragama = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_faith_opinion = 5
 	}
 
@@ -211,8 +211,8 @@ chau_phong = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
-		county_opinion_add = 1
+		religious_tax_mult = 0.01
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {

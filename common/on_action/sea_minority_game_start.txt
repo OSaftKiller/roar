@@ -382,19 +382,19 @@ set_minorities_game_start = {
 		}
 		every_county = { #world_india
 			limit = {
-				title_province = { geographical_region = world_india }
-				rite = {
+				title_province ?= { geographical_region = world_india } # roa 1.21: ?= skips landless county titles (no province)
+				rite ?= { # roa 1.21: counties without province have no rite
 					rite_has_doctrine = eastern_hostility_doctrine
-					NOT = { rite_has_doctrine = tenet_communal_identity }
+					NOT = { rite_has_tenet = tenet_communal_identity }
 				}
 			}
 			this = { save_temporary_scope_as = the_county_temp }
 			every_neighboring_county = {
 				if = {
 					limit = {
-						rite = {
+						rite ?= { # roa 1.21
 							rite_has_doctrine = eastern_hostility_doctrine
-							NOT = { rite_has_doctrine = tenet_communal_identity }
+							NOT = { rite_has_tenet = tenet_communal_identity }
 							NOT = { this = scope:the_county_temp.rite }
 						}
 					}
@@ -416,7 +416,7 @@ set_minorities_game_start = {
 				if = {
 					limit = {
 						rite_has_doctrine = eastern_hostility_doctrine
-						NOT = { rite_has_doctrine = tenet_communal_identity }
+						NOT = { rite_has_tenet = tenet_communal_identity }
 						NOT = { this = scope:the_county_temp.rite }
 					}
 					add_to_variable_list = {
@@ -1763,7 +1763,7 @@ setup_MENA_minorities = {
 		### Egypt ###
 		title:c_cairo = {
 			add_rite_minority_effect = {
-				RITE = rite:coptic
+				RITE = rite:coptic_rite # roa 1.21: renamed
 				SIZE = large
 			}
 		}
@@ -2305,7 +2305,7 @@ setup_MENA_minorities = {
 				SIZE = small
 			}
 			add_rite_minority_effect = {
-				RITE = rite:coptic
+				RITE = rite:coptic_rite # roa 1.21: renamed
 				SIZE = large
 			}
 		}
@@ -2822,7 +2822,7 @@ setup_west_euroasia_minorities = {
 					SIZE = small
 				}
 				add_rite_minority_effect = {
-					RITE = rite:muwalladi
+					RITE = rite:maliki # roa 1.21: no muwalladi rite in 1.21; vanilla al-Andalus uses maliki
 					SIZE = small
 				}
 			}
@@ -5306,11 +5306,10 @@ setup_caucasus_northeast_minorities = {
 				SIZE = large
 			}
 		}
-		title:c_shavaran = {
+		title:c_shavaran = { # roa: two stray closing braces removed in this block
 			add_culture_minority_effect = {
 				CULTURE = culture:shahdagh
 				SIZE = small
-				}
 			}
 			add_rite_minority_effect = {
 				RITE = rite:barhailism
@@ -5319,7 +5318,6 @@ setup_caucasus_northeast_minorities = {
 			add_rite_minority_effect = {
 				RITE = rite:armenian_rite
 				SIZE = small
-				}
 			}
 			if = {
 				limit = { game_start_date <= 1000.1.1 }

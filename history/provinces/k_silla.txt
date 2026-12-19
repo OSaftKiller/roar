@@ -1,0 +1,1 @@
+﻿# roa 1.21: intentionally empty - the mod defines all these provinces itself.

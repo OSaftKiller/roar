@@ -164,15 +164,30 @@
 
 	holding = temple_citadel_holding
 
-	special_building_slot = phra_pathommachedi_01
-	special_building = phra_pathommachedi_01
+	special_district_slot = phra_pathommachedi_01_district
+	districts = { # roa: phra_pathommachedi_01
+		district = {
+			type = phra_pathommachedi_01_district
+			level = 1
+		}
+	}
 
 	# History
 	600.1.1 = {
-		special_building = phra_pathommachedi_02
+		districts = { # roa: phra_pathommachedi_02
+			district = {
+				type = phra_pathommachedi_01_district
+				level = 2
+			}
+		}
 	}
 	1200.1.1 = {
-		special_building = phra_pathommachedi_03
+		districts = { # roa: phra_pathommachedi_03
+			district = {
+				type = phra_pathommachedi_01_district
+				level = 3
+			}
+		}
 	}
 }
 16819 = { # b_sakhonburi

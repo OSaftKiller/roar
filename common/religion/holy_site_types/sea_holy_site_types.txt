@@ -11,7 +11,7 @@ barra_basti = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -37,7 +37,7 @@ goalpara = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -88,7 +88,7 @@ srihatta = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -133,7 +133,7 @@ unakoti = {
 	county = c_harikela
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -143,7 +143,7 @@ unakoti = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_faith_opinion = 5
 	}
 
@@ -202,7 +202,7 @@ homalin = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -258,7 +258,7 @@ limboto = {
 
 	county_holder_character_modifier = {
 		name = holy_site_limboto_effect_name
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 }
 lore_lindu = {
@@ -390,7 +390,7 @@ kapuas = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -436,7 +436,7 @@ lawangan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -461,7 +461,7 @@ maanyan = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		tax_mult = 0.01
+		religious_tax_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 
@@ -680,7 +680,7 @@ kachargadh_caves = {
 	county = c_vairagara
 
 	county_holder_character_modifier = {
-		county_opinion_add = 3
+		popular_opinion_add = 3
 	}
 
 	county_modifier_scaled = {
@@ -690,7 +690,7 @@ kachargadh_caves = {
 	}
 
 	faith_character_modifier = {
-		county_opinion_add = 5
+		popular_opinion_add = 5
 		different_faith_opinion = 5
 	}
 
@@ -1074,7 +1074,7 @@ mnong = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		county_opinion_add = 1
+		popular_opinion_add = 1
 	}
 
 	faith_character_modifier = {
@@ -1097,7 +1097,7 @@ stieng = {
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
 		prosperity_growth_factor = 0.01
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 	}
 
 	faith_character_modifier = {
@@ -1124,7 +1124,7 @@ cappadocia = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		monthly_county_control_growth_factor = 0.01
+		monthly_control_change_mult = 0.01
 		hostile_raid_time = 0.02
 	}
 

@@ -620,8 +620,10 @@ circassian_decision_kartvelism = {
 			faith = faith:kartvel_pagan
 		}
 		OR = {
-			any_parent_culture_or_above = {
-				this = culture:protokartvel
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:protokartvel
+				}
 			}
 			culture = {
 				this = culture:georgian
@@ -660,38 +662,50 @@ circassian_decision_kartvelism = {
 			faith = faith:kartvel_pagan
 		}
 		OR = {
-			any_parent_culture_or_above = {
-				this = culture:protokartvel
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:protokartvel
+				}
 			}
 			culture = {
 				this = culture:georgian
 			}
-			any_parent_culture_or_above = {
-				this = culture:georgian
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:georgian
+				}
 			}
 			culture = {
 				this = culture:laz
 			}
-			any_parent_culture_or_above = {
-				this = culture:laz
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:laz
+				}
 			}
 			culture = {
 				this = culture:svan
 			}
-			any_parent_culture_or_above = {
-				this = culture:svan
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:svan
+				}
 			}
 			culture = {
 				this = culture:megrel
 			}
-			any_parent_culture_or_above = {
-				this = culture:megrel
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:megrel
+				}
 			}
 			culture = {
 				this = culture:mtielebi
 			}
-			any_parent_culture_or_above = {
-				this = culture:mtielebi
+			culture = { # roa: ancestry is evaluated on a culture
+				any_parent_culture_or_above = {
+					this = culture:mtielebi
+				}
 			}
 			culture = {
 				has_cultural_pillar = language_svan
@@ -1803,10 +1817,22 @@ circassian_decision_mtielta = {
 			has_government = landless_adventurer_government
 		}
 	}
+	is_valid = { roa_mtielta_entry_trigger = yes }
 	effect = {
-		set_character_faith_with_conversion = faith:mtielta
-		add_piety = 100
-		add_prestige = 100
+		# roa: Follow the FP3 decision pattern, without a second UI conversion charge.
+		if = {
+			limit = { NOT = { faith = rite:mtielta.faith } }
+			set_character_faith_with_conversion = faith:christian_faith
+		}
+		if = {
+			limit = { faith = rite:mtielta.faith }
+			set_character_rite = rite:mtielta
+		}
+		if = {
+			limit = { rite = rite:mtielta }
+			add_piety = 100
+			add_prestige = 100
+		}
 	}
 	ai_potential = {
 		NOT = {
@@ -1839,7 +1865,7 @@ reform_anarchy_to_tribalism_decision_circassian = {
 	ai_check_interval = 36
 	is_shown = {
 		is_ai = yes
-		is_top_liege = this
+		is_independent_ruler = yes # roa 1.21
 		has_government = anarchist_government
 		culture = {
 			this = culture:circassian
@@ -1858,7 +1884,7 @@ reform_anarchy_to_tribalism_decision_circassian = {
 			NOT = {
 				any_vassal = {
 					is_powerful_vassal = yes
-					opposes_succession_law_change_trigger = yes
+					opposes_law_change_trigger = yes # roa 1.21
 				}
 			}
 		}
@@ -1895,8 +1921,8 @@ circassian_decision_aghvank = {
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_major_religion.dds"
 	}
-	desc = circassian_decision_mtielta_desc
-	selection_tooltip = circassian_decision_mtielta_tooltip
+	desc = circassian_decision_aghvank_desc
+	selection_tooltip = circassian_decision_aghvank_tooltip
 	ai_check_interval = 60
 	is_shown = {
 		culture = {
@@ -1914,13 +1940,13 @@ circassian_decision_aghvank = {
 		}
 	}
 	effect = {
-		set_character_faith_with_conversion = faith:nasraniyab
+		set_character_rite_with_conversion = rite:nasraniyab # roa 1.21: is a rite now
 		add_piety = 100
 		add_prestige = 100
 	}
 	ai_potential = {
 		NOT = {
-			rite = rite:mtielta
+			rite = rite:nasraniyab
 		}
 		culture = {
 			has_cultural_pillar = heritage_aghvank
@@ -2009,7 +2035,6 @@ circassian_decision_zeikwebze = {
 		prestige = 100
 		gold = 20
 	}
-	ai_check_interval = 5
 	ai_potential = {
 		NOT = {
 			has_trait = werqibze
@@ -2124,7 +2149,6 @@ circassian_decision_zeikwebze_ai = {
 	}
 	cost = {
 	}
-	ai_check_interval = 1
 	ai_potential = {
 		is_ai = yes
 		knows_language = language_circassian
@@ -2205,7 +2229,6 @@ circassian_decision_chakobsa = {
 		prestige = 80
 		gold = 10
 	}
-	ai_check_interval = 50
 	ai_potential = {
 		always = no
 	}
@@ -2258,7 +2281,6 @@ circassian_decision_chakobsa_ai = {
 	}
 	cost = {
 	}
-	ai_check_interval = 1
 	ai_potential = {
 		is_ai = yes
 		knows_language = language_circassian
@@ -2328,7 +2350,6 @@ circassian_decision_werqibze = {
 		prestige = 100
 		gold = 20
 	}
-	ai_check_interval = 5
 	ai_potential = {
 		NOT = {
 			has_trait = werqibze
@@ -2370,7 +2391,7 @@ form_georgia_decision = {
 	ai_check_interval = 120
 	is_shown = {
 		OR = {
-			capital_county.title_province = {
+			capital_county.title_province ?= { # roa 1.21
 				geographical_region = world_georgia
 			}
 			culture = {
@@ -2397,13 +2418,13 @@ form_georgia_decision = {
 	}
 	is_valid = {
 		# is_ai = no
-		is_top_liege = this
+		is_independent_ruler = yes # roa 1.21
 		OR = {
 			culture = {
 				has_cultural_pillar = heritage_caucasian
 			}
 			custom_tooltip = {
-				text = "[culture|E] is Abkhaz or descended from Abkhaz and has Ciscaucasian heritage"
+				text = roa_abkhaz_ciscaucasian_culture_tt # roa 1.21: was raw text (unknown loc key)
 				culture = {
 					OR = {
 						any_parent_culture_or_above = {
@@ -2488,7 +2509,7 @@ unify_armenian_principalities_decision = {
 	is_shown = {
 		is_landed = yes
 		AND = {
-			capital_county.title_province = {
+			capital_county.title_province ?= { # roa 1.21
 				geographical_region = world_armenia
 			}
 			OR = {
@@ -2507,7 +2528,7 @@ unify_armenian_principalities_decision = {
 		}
 	}
 	is_valid = {
-		is_top_liege = this
+		is_independent_ruler = yes # roa 1.21
 		OR = {
 			culture = {
 				this = culture:armenian
@@ -2609,11 +2630,23 @@ circassian_decision_embrace_mtielta = {
 		}
 		is_adult = yes
 		is_at_war = no
+		roa_mtielta_entry_trigger = yes
 	}
 	effect = {
-		set_character_faith_with_conversion = faith:mtielta
-		add_piety = 100
-		add_prestige = 100
+		# roa: Follow the FP3 decision pattern, without a second UI conversion charge.
+		if = {
+			limit = { NOT = { faith = rite:mtielta.faith } }
+			set_character_faith_with_conversion = faith:christian_faith
+		}
+		if = {
+			limit = { faith = rite:mtielta.faith }
+			set_character_rite = rite:mtielta
+		}
+		if = {
+			limit = { rite = rite:mtielta }
+			add_piety = 100
+			add_prestige = 100
+		}
 	}
 	ai_potential = {
 		current_year >= 950
@@ -2883,18 +2916,19 @@ form_aluank_decision = {
 		hegemony = 0
 	}
 	is_shown = {
-		capital_county = {
-			title_province = {
+		capital_county ?= { # roa 1.21
+			title_province ?= {
 				geographical_region = custom_caucasian_albania
 			}
 		}
 		title:k_aluank = {
 			is_titular = yes
+			is_title_created = no
 		}
 		highest_held_title_tier <= tier_duchy
 	}
 	is_valid = {
-		is_top_liege = this
+		is_independent_ruler = yes # roa 1.21
 		capital_county = {
 			title_province = {
 				geographical_region = custom_caucasian_albania_proper
@@ -2923,7 +2957,7 @@ form_aluank_decision = {
 	}
 	effect = {
 		show_as_tooltip = {
-			form_aluank_decision_effect = yes
+			roa_form_aluank_effect = yes
 		}
 		hidden_effect = {
 			save_scope_as = founder
@@ -2988,12 +3022,8 @@ align_circassian_church_decision = {
 			culture = {
 				any_parent_culture_or_above = {
 					OR = {
-						culture = {
-							this = culture:circassian
-						}
-						culture = {
-							this = culture:ubykh
-						}
+						this = culture:circassian
+						this = culture:ubykh
 					}
 				}
 				has_cultural_pillar = language_circassian
@@ -3113,7 +3143,7 @@ align_circassian_church_decision = {
 				custom_tooltip = {
 					text = strong_apostolic_neighbor
 					any_ruler = {
-						capital_province = {
+						capital_province ?= { # roa 1.21: ?= skips landless rulers without capital province
 							geographical_region = ghw_region_caucasus
 						}
 						realm_size >= 30
@@ -3190,7 +3220,7 @@ circassian_sponsor_pirate_raid_decision = {
 			geographical_region = world_north_caucasus
 		}
 		any_held_county = {
-			is_coastal = yes
+			is_coastal_county = yes # roa: any_held_county scopes to a title.
 		}
 		OR = {
 			culture = {
@@ -3202,18 +3232,14 @@ circassian_sponsor_pirate_raid_decision = {
 			culture = {
 				any_parent_culture_or_above = {
 					OR = {
-						culture = {
-							this = culture:circassian
-						}
-						culture = {
-							this = culture:ubykh
-						}
+						this = culture:circassian
+						this = culture:ubykh
 					}
 				}
 			}
 		}
 		OR = {
-			is_top_liege = this
+			is_independent_ruler = yes # roa 1.21
 			prestige_level >= 2
 		}
 	}
@@ -3230,12 +3256,8 @@ circassian_sponsor_pirate_raid_decision = {
 			culture = {
 				any_parent_culture_or_above = {
 					OR = {
-						culture = {
-							this = culture:circassian
-						}
-						culture = {
-							this = culture:ubykh
-						}
+						this = culture:circassian
+						this = culture:ubykh
 					}
 				}
 			}
@@ -3247,8 +3269,16 @@ circassian_sponsor_pirate_raid_decision = {
 		NOT = {
 			has_trait = compassionate
 		}
+		any_neighboring_and_across_water_top_liege_realm_owner = {
+			roa_circassian_raid_target_trigger = yes
+		}
 	}
 	effect = {
+		# roa: select once before the delayed events, while root is the sponsor.
+		random_neighboring_and_across_water_top_liege_realm_owner = {
+			limit = { roa_circassian_raid_target_trigger = yes }
+			save_scope_as = raid_victim_circassian
+		}
 		custom_tooltip = {
 			text = sponsor_raid_customtooltip
 			trigger_event = {
@@ -3399,16 +3429,14 @@ restore_ani_cathedral_decision = {
 			culture = {
 				OR = {
 					any_parent_culture_or_above = {
-						culture = {
-							this = culture:armenian
-						}
+						this = culture:armenian
 					}
 					has_cultural_pillar = language_armenian
 				}
 			}
 			religion = religion:christianity_religion
 		}
-		capital_county.title_province = {
+		capital_county.title_province ?= { # roa 1.21
 			OR = {
 				geographical_region = world_armenia
 				geographical_region = custom_armenian_cilicia
@@ -3432,7 +3460,7 @@ restore_ani_cathedral_decision = {
 	}
 	effect = {
 		custom_tooltip = restore_ani_cathedral_effect_tooltip
-		restore_ani_cathedral_effect
+		restore_ani_cathedral_effect = yes
 	}
 	cost = {
 		gold = {

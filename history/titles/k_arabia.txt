@@ -1711,7 +1711,11 @@ c_sharaf = {
 	900.1.1 = {
 		holder = bedouin0056
 	}
-	#
+
+	921.1.1 = {
+		holder = 1236163
+	}
+
 	1066.1.1 = {
 		liege = "d_najd"
 	}
@@ -2005,7 +2009,10 @@ c_surrah = {
 	910.1.1 = {
 		holder = bedouin0056
 	}
-	#
+	921.1.1 = {
+		holder = 1236163
+	}
+
 	1061.1.1 = {
 		holder = bedouin0118 #Muta'in al-Juhavni
 	}
@@ -2510,6 +2517,13 @@ c_uqayr = {
 	923.1.1 = {
 		holder = abu_tahir_al_jannabi
 	}
+	930.1.1 = {
+		holder = 260957
+		liege = d_bahrain
+	}
+	951.1.1 = {
+		holder = 260963
+	}
 	#
 	1066.1.1 = {
 		holder = 20900
@@ -3011,7 +3025,9 @@ d_oman = {
 	918.1.1 = {
 		liege = 0
 	}
-	#
+	931.1.1 = {
+		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
+	}
 	970.1.1 = {
 		holder = bedouin0150 # Hafs (fictional)
 	}
@@ -3076,7 +3092,9 @@ c_nizwa = {
 	903.1.1 = {
 		holder = bedouin0157 # Affan (fictional)
 	}
-	#
+	931.1.1 = {
+		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
+	}
 	970.1.1 = {
 		holder = bedouin0150 # Hafs (fictional)
 	}
@@ -3148,7 +3166,12 @@ c_julfar = {
 	882.1.1 = {
 		holder = bedouin0160
 	}
-	#
+
+	926.1.1 = {
+		holder = 1234908
+		liege = 0
+	}
+
 	1066.1.1 = {
 		liege = "d_kirman"
 	}
@@ -3276,6 +3299,9 @@ c_az-dhahira = {
 		holder = bedouin0160
 	}
 	#
+	932.1.1 = {
+		holder = 1500123 # Said bin Abdullah b. Muhammad b. Mahbub b. al-Rahil b. Seif b. Hubayra
+	}
 	# Nabhanids
 	1066.1.1 = {
 		liege = "d_kirman"

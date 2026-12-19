@@ -1,4 +1,4 @@
-# k_yemen
+﻿# k_yemen
 ## d_sanaa ###################################
 ### c_sanaa
 6276 = {	#SANAA
@@ -8,18 +8,19 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			hill_forts_01
+		# roa: Legacy hill_forts_01
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
 		}
 	}
 	893.1.1 = {
 		rite = zayidi # maybe make into minority instead?
 	}
 	1066.1.1 = {
-		buildings = {
-			hill_forts_01
-			pastures_02
-			#quarries_01
+		# roa: Legacy hill_forts_01, pastures_02
+		districts = { # roa: 1.21 district history
+			district = { type = walls_district level = 1 }
+			district = { type = villages_district level = 2 }
 		}
 	}
 }
@@ -123,10 +124,9 @@
 	rite = shafii
 	holding = castle_holding
 	1066.1.1 = {
-		buildings = {
-			pastures_01
-			camel_farms_01
-			#outposts_01
+		# roa: Legacy pastures_01, camel_farms_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
 		}
 	}
 }

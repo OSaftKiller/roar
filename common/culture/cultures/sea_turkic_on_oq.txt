@@ -1,4 +1,5 @@
-﻿## In alphabetical order ##
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+## In alphabetical order ##
 
 bashkir = {
 	color = { 118 89 51 }
@@ -317,7 +318,7 @@ ongud = {
 
 	coa_gfx = { turkic_group_coa_gfx steppe_coa_gfx }
 	building_gfx = { steppe_building_gfx }
-	clothing_gfx = { mongol_clothing_gfx turkic_clothing_gfx }
+	clothing_gfx = { mongol_clothing_gfx }
 	unit_gfx = { mongol_unit_gfx }
 	house_coa_frame = house_frame_14
 
@@ -398,9 +399,9 @@ shatuo = {
 
 	name_list = name_list_shatuo
 
-	coa_gfx = { turkic_group_coa_gfx steppe_coa_gfx chinese_group_coa_gfx }
-	building_gfx = { steppe_building_gfx chinese_building_gfx } 	# vanilla has them with only steppe stuff
-	clothing_gfx = { mongol_clothing_gfx chinese_clothing_gfx } 	# vanilla has them with only steppe stuff
+	coa_gfx = { turkic_group_coa_gfx steppe_coa_gfx }
+	building_gfx = { steppe_building_gfx } 	# vanilla has them with only steppe stuff
+	clothing_gfx = { mongol_clothing_gfx } 	# vanilla has them with only steppe stuff
 	unit_gfx = { mongol_unit_gfx }
 	house_coa_frame = house_frame_14
 

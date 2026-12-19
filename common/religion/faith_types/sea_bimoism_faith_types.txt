@@ -1,4 +1,4 @@
-bimoism = { # Indigenous faith of the Nuosu people
+﻿bimoism = { # Indigenous faith of the Nuosu people
 	main_rite = bimoism
 	faith_details = {
 		religion = bimoism_religion

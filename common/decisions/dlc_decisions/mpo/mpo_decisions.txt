@@ -5553,7 +5553,7 @@ settle_people_decision = {
 			}
 		}
 
-		# prosperity checks
+		# development checks
 
 		modifier = {
 			add = 25
@@ -6130,7 +6130,7 @@ step_away_from_the_steppe_decision = {
 			}
 		}
 
-		# prosperity checks
+		# development checks
 
 		modifier = {
 			add = 25
@@ -6664,7 +6664,7 @@ settle_the_steppe_decision = {
 			value = domicile.herd
 		}
 		save_scope_value_as = {
-			name = prosperity_herd_value
+			name = development_herd_value
 			value = domicile.herd
 		}
 		nomad_domicile_refund_effect = yes
@@ -6943,7 +6943,7 @@ settle_the_steppe_decision = {
 				}
 				while = {
 					limit = {
-						scope:prosperity_herd_value >= 2000
+						scope:development_herd_value >= 2000
 					}
 					random_sub_realm_county = {
 						weight = {
@@ -6966,9 +6966,9 @@ settle_the_steppe_decision = {
 						change_prosperity_level = 1
 					}
 					save_scope_value_as = {
-						name = prosperity_herd_value
+						name = development_herd_value
 						value = {
-							add = scope:prosperity_herd_value
+							add = scope:development_herd_value
 							subtract = 2000
 						}
 					}
@@ -6977,7 +6977,7 @@ settle_the_steppe_decision = {
 			else = {
 				while = {
 					limit = {
-						scope:prosperity_herd_value >= 1000
+						scope:development_herd_value >= 1000
 					}
 					random_sub_realm_county = {
 						weight = {
@@ -7000,9 +7000,9 @@ settle_the_steppe_decision = {
 						change_prosperity_level = 1
 					}
 					save_scope_value_as = {
-						name = prosperity_herd_value
+						name = development_herd_value
 						value = {
-							add = scope:prosperity_herd_value
+							add = scope:development_herd_value
 							subtract = 1000
 						}
 					}

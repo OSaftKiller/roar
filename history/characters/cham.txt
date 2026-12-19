@@ -1,0 +1,173 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+################################################
+# START OF CHAMPA KINGS
+
+###### Bhrgu dynasty
+# roa 1.21: character cham_bhrgu_00 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_01b removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_bhrgu_08 removed - the mod defines a character with the same ID
+
+###### 7th & 8th dynasty
+# roa 1.21: character cham_champakingother_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_champakingother_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_champakingother_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_champakingother_06 removed - the mod defines a character with the same ID
+
+###### Uroja dynasty
+# roa 1.21: character cham_uroja_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_uroja_01a removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_uroja_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_uroja_03 removed - the mod defines a character with the same ID
+
+###### Pralayeshvara dynasty
+# roa 1.21: character cham_pralayeshvara_01a removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_02a removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_pralayeshvara_05 removed - the mod defines a character with the same ID
+
+###### Panduranga dynasty
+# roa 1.21: character cham_panduranga_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_03 removed - the mod defines a character with the same ID
+
+
+# roa 1.21: character cham_panduranga_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_04a removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_04b removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_04c removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_04d removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_04e removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_05 removed - the mod defines a character with the same ID
+
+# END OF CHAMPA TOP KINGS
+################################################
+
+################################################
+# START OF PRE-867 CHAMPA KINGS
+# To populate history and set up regnal numbers
+
+# roa 1.21: character cham_antekings_01 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_02 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_03 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_04 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_05 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_06 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_07 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_08 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_09 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_10 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_11 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_12 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_13 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_14 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_15 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_16 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_17 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_17a removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_17b removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_18 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_19 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_20 removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_antekings_21 removed - the mod defines a character with the same ID
+
+# END OF PRE-867 CHAMPA KINGS
+################################################
+
+################################################
+# START OF FICTIONAL RULERS IN CHAMPA
+# Fictional characters to populate Champa in 867, 1066 & 1178
+# Data usually insufficient to exactly determine borders of city-states/polities and their rulers
+# Following chars are placeholders for supposed polities to have playable vassals and tribs within the empire
+
+# roa 1.21: character cham_indrapura_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_indrapura_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_simhapura_10_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_simhapura_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_vijaya_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_kauthara_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_kauthara_20_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_panduranga_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_malinh_01_fic removed - the mod defines a character with the same ID
+
+# roa 1.21: character cham_malinh_10_fic removed - the mod defines a character with the same ID
+
+
+# END OF FICTIONAL RULERS IN CHAMPA
+################################################
+
+
+################################################
+# START OF OTHERS IN CHAMPA
+# roa 1.21: character bo_bidala removed - the mod defines a character with the same ID
+
+# END OF OTHERS IN CHAMPA
+################################################

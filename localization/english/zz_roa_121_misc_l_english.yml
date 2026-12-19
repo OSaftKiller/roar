@@ -1,0 +1,5 @@
+﻿l_english:
+ # roa 1.21: texts referenced by ROAR scripts that had no localization
+ roa_abkhaz_ciscaucasian_culture_tt:0 "[culture|E] is Abkhaz or descended from Abkhaz and has Ciscaucasian heritage"
+ task_kurultai_invite_settlers_only_one_target:0 "Only one [county|E] can be targeted at a time"
+ doctrine_clerical_gender_women_can_be_priests:0 "Women can be [clergy|E]"

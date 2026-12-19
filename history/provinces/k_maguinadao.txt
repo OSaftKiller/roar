@@ -1,4 +1,4 @@
-# k_maguinadao
+﻿# k_maguinadao
 ## d_PHI_maguindanao ###################################
 ### c_PHI_cotabato
 17284 = { # Kotabatu
@@ -18,8 +18,13 @@
 
 	holding = tribal_holding
 
-	special_building_slot = mount_apo_01
-	special_building = mount_apo_01
+	special_district_slot = mount_apo_01_district
+	districts = { # roa: mount_apo_01
+		district = {
+			type = mount_apo_01_district
+			level = 1
+		}
+	}
 }
 17453 = { # Kalalaw
 	holding = none

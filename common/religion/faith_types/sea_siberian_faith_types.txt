@@ -1,4 +1,4 @@
-siberian_pagan = { # Folk Beliefs of Ob-Ugric people, such as Khanty and Mansi
+﻿siberian_pagan = { # Folk Beliefs of Ob-Ugric people, such as Khanty and Mansi
 	main_rite = siberian_pagan
 	faith_details = {
 		religion = siberian_religion

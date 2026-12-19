@@ -1,4 +1,5 @@
-﻿## In Alphabetical Order ##
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+## In Alphabetical Order ##
 
 bnam = {
 	# AKA: Bnom ; early Chenla/Funan Khmeric inhabitants ; so called 'Water Chenla'
@@ -33,7 +34,7 @@ bnam = {
 
 	coa_gfx = { burman_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { southeast_asian_clothing_gfx khmer_clothing_gfx }
+	clothing_gfx = { southeast_asian_clothing_gfx }
 	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
@@ -76,8 +77,8 @@ pearic = {
 
 	coa_gfx = { burman_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { southeast_asian_clothing_gfx khmer_clothing_gfx }
-	unit_gfx = { southeast_asian_unit_gfx }
+	clothing_gfx = { southeast_asian_clothing_gfx }
+	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26
 	house_coa_mask_offset = { 0.0 0.0 }
@@ -122,7 +123,7 @@ sambor = {
 
 	coa_gfx = { burman_group_coa_gfx }
 	building_gfx = { southeast_asian_building_gfx }
-	clothing_gfx = { southeast_asian_clothing_gfx khmer_clothing_gfx }
+	clothing_gfx = { southeast_asian_clothing_gfx }
 	unit_gfx = { southeast_asian_unit_gfx indian_unit_gfx }
 
 	house_coa_frame = house_frame_26

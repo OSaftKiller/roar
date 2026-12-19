@@ -18,8 +18,14 @@ give_commune_county_effect = {
 
 	hidden_effect = {
 		scope:new_count = {
-			change_government = anarchist_government
-			add_realm_law_skip_effects = single_heir_dynasty_house
+			if = { # roa
+				limit = { is_landed = yes has_title = scope:title NOT = { has_government = anarchist_government } capital_province = { has_holding_type = tribal_holding } }
+				change_government = anarchist_government
+			}
+			if = { # roa
+				limit = { has_government = anarchist_government NOT = { has_realm_law = single_heir_dynasty_house } }
+				add_realm_law_skip_effects = single_heir_dynasty_house
+			}
 		}
 	}
 
@@ -27,7 +33,8 @@ give_commune_county_effect = {
 	scope:new_count = {
 		add_opinion = {
 			target = root
-			modifier = stateless_given_county_opinion
+			modifier = grateful_opinion # roa 1.21: stateless_given_county_opinion does not exist
+			opinion = 25
 		}
 	}
 }

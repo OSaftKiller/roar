@@ -170,7 +170,7 @@ sukhothai = {
 
 	county_holder_character_modifier = {
 		name = holy_site_sukhotai_effect_name
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 }
 lavo = {
@@ -414,7 +414,7 @@ kolombangara = {
 	county_holder_character_modifier = {
 		name = holy_site_kolombangara_effect_name
 		cultural_head_fascination_mult = 0.05
-		monthly_county_control_growth_factor = 0.05
+		monthly_control_change_mult = 0.05
 	}
 }
 
@@ -452,7 +452,7 @@ badhu = {
 
 	county_holder_character_modifier = {
 		name = holy_site_badhu_effect_name
-		county_opinion_add = 10
+		popular_opinion_add = 10
 	}
 }
 
@@ -649,7 +649,7 @@ charkir_mudun = {
 
 	county_holder_character_modifier = {
 		name = holy_site_charkir_effect_name
-		monthly_county_control_growth_factor = 0.1
+		monthly_control_change_mult = 0.1
 	}
 }
 suluk = {

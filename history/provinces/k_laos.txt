@@ -158,7 +158,7 @@
 		18240 = { # b_linan
 			holding = none
 
-			special_building_slot = sea_tea_plantation_01
+			special_district_slot = sea_tea_plantation_01_district
 		}
 ## d_luang_nam_tha
 	### c_nam_tha
@@ -244,8 +244,13 @@
 		17866 = { # b_kham
 			holding = church_holding
 
-			special_building_slot = plain_of_jars_01
-			special_building = plain_of_jars_01
+			special_district_slot = plain_of_jars_01_district
+			districts = { # roa: plain_of_jars_01
+				district = {
+					type = plain_of_jars_01_district
+					level = 1
+				}
+			}
 		}
 		17795 = { # b_phuan
 			holding = none

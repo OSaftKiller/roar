@@ -1,4 +1,5 @@
-﻿cappadocian = {
+﻿# roa: Keep fallback lists consistent for each primary graphics key in CK3 1.21.2.
+cappadocian = {
 	color = { 0.8 0.15 0.6 }
 
 	ethos = ethos_stoic
@@ -20,7 +21,7 @@
 	name_list = name_list_greek
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx mediterranean_building_gfx }
+	building_gfx = { byzantine_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	house_coa_frame = house_frame_02
@@ -64,7 +65,7 @@ lesbian = {
 	name_list = name_list_greek
 
 	coa_gfx = { byzantine_group_coa_gfx }
-	building_gfx = { byzantine_building_gfx mediterranean_building_gfx }
+	building_gfx = { byzantine_building_gfx }
 	clothing_gfx = { byzantine_clothing_gfx }
 	unit_gfx = { eastern_unit_gfx }
 	house_coa_frame = house_frame_02

@@ -1,4 +1,4 @@
-# 88 - ARENSBURG
+﻿# 88 - ARENSBURG
 88 = {	# 88 - Arensburg
 
 	# Misc
@@ -88,9 +88,10 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			palisades_01
-			market_villages_01
+		# roa: Legacy palisades_01, market_villages_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_military_district level = 1 }
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 	1279.1.1 = {
@@ -147,8 +148,9 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			palisades_01
+		# roa: Legacy palisades_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_military_district level = 1 }
 		}
 	}
 	1220.1.1 = {
@@ -207,9 +209,9 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			market_villages_01
-			longhouses_01
+		# roa: Legacy market_villages_01, longhouses_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 	1290.1.1 = {
@@ -254,8 +256,9 @@
 
 	# History
 	1066.1.1 = {
-		buildings = {
-			longhouses_01
+		# roa: Legacy longhouses_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 	1224.1.1 = {

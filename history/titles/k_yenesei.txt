@@ -648,6 +648,7 @@ c_abakan = {
 	1063.6.17 = {
 		holder = 303244
 	}
+	1170.10.26 = { holder = 303249 } # roa: Vanilla 1.21.2 c_abakan succession.
 }
 
 c_irik = {
@@ -676,6 +677,8 @@ c_mator = {
 	889.5.2 = {
 		holder = 303243	 #fictional Kozel Enisey Kyrgyz
 	}
+	1063.9.17 = { holder = fictional_uriankhais_14 } # roa: Vanilla 1.21.2 c_songuu_aallar includes b_ergaki.
+	1169.1.5 = { holder = 303054 } # roa: Vanilla 1.21.2 c_songuu_aallar includes b_ergaki.
 }
 
 c_issar = {

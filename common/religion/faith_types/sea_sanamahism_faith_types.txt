@@ -1,4 +1,4 @@
-sanamahi_pagan = {
+﻿sanamahi_pagan = {
 	main_rite = sanamahi_pagan
 	faith_details = {
 		religion = sanamahism_religion

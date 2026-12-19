@@ -30,6 +30,6 @@
 
 	#Unused
 	#discover_innovation = innovation_casus_belli
-	#discover_innovation = innovation_development_01
+	#discover_innovation = innovation_prosperity_01
 	#discover_innovation = innovation_ledger
 	#discover_innovation = innovation_gavelkind

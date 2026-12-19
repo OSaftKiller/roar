@@ -8,12 +8,17 @@
 
 	holding = temple_citadel_holding
 
-	special_building_slot = generic_university
+	special_district_slot = generic_university_district
 
 	# History
 	660.1.1 = { #Srivijaya Scholastic Center
 		# potentially move to different barony
-		special_building = generic_university
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 }
 11302 = { # Musi
@@ -213,8 +218,13 @@
 
 	holding = tribal_holding
 
-	special_building_slot = krakatoa_01
-	special_building = krakatoa_01
+	special_district_slot = krakatoa_01_district
+	districts = { # roa: krakatoa_01
+		district = {
+			type = krakatoa_01_district
+			level = 1
+		}
+	}
 }
 17864 = { # Sekampung
 	holding = none

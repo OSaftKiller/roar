@@ -40,12 +40,12 @@
 				item = {
 					button_standard = {
 						size = { 64 64 }
-						datacontext = "[Rite.MakeScope]"
+						datacontext = "[Scope.Rite]"
 						datacontext = "[GetScriptedGui( 'select_faith' )]"
 						onclick = "[ScriptedGui.Execute( GuiScope.SetRoot( GetPlayer.MakeScope ).AddScope( 'faith', Scope.Rite.MakeScope ).End ) ]"
 						spacing = 2
 						using = tooltip_ne
-						tooltipwidget = { rite_minorities_tooltip = {} }
+						tooltip = "[Scope.Rite.GetNameNoTooltip]"
 						vbox = {
 							layoutpolicy_horizontal = expanding
 							layoutpolicy_vertical = expanding

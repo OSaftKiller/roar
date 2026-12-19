@@ -79,7 +79,7 @@ sea_chenla_nrpathindra = {
 	culture = "sambor"
 }
 
-sea_khmer_indradevi {
+sea_khmer_indradevi = { # roa: Register the family used by the Khmer character history.
 	# family of Yasovarman's mother
 	name = "dynn_Indrapura"
 	culture = "khmer"

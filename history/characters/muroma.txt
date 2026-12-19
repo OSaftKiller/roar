@@ -1,0 +1,18 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Early Muroma
+# roa 1.21: character 194159 removed - the mod defines a character with the same ID
+# roa 1.21: character 194160 removed - the mod defines a character with the same ID
+# roa 1.21: character 194161 removed - the mod defines a character with the same ID
+# roa 1.21: character 159708 removed - the mod defines a character with the same ID
+# roa 1.21: character 160124 removed - the mod defines a character with the same ID
+# roa 1.21: character 160125 removed - the mod defines a character with the same ID
+# roa 1.21: character 160126 removed - the mod defines a character with the same ID
+#
+#Post Kievan Rus Muroma
+#
+# roa 1.21: character 302248 removed - the mod defines a character with the same ID
+# roa 1.21: character 302249 removed - the mod defines a character with the same ID
+# roa 1.21: character 302250 removed - the mod defines a character with the same ID
+# roa 1.21: character 302251 removed - the mod defines a character with the same ID
+# roa 1.21: character 302252 removed - the mod defines a character with the same ID
+# roa 1.21: character 302253 removed - the mod defines a character with the same ID

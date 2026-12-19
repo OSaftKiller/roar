@@ -15,7 +15,7 @@
 	discover_innovation = innovation_barracks
 	discover_innovation = innovation_quilted_armor
 	#
-	discover_innovation = innovation_development_01
+	discover_innovation = innovation_prosperity_01
 	discover_innovation = innovation_ledger
 	#
 }
@@ -37,7 +37,7 @@
 	#
 	discover_innovation = innovation_manorialism
 	discover_innovation = innovation_currency_02
-	discover_innovation = innovation_development_02
+	discover_innovation = innovation_prosperity_02
 	discover_innovation = innovation_chronicle_writing
 	#
 }

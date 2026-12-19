@@ -385,9 +385,9 @@
 				holding = castle_holding
 
 				1066.1.1 = {
-					buildings = {
-						outposts_02
-						watchtowers_01
+					# roa: Legacy outposts_02, watchtowers_01
+					districts = { # roa: 1.21 district history
+						district = { type = walls_district level = 2 }
 					}
 				}
 			}

@@ -1,4 +1,4 @@
-aluk = {
+﻿aluk = {
 	main_rite = aluk
 	faith_details = {
 		religion = aluk_religion

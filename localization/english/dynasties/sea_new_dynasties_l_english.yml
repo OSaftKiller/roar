@@ -12,14 +12,12 @@
  dynn_Isanapura:0 "Isana"
  dynn_Jayavarman:0 "Varman"
  dynn_Kambuj:0 "Kambuj"
- dynn_Kaundinya:0 "Kaundinya"
  dynn_Nrpathindra:0 "Nrpathindra"
  dynn_Sambhupura:0 "Sambhu"
  dynn_Vyadha:0 "Vyadha"
 
  # new Ainu dynasties
   ## thank God for the "Legends of Ainu from Fourth Hand", random purchase that actually helped a bunch
- dynn_Iwawnay:0 "Iwanay"		# one of two potenital old names for Iwanai town ; from ainu 'iwa nay' - 'mountain stream'
  dynn_Iwawnay:0 "Iwawnay"		# one of two potenital old names for Iwanai town ; from ainu 'iwaw nay' - 'sulphur stream'
  dynn_Kinasir:0 "Kinasir"		# Ainu spelling of Kunashir
  dynn_Kusiri:0 "Kusiri"		# (?) Ainu spelling of Kushiro
@@ -50,7 +48,6 @@
  dynn_Bozoq:0 "Bozoq"
  dynn_Chowdur:0 "Chowdur"
  dynn_Khorasani_roa:0 "Khorasani"
- dynn_Salar:0 "Salar"
  dynn_Turkestani:0 "Turkestani"
  dynn_U_choq:0 "Üchoq"
 

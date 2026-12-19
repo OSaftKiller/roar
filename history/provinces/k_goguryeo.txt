@@ -81,7 +81,12 @@
 
 	# History
 	867.1.1 = { #Taeha
-		special_building = generic_university
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 	1000.1.1 = {
 		culture = goryeo
@@ -241,11 +246,16 @@
 11798 = { # b_Liao_Xiyuan
 	holding = city_holding
 
-	special_building_slot = xiuyan_mines_01
+	special_district_slot = xiuyan_mines_01_district
 
 	# History
 	867.1.1 = {
-		special_building = xiuyan_mines_01
+		districts = { # roa: xiuyan_mines_01
+			district = {
+				type = xiuyan_mines_01_district
+				level = 1
+			}
+		}
 	}
 }
 11800 = { # b_Liao_Fengcheng
@@ -364,8 +374,13 @@
 }
 18083 = { # b_guowu_TEMP
 	holding = church_holding
-	special_building_slot = mount_baekdu_01
-	special_building = mount_baekdu_01
+	special_district_slot = mount_baekdu_01_district
+	districts = { # roa: mount_baekdu_01
+		district = {
+			type = mount_baekdu_01_district
+			level = 1
+		}
+	}
 }
 17982 = { # b_punju
 	holding = none

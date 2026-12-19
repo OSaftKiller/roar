@@ -1,4 +1,4 @@
-aluk = {
+﻿aluk = {
 	faith = aluk
 	icon = aluk
 	color = { 105 72 175 }

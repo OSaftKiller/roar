@@ -1,0 +1,27 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+#Moved from russian file
+# roa 1.21: character 472450 removed - the mod defines a character with the same ID
+# roa 1.21: character 90141 removed - the mod defines a character with the same ID
+#
+#867 Meshchera tribes
+# roa 1.21: character 302227 removed - the mod defines a character with the same ID
+# roa 1.21: character 302228 removed - the mod defines a character with the same ID
+# roa 1.21: character 302229 removed - the mod defines a character with the same ID
+# roa 1.21: character 302230 removed - the mod defines a character with the same ID
+# roa 1.21: character 302231 removed - the mod defines a character with the same ID
+# roa 1.21: character 302232 removed - the mod defines a character with the same ID
+# roa 1.21: character 302233 removed - the mod defines a character with the same ID
+# roa 1.21: character 302234 removed - the mod defines a character with the same ID
+# roa 1.21: character 302235 removed - the mod defines a character with the same ID
+# roa 1.21: character 302236 removed - the mod defines a character with the same ID
+# roa 1.21: character 302237 removed - the mod defines a character with the same ID
+# roa 1.21: character 302238 removed - the mod defines a character with the same ID
+# roa 1.21: character 302239 removed - the mod defines a character with the same ID
+# roa 1.21: character 302240 removed - the mod defines a character with the same ID
+# roa 1.21: character 302241 removed - the mod defines a character with the same ID
+#
+#Post 882 Meshchera leaders (fictional)
+#
+# roa 1.21: character 302254 removed - the mod defines a character with the same ID
+# roa 1.21: character 302255 removed - the mod defines a character with the same ID
+# roa 1.21: character 302256 removed - the mod defines a character with the same ID

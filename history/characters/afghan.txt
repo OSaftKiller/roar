@@ -1,0 +1,293 @@
+﻿# roa 1.21: vanilla file, characters colliding with mod character IDs removed.
+# roa 1.21: character 175060 removed - the mod defines a character with the same ID
+
+74723 = {
+	name = "Hasan"
+	dynasty = 12334
+	rite = shafii
+	culture = "afghan"
+
+	1285.1.1 = {
+		birth = yes
+	}
+	1312.1.1 = {
+		add_spouse = 74725
+	}
+	1330.1.1 = {
+		name = Bahman
+	}
+	1358.1.1 = {
+		death = yes
+	}
+}
+
+74724 = {
+	name = "Mohammed"
+	dynasty = 12334
+	rite = shafii
+	culture = "afghan"
+	father = 74723
+	mother = 74725
+
+	1313.1.1 = {
+		birth = yes
+	}
+	1375.1.1 = {
+		death = yes
+	}
+}
+
+74725 = {
+	name = "Ubaidah"
+	female = yes
+	rite = shafii
+	culture = "afghan"
+
+	1295.1.1 = {
+		birth = yes
+	}
+	1362.1.1 = {
+		death = yes
+	}
+}
+
+178019 = {
+	name = "Nezam" # Fictional
+	dynasty = 1041119
+	rite = shafii
+	culture = "afghan"
+	834.1.1 = {
+		birth = yes
+	}
+	888.1.1 = {
+		death = yes
+	}
+}
+# roa 1.21: character 188565 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188566 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188567 removed - the mod defines a character with the same ID
+
+188570 = {
+	name = "S_arvin" # fictitious Bamiyan ruler
+	dynasty = 1042109 # Bamiyan
+	rite = "mahayana"
+	culture = "afghan"
+	709.5.22 = {
+		birth = yes
+	}
+	790.1.1 = {
+		death = yes
+	}
+}
+
+188571 = {
+	name = "Eskander" # fictitious holder of Kunduz
+	dynasty = 1042108 # of Kunduz
+	rite = "mahayana"
+	culture = "afghan"
+	738.11.12 = {
+		birth = yes
+	}
+	800.1.1 = {
+		death = yes
+	}
+}
+
+188572 = {
+	name = "Merzuban" # fictitious Bamiyan prince
+	dynasty = 1042109 # Bamiyan
+	rite = "mahayana"
+	culture = "afghan"
+	father = 188570
+	736.5.22 = {
+		birth = yes
+	}
+	800.1.1 = {
+		death = yes
+	}
+}
+188573 = {
+	name = "Nihaal" # fictional
+	dynasty = 1042111 # Kaikanite
+	rite = "mahayana"
+	culture = "afghan"
+#	#REMOVED_TRAIT trait = kshatriya # Jats, so no caste
+	741.3.7 = {
+		birth = yes
+	}
+	798.1.1 = {
+		death = yes
+	}
+}
+# roa 1.21: character 188700 removed - the mod defines a character with the same ID
+# roa 1.21: character 188701 removed - the mod defines a character with the same ID
+# roa 1.21: character 188702 removed - the mod defines a character with the same ID
+# roa 1.21: character 188703 removed - the mod defines a character with the same ID
+# roa 1.21: character 188628 removed - the mod defines a character with the same ID
+# roa 1.21: character 188705 removed - the mod defines a character with the same ID
+# roa 1.21: character 188706 removed - the mod defines a character with the same ID
+# roa 1.21: character 188707 removed - the mod defines a character with the same ID
+# roa 1.21: character 188708 removed - the mod defines a character with the same ID
+# roa 1.21: character 188709 removed - the mod defines a character with the same ID
+# roa 1.21: character 188710 removed - the mod defines a character with the same ID
+# roa 1.21: character 188711 removed - the mod defines a character with the same ID
+# roa 1.21: character 188712 removed - the mod defines a character with the same ID
+# roa 1.21: character 188713 removed - the mod defines a character with the same ID
+# roa 1.21: character 188714 removed - the mod defines a character with the same ID
+# roa 1.21: character 188715 removed - the mod defines a character with the same ID
+# roa 1.21: character 188716 removed - the mod defines a character with the same ID
+# roa 1.21: character 188717 removed - the mod defines a character with the same ID
+# roa 1.21: character 188718 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188719 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188720 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188721 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188722 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188723 removed - the mod defines a character with the same ID
+
+# roa 1.21: character 188724 removed - the mod defines a character with the same ID
+
+#FP3 additions
+
+# roa 1.21: character extra_afghanis_1 removed - the mod defines a character with the same ID
+
+extra_afghanis_2 = {
+	name = "Mansur"
+	dynasty = afghan_gardizid
+	rite = mahayana
+	culture = afghan
+	father = extra_afghanis_1
+	mother = extra_afghanis_3
+	842.4.19 = {
+		birth = yes
+	}
+	895.1.1 = {
+		death = yes
+	}
+}
+
+extra_afghanis_3 = {
+	name = "Kevok"
+	rite = zun_pagan
+	culture = afghan
+	female = yes 
+	822.4.19 = {
+		birth = yes
+	}
+	855.1.1 = {
+		death = yes
+	}
+}
+
+extra_afghanis_4 = {
+	name = "Norcan"
+	dynasty = afghan_gardizid
+	rite = mahayana
+	culture = afghan
+	father = extra_afghanis_1
+	mother = 188714
+	female = yes
+	866.4.19 = {
+		birth = yes
+	}
+	920.1.1 = {
+		death = yes
+	}
+}
+
+extra_afghanis_5 = {
+	name = "al-Hujr"
+	dynasty = 1042110
+	rite = zun_pagan
+	culture = afghan
+	father = 188707
+	794.4.19 = {
+		birth = yes
+	}
+	830.3.5 = {
+		death = yes
+	}
+}
+
+# roa 1.21: character extra_afghanis_6 removed - the mod defines a character with the same ID
+
+###Ghaznavid Generals#####
+
+ghaznavid_generals_1 = {
+	name = "Tahir_Ataullah"
+	dynasty = afghan_salar
+	culture = afghan
+	rite = hanafi
+	956.1.1 = {
+		birth = yes
+	}
+	1020.1.1 = {
+		death = yes
+	}
+}
+
+ghaznavid_generals_2 = {
+	name = "Sahu"
+	dynasty = afghan_salar
+	culture = afghan
+	rite = hanafi
+	father = ghaznavid_generals_1
+	trait = faith_warrior
+	980.1.1 = {
+		birth = yes
+	}
+	1010.1.1 = {
+		employer = 144125
+	}
+	1028.1.1 = {
+		death = yes
+	}
+}
+
+ghaznavid_generals_3 = {
+	name = "Maroofuddin"
+	dynasty = afghan_salar
+	culture = afghan
+	rite = hanafi
+	father = ghaznavid_generals_1
+	trait = faith_warrior
+	986.1.1 = {
+		birth = yes
+	}
+	1015.1.1 = {
+		employer = 144125
+	}
+	1017.1.1 = {
+		death = {
+			death_reason = death_battle
+		}
+	}
+}
+
+ghaznavid_generals_4 = { #local Muslim saint in Satrikh in India. The legends insist he was a Sayyid, descendant of Ali, but I find that highly doubtful. 
+	name = "Masud"
+	dynasty = afghan_salar
+	culture = afghan
+	rite = hanafi
+	father = ghaznavid_generals_2
+	mother = extra_ghaznavids_7
+	trait = faith_warrior
+	1015.2.4 = { #historically accurate, it seems
+		birth = yes
+	}
+	1029.1.1 = {
+		employer = 144125
+	}
+	1033.6.14 = { #historically accurate, it seems
+		trait = saint #he seems to have been venerated already in the Middle Ages
+		death = {
+			death_reason = death_martyrdom
+		}
+	}
+}

@@ -6,20 +6,30 @@
 	rite = vajrayana
 	holding = castle_holding
 
-	special_building_slot = nalanda_university
+	special_district_slot = nalanda_university_district
 
 	# History
 	700.1.1 = {
-		special_building = nalanda_university
+		districts = { # roa: nalanda_university
+			district = {
+				type = nalanda_university_district
+				level = 1
+			}
+		}
 	}
 }
 867 = { 	# Odantapuri
 	holding = city_holding
-	special_building_slot = jal_mandir_temple_01
+	special_district_slot = jal_mandir_temple_01_district
 
 	# History
 	800.1.1 = {
-		special_building = jal_mandir_temple_01
+		districts = { # roa: jal_mandir_temple_01
+			district = {
+				type = jal_mandir_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 868 = { 	# Rajagrha
@@ -54,12 +64,17 @@
 }
 872 = { 	# Vikramasila
 	holding = church_holding
-	special_building_slot = generic_university
+	special_district_slot = generic_university_district
 
 	# History
 	800.1.1 = {
 		# Approximate date
-		special_building = generic_university
+		districts = { # roa: generic_university
+			district = {
+				type = generic_university_district
+				level = 1
+			}
+		}
 	}
 }
 
@@ -69,11 +84,16 @@
 	rite = mahayana
 	holding = castle_holding
 
-	special_building_slot = holy_site_mahabodhi_temple_01
+	special_district_slot = holy_site_mahabodhi_temple_01_district
 
 	# History
 	867.1.1 = {
-		special_building = holy_site_mahabodhi_temple_01
+		districts = { # roa: holy_site_mahabodhi_temple_01
+			district = {
+				type = holy_site_mahabodhi_temple_01_district
+				level = 1
+			}
+		}
 	}
 }
 873 = { 	# Bodh Gaya [Bodh_Gaya]
@@ -234,8 +254,13 @@
 	rite = vajrayana
 	holding = castle_holding
 
-	special_building_slot = varanasi_temples_01
-	special_building = varanasi_temples_01
+	special_district_slot = varanasi_temples_01_district
+	districts = { # roa: varanasi_temples_01
+		district = {
+			type = varanasi_temples_01_district
+			level = 1
+		}
+	}
 
 	# History
 	# temple destroyed by Ghurids in 1194 with mosque built in its place

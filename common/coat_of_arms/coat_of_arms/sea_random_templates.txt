@@ -36,10 +36,10 @@
 
 	circassian_template = {
 		pattern = list "most_emblems_list"
-		color1 = list "dark_colors"
-		color2 = list "dark_colors"
-		color3 = list "light_colors"
-		color4 = list "light_colors"
+		color1 = list "normal_colors"
+		color2 = list "normal_colors"
+		color3 = list "metal_colors"
+		color4 = list "metal_colors"
 
 		colored_emblem = {
 			texture = list "circassian_basic"
@@ -51,10 +51,10 @@
 	}
 	circassian_template_inverted = {
 		pattern = list "most_emblems_list"
-		color1 = list "light_colors"
-		color2 = list "light_colors"
-		color3 = list "dark_colors"
-		color4 = list "dark_colors"
+		color1 = list "metal_colors"
+		color2 = list "metal_colors"
+		color3 = list "normal_colors"
+		color4 = list "normal_colors"
 
 		colored_emblem = {
 			texture = list "circassian_basic"

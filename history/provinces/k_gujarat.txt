@@ -6,7 +6,12 @@
 	rite = digambara
 
 	holding = castle_holding
-	buildings = { castle_04 }
+	districts = { # roa: castle level
+		district = {
+			type = castle_holding_district
+			level = 4
+		}
+	}
 
 	# History
 }
@@ -41,7 +46,7 @@
 	# History
 }
 3375 = {	# Khambhat
-	#holding = 
+	holding = city_holding # roa: Restore the Vanilla city at the designated Khambhat market.
 
 	# History
 }
@@ -140,8 +145,13 @@
 
 	holding = castle_holding
 
-	special_building_slot = generic_university
-	special_building = generic_university
+	special_district_slot = generic_university_district
+	districts = { # roa: generic_university
+		district = {
+			type = generic_university_district
+			level = 1
+		}
+	}
 
 	# History
 	1100.1.1 = {
@@ -231,8 +241,13 @@
 	# Misc
 	culture = gujarati
 	rite = saura
-	special_building_slot = dwarkadhish_temple_01
-	special_building = dwarkadhish_temple_01
+	special_district_slot = dwarkadhish_temple_01_district
+	districts = { # roa: dwarkadhish_temple_01
+		district = {
+			type = dwarkadhish_temple_01_district
+			level = 1
+		}
+	}
 	# History
 
 }
@@ -266,8 +281,13 @@
 	# Misc
 	culture = gujarati
 	rite = svetambara
-	special_building_slot = somnath_temple_temple_01
-	special_building = somnath_temple_temple_01
+	special_district_slot = somnath_temple_temple_01_district
+	districts = { # roa: somnath_temple_temple_01
+		district = {
+			type = somnath_temple_temple_01_district
+			level = 1
+		}
+	}
 	# History
 
 }
@@ -340,8 +360,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = girnar_jain_temples_01
-		special_building = girnar_jain_temples_01
+		special_district_slot = girnar_jain_temples_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = girnar_jain_temples_01_district level = 1 }
+		}
 	}
 }
 
@@ -398,8 +420,10 @@
 
 	# History
 	800.1.1 = {
-		special_building_slot = palitana_temple_01
-		special_building = palitana_temple_01
+		special_district_slot = palitana_temple_01_district
+		districts = { # roa: 1.21 district history
+			district = { type = palitana_temple_01_district level = 1 }
+		}
 	}
 }
 

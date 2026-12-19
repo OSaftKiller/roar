@@ -48,7 +48,7 @@ promote_rite_minority_effect = {
 	rite = { save_scope_as = old_rite }
 	if = {
 		limit = { rite = $RITE$ }
-		debug_log = "whuh-oh! RITE Promotion had a fucky-wucky!"
+		debug_log = "roa: RITE promotion called for the majority RITE"
 	}
 	else_if = {
 		limit = { county_has_specific_small_rite_minority = { RITE = $RITE$ } }
@@ -91,6 +91,7 @@ add_culture_minority_effect = {
 			target = $CULTURE$
 		}
 	}
+	update_minority_majority_modifiers_effect = yes
 }
 
 delete_culture_minority_effect = {
@@ -98,13 +99,14 @@ delete_culture_minority_effect = {
 		name = culture_minorities_$SIZE$
 		target = $CULTURE$
 	}
+	update_minority_majority_modifiers_effect = yes
 }
 
 promote_culture_minority_effect = {
 	culture = { save_scope_as = old_culture }
 	if = {
 		limit = { culture = $CULTURE$ }
-		custom_tooltip = "whuh-oh! CULTURE Promotion had a fucky-wucky!"
+		debug_log = "roa: CULTURE promotion called for the majority CULTURE" # roa 1.21: was a custom_tooltip with an unknown loc key
 	}
 	else_if = {
 		limit = { county_has_specific_small_culture_minority = { CULTURE = $CULTURE$ } }
@@ -115,6 +117,15 @@ promote_culture_minority_effect = {
 		limit = { county_has_specific_large_culture_minority = { CULTURE = $CULTURE$ } }
 		delete_culture_minority_effect = { CULTURE = $CULTURE$ SIZE = large }
 		set_county_culture = $CULTURE$
+		# roa: A promoted majority always leaves the previous culture as a large minority.
+		if = {
+			limit = {
+				exists = scope:old_culture
+				culture != scope:old_culture
+			}
+			delete_culture_minority_effect = { CULTURE = scope:old_culture SIZE = small }
+			add_culture_minority_effect = { CULTURE = scope:old_culture SIZE = large }
+		}
 	}
 	else = {
 		add_culture_minority_effect = { CULTURE = $CULTURE$ SIZE = small }
@@ -144,7 +155,7 @@ get_random_county_culture_effect = {
 		1 = {
 			trigger = { county_has_small_culture_minority = yes }
 			modifier = {
-				factor = "list_size(culture_minorities_small)"
+				factor = roa_count_culture_minorities_small
 			}
 			random_in_list = {
 				variable = culture_minorities_small
@@ -154,7 +165,7 @@ get_random_county_culture_effect = {
 		2 = {
 			trigger = { county_has_large_culture_minority = yes }
 			modifier = {
-				factor = "list_size(culture_minorities_large)"
+				factor = roa_count_culture_minorities_large
 			}
 			random_in_list = {
 				variable = culture_minorities_large
@@ -243,7 +254,8 @@ find_culture_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = culture_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = culture_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -282,7 +294,8 @@ find_culture_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = culture_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = culture_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -321,7 +334,8 @@ find_culture_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = culture_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = culture_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -360,7 +374,8 @@ find_culture_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = culture_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = culture_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -381,7 +396,7 @@ get_random_county_rite_effect = {
 		1 = {
 			trigger = { county_has_small_rite_minority = yes }
 			modifier = {
-				factor = "list_size(rite_minorities_small)"
+				factor = roa_count_rite_minorities_small
 			}
 			random_in_list = {
 				variable = rite_minorities_small
@@ -391,7 +406,7 @@ get_random_county_rite_effect = {
 		2 = {
 			trigger = { county_has_large_rite_minority = yes }
 			modifier = {
-				factor = "list_size(rite_minorities_large)"
+				factor = roa_count_rite_minorities_large
 			}
 			random_in_list = {
 				variable = rite_minorities_large
@@ -419,8 +434,8 @@ rite_migration_effect = {
 				limit = { NOT = { THIS = $SOURCE_COUNTY$.holder } }
 				send_interface_message = {
 					type = msg_council_conversion_neutral
-					title = msg_rite_migration
-					desc = msg_rite_migration_desc
+					title = msg_faith_migration
+					desc = msg_faith_migration_desc
 					left_icon = $SOURCE_COUNTY$
 					right_icon = $TARGET_COUNTY$
 				}
@@ -432,8 +447,8 @@ rite_migration_effect = {
 		holder = {
 			send_interface_message = {
 				type = msg_council_conversion_neutral
-				title = msg_rite_migration
-				desc = msg_rite_migration_desc
+				title = msg_faith_migration
+				desc = msg_faith_migration_desc
 				left_icon = $SOURCE_COUNTY$
 				right_icon = $TARGET_COUNTY$
 			}
@@ -482,7 +497,8 @@ find_rite_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = rite_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = faith_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -521,7 +537,8 @@ find_rite_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = rite_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = faith_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -560,7 +577,8 @@ find_rite_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = rite_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = faith_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -599,7 +617,8 @@ find_rite_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = rite_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = faith_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -636,20 +655,25 @@ expel_county_rite_minority_effect = {
 	$COUNTY$ = {
 		if = {
 			limit = { county_has_specific_rite_minority = { RITE = $RITE$ } }
-			$CHARACTER$ = {
-				add_gold = $COUNTY$.prosperity_level
-				add_tyranny = {
-					value = $COUNTY$.prosperity_level
-					divide = 10
-					min = 1
-				}
-			}
-			change_prosperity_progress_with_overflow = -50
+			# roa: Charge the cost and move one group only if a destination exists.
+			clear_saved_scope = target_county
 			find_rite_migration_target_effect = { RITE = $RITE$ }
-			rite_migration_effect = {
-				SOURCE_COUNTY = $COUNTY$
-				TARGET_COUNTY = scope:target_county
-				RITE = $RITE$
+			if = {
+				limit = { exists = scope:target_county }
+				$CHARACTER$ = {
+					add_gold = $COUNTY$.prosperity_level
+					add_tyranny = {
+						value = $COUNTY$.prosperity_level
+						divide = 10
+						min = 1
+					}
+				}
+				change_prosperity_progress_with_overflow = -50
+				rite_migration_effect = {
+					SOURCE_COUNTY = $COUNTY$
+					TARGET_COUNTY = scope:target_county
+					RITE = $RITE$
+				}
 			}
 		}
 	}
@@ -662,20 +686,25 @@ expel_county_culture_minority_effect = {
 	$COUNTY$ = {
 		if = {
 			limit = { county_has_specific_culture_minority = { CULTURE = $CULTURE$ } }
-			$CHARACTER$ = {
-				add_gold = $COUNTY$.prosperity_level
-				add_tyranny = {
-					value = $COUNTY$.prosperity_level
-					divide = 10
-					min = 1
-				}
-			}
-			change_prosperity_progress_with_overflow = -50
+			# roa: Charge the cost and move one group only if a destination exists.
+			clear_saved_scope = target_county
 			find_culture_migration_target_effect = { CULTURE = $CULTURE$ }
-			culture_migration_effect = {
-				SOURCE_COUNTY = $COUNTY$
-				TARGET_COUNTY = scope:target_county
-				CULTURE = $CULTURE$
+			if = {
+				limit = { exists = scope:target_county }
+				$CHARACTER$ = {
+					add_gold = $COUNTY$.prosperity_level
+					add_tyranny = {
+						value = $COUNTY$.prosperity_level
+						divide = 10
+						min = 1
+					}
+				}
+				change_prosperity_progress_with_overflow = -50
+				culture_migration_effect = {
+					SOURCE_COUNTY = $COUNTY$
+					TARGET_COUNTY = scope:target_county
+					CULTURE = $CULTURE$
+				}
 			}
 		}
 	}
@@ -718,7 +747,7 @@ assimilate_righteous_rites_effect = {
 				# Rites
 				religious_head_title = scope:county_rite.religious_head_title
 				# Righteousness
-				"rite_hostility_level(scope:county_rite)" <= rite_fully_accepted_level
+				"rite_hostility_level(scope:county_rite)" <= faith_fully_accepted_level
 			}
 		}
 		delete_rite_minority_effect = {
@@ -733,7 +762,7 @@ assimilate_righteous_rites_effect = {
 				# Rites
 				religious_head_title = scope:county_rite.religious_head_title
 				# Righteousness
-				"rite_hostility_level(scope:county_rite)" <= rite_fully_accepted_level
+				"rite_hostility_level(scope:county_rite)" <= faith_fully_accepted_level
 			}
 		}
 		delete_rite_minority_effect = {
@@ -824,7 +853,8 @@ find_combined_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = combined_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = combined_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -863,7 +893,8 @@ find_combined_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = combined_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = combined_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -902,7 +933,8 @@ find_combined_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = combined_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = combined_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -941,7 +973,8 @@ find_combined_migration_target_effect = {
 					}
 				}
 				weight = {
-					base = combined_migration_attraction
+					base = 0 # roa 1.21: base needs a number
+					modifier = { add = combined_migration_attraction }
 				}
 				save_scope_as = target_county
 			}
@@ -1019,7 +1052,7 @@ notify_characters_of_fake_migration_effect = {
 
 		send_interface_toast = {
 			type = sea_minority_growth
-			title = minority_culture_rite_spread_title
+			title = minority_culture_faith_spread_title
 			custom_tooltip = $MESSAGE$
 			right_icon = scope:county
 		}
@@ -1031,21 +1064,21 @@ notify_characters_of_fake_migration_effect = {
 # holder = THIS.holder
 update_minority_majority_modifiers_effect = {
 	hidden_effect = {
-		remove_county_modifier = majority_minority_small_rite
-		remove_county_modifier = majority_minority_large_rite
+		remove_county_modifier = majority_minority_small_faith
+		remove_county_modifier = majority_minority_large_faith
 		remove_county_modifier = majority_minority_small_culture
 		remove_county_modifier = majority_minority_large_culture
 		# Check for rite minority
 		if = {
 			limit = { county_has_specific_small_rite_minority = { RITE = holder.rite } }
 			add_county_modifier = {
-				modifier = majority_minority_small_rite
+				modifier = majority_minority_small_faith
 			}
 		}
 		else_if = {
 			limit = { county_has_specific_large_rite_minority = { RITE = holder.rite } }
 			add_county_modifier = {
-				modifier = majority_minority_large_rite
+				modifier = majority_minority_large_faith
 			}
 		}
 		# and culture minority

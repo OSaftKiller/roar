@@ -1,4 +1,4 @@
-# k_volga_bulgaria
+﻿# k_volga_bulgaria
 ## d_volga_bulgaria ###################################
 ### c_bolghar
 610 = {		#Bolghar
@@ -8,8 +8,9 @@
 
 	# History
 	867.1.1 = {
-		buildings = {
-			market_villages_01
+		# roa: Legacy market_villages_01
+		districts = { # roa: 1.21 district history
+			district = { type = tribal_economy_prestige_district level = 1 }
 		}
 	}
 	922.1.2 = {
@@ -17,10 +18,10 @@
 		holding = castle_holding
 	}
 	1066.1.1 = {
-		buildings = {
-			pastures_01
-			#hunting_grounds_01
-			military_camps_01
+		# roa: Legacy pastures_01, military_camps_01
+		districts = { # roa: 1.21 district history
+			district = { type = villages_district level = 1 }
+			district = { type = military_district level = 1 }
 		}
 	}
 }

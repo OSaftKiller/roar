@@ -750,6 +750,25 @@ d_gilgit = {
 	1205.8.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
 	}
+
+	#Darel Dynasty (Queen that seized power)
+	1236.4.5 = {
+		holder = 247709 #Shah-Azize (fictional name)
+	}
+
+	#Trakhan Dynasty
+	1241.1.1 = {
+		holder = 247710 #Torra-Khan
+	}
+	1275.1.1 = {
+		holder = 247711 #Sau-Malik II
+	}
+	1345.1.1 = {
+		holder = 247712 #Chilis-Khan
+	}
+	1359.1.1 = {
+		holder = 247713 #Rajah-Firdaws-Khan
+	}
 }
 
 c_gilgit = {
@@ -796,6 +815,25 @@ c_gilgit = {
 	}
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
+	}
+
+	#Darel Dynasty (Queen that seized power)
+	1236.1.1 = {
+		holder = 247709 #Shah-Azize (fictional name)
+	}
+
+	#Trakhan Dynasty
+	1241.1.1 = {
+		holder = 247710 #Torra-Khan
+	}
+	1275.1.1 = {
+		holder = 247711 #Sau-Malik II
+	}
+	1345.1.1 = {
+		holder = 247712 #Chilis-Khan
+	}
+	1359.1.1 = {
+		holder = 247713 #Rajah-Firdaws-Khan
 	}
 }
 
@@ -844,6 +882,25 @@ c_hunza = {
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
 	}
+
+	#Darel Dynasty (Queen that seized power)
+	1236.1.1 = {
+		holder = 247709 #Shah-Azize (fictional name)
+	}
+
+	#Trakhan Dynasty
+	1241.1.1 = {
+		holder = 247710 #Torra-Khan
+	}
+	1275.1.1 = {
+		holder = 247711 #Sau-Malik II
+	}
+	1345.1.1 = {
+		holder = 247712 #Chilis-Khan
+	}
+	1359.1.1 = {
+		holder = 247713 #Rajah-Firdaws-Khan
+	}
 }
 
 c_yasin = {
@@ -890,6 +947,25 @@ c_yasin = {
 	}
 	1205.1.1 = {
 		holder = RICE_pamir_024 #Tartora-Khan
+	}
+
+	#Darel Dynasty (Queen that seized power)
+	1236.1.1 = {
+		holder = 247709 #Shah-Azize (fictional name)
+	}
+
+	#Trakhan Dynasty
+	1241.1.1 = {
+		holder = 247710 #Torra-Khan
+	}
+	1275.1.1 = {
+		holder = 247711 #Sau-Malik II
+	}
+	1345.1.1 = {
+		holder = 247712 #Chilis-Khan
+	}
+	1359.1.1 = {
+		holder = 247713 #Rajah-Firdaws-Khan
 	}
 }
 

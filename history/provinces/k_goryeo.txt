@@ -1,4 +1,4 @@
-@correct_culture_primary_score = 100
+﻿@correct_culture_primary_score = 100
 @better_than_the_alternatives_score = 50
 @always_primary_score = 1000
 @never_primary_score = -1000
@@ -99,11 +99,16 @@
 	culture = goguryeo
 	rite = avatamsaka
 	holding = castle_holding
-	special_building_slot = byeokran_port_01
+	special_district_slot = byeokran_port_01_district
 
 	# History
 	867.1.1 = {
-		special_building = byeokran_port_01
+		districts = { # roa: byeokran_port_01
+			district = {
+				type = byeokran_port_01_district
+				level = 1
+			}
+		}
 	}
 	1000.1.1 = {
 		culture = goryeo
@@ -389,11 +394,16 @@
 	1000.1.1 = {
 		culture = goryeo
 	}
-	special_building_slot = gongsanseong_fortress_01
+	special_district_slot = gongsanseong_fortress_01_district
 	
 	# History
 	475.1.1 = {
-		special_building = gongsanseong_fortress_01
+		districts = { # roa: gongsanseong_fortress_01
+			district = {
+				type = gongsanseong_fortress_01_district
+				level = 1
+			}
+		}
 	}
 }
 
@@ -601,11 +611,16 @@
 	culture = silla
 	rite = avatamsaka
 	holding = castle_holding
-	special_building_slot = hwangnyongsa_01
+	special_district_slot = hwangnyongsa_01_district
 
 	# History
 	644.1.1 = {
-		special_building = hwangnyongsa_01
+		districts = { # roa: hwangnyongsa_01
+			district = {
+				type = hwangnyongsa_01_district
+				level = 1
+			}
+		}
 	}
 	1000.1.1 = {
 		culture = goryeo

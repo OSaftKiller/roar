@@ -1,4 +1,4 @@
-# k_zichia
+﻿# k_zichia
 ## d_khegayk ###################################
 ### c_zikhopol
 16562 = {	# Heptala
@@ -24,7 +24,7 @@
 	culture = ubykh
 	rite = circassian_rite
 	holding = tribal_holding
-	special_building_slot = tkhapsh_khajokh_01
+	special_district_slot = tkhapsh_khajokh_01_district
 
 	# History
 	1178.1.1 = {
@@ -71,10 +71,15 @@
 
 	# History
 	860.1.1 = {
-		special_building_slot = loo_church
+		special_district_slot = loo_church_district
 	}
 	930.1.1 = {
-		special_building = loo_church
+		districts = { # roa: loo_church
+			district = {
+				type = loo_church_district
+				level = 1
+			}
+		}
 		rite = circassian_rite
 	}
 }
@@ -157,7 +162,12 @@
 	culture = circassian
 	rite = circassian_pagan
 	holding = tribal_holding
-	special_building = mount_fisht
+	districts = { # roa: mount_fisht
+		district = {
+			type = mount_fisht_district
+			level = 1
+		}
+	}
 }
 16411 = {	# Ouitx
 	holding = none
@@ -168,7 +178,7 @@
 	culture = circassian
 	rite = circassian_pagan
 	holding = tribal_holding
-	special_building_slot = tkhapsh_khajokh_01
+	special_district_slot = tkhapsh_khajokh_01_district
 }
 5297 = {	# Zapaxi
 	# old city name, around where current Maykop is
@@ -190,7 +200,12 @@
 	culture = circassian
 	rite = circassian_pagan
 	holding = tribal_holding
-	special_building = mount_tkhach
+	districts = { # roa: mount_tkhach
+		district = {
+			type = mount_tkhach_district
+			level = 1
+		}
+	}
 }
 16412 = {	# Xacox
 	holding = none

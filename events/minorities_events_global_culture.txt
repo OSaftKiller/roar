@@ -1,10 +1,14 @@
 ﻿#########################################################################
+# roa 1.21: all title_province scopes use ?= (landless county titles have no province)
 # Splitting Norse into Danish, Swedish, and Norwegian					#
 # by Sean Hughes; modified by Malonkey1									#
 # global_culture.0011-0019												#
 #########################################################################
 
+namespace = global_culture # roa: required in this event file
+
 global_culture.0011 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	scope = none
 	hidden = yes
 	
@@ -55,7 +59,7 @@ global_culture.0011 = {
 		culture:norse = {
 			every_culture_county = {
 				limit = {
-					title_province = { geographical_region = custom_fennoscandia }
+					title_province ?= { geographical_region = custom_fennoscandia }
 				}
 				add_to_list = norse_counties
 			}
@@ -63,7 +67,7 @@ global_culture.0011 = {
 
 		every_county_in_region = {
 			region = custom_fennoscandia
-			limit = { county_has_specific_culture_minority_trigger = { CULTURE = scope:norse } }
+			limit = { county_has_specific_culture_minority = { CULTURE = scope:norse } }
 			add_to_list = norse_minority_counties
 		}
 
@@ -129,7 +133,7 @@ global_culture.0011 = {
 					}
 				}
 			}
-			title_province = {
+			title_province ?= {
 				switch = {
 					trigger = geographical_region
 					custom_danish = {
@@ -193,6 +197,7 @@ global_culture.0011 = {
 
 # If a player is strong enough, they can resist the culture flip for their sub-realm only.
 global_culture.0012 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.0012.t
 	desc = global_culture.0012.desc
@@ -247,7 +252,7 @@ global_culture.0012 = {
 			limit = {
 				any_sub_realm_county = {
 					culture = culture:norse
-					title_province = {
+					title_province ?= {
 						geographical_region = custom_fennoscandia
 					}
 				}
@@ -256,7 +261,7 @@ global_culture.0012 = {
 				region = custom_fennoscandia
 				if = {
 					limit = {
-						title_province = { geographical_region = custom_danish }
+						title_province ?= { geographical_region = custom_danish }
 					}
 					if = {
 						limit = { culture = culture:norse }
@@ -272,7 +277,7 @@ global_culture.0012 = {
 				}
 				else_if = {
 					limit = {
-						title_province = { geographical_region = custom_norwegian }
+						title_province ?= { geographical_region = custom_norwegian }
 					}
 					if = {
 						limit = { culture = culture:norse }
@@ -356,6 +361,7 @@ global_culture.0012 = {
 #########################################################################
 
 global_culture.0031 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	scope = none
 	hidden = yes
 	
@@ -376,7 +382,7 @@ global_culture.0031 = {
 		culture:anglo_saxon = {
 			every_culture_county = {
 				limit = {
-					title_province = {
+					title_province ?= {
 						geographical_region = custom_scotland
 					}
 				}
@@ -386,7 +392,7 @@ global_culture.0031 = {
 
 		every_county_in_region = {
 			region = custom_scotland
-			limit = { county_has_specific_culture_minority_trigger = { CULTURE = culture:anglo_saxon } }
+			limit = { county_has_specific_culture_minority = { CULTURE = culture:anglo_saxon } }
 			add_to_list = anglo_saxon_minority_countries
 		}
 
@@ -454,7 +460,7 @@ global_culture.0031 = {
 					capital_province = { geographical_region = custom_scotland }
 					any_sub_realm_county = {
 						culture = culture:anglo_saxon
-						title_province = {
+						title_province ?= {
 							geographical_region = custom_scotland
 						}
 					}
@@ -491,6 +497,7 @@ global_culture.0031 = {
 
 # If a player is strong enough, they can resist the culture flip for their sub-realm only.
 global_culture.0032 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.0032.t
 	desc = global_culture.0032.desc
@@ -598,7 +605,7 @@ scripted_trigger global_culture_3011_valid_for_sicilian_culture_trigger = {
 	tier = tier_county
 	exists = holder
 	NOT = { exists = var:had_sicilian_county_conversion }
-	title_province = {
+	title_province ?= {
 		geographical_region = special_sicilian_culture_region
 	}
 	culture != holder.culture
@@ -620,6 +627,7 @@ scripted_trigger global_culture_3011_valid_for_sicilian_culture_trigger = {
 }
 
 global_culture.3011 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.3011.t
 	desc = global_culture.3011.desc
@@ -666,7 +674,7 @@ global_culture.3011 = {
 				# Prefer to expand Sicilian minorities
 				modifier = {
 					factor = 2
-					county_has_specific_culture_minority_trigger = { CULTURE = culture:sicilian }
+					county_has_specific_culture_minority = { CULTURE = culture:sicilian }
 				}
 			}
 			save_scope_as = county_to_change
@@ -702,7 +710,7 @@ global_culture.3011 = {
 scripted_trigger global_culture_3012_valid_for_sicilian_culture_trigger = {
 	tier = tier_county
 	exists = holder
-	title_province = {
+	title_province ?= {
 		geographical_region = special_sicilian_culture_region
 	}
 	NOT = { exists = var:had_sicilian_county_conversion }
@@ -726,11 +734,12 @@ scripted_trigger global_culture_3012_valid_for_sicilian_culture_trigger = {
 		any_neighboring_county = {
 			culture = culture:sicilian
 		}
-		county_has_specific_culture_minority_trigger = { CULTURE = culture:sicilian }
+		county_has_specific_culture_minority = { CULTURE = culture:sicilian }
 	}
 }
 
 global_culture.3012 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.3011.t
 	desc = global_culture.3011.desc
@@ -784,7 +793,7 @@ global_culture.3012 = {
 scripted_trigger global_culture_4011_valid_for_goryeo_culture_trigger = {
 	tier = tier_county
 	exists = holder
-	title_province = { geographical_region = world_asia_korea }
+	title_province ?= { geographical_region = world_asia_korea }
 	NOT = { exists = var:had_goryeo_county_conversion }
 	culture = {
 		NOR = {
@@ -799,6 +808,7 @@ scripted_trigger global_culture_4011_valid_for_goryeo_culture_trigger = {
 }
 
 global_culture.4011 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.4011.t
 	desc = global_culture.4011.desc
@@ -844,7 +854,7 @@ global_culture.4011 = {
 				}
 				modifier = {
 					factor = 2
-					county_has_specific_culture_minority_trigger = { CULTURE = culture:goryeo }
+					county_has_specific_culture_minority = { CULTURE = culture:goryeo }
 				}
 			}
 			save_scope_as = county_to_change
@@ -873,7 +883,7 @@ global_culture.4011 = {
 scripted_trigger global_culture_4012_valid_for_goryeo_culture_trigger = {
 	tier = tier_county
 	exists = holder
-	title_province = { geographical_region = world_asia_korea }
+	title_province ?= { geographical_region = world_asia_korea }
 	NOT = { exists = var:had_goryeo_county_conversion }
 	culture = {
 		NOR = {
@@ -887,11 +897,12 @@ scripted_trigger global_culture_4012_valid_for_goryeo_culture_trigger = {
 	}
 	OR = {
 		any_neighboring_county = { culture = culture:goryeo }
-		county_has_specific_culture_minority_trigger = { CULTURE = culture:goryeo }
+		county_has_specific_culture_minority = { CULTURE = culture:goryeo }
 	}
 }
 
 global_culture.4012 = {
+	id_override_priority = 1 # roa 1.21: ROAR version replaces the vanilla event with the same id
 	type = character_event
 	title = global_culture.4011.t
 	desc = global_culture.4011.desc

@@ -169,7 +169,7 @@ minority_faiths_map_mode = {
 						}
 					}
 				}
-				every_county_province = { barony = { set_color_from_title = title:e_rajasthan } }
+				every_county_province = { barony = { set_color_from_title = title:d_map_color_small_minority } } # roa 1.21: e_rajasthan does not exist in ROAR
 			}
 			else = {
 				every_county_province = { barony = { set_color_from_title = title:d_map_base_color } }
