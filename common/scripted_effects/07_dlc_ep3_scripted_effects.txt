@@ -37,7 +37,7 @@ set_landless_adventurer_government_type_effect = {
 				}
 				remove_realm_law = crown_authority_0
 			}
-			domicile ?= { change_provisions = starting_provisions_value }
+			domicile = { change_provisions = starting_provisions_value }
 		}
 	}
 }

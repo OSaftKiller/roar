@@ -6394,9 +6394,8 @@ on_game_start_after_lobby = {
 						domicile ?= { move_domicile = scope:merchant_market_capital }
 						set_location = scope:merchant_market_capital
 					}
-					if = { # roa: a merchant needs a county holder as suzerain.
+					if = { # roa: A patrician can own the seat county and cannot pay tribute to themselves.
 						limit = {
-							exists = domicile.domicile_location.county.holder
 							domicile.domicile_location.county.holder != this
 						}
 						start_tributary_interaction_effect = {

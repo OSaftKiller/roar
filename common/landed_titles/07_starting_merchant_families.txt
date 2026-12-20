@@ -1,4 +1,4 @@
-﻿# roa: Use c_roma and c_lanciano for merchant families whose vanilla capitals lack separate counties.
+﻿# roa: Map vanilla merchant seats to settled ROA counties so companies inherit a valid domicile at each start.
 
 @never_primary_score = -1000
 
@@ -108,7 +108,7 @@ c_merchant_starting_kayani_khorezm = {
 }
 c_merchant_starting_ugurlu_kara_khoja = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -432,7 +432,7 @@ c_merchant_starting_bendahara_jav_mataram = {
 }
 c_merchant_starting_mun_9580_bal_parhae = {
 	color = { 100 100 100 }
-	capital = c_BAL_yongcheon
+	capital = c_sanggyeong # roa: c_BAL_yongcheon
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -462,7 +462,7 @@ c_merchant_starting_tong_zadoi = {
 }
 c_merchant_starting_a_lua_eman_sikhotebei = {
 	color = { 100 100 100 }
-	capital = c_eman_yerenhe
+	capital = c_ulunga # roa: c_eman_yerenhe
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -618,7 +618,7 @@ c_merchant_starting_vysheslavich_cherven_cities = {
 }
 c_merchant_starting_arpardi_gobi_dadaels = {
 	color = { 100 100 100 }
-	capital = c_gobi_ulaantatar
+	capital = c_dingxiang # roa: c_gobi_ulaantatar
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -780,7 +780,7 @@ c_merchant_starting_ben_baruch_upper_lorraine = {
 }
 c_merchant_starting_s_uyaojia_bal_anwon = {
 	color = { 100 100 100 }
-	capital = c_BAL_supin
+	capital = c_taju # roa: c_BAL_supin
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1346,7 +1346,7 @@ c_merchant_starting_kesh_henan = {
 }
 c_merchant_starting_tuhun_kara_khoja = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1616,7 +1616,7 @@ c_merchant_starting_khwarizmi_zamdjan = {
 }
 c_merchant_starting_mu_jde_lop_nur = {
 	color = { 100 100 100 }
-	capital = c_luobupo
+	capital = c_lop_nur # roa: c_luobupo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1730,7 +1730,7 @@ c_merchant_starting_mahakam_kutai = {
 }
 c_merchant_starting_gilingwesi_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda
+	capital = c_pakuan_pajajaran # roa: c_JAV_sunda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -1941,7 +1941,7 @@ c_merchant_starting_vagada_khetaka = {
 
 c_merchant_starting_karasi_riga = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2313,7 +2313,7 @@ c_merchant_starting_yan_984f_ganzhou = {
 }
 c_merchant_starting_qu_9eb9_kara_khoja = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2349,7 +2349,7 @@ c_merchant_starting_steneke_reval = {
 }
 c_merchant_starting_friesack_riga = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -2728,7 +2728,7 @@ c_merchant_starting_yaghlakar_kashgar = {
 }
 c_merchant_starting_idiqut_kara_khoja = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3010,7 +3010,7 @@ c_merchant_starting_haladjian_georgia = {
 }
 c_merchant_starting_jaqeli_shirvan = {
 	color = { 100 100 100 }
-	capital = c_aran
+	capital = c_ganja # roa: c_aran
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3166,19 +3166,19 @@ c_merchant_starting_gilingwesi_jav_mataram = {
 }
 c_merchant_starting_nalan_bal_buyeo = {
 	color = { 100 100 100 }
-	capital = c_BAL_yizhou
+	capital = c_buyeo # roa: c_BAL_yizhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_kara_khitai_bal_buyeo = {
 	color = { 100 100 100 }
-	capital = c_BAL_xinzhou
+	capital = c_fuyu # roa: c_BAL_xinzhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
 c_merchant_starting_ugueisun_bal_parhae = {
 	color = { 100 100 100 }
-	capital = c_BAL_yongcheon
+	capital = c_sanggyeong # roa: c_BAL_yongcheon
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3208,7 +3208,7 @@ c_merchant_starting_supiya_zadoi = {
 }
 c_merchant_starting_amgun_eman_sikhotebei = {
 	color = { 100 100 100 }
-	capital = c_eman_wuguihai
+	capital = c_samarga # roa: c_eman_wuguihai
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3346,7 +3346,7 @@ c_merchant_starting_ben_ari_cherven_cities = {
 }
 c_merchant_starting_ongchijid_gobi_ongi = {
 	color = { 100 100 100 }
-	capital = c_gobi_ongi_gol
+	capital = c_berke # roa: c_gobi_ongi_gol
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3448,7 +3448,7 @@ c_merchant_starting_bochung_boyul = {
 }
 c_merchant_starting_taulia_liao_linhuang = {
 	color = { 100 100 100 }
-	capital = c_LIAO_raozhou
+	capital = c_KHI_qingzhou # roa: c_LIAO_raozhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3484,7 +3484,7 @@ c_merchant_starting_sasna_prussia = {
 }
 c_merchant_starting_s_aron_bal_cheolli = {
 	color = { 100 100 100 }
-	capital = c_BAL_west_cheolli
+	capital = c_cheoli # roa: c_BAL_west_cheolli
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -3520,7 +3520,7 @@ c_merchant_starting_kievskiy_bukovina = {
 }
 c_merchant_starting_esegel_chuvashia = {
 	color = { 100 100 100 }
-	capital = c_penza
+	capital = c_serdosk # roa: c_penza
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4314,7 +4314,7 @@ c_merchant_starting_khati_zamdjan = {
 }
 c_merchant_starting_alptekin_lop_nur = {
 	color = { 100 100 100 }
-	capital = c_luobupo
+	capital = c_lop_nur # roa: c_luobupo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4422,7 +4422,7 @@ c_merchant_starting_mahakam_kutai_2 = {
 }
 c_merchant_starting_brantas_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda
+	capital = c_pakuan_pajajaran # roa: c_JAV_sunda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4621,7 +4621,7 @@ c_merchant_starting_paramar_khetaka = {
 
 c_merchant_starting_livo_riga = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -4975,7 +4975,7 @@ c_merchant_starting_yan_984f_ganzhou_2 = {
 }
 c_merchant_starting_qu_9eb9_kara_khoja_2 = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5011,7 +5011,7 @@ c_merchant_starting_parchim_reval = {
 }
 c_merchant_starting_rees_riga = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5384,7 +5384,7 @@ c_merchant_starting_qibi_kashgar = {
 }
 c_merchant_starting_uzur_kara_khoja = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5630,7 +5630,7 @@ c_merchant_starting_sologashvili_georgia = {
 }
 c_merchant_starting_abazasdze_shirvan = {
 	color = { 100 100 100 }
-	capital = c_aran
+	capital = c_ganja # roa: c_aran
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5762,7 +5762,7 @@ c_merchant_starting_rajasa_jav_mataram = {
 }
 c_merchant_starting_peiman_bal_buyeo = {
 	color = { 100 100 100 }
-	capital = c_BAL_yizhou
+	capital = c_buyeo # roa: c_BAL_yizhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5792,7 +5792,7 @@ c_merchant_starting_namra_zadoi = {
 }
 c_merchant_starting_hes_ilie_eman_sikhotebei = {
 	color = { 100 100 100 }
-	capital = c_eman_wuguihai
+	capital = c_samarga # roa: c_eman_wuguihai
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -5918,7 +5918,7 @@ c_merchant_starting_sosso_wagadu_2 = {
 }
 c_merchant_starting_arpardi_gobi_dadaels_2 = {
 	color = { 100 100 100 }
-	capital = c_gobi_ulaantatar
+	capital = c_dingxiang # roa: c_gobi_ulaantatar
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6008,7 +6008,7 @@ c_merchant_starting_zur_boyul = {
 }
 c_merchant_starting_udur_liao_shangjing = {
 	color = { 100 100 100 }
-	capital = c_LIAO_wuzhou
+	capital = c_hure # roa: c_LIAO_wuzhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6044,7 +6044,7 @@ c_merchant_starting_pregolyas_prussia = {
 }
 c_merchant_starting_odori_bal_cheolli = {
 	color = { 100 100 100 }
-	capital = c_BAL_west_cheolli
+	capital = c_cheoli # roa: c_BAL_west_cheolli
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6074,7 +6074,7 @@ c_merchant_starting_dinastia_bukovina = {
 }
 c_merchant_starting_tolkish_chuvashia = {
 	color = { 100 100 100 }
-	capital = c_penza
+	capital = c_serdosk # roa: c_penza
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -6876,7 +6876,7 @@ c_merchant_starting_miyao_xiutu = {
 
 c_merchant_starting_undiha_n_bal_yeojintang = {
 	color = { 100 100 100 }
-	capital = c_BAL_solbin
+	capital = c_solbin # roa: c_BAL_solbin
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7057,7 +7057,7 @@ c_merchant_starting_namba_nushiro = {
 }
 c_merchant_starting_bhamakangara_phonsavan = {
 	color = { 100 100 100 }
-	capital = c_vien_chan
+	capital = c_chantabuli # roa: c_vien_chan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7070,7 +7070,7 @@ c_merchant_starting_fu_gyalrong = {
 
 c_merchant_starting_qudug_liao_linhuang = {
 	color = { 100 100 100 }
-	capital = c_LIAO_raozhou
+	capital = c_KHI_qingzhou # roa: c_LIAO_raozhou
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7160,7 +7160,7 @@ c_merchant_starting_hei_hitakami = {
 }
 c_merchant_starting_bhamakangara_phonsavan_2 = {
 	color = { 100 100 100 }
-	capital = c_vien_chan
+	capital = c_chantabuli # roa: c_vien_chan
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7791,7 +7791,7 @@ c_merchant_starting_mamunid_zamdjan = {
 }
 c_merchant_starting_hosa_lop_nur = {
 	color = { 100 100 100 }
-	capital = c_luobupo
+	capital = c_lop_nur # roa: c_luobupo
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -7905,7 +7905,7 @@ c_merchant_starting_mahakam_kutai_3 = {
 }
 c_merchant_starting_bharada_sunda = {
 	color = { 100 100 100 }
-	capital = c_JAV_sunda
+	capital = c_pakuan_pajajaran # roa: c_JAV_sunda
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8103,7 +8103,7 @@ c_merchant_starting_hada_khetaka = {
 }
 c_merchant_starting_karasi_riga_2 = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8439,7 +8439,7 @@ c_merchant_starting_yan_984f_ganzhou_3 = {
 }
 c_merchant_starting_qu_9eb9_kara_khoja_3 = {
 	color = { 100 100 100 }
-	capital = c_kara_khoja
+	capital = c_turfan # roa: c_kara_khoja
 	
 	ai_primary_priority = { add = @never_primary_score }
 }
@@ -8475,7 +8475,7 @@ c_merchant_starting_weyhe_reval = {
 }
 c_merchant_starting_steinfurt_riga = {
 	color = { 100 100 100 }
-	capital = c_riga
+	capital = c_vidzeme # roa: c_riga
 	
 	ai_primary_priority = { add = @never_primary_score }
 }

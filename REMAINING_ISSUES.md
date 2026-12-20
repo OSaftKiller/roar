@@ -1,5 +1,88 @@
 ﻿# Remaining issues for ROA on CK3 1.21.2
 
+## Merchant domiciles and port review
+
+The log predates the changes. 43 merchant titles referenced 19 nonexistent
+counties. 12 are held in 867, 16 in 1066 and 15 in 1178. Some earlier
+companies are retired by design. A missing owner during cleanup does not
+establish that a former company needs a new ruler.
+
+The original county keys are recorded in 07_starting_merchant_families.txt.
+Where borders differ, these are regional approximations based on baronies,
+settlement locations and title history. The vanilla company holders,
+governments and retirement dates are unchanged.
+
+| Vanilla county | ROA seat | Capital barony |
+| --- | --- | --- |
+| c_BAL_solbin | c_solbin | b_solbinju |
+| c_BAL_supin | c_taju | b_taju |
+| c_BAL_west_cheolli | c_cheoli | b_poju |
+| c_BAL_xinzhou | c_fuyu | b_fuzhao |
+| c_BAL_yizhou | c_buyeo | b_boduna |
+| c_BAL_yongcheon | c_sanggyeong | b_sanggyeong |
+| c_JAV_sunda | c_pakuan_pajajaran | b_JAV_Pakuan_Pajajaran |
+| c_LIAO_raozhou | c_KHI_qingzhou | b_qingzhou |
+| c_LIAO_wuzhou | c_hure | b_hure |
+| c_aran | c_ganja | b_ganja |
+| c_eman_wuguihai | c_samarga | b_nelma |
+| c_eman_yerenhe | c_ulunga | b_ulunga |
+| c_gobi_ongi_gol | c_berke | b_berke |
+| c_gobi_ulaantatar | c_dingxiang | b_dzamin_uude |
+| c_kara_khoja | c_turfan | b_turfan |
+| c_luobupo | c_lop_nur | b_loulan |
+| c_penza | c_serdosk | b_serdosk |
+| c_riga | c_vidzeme | b_riga |
+| c_vien_chan | c_chantabuli | b_chantabuli |
+
+### Static checks
+
+- All 1,751 merchant titles point to counties with a capital barony, map
+  pixels and a holding in province history. The history check found 499
+  held companies in 867, 588 in 1066 and 707 in 1178. Both the company
+  holder and the seat county holder passed the birth and death date check.
+  This check cannot simulate engine succession.
+- Three overrides were removed. Vanilla now handles luxury contract selection,
+  merchant market checks and republic auctions. Startup still excludes
+  self-tribute. The location check that could drop a tributary assignment
+  is gone. Adventurer provisions again require a domicile after a title grant.
+- The Latros title uses Ionia, which contains Halikarnassos in ROA.
+
+### Runtime checks still required
+
+1. Start fresh games at all three bookmarks. Check the 43 invalid merchant
+   capitals and 41 domicile relocation errors against fresh logs.
+2. In 1178, check the four external company upgrades. The log shows two
+   sets of four failures. The main building is already at level 2. Vanilla
+   checks the owner's domicile for the main building. The log does not
+   identify the owners or prove that the seat changes resolve this.
+3. Run the annual merchant pulse and check the menagerie, curio and
+   patrician auction destinations. Verify that camps receive provisions.
+
+### Wider review
+
+The static inventory covers 1,012 paths from the combined Git comparisons
+of 3b32343 and 0eafe7b against b861a9d. The scan compared script changes
+with earlier ROAR files or installed vanilla, checked brace counts and
+flagged constants, comments, optional scope checks and removed conditions.
+This is not a gameplay test or a manual review of every line of every asset.
+All 20,333 character removal comments have corresponding ID declarations
+in the merged files. Matching IDs alone do not verify biographies.
+
+- Forest of Dean is the only ROA barony found without province pixels.
+  ID 12826 now has its name back. Its land boundary, locators and connections
+  still need reconstruction. Retired IDs without baronies remain unnamed.
+- The old Caucasus intro calls, Roman and Persian stance traits and Armenian
+  Cilicia event lack original dependencies. The commented Luzon, Bisaya and
+  Alevi handlers also need review before use. These features are not restored.
+  The inactive bureaucracy effect still contains branches for obsolete
+  authority laws and has no active caller in ROA.
+- Dvin Shuka and Khiva Bazaar history entries have no matching district
+  definitions in the installed game or ROA. Restoring those buildings needs
+  real district definitions and upgrade paths.
+- Optional RICE content remains documented in RICE_COMPATIBILITY.md.
+  Guards for expired schemes, departed activity participants and observer
+  screens can represent valid game states and were not removed wholesale.
+
 ## Deferred | Failed court removal for Zhào Wēidé
 
 - **Evidence** — 19 December 2026, 15:30:58, during the 1066 run. The same

@@ -1579,7 +1579,7 @@ d_latros_hesychasts = {
 	type = title_type_holy_order
 	color = { 133 104 173 }
 
-	capital = c_halikarnassos
+	capital = c_ionia # roa: contains b_halikarnassos
 }
 d_sumelan_monks = {
 	type = title_type_holy_order
